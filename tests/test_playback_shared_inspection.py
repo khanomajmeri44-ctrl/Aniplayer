@@ -170,7 +170,7 @@ def test_old_raw_observations_are_evicted_while_recent_readers_reuse_them(tmp_pa
 def test_authenticated_cold_http_entry_points_share_probe_after_real_path_checks(tmp_path, monkeypatch):
     from ab_monitor.main import create_app
     from fastapi.testclient import TestClient
-    from runtime_test_support import graph_for
+    from runtime_test_support import graph_for, publish_catalog_snapshot
     from test_metadata_callers import config_for
     media = tmp_path / "episode.mkv"
     media.write_bytes(b"owned local HTTP regression media")
@@ -189,9 +189,9 @@ def test_authenticated_cold_http_entry_points_share_probe_after_real_path_checks
     with TestClient(create_app(config_for(tmp_path)), base_url="http://testserver") as client:
         runtime = client.app.state.runtime
         graph_for(runtime).settings.downloads_host = tmp_path
-        runtime.catalog_snapshot.latest_status = {"items": [{"id": 7, "title": "Controlled",
+        publish_catalog_snapshot(runtime, {"items": [{"id": 7, "title": "Controlled",
             "local": {"paths": [str(tmp_path)], "files": [{"kind": "video", "completed": True,
-                "episode": 1, "relative": media.name}]}}]}
+                "episode": 1, "relative": media.name}]}}]})
         guard = runtime.media_probe.probe
         resolve = guard.resolve_path
         def observing_resolve(*args, **kwargs):

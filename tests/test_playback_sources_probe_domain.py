@@ -17,7 +17,7 @@ from ab_monitor.playback.probe import MediaProbeService
 from ab_monitor.playback.sources import PlaybackSourcesService
 from playback_inspection_parity import with_shared_inspection_request
 from playback_sources_probe_parity_scenarios import observations
-from runtime_test_support import graph_for, jobs_for
+from runtime_test_support import graph_for, jobs_for, publish_catalog_snapshot
 
 
 def test_runtime_web_callbacks_execute_new_source_owner_without_monitor(tmp_path):
@@ -37,7 +37,7 @@ def test_runtime_web_callbacks_execute_new_source_owner_without_monitor(tmp_path
             },
             "episode_statuses": [{"episode": 11.5, "status": "complete"}],
         }
-        runtime.catalog_snapshot.latest_status = {"items": [item]}
+        publish_catalog_snapshot(runtime, {"items": [item]})
         assert not hasattr(runtime, "_monitor")
         assert not hasattr(runtime, "_monitor")
         assert runtime.web_playback.video(7, 11.5, 0)["file"]["path"] == path
@@ -545,8 +545,6 @@ def test_configured_media_root_validation_also_has_filesystem_deadline(tmp_path,
 
 
 def test_actual_authenticated_episode_http_keeps_decimal_file_identity(tmp_path):
-    import time
-
     from ab_monitor.main import create_app
     from fastapi.testclient import TestClient
     from test_metadata_callers import config_for
@@ -572,8 +570,7 @@ def test_actual_authenticated_episode_http_keeps_decimal_file_identity(tmp_path)
         )
         runtime = client.app.state.runtime
         graph_for(runtime).settings.downloads_host = tmp_path
-        runtime.repository.save_status({"items": [item]}, time.time())
-        runtime.catalog_snapshot.latest_status = {"items": [item]}
+        publish_catalog_snapshot(runtime, {"items": [item]})
         assert not hasattr(runtime, "_monitor")
         response = client.get("/api/v1/library/7/episodes")
         assert response.status_code == 200, response.text

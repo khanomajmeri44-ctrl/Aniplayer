@@ -5,6 +5,7 @@ import pytest
 from ab_monitor.capabilities.external import external_execution
 from ab_monitor.runtime.factory import build_runtime
 from ab_monitor.worker import Worker
+from runtime_test_support import publish_catalog_snapshot
 
 from tests.test_runtime_factory_domain import _config
 
@@ -36,9 +37,9 @@ def test_runtime_foreground_selection_signals_other_processes_but_background_doe
         from runtime_test_support import graph_for
         graph = graph_for(runtime)
         graph.settings.downloads_host = tmp_path
-        runtime.catalog_snapshot.latest_status = {"items": [{"id": 4056,
+        publish_catalog_snapshot(runtime, {"items": [{"id": 4056,
             "local": {"paths": [str(tmp_path)], "files": [
-                {"kind": "video", "completed": True, "episode": 2, "relative": path.name}]}}]}
+                {"kind": "video", "completed": True, "episode": 2, "relative": path.name}]}}]})
         assert runtime.quality_jobs is not None
         activity = graph.playback_activity
         assert not activity.path.exists()
@@ -137,9 +138,9 @@ def test_real_runtime_job_resolves_source_probes_encodes_scores_and_persists(tmp
         graph.settings.downloads_host = tmp_path
         graph.settings.ffmpeg_path = ffmpeg
         graph.settings.ffprobe_path = shutil.which('ffprobe')
-        runtime.catalog_snapshot.latest_status = {'items': [{'id': 4056,
+        publish_catalog_snapshot(runtime, {'items': [{'id': 4056,
             'local': {'paths': [str(tmp_path)], 'files': [
-                {'kind': 'video', 'completed': True, 'episode': 2, 'relative': source.name}]}}]}
+                {'kind': 'video', 'completed': True, 'episode': 2, 'relative': source.name}]}}]})
         domain = runtime.quality_jobs
         assert domain is not None
         queued = domain.enqueue(QualityTarget(4056, 2.0))
@@ -178,7 +179,7 @@ def test_real_runtime_job_resolves_source_probes_encodes_scores_and_persists(tmp
         web = build_runtime(_config(tmp_path), compatibility=False)
         try:
             graph_for(web).settings.downloads_host = tmp_path
-            web.catalog_snapshot.latest_status = runtime.catalog_snapshot.latest_status
+            assert web.catalog_snapshot.cached_snapshot() == runtime.catalog_snapshot.cached_snapshot()
             assert web.quality_jobs is not None
             def no_native_work(*_args, **_kwargs):
                 raise AssertionError('foreground recipe read spawned native work')
@@ -253,9 +254,9 @@ def test_real_metric_failure_never_publishes_a_partial_runtime_recipe(tmp_path, 
         graph = graph_for(runtime)
         graph.settings.downloads_host = tmp_path
         graph.settings.ffmpeg_path, graph.settings.ffprobe_path = str(wrapper), shutil.which('ffprobe')
-        runtime.catalog_snapshot.latest_status = {'items': [{'id': 4056,
+        publish_catalog_snapshot(runtime, {'items': [{'id': 4056,
             'local': {'paths': [str(tmp_path)], 'files': [
-                {'kind': 'video', 'completed': True, 'episode': 2, 'relative': source.name}]}}]}
+                {'kind': 'video', 'completed': True, 'episode': 2, 'relative': source.name}]}}]})
         domain = runtime.quality_jobs
         assert domain is not None
         queued = domain.enqueue(QualityTarget(4056, 2.0))
@@ -344,9 +345,9 @@ def test_runtime_stat_recipe_read_uses_authorized_selection_without_preparation(
     path.write_bytes(b'actual source identity fixture')
     graph = graph_for(runtime)
     graph.settings.downloads_host = tmp_path
-    runtime.catalog_snapshot.latest_status = {'items': [{'id': 4056,
+    publish_catalog_snapshot(runtime, {'items': [{'id': 4056,
         'local': {'paths': [str(tmp_path)], 'files': [
-            {'kind': 'video', 'completed': True, 'episode': 2, 'relative': path.name}]}}]}
+            {'kind': 'video', 'completed': True, 'episode': 2, 'relative': path.name}]}}]})
     settings = replace(recipe(identity(path)).settings, runtime_build='f' * 64)
     row = recipe(identity(path), settings)
     request = AnalysisRequest(path, row.source, row.encodings)

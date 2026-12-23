@@ -110,6 +110,41 @@ def test_scan_publishes_a_local_snapshot_for_background_consumers(local_runtime,
     assert reads == []
 
 
+def test_local_playback_survives_an_expired_catalog_rebuild(local_runtime):
+    from ab_monitor.playback.quality_targets import scheduled_targets
+    from test_catalog_qb_cold_index import index_file
+
+    runtime, media = local_runtime
+    library = runtime.media_library.repository
+    [root] = library.list_roots()
+    item = library.upsert_item(root["id"], ".", {"title": "Indexed series"})
+    paths = {episode: media / f"Local E{episode:02d}.mkv" for episode in (1, 2)}
+    for episode, path in paths.items():
+        index_file(library, item["id"], path, episode)
+
+    snapshot = runtime.catalog_snapshot
+    expired = snapshot.clock.time() - snapshot.interval() - 1
+    snapshot.store.save({"items": []}, expired)
+    assert snapshot.try_adopt_persisted_status()
+    targets = scheduled_targets(snapshot.enriched_cached_snapshot())
+    assert {target.episode for target in targets} == set(paths)
+    assert snapshot._refresh_thread is None
+
+    def playback_path(target):
+        return runtime.web_playback.video(target.bangumi_id, target.episode, target.file_index)["file"]["path"]
+
+    first = targets[0]
+    assert playback_path(first) == paths[first.episode]
+    refresh = snapshot._refresh_thread
+    assert refresh is not None
+    refresh.join(5)
+    assert not refresh.is_alive() and snapshot.last_refresh_error is None
+    published, stamp = runtime.repository.load_status()
+    assert stamp > expired and published["qb_health"]["connection_status"] == "disabled"
+    assert {target.episode: playback_path(target) for target in targets} == paths
+    assert snapshot._refresh_thread is refresh
+
+
 @pytest.mark.parametrize("failure", ["disconnected", "malformed", "credentials"])
 def test_catalog_configuration_is_live_and_inventory_failure_keeps_previous_snapshot(
     local_runtime, monkeypatch, failure,

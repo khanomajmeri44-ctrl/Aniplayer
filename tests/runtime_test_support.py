@@ -75,3 +75,14 @@ def install_catalog_transport(runtime, transport):
     graph.clients.catalog.transport = transport
     graph.clients.covers.transport = transport
     graph.clients = replace(graph.clients, mikan_transport=transport)
+
+
+def publish_catalog_snapshot(runtime, payload: dict[str, Any]) -> None:
+    """Publish a fresh fixture through the same store used by web and worker.
+
+    A payload assigned without its timestamp is immediately stale. A real
+    background rebuild could then replace it between related playback requests.
+    """
+    snapshot = runtime.catalog_snapshot
+    snapshot.store.save(payload, snapshot.clock.time())
+    assert snapshot.try_adopt_persisted_status()

@@ -12,7 +12,7 @@ import pytest
 from ab_monitor.integrations.dandanplay import DandanplayConfig
 from ab_monitor.integrations.legacy import build_runtime
 from ab_monitor.services.danmaku import DanmakuService
-from runtime_test_support import graph_for
+from runtime_test_support import graph_for, publish_catalog_snapshot
 from test_media_library import root_values
 from test_metadata_callers import config_for
 
@@ -30,11 +30,11 @@ def library(tmp_path):
     video.write_bytes(b"controlled-local-media")
     subtitle = secondary / "Anime E01.srt"
     subtitle.write_text("1\n00:00:01,000 --> 00:00:03,000\nLocal subtitle\n")
-    runtime.catalog_snapshot.latest_status = {"items": [{
+    publish_catalog_snapshot(runtime, {"items": [{
         "id": 7, "title": "Anime", "local": {"paths": [str(secondary)], "files": [
             {"kind": "video", "completed": True, "episode": 1, "relative": video.name}
         ]}
-    }]}
+    }]})
     runtime.embedded_media.probe = SimpleNamespace(run_probe=lambda command, path, **kw:
         subprocess.CompletedProcess(command, 0, json.dumps({"streams": [{
             "index": 2, "codec_type": "subtitle", "codec_name": "subrip"

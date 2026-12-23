@@ -44,6 +44,8 @@ def test_runtime_refuses_malformed_qb_inventory_instead_of_publishing_empty(tmp_
 
     runtime = build_runtime(config_for(tmp_path), compatibility=False)
     try:
+        runtime.configuration.patch_services({"qb_url": "http://queue.example.test"})
+        runtime.refresh_proxy()
         graph = graph_for(runtime)
         builder = runtime.catalog_builder
         monkeypatch.setattr(builder.seed, "load_ab", lambda: ([], [], []))
@@ -79,6 +81,8 @@ def test_runtime_uses_enabled_secondary_root_to_check_qb_subdirectories(tmp_path
 
     runtime = build_runtime(config_for(tmp_path), compatibility=False)
     try:
+        runtime.configuration.patch_services({"qb_url": "http://queue.example.test"})
+        runtime.refresh_proxy()
         graph = graph_for(runtime)
         builder = runtime.catalog_builder
         root = tmp_path / "another-mount"

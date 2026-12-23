@@ -11,7 +11,7 @@ import pytest
 from ab_monitor.integrations.legacy import build_runtime
 from ab_monitor.repositories.state import StateRepository
 from ab_monitor.services.danmaku import DanmakuService, file_head_md5, video_fingerprint
-from runtime_test_support import graph_for
+from runtime_test_support import graph_for, publish_catalog_snapshot
 from test_danmaku import FakeMonitor, danmaku_ports
 from test_metadata_callers import config_for
 
@@ -90,7 +90,7 @@ def test_actual_runtime_selection_provides_reusable_full_catalog_snapshot(tmp_pa
     item = {**full_item(), 'local': {'paths': [str(tmp_path)], 'files': [
         {'kind': 'video', 'completed': True, 'episode': 2, 'relative': source.name}]},
         'episode_statuses': [{'episode': 2, 'status': 'complete'}]}
-    runtime.catalog_snapshot.latest_status = {'items': [item]}
+    publish_catalog_snapshot(runtime, {'items': [item]})
     graph_for(runtime).app_settings.update_from_payload(
         {'danmaku': {'enabled': True, 'app_id': 'test-app', 'app_secret_2': 'good', 'version': '1.0'}})
     def forbidden(_identifier):
@@ -126,7 +126,7 @@ def test_runtime_hardsub_matches_original_and_rechecks_old_wrong_cache(tmp_path)
                 for path in (original, translated)
             ]},
             "episode_statuses": [{"episode": 9, "status": "complete"}]}
-    runtime.catalog_snapshot.latest_status = {"items": [item]}
+    publish_catalog_snapshot(runtime, {"items": [item]})
     graph_for(runtime).app_settings.update_from_payload(
         {"danmaku": {"enabled": True, "app_id": "test-app", "app_secret_2": "good", "version": "1.0"}})
     wrong = {"episode_id": 101, "anime_title": "天降之物 桃源乡计划", "episode_title": "第1话 OVA", "shift": 0}
