@@ -43,6 +43,8 @@ docker compose up -d --no-build --pull never --wait --wait-timeout 180 web worke
 
 ## Operating the server
 
+Server 1.30.1 works with the signed Android 1.30.0 app. You can refresh a local library without configuring qBittorrent. If a configured downloader stops responding, the server keeps the last confirmed snapshot. Check the connection before rescanning media that may still be downloading.
+
 Run these from the installation root. Follow the [upgrade guide](docs/guide/maintenance.md) to preserve the project name and media mount across releases.
 
 | Command | Purpose |

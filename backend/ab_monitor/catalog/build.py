@@ -109,7 +109,7 @@ class CatalogBuildService:
     def __init__(
         self, *, seed: CatalogSeedService, matching: SubjectMatchingService,
         projection: CatalogProjectionService, mapping: EpisodeMappingService,
-        config: Callable[[], CatalogBuildConfig], qb: Callable[[], QbCatalogPort],
+        config: Callable[[], CatalogBuildConfig], qb: Callable[[], QbCatalogPort | None],
         fresh_qb: Callable[[], QbCatalogPort], metadata: Callable[[], MetadataCatalogPort],
         rss: Callable[[], RssCatalogPort],
         scan: Callable[
@@ -158,18 +158,16 @@ class CatalogBuildService:
     def build(self, force_refresh: bool = False) -> dict[str, Any]:
         return self._observe(partial(self._build, force_refresh))
 
-    def _build(self, force_refresh: bool = False) -> dict[str, Any]:
-        qb_source = self._observe(self.qb_observation_source)
-        config = self._observe(self.config)
-        qb = self._observe(self.qb)
-        metadata = self._observe(self.metadata)
-        rss = self._observe(self.rss)
-        bangumi_rows, rss_rows, torrent_rows = self._observe(self.seed.load_ab)
-        overrides = self._observe(self.seed.overrides)
-        # Capture indexed identities before observing qB. A scan completed
-        # during or after the qB read needs its own subsequent observation.
-        index_source = self._observe(self.index_source)
-        index_versions = self._observe(self.index_versions) if index_source else []
+    def _inventory(
+        self, qb: QbCatalogPort | None, source: str, index_source: str | None,
+    ) -> tuple[list[dict[str, Any]], dict[str, Any]]:
+        if qb is None:
+            # This branch may never vouch for a configured downloader's files.
+            if source or index_source:
+                raise OSError("qB connection changed during catalog refresh")
+            return [], {"connection_status": "disabled"}
+        # A configured but unavailable or malformed inventory is a failed
+        # refresh. It may not replace the last confirmed snapshot.
         # File evidence and path ownership annotations belong to this build.
         qb_torrents = [dict(row) for row in self._observe(qb.torrents)]
         try:
@@ -189,6 +187,21 @@ class CatalogBuildService:
                 "connection_status": "error",
                 "error": f"{type(exc).__name__}: {exc}",
             }
+        return qb_torrents, qb_health
+
+    def _build(self, force_refresh: bool = False) -> dict[str, Any]:
+        qb_source = self._observe(self.qb_observation_source)
+        config = self._observe(self.config)
+        qb = self._observe(self.qb)
+        metadata = self._observe(self.metadata)
+        rss = self._observe(self.rss)
+        bangumi_rows, rss_rows, torrent_rows = self._observe(self.seed.load_ab)
+        overrides = self._observe(self.seed.overrides)
+        # Capture indexed identities before observing qB. A scan completed
+        # during or after the qB read needs its own subsequent observation.
+        index_source = self._observe(self.index_source)
+        index_versions = self._observe(self.index_versions) if index_source else []
+        qb_torrents, qb_health = self._inventory(qb, qb_source, index_source)
         # Media root records are canonical, while a configured downloader
         # root or explicit mapping may still use its original spelling.
         mapping_roots = tuple(
@@ -744,6 +757,8 @@ class CatalogBuildService:
         if self._observe(self.config) != config:
             raise OSError("媒体目录映射已变化，等待重新确认文件状态")
         for torrent_hash in sorted(pause_hashes):
+            if qb is None:
+                raise OSError("cannot reconcile a task without its downloader")
             try:
                 self.execution.commit(partial(self._observe, partial(qb.pause, torrent_hash)))
             except InterruptedError:

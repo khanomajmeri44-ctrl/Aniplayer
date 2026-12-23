@@ -24,7 +24,9 @@ AniPlayer は、自宅のパソコンや NAS にある動画を管理するセ�
 4. Windows では `Install.cmd`、macOS では `Install.command` を開きます。ターミナルからは `sh install.sh` を実行します。
 5. サーバー上で [127.0.0.1:7894](http://127.0.0.1:7894) を開き、**外部に公開する前に管理者を作成**します。ウィザードで `/media` を選択します。ダウンローダーや AI の設定は後回しにできます。
 
-Android アプリは初回起動時に自分の HTTPS サーバーのアドレスを入力します。Web と同じアカウントでログインしてください。サポート対象は Android 15 以降です。
+サーバー 1.30.1 では、qBittorrent を設定せずにローカルライブラリを更新できます。設定済みのダウンローダーに接続できない場合は、最後に確認した状態を保持します。
+
+Android アプリは引き続き 1.30.0 を利用できます。初回起動時に自分の HTTPS サーバーのアドレスを入力します。Web と同じアカウントでログインしてください。サポート対象は Android 15 以降です。
 
 ## オフライン・ソースからのインストール
 
@@ -33,7 +35,7 @@ Android アプリは初回起動時に自分の HTTPS サーバーのアドレ�
 ソースからビルドする場合は次の手順を使います。
 
 ```sh
-git clone --depth 1 --branch v1.30.0 https://github.com/khanomajmeri44-ctrl/Aniplayer.git
+git clone --depth 1 --branch v1.30.1 https://github.com/khanomajmeri44-ctrl/Aniplayer.git
 cd Aniplayer
 sh install.sh doctor
 sh install.sh

@@ -89,6 +89,13 @@ def verify(root: Path, tmp: Path, offline: bool) -> None:
             z.extract("state.db", tmp)
         with closing(sqlite3.connect((tmp / "state.db").as_uri() + "?mode=ro", uri=True)) as db:
             check(db.execute("SELECT count(*) FROM users").fetchone() == (1,), "Admin was not backed up")
+            # Healthy processes alone cannot confirm that the worker can
+            # publish a local-only catalog. Check the backed-up result.
+            row = db.execute("SELECT value_json FROM status_snapshots ORDER BY id DESC LIMIT 1").fetchone()
+            catalog = json.loads(row[0]) if row else {}
+            check(catalog.get("ok") is True, "Local library refresh did not publish a snapshot")
+            check(catalog.get("qb_health", {}).get("connection_status") == "disabled"
+                  and "_qb_index_evidence" not in catalog, "Unexpected inventory for an unconfigured downloader")
         call([*launcher, "upgrade", "--backup-dir", str(backups)])
         check(len(list(backups.glob("*.zip"))) == 2, "Upgrade did not back up the configuration")
         check(containers().isdisjoint(original), "Upgrade must recreate both services")

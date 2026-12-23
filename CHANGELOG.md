@@ -2,6 +2,13 @@
 
 # 更新记录
 
+## [1.30.1](https://github.com/khanomajmeri44-ctrl/Aniplayer/releases/tag/v1.30.1) · 本地片库刷新
+
+- 仅使用本地视频时，可以跳过 qBittorrent。后台刷新会保存片库快照，供后续任务读取。
+- 已配置的下载器断线、鉴权失败或返回异常清单时，保留上次确认的结果。仍有文件未写完时，移除连接也不会把这些文件标为完成。
+- 在安装器验收中检查首次备份里的片库快照，同时确认未配置下载器时不会把本地文件误记为已由下载器核验。
+- 服务端和安装器升至 1.30.1。Android 仍使用同一份签名的 1.30.0 安装包。升级前请阅读[备份和升级步骤](docs/guide/maintenance.md)。
+
 ## [1.30.0](https://github.com/khanomajmeri44-ctrl/Aniplayer/releases/tag/v1.30.0) · 自托管首发
 
 这是公开发行渠道的第一个版本，包含同一份源码对应的 Web、Worker、Android 客户端和安装工具。

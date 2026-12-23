@@ -7,7 +7,7 @@
 ## 1. 安装依赖并构建网页
 
 ```sh
-git clone --depth 1 --branch v1.30.0 https://github.com/khanomajmeri44-ctrl/Aniplayer.git
+git clone --depth 1 --branch v1.30.1 https://github.com/khanomajmeri44-ctrl/Aniplayer.git
 cd Aniplayer
 python3.12 -m venv .venv
 .venv/bin/python -m pip install -e '.[proxy]'

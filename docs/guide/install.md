@@ -29,11 +29,11 @@
 <a id="terminal"></a>
 ## 终端安装
 
-在新的空目录运行以下命令。示例固定在 v1.30.0，更新时请按[维护指南](maintenance.md)操作。
+在新的空目录运行以下命令。示例固定在 v1.30.1，更新时请按[维护指南](maintenance.md)操作。
 
 ```sh
 set -e
-base=https://github.com/khanomajmeri44-ctrl/Aniplayer/releases/download/v1.30.0
+base=https://github.com/khanomajmeri44-ctrl/Aniplayer/releases/download/v1.30.1
 curl -fL --retry 3 "$base/AniPlayer-Installer.zip" -o AniPlayer-Installer.zip
 curl -fL --retry 3 "$base/SHA256SUMS" -o SHA256SUMS
 python3 -I -c 'import hashlib,pathlib,sys; p=pathlib.Path("AniPlayer-Installer.zip"); line=hashlib.sha256(p.read_bytes()).hexdigest()+"  "+p.name; sys.exit(0 if line in pathlib.Path("SHA256SUMS").read_text().splitlines() else "SHA-256 mismatch")'
@@ -114,7 +114,7 @@ docker compose ps
 ## 源码构建
 
 ```sh
-git clone --depth 1 --branch v1.30.0 https://github.com/khanomajmeri44-ctrl/Aniplayer.git
+git clone --depth 1 --branch v1.30.1 https://github.com/khanomajmeri44-ctrl/Aniplayer.git
 cd Aniplayer
 sh install.sh doctor
 sh install.sh
@@ -150,6 +150,12 @@ Get-FileHash .\AniPlayer-Installer.zip -Algorithm SHA256
 ```
 
 校验值不一致时请停止安装。APK 还可以[检查签名证书](../../android/README.md#verify)。
+
+## 本地片库与下载器
+
+只看本地视频时，选择容器内的 `/media`，跳过下载器和 AI 设置即可。安装向导中的建议地址不代表已连接下载器。第一次使用可以先放入一部文件名和集数清晰的自有视频。查看[样例目录](../../README.zh-CN.md)或[Ubuntu Server 24.04 分步命令](https://github.com/khanomajmeri44-ctrl/Aniplayer/releases/latest)。
+
+如果以后要自动追番，再配置 qBittorrent 的实际地址、凭据和路径映射。请先确认下载器和 AniPlayer 指向同一批文件。如果服务端连接失败，先恢复连接，再刷新片库。
 
 ## 检查是否可用
 

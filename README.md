@@ -13,7 +13,7 @@
 [![Docker](https://img.shields.io/badge/Docker-amd64%20%C2%B7%20arm64-287faa?logo=docker&logoColor=white)](docs/guide/install.md)
 [![Android](https://img.shields.io/badge/Android-15%2B-30795c?logo=android&logoColor=white)](android/README.md)
 
-[**下载服务端安装器**](https://github.com/khanomajmeri44-ctrl/Aniplayer/releases/latest/download/AniPlayer-Installer.zip)　·　[**下载 Android APK**](https://github.com/khanomajmeri44-ctrl/Aniplayer/releases/download/v1.30.0/AniPlayer-1.30.0.apk)　·　[**安装指南**](docs/guide/install.md)　·　[**更新记录**](CHANGELOG.md)
+[**下载服务端安装器**](https://github.com/khanomajmeri44-ctrl/Aniplayer/releases/latest/download/AniPlayer-Installer.zip)　·　[**下载 Android APK**](https://github.com/khanomajmeri44-ctrl/Aniplayer/releases/download/v1.30.0/AniPlayer-1.30.0.apk)　·　[**安装指南**](docs/guide/install.md)　·　[**Ubuntu 24.04 教程**](https://github.com/khanomajmeri44-ctrl/Aniplayer/releases/latest)　·　[**更新记录**](CHANGELOG.md)
 
 <img src="static/login-hero.jpg" width="100%" alt="AniPlayer 登录页插画，月光下的小镇与湖面">
 
@@ -49,7 +49,7 @@ AniPlayer 是一套自托管的番剧媒体库。指定一个已有视频的目�
 <summary><strong>习惯终端？从源码安装指定版本</strong></summary>
 
 ```sh
-git clone --depth 1 --branch v1.30.0 https://github.com/khanomajmeri44-ctrl/Aniplayer.git
+git clone --depth 1 --branch v1.30.1 https://github.com/khanomajmeri44-ctrl/Aniplayer.git
 cd Aniplayer
 sh install.sh doctor
 sh install.sh
@@ -93,6 +93,8 @@ sh install.sh
 默认仅监听本机，媒体挂载为只读。先确认目录映射与权限，再启用写入、自动整理或外部服务。详见[第一次使用](README.zh-CN.md)。
 
 ## 下载与核验
+
+本次服务端为 **1.30.1**，Android 沿用已签名的 **1.30.0**。已安装该客户端的用户无需重新安装。
 
 在[发行页](https://github.com/khanomajmeri44-ctrl/Aniplayer/releases/latest)选择同一版本的文件。安装器在线安装时会自行下载对应镜像。
 

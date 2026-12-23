@@ -15,6 +15,7 @@ from ..catalog import projection as _catalog_projection
 from ..catalog import seeds as _catalog_seeds
 from ..catalog.library_file_visibility import (
     BLOCKED_VIDEO_VERSIONS,
+    blocked_library_videos,
     indexed_video_key,
     qb_index_source,
     qb_managed_root,
@@ -168,12 +169,12 @@ class ServiceGraph:
             seed=self.catalog_seed, matching=self.catalog_matching, projection=self.catalog_projection,
             mapping=self.episode_mapping,
             config=self._catalog_build_config,
-            qb=lambda: CatalogQbOperations(self.clients.qb), fresh_qb=lambda: self.new_qb(),
+            qb=self._catalog_qb, fresh_qb=lambda: self.new_qb(),
             metadata=lambda: self.clients.metadata, rss=lambda: self.clients.rss,
             scan=scan_files, manual_uploads=self.upload_installation.manual_uploads,
             replacement_sources=self.replacement_records.replacement_history_sources,
             subtitle_info=self.replacement_records.subtitle_info_for,
-            qb_observation_source=lambda: str(self.settings.qb_url or ""),
+            qb_observation_source=self.configuration_service.qb_inventory_url,
             previous_video_observations=lambda: (self.repository.load_status()[0] or {}).get(BLOCKED_VIDEO_VERSIONS),
             settings_payload=lambda: self.configuration_service.runtime_payload(), version=CATALOG_VERSION,
             today_fn=lambda: local_today(), timestamp=lambda: now_iso(), execution=execution,
@@ -402,6 +403,17 @@ class ServiceGraph:
             self.settings.fetch_episode_detail, catalog_media_root_paths(roots),
             downloader_path=self.settings.downloader_path, media_download_mounts=registered_download_mounts(roots),
         )
+
+    def _catalog_qb(self) -> CatalogQbOperations | None:
+        if self.configuration_service.qb_inventory_url():
+            return CatalogQbOperations(self.clients.qb)
+        # Removing a connection does not confirm that pending writes finished.
+        # Retain the last publication until their owner can verify them again.
+        previous, _ = self.repository.load_status()
+        blocked = blocked_library_videos(previous or {})
+        if blocked.files or blocked.directories or blocked.versions:
+            raise OSError("上次片库记录仍有未确认的文件，请恢复下载器连接后刷新。")
+        return None
 
     def catalog_qb_index_source(self) -> str | None:
         return qb_index_source(self.configuration_service.qb_inventory_url())
