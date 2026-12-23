@@ -1,0 +1,3327 @@
+{
+  "add-None": {
+    "args": [],
+    "kwargs": {
+      "info_hash": "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+      "magnet": "magnet:?xt=urn:btih:f7a4db98eaeb01f124e675872b31e39f745a31dc",
+      "save_path": "/downloads/Show/Season 1",
+      "source_url": "https://example.test/f7a4db98eaeb01f124e675872b31e39f745a31dc.torrent",
+      "title": "Show"
+    },
+    "return": {
+      "submit_source_type": "magnet"
+    },
+    "torrents": [],
+    "trace": [
+      [
+        "begin_phase"
+      ],
+      [
+        "add_url",
+        [
+          "magnet:?xt=urn:btih:f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          "/downloads/Show/Season 1"
+        ],
+        {}
+      ]
+    ]
+  },
+  "add-add_torrent_bytes": {
+    "args": [],
+    "kwargs": {
+      "info_hash": "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+      "magnet": "magnet:?xt=urn:btih:f7a4db98eaeb01f124e675872b31e39f745a31dc",
+      "save_path": "/downloads/Show/Season 1",
+      "source_url": "https://example.test/f7a4db98eaeb01f124e675872b31e39f745a31dc.torrent",
+      "title": "Show"
+    },
+    "return": {
+      "submit_source_type": "magnet"
+    },
+    "torrents": [],
+    "trace": [
+      [
+        "begin_phase"
+      ],
+      [
+        "add_url",
+        [
+          "magnet:?xt=urn:btih:f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          "/downloads/Show/Season 1"
+        ],
+        {}
+      ]
+    ]
+  },
+  "add-add_url": {
+    "args": [],
+    "kwargs": {
+      "info_hash": "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+      "magnet": "magnet:?xt=urn:btih:f7a4db98eaeb01f124e675872b31e39f745a31dc",
+      "save_path": "/downloads/Show/Season 1",
+      "source_url": "https://example.test/f7a4db98eaeb01f124e675872b31e39f745a31dc.torrent",
+      "title": "Show"
+    },
+    "return": {
+      "magnet_submit_warning": "OSError: controlled add_url failure",
+      "submit_source_type": "torrent"
+    },
+    "torrents": [],
+    "trace": [
+      [
+        "begin_phase"
+      ],
+      [
+        "add_url",
+        [
+          "magnet:?xt=urn:btih:f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          "/downloads/Show/Season 1"
+        ],
+        {}
+      ],
+      [
+        "registered_purpose",
+        [
+          "https://example.test/f7a4db98eaeb01f124e675872b31e39f745a31dc.torrent"
+        ],
+        {}
+      ],
+      [
+        "fetch_bytes",
+        [
+          "https://example.test/f7a4db98eaeb01f124e675872b31e39f745a31dc.torrent"
+        ],
+        {
+          "purpose": "mikan"
+        }
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "add_torrent_bytes",
+        [
+          {
+            "bytes_hex": "64343a696e666f64363a6c656e677468693165343a6e616d65383a53686f772e6d6b766565"
+          },
+          "f7a4db98eaeb01f124e675872b31e39f745a31dc.torrent",
+          "/downloads/Show/Season 1"
+        ],
+        {}
+      ]
+    ]
+  },
+  "add-fetch_bytes": {
+    "args": [],
+    "kwargs": {
+      "info_hash": "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+      "magnet": "magnet:?xt=urn:btih:f7a4db98eaeb01f124e675872b31e39f745a31dc",
+      "save_path": "/downloads/Show/Season 1",
+      "source_url": "https://example.test/f7a4db98eaeb01f124e675872b31e39f745a31dc.torrent",
+      "title": "Show"
+    },
+    "return": {
+      "submit_source_type": "magnet"
+    },
+    "torrents": [],
+    "trace": [
+      [
+        "begin_phase"
+      ],
+      [
+        "add_url",
+        [
+          "magnet:?xt=urn:btih:f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          "/downloads/Show/Season 1"
+        ],
+        {}
+      ]
+    ]
+  },
+  "add-no-source": {
+    "args": [],
+    "error": "ValueError: no qB submit source for Show",
+    "kwargs": {
+      "info_hash": "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+      "magnet": null,
+      "save_path": "/downloads/Show/Season 1",
+      "source_url": null,
+      "title": "Show"
+    },
+    "torrents": [],
+    "trace": []
+  },
+  "finalize-None": {
+    "args": [
+      "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+      "/downloads/Show/Season 1"
+    ],
+    "kwargs": {
+      "force_start": true
+    },
+    "return": {},
+    "torrents": [
+      {
+        "hash": "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+        "save_path": "/downloads/Show/Season 1"
+      }
+    ],
+    "trace": [
+      [
+        "torrents",
+        [],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "resume",
+        [
+          "f7a4db98eaeb01f124e675872b31e39f745a31dc"
+        ],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "force_start",
+        [
+          "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          true
+        ],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "reannounce",
+        [
+          "f7a4db98eaeb01f124e675872b31e39f745a31dc"
+        ],
+        {}
+      ]
+    ]
+  },
+  "finalize-force_start": {
+    "args": [
+      "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+      "/downloads/Show/Season 1"
+    ],
+    "kwargs": {
+      "force_start": true
+    },
+    "return": {
+      "resume_warning": "OSError: controlled force_start failure"
+    },
+    "torrents": [
+      {
+        "hash": "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+        "save_path": "/downloads/Show/Season 1"
+      }
+    ],
+    "trace": [
+      [
+        "torrents",
+        [],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "resume",
+        [
+          "f7a4db98eaeb01f124e675872b31e39f745a31dc"
+        ],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "force_start",
+        [
+          "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          true
+        ],
+        {}
+      ]
+    ]
+  },
+  "finalize-reannounce": {
+    "args": [
+      "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+      "/downloads/Show/Season 1"
+    ],
+    "kwargs": {
+      "force_start": true
+    },
+    "return": {
+      "resume_warning": "OSError: controlled reannounce failure"
+    },
+    "torrents": [
+      {
+        "hash": "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+        "save_path": "/downloads/Show/Season 1"
+      }
+    ],
+    "trace": [
+      [
+        "torrents",
+        [],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "resume",
+        [
+          "f7a4db98eaeb01f124e675872b31e39f745a31dc"
+        ],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "force_start",
+        [
+          "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          true
+        ],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "reannounce",
+        [
+          "f7a4db98eaeb01f124e675872b31e39f745a31dc"
+        ],
+        {}
+      ]
+    ]
+  },
+  "finalize-resume": {
+    "args": [
+      "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+      "/downloads/Show/Season 1"
+    ],
+    "kwargs": {
+      "force_start": true
+    },
+    "return": {
+      "resume_warning": "OSError: controlled resume failure"
+    },
+    "torrents": [
+      {
+        "hash": "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+        "save_path": "/downloads/Show/Season 1"
+      }
+    ],
+    "trace": [
+      [
+        "torrents",
+        [],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "resume",
+        [
+          "f7a4db98eaeb01f124e675872b31e39f745a31dc"
+        ],
+        {}
+      ]
+    ]
+  },
+  "finalize-set_location": {
+    "args": [
+      "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+      "/downloads/Show/Season 1"
+    ],
+    "kwargs": {
+      "force_start": true
+    },
+    "return": {},
+    "torrents": [
+      {
+        "hash": "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+        "save_path": "/downloads/Show/Season 1"
+      }
+    ],
+    "trace": [
+      [
+        "torrents",
+        [],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "resume",
+        [
+          "f7a4db98eaeb01f124e675872b31e39f745a31dc"
+        ],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "force_start",
+        [
+          "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          true
+        ],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "reannounce",
+        [
+          "f7a4db98eaeb01f124e675872b31e39f745a31dc"
+        ],
+        {}
+      ]
+    ]
+  },
+  "initial-decimal-False": {
+    "args": [
+      [
+        {
+          "episode": 1,
+          "group_id": 2,
+          "group_name": "Group",
+          "hash": "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          "magnet": "magnet:?xt=urn:btih:f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          "name": "Show - 01",
+          "url": "https://example.test/f7a4db98eaeb01f124e675872b31e39f745a31dc.torrent"
+        },
+        {
+          "episode": 1.5,
+          "group_id": 2,
+          "group_name": "Group",
+          "hash": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "magnet": "magnet:?xt=urn:btih:f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          "name": "Show - 01",
+          "url": "https://example.test/f7a4db98eaeb01f124e675872b31e39f745a31dc.torrent"
+        }
+      ],
+      "/downloads/Show/Season 1",
+      false
+    ],
+    "kwargs": {},
+    "return": {
+      "deduped_source_count": 1,
+      "dry_run": false,
+      "error_count": 0,
+      "errors": [],
+      "ok": true,
+      "save_path": "/downloads/Show/Season 1",
+      "submitted": [
+        {
+          "already_in_qb": false,
+          "episode": 1,
+          "episode_kind": "tv",
+          "group_id": 2,
+          "group_name": "Group",
+          "hash": "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          "magnet": "magnet:?xt=urn:btih:f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          "submit_source_type": "magnet",
+          "title": "Show - 01",
+          "url": "https://example.test/f7a4db98eaeb01f124e675872b31e39f745a31dc.torrent"
+        }
+      ],
+      "submitted_count": 1
+    },
+    "torrents": [
+      {
+        "content_path": "/downloads/Show/Season 1/Show.mkv",
+        "hash": "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+        "name": "Show - 01",
+        "save_path": "/downloads/Show/Season 1",
+        "size": 100,
+        "state": "downloading"
+      }
+    ],
+    "trace": [
+      [
+        "torrents",
+        [],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "add_url",
+        [
+          "magnet:?xt=urn:btih:f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          "/downloads/Show/Season 1"
+        ],
+        {}
+      ],
+      [
+        "torrents",
+        [],
+        {}
+      ],
+      [
+        "torrents",
+        [],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "set_location",
+        [
+          "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          "/downloads/Show/Season 1"
+        ],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "resume",
+        [
+          "f7a4db98eaeb01f124e675872b31e39f745a31dc"
+        ],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "reannounce",
+        [
+          "f7a4db98eaeb01f124e675872b31e39f745a31dc"
+        ],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "top_priority",
+        [
+          "f7a4db98eaeb01f124e675872b31e39f745a31dc"
+        ],
+        {}
+      ]
+    ]
+  },
+  "initial-decimal-True": {
+    "args": [
+      [
+        {
+          "episode": 1,
+          "group_id": 2,
+          "group_name": "Group",
+          "hash": "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          "magnet": "magnet:?xt=urn:btih:f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          "name": "Show - 01",
+          "url": "https://example.test/f7a4db98eaeb01f124e675872b31e39f745a31dc.torrent"
+        },
+        {
+          "episode": 1.5,
+          "group_id": 2,
+          "group_name": "Group",
+          "hash": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "magnet": "magnet:?xt=urn:btih:f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          "name": "Show - 01",
+          "url": "https://example.test/f7a4db98eaeb01f124e675872b31e39f745a31dc.torrent"
+        }
+      ],
+      "/downloads/Show/Season 1",
+      true
+    ],
+    "kwargs": {},
+    "return": {
+      "deduped_source_count": 1,
+      "dry_run": true,
+      "error_count": 0,
+      "errors": [],
+      "ok": true,
+      "save_path": "/downloads/Show/Season 1",
+      "submitted": [
+        {
+          "dry_run": true,
+          "episode": 1,
+          "episode_kind": "tv",
+          "group_id": 2,
+          "group_name": "Group",
+          "hash": "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          "magnet": "magnet:?xt=urn:btih:f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          "title": "Show - 01",
+          "url": "https://example.test/f7a4db98eaeb01f124e675872b31e39f745a31dc.torrent"
+        }
+      ],
+      "submitted_count": 1
+    },
+    "torrents": [],
+    "trace": []
+  },
+  "initial-empty-False": {
+    "args": [
+      [],
+      "/downloads/Show/Season 1",
+      false
+    ],
+    "kwargs": {},
+    "return": {
+      "deduped_source_count": 0,
+      "dry_run": false,
+      "error_count": 0,
+      "errors": [],
+      "ok": true,
+      "save_path": "/downloads/Show/Season 1",
+      "submitted": [],
+      "submitted_count": 0
+    },
+    "torrents": [],
+    "trace": [
+      [
+        "torrents",
+        [],
+        {}
+      ]
+    ]
+  },
+  "initial-empty-True": {
+    "args": [
+      [],
+      "/downloads/Show/Season 1",
+      true
+    ],
+    "kwargs": {},
+    "return": {
+      "deduped_source_count": 0,
+      "dry_run": true,
+      "error_count": 0,
+      "errors": [],
+      "ok": true,
+      "save_path": "/downloads/Show/Season 1",
+      "submitted": [],
+      "submitted_count": 0
+    },
+    "torrents": [],
+    "trace": []
+  },
+  "initial-existing-/downloads": {
+    "args": [
+      [
+        {
+          "episode": 1,
+          "group_id": 2,
+          "group_name": "Group",
+          "hash": "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          "magnet": "magnet:?xt=urn:btih:f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          "name": "Show - 01",
+          "url": "https://example.test/f7a4db98eaeb01f124e675872b31e39f745a31dc.torrent"
+        }
+      ],
+      "/downloads/Show/Season 1"
+    ],
+    "kwargs": {},
+    "return": {
+      "deduped_source_count": 0,
+      "dry_run": false,
+      "error_count": 0,
+      "errors": [],
+      "ok": true,
+      "save_path": "/downloads/Show/Season 1",
+      "submitted": [
+        {
+          "already_in_qb": true,
+          "episode": 1,
+          "episode_kind": "tv",
+          "group_id": 2,
+          "group_name": "Group",
+          "hash": "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          "location_unchanged": true,
+          "magnet": "magnet:?xt=urn:btih:f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          "qb_state": "downloading",
+          "relocate_warning": "ValueError: qB 任务身份或状态暂无法确认，已停止迁移",
+          "title": "Show - 01",
+          "url": "https://example.test/f7a4db98eaeb01f124e675872b31e39f745a31dc.torrent"
+        }
+      ],
+      "submitted_count": 1
+    },
+    "torrents": [
+      {
+        "hash": "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+        "name": "Show - 01",
+        "save_path": "/downloads",
+        "state": "downloading"
+      }
+    ],
+    "trace": [
+      [
+        "torrents",
+        [],
+        {}
+      ],
+      [
+        "root_path"
+      ],
+      [
+        "torrents",
+        [],
+        {}
+      ]
+    ]
+  },
+  "initial-existing-/downloads/Show/Season 1": {
+    "args": [
+      [
+        {
+          "episode": 1,
+          "group_id": 2,
+          "group_name": "Group",
+          "hash": "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          "magnet": "magnet:?xt=urn:btih:f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          "name": "Show - 01",
+          "url": "https://example.test/f7a4db98eaeb01f124e675872b31e39f745a31dc.torrent"
+        }
+      ],
+      "/downloads/Show/Season 1"
+    ],
+    "kwargs": {},
+    "return": {
+      "deduped_source_count": 0,
+      "dry_run": false,
+      "error_count": 0,
+      "errors": [],
+      "ok": true,
+      "save_path": "/downloads/Show/Season 1",
+      "submitted": [
+        {
+          "already_in_qb": true,
+          "episode": 1,
+          "episode_kind": "tv",
+          "group_id": 2,
+          "group_name": "Group",
+          "hash": "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          "magnet": "magnet:?xt=urn:btih:f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          "qb_state": "downloading",
+          "resumed": true,
+          "title": "Show - 01",
+          "url": "https://example.test/f7a4db98eaeb01f124e675872b31e39f745a31dc.torrent"
+        }
+      ],
+      "submitted_count": 1
+    },
+    "torrents": [
+      {
+        "hash": "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+        "name": "Show - 01",
+        "save_path": "/downloads/Show/Season 1",
+        "state": "downloading"
+      }
+    ],
+    "trace": [
+      [
+        "torrents",
+        [],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "resume",
+        [
+          "f7a4db98eaeb01f124e675872b31e39f745a31dc"
+        ],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "reannounce",
+        [
+          "f7a4db98eaeb01f124e675872b31e39f745a31dc"
+        ],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "top_priority",
+        [
+          "f7a4db98eaeb01f124e675872b31e39f745a31dc"
+        ],
+        {}
+      ]
+    ]
+  },
+  "initial-existing-/other": {
+    "args": [
+      [
+        {
+          "episode": 1,
+          "group_id": 2,
+          "group_name": "Group",
+          "hash": "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          "magnet": "magnet:?xt=urn:btih:f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          "name": "Show - 01",
+          "url": "https://example.test/f7a4db98eaeb01f124e675872b31e39f745a31dc.torrent"
+        }
+      ],
+      "/downloads/Show/Season 1"
+    ],
+    "kwargs": {},
+    "return": {
+      "deduped_source_count": 0,
+      "dry_run": false,
+      "error_count": 0,
+      "errors": [],
+      "ok": true,
+      "save_path": "/downloads/Show/Season 1",
+      "submitted": [
+        {
+          "already_in_qb": true,
+          "episode": 1,
+          "episode_kind": "tv",
+          "group_id": 2,
+          "group_name": "Group",
+          "hash": "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          "location_unchanged": true,
+          "magnet": "magnet:?xt=urn:btih:f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          "qb_state": "downloading",
+          "title": "Show - 01",
+          "url": "https://example.test/f7a4db98eaeb01f124e675872b31e39f745a31dc.torrent",
+          "warning": "same hash already exists in qB at another save_path; left untouched"
+        }
+      ],
+      "submitted_count": 1
+    },
+    "torrents": [
+      {
+        "hash": "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+        "name": "Show - 01",
+        "save_path": "/other",
+        "state": "downloading"
+      }
+    ],
+    "trace": [
+      [
+        "torrents",
+        [],
+        {}
+      ],
+      [
+        "root_path"
+      ]
+    ]
+  },
+  "initial-fail-add_url": {
+    "args": [
+      [
+        {
+          "episode": 1,
+          "group_id": 2,
+          "group_name": "Group",
+          "hash": "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          "magnet": "magnet:?xt=urn:btih:f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          "name": "Show - 01",
+          "url": "https://example.test/f7a4db98eaeb01f124e675872b31e39f745a31dc.torrent"
+        }
+      ],
+      "/downloads/Show/Season 1"
+    ],
+    "kwargs": {},
+    "return": {
+      "deduped_source_count": 0,
+      "dry_run": false,
+      "error_count": 0,
+      "errors": [],
+      "ok": true,
+      "save_path": "/downloads/Show/Season 1",
+      "submitted": [
+        {
+          "already_in_qb": false,
+          "episode": 1,
+          "episode_kind": "tv",
+          "group_id": 2,
+          "group_name": "Group",
+          "hash": "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          "magnet": "magnet:?xt=urn:btih:f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          "magnet_submit_warning": "OSError: controlled add_url failure",
+          "submit_source_type": "torrent",
+          "title": "Show - 01",
+          "url": "https://example.test/f7a4db98eaeb01f124e675872b31e39f745a31dc.torrent"
+        }
+      ],
+      "submitted_count": 1
+    },
+    "torrents": [
+      {
+        "content_path": "/downloads/Show/Season 1/Show.mkv",
+        "hash": "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+        "name": "Show - 01",
+        "save_path": "/downloads/Show/Season 1",
+        "size": 100,
+        "state": "downloading"
+      }
+    ],
+    "trace": [
+      [
+        "torrents",
+        [],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "add_url",
+        [
+          "magnet:?xt=urn:btih:f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          "/downloads/Show/Season 1"
+        ],
+        {}
+      ],
+      [
+        "registered_purpose",
+        [
+          "https://example.test/f7a4db98eaeb01f124e675872b31e39f745a31dc.torrent"
+        ],
+        {}
+      ],
+      [
+        "fetch_bytes",
+        [
+          "https://example.test/f7a4db98eaeb01f124e675872b31e39f745a31dc.torrent"
+        ],
+        {
+          "purpose": "mikan"
+        }
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "add_torrent_bytes",
+        [
+          {
+            "bytes_hex": "64343a696e666f64363a6c656e677468693165343a6e616d65383a53686f772e6d6b766565"
+          },
+          "f7a4db98eaeb01f124e675872b31e39f745a31dc.torrent",
+          "/downloads/Show/Season 1"
+        ],
+        {}
+      ],
+      [
+        "torrents",
+        [],
+        {}
+      ],
+      [
+        "torrents",
+        [],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "resume",
+        [
+          "f7a4db98eaeb01f124e675872b31e39f745a31dc"
+        ],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "reannounce",
+        [
+          "f7a4db98eaeb01f124e675872b31e39f745a31dc"
+        ],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "top_priority",
+        [
+          "f7a4db98eaeb01f124e675872b31e39f745a31dc"
+        ],
+        {}
+      ]
+    ]
+  },
+  "initial-fail-fetch_bytes": {
+    "args": [
+      [
+        {
+          "episode": 1,
+          "group_id": 2,
+          "group_name": "Group",
+          "hash": "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          "magnet": "magnet:?xt=urn:btih:f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          "name": "Show - 01",
+          "url": "https://example.test/f7a4db98eaeb01f124e675872b31e39f745a31dc.torrent"
+        }
+      ],
+      "/downloads/Show/Season 1"
+    ],
+    "kwargs": {},
+    "return": {
+      "deduped_source_count": 0,
+      "dry_run": false,
+      "error_count": 0,
+      "errors": [],
+      "ok": true,
+      "save_path": "/downloads/Show/Season 1",
+      "submitted": [
+        {
+          "already_in_qb": false,
+          "episode": 1,
+          "episode_kind": "tv",
+          "group_id": 2,
+          "group_name": "Group",
+          "hash": "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          "magnet": "magnet:?xt=urn:btih:f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          "submit_source_type": "magnet",
+          "title": "Show - 01",
+          "url": "https://example.test/f7a4db98eaeb01f124e675872b31e39f745a31dc.torrent"
+        }
+      ],
+      "submitted_count": 1
+    },
+    "torrents": [
+      {
+        "content_path": "/downloads/Show/Season 1/Show.mkv",
+        "hash": "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+        "name": "Show - 01",
+        "save_path": "/downloads/Show/Season 1",
+        "size": 100,
+        "state": "downloading"
+      }
+    ],
+    "trace": [
+      [
+        "torrents",
+        [],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "add_url",
+        [
+          "magnet:?xt=urn:btih:f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          "/downloads/Show/Season 1"
+        ],
+        {}
+      ],
+      [
+        "torrents",
+        [],
+        {}
+      ],
+      [
+        "torrents",
+        [],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "resume",
+        [
+          "f7a4db98eaeb01f124e675872b31e39f745a31dc"
+        ],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "reannounce",
+        [
+          "f7a4db98eaeb01f124e675872b31e39f745a31dc"
+        ],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "top_priority",
+        [
+          "f7a4db98eaeb01f124e675872b31e39f745a31dc"
+        ],
+        {}
+      ]
+    ]
+  },
+  "initial-fail-reannounce": {
+    "args": [
+      [
+        {
+          "episode": 1,
+          "group_id": 2,
+          "group_name": "Group",
+          "hash": "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          "magnet": "magnet:?xt=urn:btih:f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          "name": "Show - 01",
+          "url": "https://example.test/f7a4db98eaeb01f124e675872b31e39f745a31dc.torrent"
+        }
+      ],
+      "/downloads/Show/Season 1"
+    ],
+    "kwargs": {},
+    "return": {
+      "deduped_source_count": 0,
+      "dry_run": false,
+      "error_count": 0,
+      "errors": [],
+      "ok": true,
+      "save_path": "/downloads/Show/Season 1",
+      "submitted": [
+        {
+          "already_in_qb": false,
+          "episode": 1,
+          "episode_kind": "tv",
+          "group_id": 2,
+          "group_name": "Group",
+          "hash": "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          "magnet": "magnet:?xt=urn:btih:f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          "resume_warning": "OSError: controlled reannounce failure",
+          "submit_source_type": "magnet",
+          "title": "Show - 01",
+          "url": "https://example.test/f7a4db98eaeb01f124e675872b31e39f745a31dc.torrent"
+        }
+      ],
+      "submitted_count": 1
+    },
+    "torrents": [
+      {
+        "content_path": "/downloads/Show/Season 1/Show.mkv",
+        "hash": "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+        "name": "Show - 01",
+        "save_path": "/downloads/Show/Season 1",
+        "size": 100,
+        "state": "downloading"
+      }
+    ],
+    "trace": [
+      [
+        "torrents",
+        [],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "add_url",
+        [
+          "magnet:?xt=urn:btih:f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          "/downloads/Show/Season 1"
+        ],
+        {}
+      ],
+      [
+        "torrents",
+        [],
+        {}
+      ],
+      [
+        "torrents",
+        [],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "resume",
+        [
+          "f7a4db98eaeb01f124e675872b31e39f745a31dc"
+        ],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "reannounce",
+        [
+          "f7a4db98eaeb01f124e675872b31e39f745a31dc"
+        ],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "top_priority",
+        [
+          "f7a4db98eaeb01f124e675872b31e39f745a31dc"
+        ],
+        {}
+      ]
+    ]
+  },
+  "initial-fail-resume": {
+    "args": [
+      [
+        {
+          "episode": 1,
+          "group_id": 2,
+          "group_name": "Group",
+          "hash": "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          "magnet": "magnet:?xt=urn:btih:f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          "name": "Show - 01",
+          "url": "https://example.test/f7a4db98eaeb01f124e675872b31e39f745a31dc.torrent"
+        }
+      ],
+      "/downloads/Show/Season 1"
+    ],
+    "kwargs": {},
+    "return": {
+      "deduped_source_count": 0,
+      "dry_run": false,
+      "error_count": 0,
+      "errors": [],
+      "ok": true,
+      "save_path": "/downloads/Show/Season 1",
+      "submitted": [
+        {
+          "already_in_qb": false,
+          "episode": 1,
+          "episode_kind": "tv",
+          "group_id": 2,
+          "group_name": "Group",
+          "hash": "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          "magnet": "magnet:?xt=urn:btih:f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          "resume_warning": "OSError: controlled resume failure",
+          "submit_source_type": "magnet",
+          "title": "Show - 01",
+          "url": "https://example.test/f7a4db98eaeb01f124e675872b31e39f745a31dc.torrent"
+        }
+      ],
+      "submitted_count": 1
+    },
+    "torrents": [
+      {
+        "content_path": "/downloads/Show/Season 1/Show.mkv",
+        "hash": "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+        "name": "Show - 01",
+        "save_path": "/downloads/Show/Season 1",
+        "size": 100,
+        "state": "downloading"
+      }
+    ],
+    "trace": [
+      [
+        "torrents",
+        [],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "add_url",
+        [
+          "magnet:?xt=urn:btih:f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          "/downloads/Show/Season 1"
+        ],
+        {}
+      ],
+      [
+        "torrents",
+        [],
+        {}
+      ],
+      [
+        "torrents",
+        [],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "resume",
+        [
+          "f7a4db98eaeb01f124e675872b31e39f745a31dc"
+        ],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "top_priority",
+        [
+          "f7a4db98eaeb01f124e675872b31e39f745a31dc"
+        ],
+        {}
+      ]
+    ]
+  },
+  "initial-fail-set_location": {
+    "args": [
+      [
+        {
+          "episode": 1,
+          "group_id": 2,
+          "group_name": "Group",
+          "hash": "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          "magnet": "magnet:?xt=urn:btih:f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          "name": "Show - 01",
+          "url": "https://example.test/f7a4db98eaeb01f124e675872b31e39f745a31dc.torrent"
+        }
+      ],
+      "/downloads/Show/Season 1"
+    ],
+    "kwargs": {},
+    "return": {
+      "deduped_source_count": 0,
+      "dry_run": false,
+      "error_count": 0,
+      "errors": [],
+      "ok": true,
+      "save_path": "/downloads/Show/Season 1",
+      "submitted": [
+        {
+          "already_in_qb": false,
+          "episode": 1,
+          "episode_kind": "tv",
+          "group_id": 2,
+          "group_name": "Group",
+          "hash": "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          "magnet": "magnet:?xt=urn:btih:f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          "submit_source_type": "magnet",
+          "title": "Show - 01",
+          "url": "https://example.test/f7a4db98eaeb01f124e675872b31e39f745a31dc.torrent"
+        }
+      ],
+      "submitted_count": 1
+    },
+    "torrents": [
+      {
+        "content_path": "/downloads/Show/Season 1/Show.mkv",
+        "hash": "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+        "name": "Show - 01",
+        "save_path": "/downloads/Show/Season 1",
+        "size": 100,
+        "state": "downloading"
+      }
+    ],
+    "trace": [
+      [
+        "torrents",
+        [],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "add_url",
+        [
+          "magnet:?xt=urn:btih:f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          "/downloads/Show/Season 1"
+        ],
+        {}
+      ],
+      [
+        "torrents",
+        [],
+        {}
+      ],
+      [
+        "torrents",
+        [],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "resume",
+        [
+          "f7a4db98eaeb01f124e675872b31e39f745a31dc"
+        ],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "reannounce",
+        [
+          "f7a4db98eaeb01f124e675872b31e39f745a31dc"
+        ],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "top_priority",
+        [
+          "f7a4db98eaeb01f124e675872b31e39f745a31dc"
+        ],
+        {}
+      ]
+    ]
+  },
+  "initial-fail-top_priority": {
+    "args": [
+      [
+        {
+          "episode": 1,
+          "group_id": 2,
+          "group_name": "Group",
+          "hash": "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          "magnet": "magnet:?xt=urn:btih:f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          "name": "Show - 01",
+          "url": "https://example.test/f7a4db98eaeb01f124e675872b31e39f745a31dc.torrent"
+        }
+      ],
+      "/downloads/Show/Season 1"
+    ],
+    "kwargs": {},
+    "return": {
+      "deduped_source_count": 0,
+      "dry_run": false,
+      "error_count": 0,
+      "errors": [],
+      "ok": true,
+      "save_path": "/downloads/Show/Season 1",
+      "submitted": [
+        {
+          "already_in_qb": false,
+          "episode": 1,
+          "episode_kind": "tv",
+          "group_id": 2,
+          "group_name": "Group",
+          "hash": "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          "magnet": "magnet:?xt=urn:btih:f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          "submit_source_type": "magnet",
+          "title": "Show - 01",
+          "url": "https://example.test/f7a4db98eaeb01f124e675872b31e39f745a31dc.torrent"
+        }
+      ],
+      "submitted_count": 1
+    },
+    "torrents": [
+      {
+        "content_path": "/downloads/Show/Season 1/Show.mkv",
+        "hash": "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+        "name": "Show - 01",
+        "save_path": "/downloads/Show/Season 1",
+        "size": 100,
+        "state": "downloading"
+      }
+    ],
+    "trace": [
+      [
+        "torrents",
+        [],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "add_url",
+        [
+          "magnet:?xt=urn:btih:f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          "/downloads/Show/Season 1"
+        ],
+        {}
+      ],
+      [
+        "torrents",
+        [],
+        {}
+      ],
+      [
+        "torrents",
+        [],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "resume",
+        [
+          "f7a4db98eaeb01f124e675872b31e39f745a31dc"
+        ],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "reannounce",
+        [
+          "f7a4db98eaeb01f124e675872b31e39f745a31dc"
+        ],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "top_priority",
+        [
+          "f7a4db98eaeb01f124e675872b31e39f745a31dc"
+        ],
+        {}
+      ]
+    ]
+  },
+  "initial-missing-False": {
+    "args": [
+      [
+        {
+          "episode": 1,
+          "name": "missing"
+        }
+      ],
+      "/downloads/Show/Season 1",
+      false
+    ],
+    "kwargs": {},
+    "return": {
+      "deduped_source_count": 0,
+      "dry_run": false,
+      "error_count": 1,
+      "errors": [
+        {
+          "episode": 1,
+          "episode_kind": "tv",
+          "error": "no submit source",
+          "group_id": null,
+          "group_name": null,
+          "hash": null,
+          "magnet": null,
+          "title": "missing",
+          "url": null
+        }
+      ],
+      "ok": true,
+      "save_path": "/downloads/Show/Season 1",
+      "submitted": [],
+      "submitted_count": 0
+    },
+    "torrents": [],
+    "trace": [
+      [
+        "torrents",
+        [],
+        {}
+      ]
+    ]
+  },
+  "initial-missing-True": {
+    "args": [
+      [
+        {
+          "episode": 1,
+          "name": "missing"
+        }
+      ],
+      "/downloads/Show/Season 1",
+      true
+    ],
+    "kwargs": {},
+    "return": {
+      "deduped_source_count": 0,
+      "dry_run": true,
+      "error_count": 1,
+      "errors": [
+        {
+          "episode": 1,
+          "episode_kind": "tv",
+          "error": "no submit source",
+          "group_id": null,
+          "group_name": null,
+          "hash": null,
+          "magnet": null,
+          "title": "missing",
+          "url": null
+        }
+      ],
+      "ok": true,
+      "save_path": "/downloads/Show/Season 1",
+      "submitted": [],
+      "submitted_count": 0
+    },
+    "torrents": [],
+    "trace": []
+  },
+  "initial-same-episode-False": {
+    "args": [
+      [
+        {
+          "episode": 1,
+          "group_id": 2,
+          "group_name": "Group",
+          "hash": "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          "magnet": "magnet:?xt=urn:btih:f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          "name": "Show - 01",
+          "url": "https://example.test/f7a4db98eaeb01f124e675872b31e39f745a31dc.torrent"
+        },
+        {
+          "episode": 1,
+          "group_id": 2,
+          "group_name": "Group",
+          "hash": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "magnet": "magnet:?xt=urn:btih:f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          "name": "Show - 01",
+          "url": "https://example.test/f7a4db98eaeb01f124e675872b31e39f745a31dc.torrent"
+        }
+      ],
+      "/downloads/Show/Season 1",
+      false
+    ],
+    "kwargs": {},
+    "return": {
+      "deduped_source_count": 1,
+      "dry_run": false,
+      "error_count": 0,
+      "errors": [],
+      "ok": true,
+      "save_path": "/downloads/Show/Season 1",
+      "submitted": [
+        {
+          "already_in_qb": false,
+          "episode": 1,
+          "episode_kind": "tv",
+          "group_id": 2,
+          "group_name": "Group",
+          "hash": "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          "magnet": "magnet:?xt=urn:btih:f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          "submit_source_type": "magnet",
+          "title": "Show - 01",
+          "url": "https://example.test/f7a4db98eaeb01f124e675872b31e39f745a31dc.torrent"
+        }
+      ],
+      "submitted_count": 1
+    },
+    "torrents": [
+      {
+        "content_path": "/downloads/Show/Season 1/Show.mkv",
+        "hash": "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+        "name": "Show - 01",
+        "save_path": "/downloads/Show/Season 1",
+        "size": 100,
+        "state": "downloading"
+      }
+    ],
+    "trace": [
+      [
+        "torrents",
+        [],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "add_url",
+        [
+          "magnet:?xt=urn:btih:f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          "/downloads/Show/Season 1"
+        ],
+        {}
+      ],
+      [
+        "torrents",
+        [],
+        {}
+      ],
+      [
+        "torrents",
+        [],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "resume",
+        [
+          "f7a4db98eaeb01f124e675872b31e39f745a31dc"
+        ],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "reannounce",
+        [
+          "f7a4db98eaeb01f124e675872b31e39f745a31dc"
+        ],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "top_priority",
+        [
+          "f7a4db98eaeb01f124e675872b31e39f745a31dc"
+        ],
+        {}
+      ]
+    ]
+  },
+  "initial-same-episode-True": {
+    "args": [
+      [
+        {
+          "episode": 1,
+          "group_id": 2,
+          "group_name": "Group",
+          "hash": "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          "magnet": "magnet:?xt=urn:btih:f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          "name": "Show - 01",
+          "url": "https://example.test/f7a4db98eaeb01f124e675872b31e39f745a31dc.torrent"
+        },
+        {
+          "episode": 1,
+          "group_id": 2,
+          "group_name": "Group",
+          "hash": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "magnet": "magnet:?xt=urn:btih:f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          "name": "Show - 01",
+          "url": "https://example.test/f7a4db98eaeb01f124e675872b31e39f745a31dc.torrent"
+        }
+      ],
+      "/downloads/Show/Season 1",
+      true
+    ],
+    "kwargs": {},
+    "return": {
+      "deduped_source_count": 1,
+      "dry_run": true,
+      "error_count": 0,
+      "errors": [],
+      "ok": true,
+      "save_path": "/downloads/Show/Season 1",
+      "submitted": [
+        {
+          "dry_run": true,
+          "episode": 1,
+          "episode_kind": "tv",
+          "group_id": 2,
+          "group_name": "Group",
+          "hash": "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          "magnet": "magnet:?xt=urn:btih:f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          "title": "Show - 01",
+          "url": "https://example.test/f7a4db98eaeb01f124e675872b31e39f745a31dc.torrent"
+        }
+      ],
+      "submitted_count": 1
+    },
+    "torrents": [],
+    "trace": []
+  },
+  "initial-single-False": {
+    "args": [
+      [
+        {
+          "episode": 1,
+          "group_id": 2,
+          "group_name": "Group",
+          "hash": "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          "magnet": "magnet:?xt=urn:btih:f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          "name": "Show - 01",
+          "url": "https://example.test/f7a4db98eaeb01f124e675872b31e39f745a31dc.torrent"
+        }
+      ],
+      "/downloads/Show/Season 1",
+      false
+    ],
+    "kwargs": {},
+    "return": {
+      "deduped_source_count": 0,
+      "dry_run": false,
+      "error_count": 0,
+      "errors": [],
+      "ok": true,
+      "save_path": "/downloads/Show/Season 1",
+      "submitted": [
+        {
+          "already_in_qb": false,
+          "episode": 1,
+          "episode_kind": "tv",
+          "group_id": 2,
+          "group_name": "Group",
+          "hash": "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          "magnet": "magnet:?xt=urn:btih:f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          "submit_source_type": "magnet",
+          "title": "Show - 01",
+          "url": "https://example.test/f7a4db98eaeb01f124e675872b31e39f745a31dc.torrent"
+        }
+      ],
+      "submitted_count": 1
+    },
+    "torrents": [
+      {
+        "content_path": "/downloads/Show/Season 1/Show.mkv",
+        "hash": "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+        "name": "Show - 01",
+        "save_path": "/downloads/Show/Season 1",
+        "size": 100,
+        "state": "downloading"
+      }
+    ],
+    "trace": [
+      [
+        "torrents",
+        [],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "add_url",
+        [
+          "magnet:?xt=urn:btih:f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          "/downloads/Show/Season 1"
+        ],
+        {}
+      ],
+      [
+        "torrents",
+        [],
+        {}
+      ],
+      [
+        "torrents",
+        [],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "resume",
+        [
+          "f7a4db98eaeb01f124e675872b31e39f745a31dc"
+        ],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "reannounce",
+        [
+          "f7a4db98eaeb01f124e675872b31e39f745a31dc"
+        ],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "top_priority",
+        [
+          "f7a4db98eaeb01f124e675872b31e39f745a31dc"
+        ],
+        {}
+      ]
+    ]
+  },
+  "initial-single-True": {
+    "args": [
+      [
+        {
+          "episode": 1,
+          "group_id": 2,
+          "group_name": "Group",
+          "hash": "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          "magnet": "magnet:?xt=urn:btih:f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          "name": "Show - 01",
+          "url": "https://example.test/f7a4db98eaeb01f124e675872b31e39f745a31dc.torrent"
+        }
+      ],
+      "/downloads/Show/Season 1",
+      true
+    ],
+    "kwargs": {},
+    "return": {
+      "deduped_source_count": 0,
+      "dry_run": true,
+      "error_count": 0,
+      "errors": [],
+      "ok": true,
+      "save_path": "/downloads/Show/Season 1",
+      "submitted": [
+        {
+          "dry_run": true,
+          "episode": 1,
+          "episode_kind": "tv",
+          "group_id": 2,
+          "group_name": "Group",
+          "hash": "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          "magnet": "magnet:?xt=urn:btih:f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          "title": "Show - 01",
+          "url": "https://example.test/f7a4db98eaeb01f124e675872b31e39f745a31dc.torrent"
+        }
+      ],
+      "submitted_count": 1
+    },
+    "torrents": [],
+    "trace": []
+  },
+  "initial-sp-False": {
+    "args": [
+      [
+        {
+          "episode": 1,
+          "group_id": 2,
+          "group_name": "Group",
+          "hash": "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          "magnet": "magnet:?xt=urn:btih:f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          "name": "Show - 01",
+          "url": "https://example.test/f7a4db98eaeb01f124e675872b31e39f745a31dc.torrent"
+        },
+        {
+          "episode": 1,
+          "episode_kind": "sp",
+          "group_id": 2,
+          "group_name": "Group",
+          "hash": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "magnet": "magnet:?xt=urn:btih:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "name": "Show - 01",
+          "url": "https://example.test/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb.torrent"
+        }
+      ],
+      "/downloads/Show/Season 1",
+      false
+    ],
+    "kwargs": {},
+    "return": {
+      "deduped_source_count": 0,
+      "dry_run": false,
+      "error_count": 0,
+      "errors": [],
+      "ok": true,
+      "save_path": "/downloads/Show/Season 1",
+      "submitted": [
+        {
+          "already_in_qb": false,
+          "episode": 1,
+          "episode_kind": "tv",
+          "group_id": 2,
+          "group_name": "Group",
+          "hash": "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          "magnet": "magnet:?xt=urn:btih:f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          "submit_source_type": "magnet",
+          "title": "Show - 01",
+          "url": "https://example.test/f7a4db98eaeb01f124e675872b31e39f745a31dc.torrent"
+        },
+        {
+          "already_in_qb": false,
+          "episode": 1,
+          "episode_kind": "sp",
+          "group_id": 2,
+          "group_name": "Group",
+          "hash": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "magnet": "magnet:?xt=urn:btih:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "submit_source_type": "magnet",
+          "title": "Show - 01",
+          "url": "https://example.test/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb.torrent"
+        }
+      ],
+      "submitted_count": 2
+    },
+    "torrents": [
+      {
+        "content_path": "/downloads/Show/Season 1/Show.mkv",
+        "hash": "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+        "name": "Show - 01",
+        "save_path": "/downloads/Show/Season 1",
+        "size": 100,
+        "state": "downloading"
+      },
+      {
+        "content_path": "/downloads/Show/Season 1/Show SP01.mkv",
+        "hash": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "name": "Show SP01",
+        "save_path": "/downloads/Show/Season 1",
+        "size": 100,
+        "state": "downloading"
+      }
+    ],
+    "trace": [
+      [
+        "torrents",
+        [],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "add_url",
+        [
+          "magnet:?xt=urn:btih:f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          "/downloads/Show/Season 1"
+        ],
+        {}
+      ],
+      [
+        "torrents",
+        [],
+        {}
+      ],
+      [
+        "torrents",
+        [],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "resume",
+        [
+          "f7a4db98eaeb01f124e675872b31e39f745a31dc"
+        ],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "reannounce",
+        [
+          "f7a4db98eaeb01f124e675872b31e39f745a31dc"
+        ],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "add_url",
+        [
+          "magnet:?xt=urn:btih:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "/downloads/Show/Season 1"
+        ],
+        {}
+      ],
+      [
+        "torrents",
+        [],
+        {}
+      ],
+      [
+        "torrents",
+        [],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "resume",
+        [
+          "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        ],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "reannounce",
+        [
+          "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        ],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "top_priority",
+        [
+          "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        ],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "top_priority",
+        [
+          "f7a4db98eaeb01f124e675872b31e39f745a31dc"
+        ],
+        {}
+      ]
+    ]
+  },
+  "initial-sp-True": {
+    "args": [
+      [
+        {
+          "episode": 1,
+          "group_id": 2,
+          "group_name": "Group",
+          "hash": "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          "magnet": "magnet:?xt=urn:btih:f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          "name": "Show - 01",
+          "url": "https://example.test/f7a4db98eaeb01f124e675872b31e39f745a31dc.torrent"
+        },
+        {
+          "episode": 1,
+          "episode_kind": "sp",
+          "group_id": 2,
+          "group_name": "Group",
+          "hash": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "magnet": "magnet:?xt=urn:btih:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "name": "Show - 01",
+          "url": "https://example.test/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb.torrent"
+        }
+      ],
+      "/downloads/Show/Season 1",
+      true
+    ],
+    "kwargs": {},
+    "return": {
+      "deduped_source_count": 0,
+      "dry_run": true,
+      "error_count": 0,
+      "errors": [],
+      "ok": true,
+      "save_path": "/downloads/Show/Season 1",
+      "submitted": [
+        {
+          "dry_run": true,
+          "episode": 1,
+          "episode_kind": "tv",
+          "group_id": 2,
+          "group_name": "Group",
+          "hash": "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          "magnet": "magnet:?xt=urn:btih:f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          "title": "Show - 01",
+          "url": "https://example.test/f7a4db98eaeb01f124e675872b31e39f745a31dc.torrent"
+        },
+        {
+          "dry_run": true,
+          "episode": 1,
+          "episode_kind": "sp",
+          "group_id": 2,
+          "group_name": "Group",
+          "hash": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "magnet": "magnet:?xt=urn:btih:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "title": "Show - 01",
+          "url": "https://example.test/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb.torrent"
+        }
+      ],
+      "submitted_count": 2
+    },
+    "torrents": [],
+    "trace": []
+  },
+  "metadata-37": {
+    "args": [],
+    "kwargs": {
+      "info_hash": "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+      "save_path": "/downloads/Show/Season 1",
+      "source_url": "https://example.test/f7a4db98eaeb01f124e675872b31e39f745a31dc.torrent",
+      "title": "Show"
+    },
+    "return": {
+      "metadata_fallback_source_type": "torrent",
+      "metadata_fallback_used": true
+    },
+    "torrents": [
+      {
+        "content_path": "/downloads/Show/Season 1/Show.mkv",
+        "hash": "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+        "name": "Show - 01",
+        "save_path": "/downloads/Show/Season 1",
+        "size": 100,
+        "state": "downloading"
+      }
+    ],
+    "trace": [
+      [
+        "torrents",
+        [],
+        {}
+      ],
+      [
+        "sleep",
+        0.35
+      ],
+      [
+        "torrents",
+        [],
+        {}
+      ],
+      [
+        "sleep",
+        0.35
+      ],
+      [
+        "torrents",
+        [],
+        {}
+      ],
+      [
+        "sleep",
+        0.35
+      ],
+      [
+        "torrents",
+        [],
+        {}
+      ],
+      [
+        "sleep",
+        0.35
+      ],
+      [
+        "torrents",
+        [],
+        {}
+      ],
+      [
+        "sleep",
+        0.35
+      ],
+      [
+        "torrents",
+        [],
+        {}
+      ],
+      [
+        "sleep",
+        0.35
+      ],
+      [
+        "registered_purpose",
+        [
+          "https://example.test/f7a4db98eaeb01f124e675872b31e39f745a31dc.torrent"
+        ],
+        {}
+      ],
+      [
+        "fetch_bytes",
+        [
+          "https://example.test/f7a4db98eaeb01f124e675872b31e39f745a31dc.torrent"
+        ],
+        {
+          "purpose": "mikan"
+        }
+      ],
+      [
+        "torrents",
+        [],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "add_torrent_bytes",
+        [
+          {
+            "bytes_hex": "64343a696e666f64363a6c656e677468693165343a6e616d65383a53686f772e6d6b766565"
+          },
+          "f7a4db98eaeb01f124e675872b31e39f745a31dc.torrent",
+          "/downloads/Show/Season 1"
+        ],
+        {}
+      ],
+      [
+        "torrents",
+        [],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "resume",
+        [
+          "f7a4db98eaeb01f124e675872b31e39f745a31dc"
+        ],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "force_start",
+        [
+          "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          true
+        ],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "reannounce",
+        [
+          "f7a4db98eaeb01f124e675872b31e39f745a31dc"
+        ],
+        {}
+      ]
+    ]
+  },
+  "metadata-38": {
+    "args": [],
+    "kwargs": {
+      "info_hash": "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+      "save_path": "/downloads/Show/Season 1",
+      "source_url": "https://example.test/f7a4db98eaeb01f124e675872b31e39f745a31dc.torrent",
+      "title": "Show"
+    },
+    "return": {},
+    "torrents": [
+      {
+        "hash": "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+        "save_path": "/downloads/Show/Season 1",
+        "size": 100,
+        "state": "downloading"
+      }
+    ],
+    "trace": [
+      [
+        "torrents",
+        [],
+        {}
+      ]
+    ]
+  },
+  "metadata-39": {
+    "args": [],
+    "kwargs": {
+      "info_hash": "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+      "save_path": "/downloads/Show/Season 1",
+      "source_url": "https://example.test/f7a4db98eaeb01f124e675872b31e39f745a31dc.torrent",
+      "title": "Show"
+    },
+    "return": {
+      "metadata_fallback_source_type": "torrent",
+      "metadata_fallback_used": true
+    },
+    "torrents": [
+      {
+        "hash": "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+        "save_path": "/downloads/Show/Season 1",
+        "size": 0,
+        "state": "metaDL"
+      },
+      {
+        "content_path": "/downloads/Show/Season 1/Show.mkv",
+        "hash": "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+        "name": "Show - 01",
+        "save_path": "/downloads/Show/Season 1",
+        "size": 100,
+        "state": "downloading"
+      }
+    ],
+    "trace": [
+      [
+        "torrents",
+        [],
+        {}
+      ],
+      [
+        "registered_purpose",
+        [
+          "https://example.test/f7a4db98eaeb01f124e675872b31e39f745a31dc.torrent"
+        ],
+        {}
+      ],
+      [
+        "fetch_bytes",
+        [
+          "https://example.test/f7a4db98eaeb01f124e675872b31e39f745a31dc.torrent"
+        ],
+        {
+          "purpose": "mikan"
+        }
+      ],
+      [
+        "torrents",
+        [],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "add_torrent_bytes",
+        [
+          {
+            "bytes_hex": "64343a696e666f64363a6c656e677468693165343a6e616d65383a53686f772e6d6b766565"
+          },
+          "f7a4db98eaeb01f124e675872b31e39f745a31dc.torrent",
+          "/downloads/Show/Season 1"
+        ],
+        {}
+      ],
+      [
+        "torrents",
+        [],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "resume",
+        [
+          "f7a4db98eaeb01f124e675872b31e39f745a31dc"
+        ],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "force_start",
+        [
+          "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          true
+        ],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "reannounce",
+        [
+          "f7a4db98eaeb01f124e675872b31e39f745a31dc"
+        ],
+        {}
+      ]
+    ]
+  },
+  "prepare-retry-absent": {
+    "args": [
+      "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+      "/downloads/Show/Season 1"
+    ],
+    "kwargs": {},
+    "return": {
+      "found": false,
+      "removed": false,
+      "reused": false
+    },
+    "torrents": [],
+    "trace": [
+      [
+        "torrents",
+        [],
+        {}
+      ]
+    ]
+  },
+  "prepare-retry-metadata": {
+    "args": [
+      "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+      "/downloads/Show/Season 1"
+    ],
+    "kwargs": {},
+    "return": {
+      "found": true,
+      "removed": true,
+      "reused": false,
+      "state": "metaDL"
+    },
+    "torrents": [],
+    "trace": [
+      [
+        "torrents",
+        [],
+        {}
+      ],
+      [
+        "torrents",
+        [],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "delete",
+        [
+          "f7a4db98eaeb01f124e675872b31e39f745a31dc"
+        ],
+        {
+          "delete_files": false
+        }
+      ],
+      [
+        "torrents",
+        [],
+        {}
+      ]
+    ]
+  },
+  "prepare-retry-valid": {
+    "args": [
+      "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+      "/downloads/Show/Season 1"
+    ],
+    "kwargs": {},
+    "return": {
+      "found": true,
+      "removed": false,
+      "reused": true,
+      "state": "downloading"
+    },
+    "torrents": [
+      {
+        "content_path": "/downloads/Show/Season 1/Show.mkv",
+        "hash": "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+        "save_path": "/downloads/Show/Season 1",
+        "size": 100,
+        "state": "downloading"
+      }
+    ],
+    "trace": [
+      [
+        "torrents",
+        [],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "resume",
+        [
+          "f7a4db98eaeb01f124e675872b31e39f745a31dc"
+        ],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "force_start",
+        [
+          "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          true
+        ],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "reannounce",
+        [
+          "f7a4db98eaeb01f124e675872b31e39f745a31dc"
+        ],
+        {}
+      ]
+    ]
+  },
+  "replacement-False": {
+    "args": [
+      {
+        "episode": 1,
+        "group_id": 2,
+        "group_name": "Group",
+        "hash": "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+        "magnet": "magnet:?xt=urn:btih:f7a4db98eaeb01f124e675872b31e39f745a31dc",
+        "name": "Show - 01",
+        "url": "https://example.test/f7a4db98eaeb01f124e675872b31e39f745a31dc.torrent"
+      },
+      "/downloads/Show/Season 1",
+      false
+    ],
+    "kwargs": {},
+    "return": {
+      "already_in_qb": false,
+      "episode": 1,
+      "group_id": 2,
+      "group_name": "Group",
+      "hash": "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+      "magnet": "magnet:?xt=urn:btih:f7a4db98eaeb01f124e675872b31e39f745a31dc",
+      "save_path": "/downloads/Show/Season 1",
+      "source_type": "replacement_rss",
+      "submit_source_type": "magnet",
+      "title": "Show - 01",
+      "url": "https://example.test/f7a4db98eaeb01f124e675872b31e39f745a31dc.torrent"
+    },
+    "torrents": [
+      {
+        "content_path": "/downloads/Show/Season 1/Show.mkv",
+        "hash": "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+        "name": "Show - 01",
+        "save_path": "/downloads/Show/Season 1",
+        "size": 100,
+        "state": "downloading"
+      }
+    ],
+    "trace": [
+      [
+        "torrents",
+        [],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "add_url",
+        [
+          "magnet:?xt=urn:btih:f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          "/downloads/Show/Season 1"
+        ],
+        {}
+      ],
+      [
+        "torrents",
+        [],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "resume",
+        [
+          "f7a4db98eaeb01f124e675872b31e39f745a31dc"
+        ],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "force_start",
+        [
+          "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          true
+        ],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "reannounce",
+        [
+          "f7a4db98eaeb01f124e675872b31e39f745a31dc"
+        ],
+        {}
+      ],
+      [
+        "torrents",
+        [],
+        {}
+      ]
+    ]
+  },
+  "replacement-True": {
+    "args": [
+      {
+        "episode": 1,
+        "group_id": 2,
+        "group_name": "Group",
+        "hash": "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+        "magnet": "magnet:?xt=urn:btih:f7a4db98eaeb01f124e675872b31e39f745a31dc",
+        "name": "Show - 01",
+        "url": "https://example.test/f7a4db98eaeb01f124e675872b31e39f745a31dc.torrent"
+      },
+      "/downloads/Show/Season 1",
+      true
+    ],
+    "kwargs": {},
+    "return": {
+      "dry_run": true,
+      "episode": 1,
+      "group_id": 2,
+      "group_name": "Group",
+      "hash": "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+      "magnet": "magnet:?xt=urn:btih:f7a4db98eaeb01f124e675872b31e39f745a31dc",
+      "save_path": "/downloads/Show/Season 1",
+      "source_type": "replacement_rss",
+      "title": "Show - 01",
+      "url": "https://example.test/f7a4db98eaeb01f124e675872b31e39f745a31dc.torrent"
+    },
+    "torrents": [],
+    "trace": []
+  },
+  "retry-absent": {
+    "args": [
+      81
+    ],
+    "kwargs": {},
+    "return": {
+      "hash": "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+      "message": "已重新提交下载任务，qB 会按原保存路径开始下载",
+      "ok": true,
+      "removed_existing": false,
+      "reused_existing": false,
+      "save_path": "/downloads/Show/Season 1",
+      "source_type": "magnet",
+      "submit_source_type": "magnet",
+      "title": "Show - 01",
+      "torrent_id": 81
+    },
+    "torrents": [
+      {
+        "content_path": "/downloads/Show/Season 1/Show.mkv",
+        "hash": "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+        "name": "Show - 01",
+        "save_path": "/downloads/Show/Season 1",
+        "size": 100,
+        "state": "downloading"
+      }
+    ],
+    "trace": [
+      [
+        "torrents",
+        [],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "add_url",
+        [
+          "magnet:?xt=urn:btih:f7a4db98eaeb01f124e675872b31e39f745a31dc&dn=Show+-+01&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce&tr=udp://tracker.dler.org:6969/announce",
+          "/downloads/Show/Season 1"
+        ],
+        {}
+      ],
+      [
+        "torrents",
+        [],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "resume",
+        [
+          "f7a4db98eaeb01f124e675872b31e39f745a31dc"
+        ],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "force_start",
+        [
+          "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          true
+        ],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "reannounce",
+        [
+          "f7a4db98eaeb01f124e675872b31e39f745a31dc"
+        ],
+        {}
+      ],
+      [
+        "torrents",
+        [],
+        {}
+      ],
+      [
+        "refresh",
+        {
+          "force_refresh": false
+        }
+      ]
+    ]
+  },
+  "retry-metadata": {
+    "args": [
+      81
+    ],
+    "kwargs": {},
+    "return": {
+      "hash": "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+      "message": "已重新提交下载任务，qB 会按原保存路径开始下载",
+      "ok": true,
+      "removed_existing": true,
+      "reused_existing": false,
+      "save_path": "/downloads/Show/Season 1",
+      "source_type": "torrent",
+      "submit_source_type": "torrent",
+      "title": "Show - 01",
+      "torrent_id": 81
+    },
+    "torrents": [
+      {
+        "content_path": "/downloads/Show/Season 1/Show.mkv",
+        "hash": "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+        "name": "Show - 01",
+        "save_path": "/downloads/Show/Season 1",
+        "size": 100,
+        "state": "downloading"
+      }
+    ],
+    "trace": [
+      [
+        "torrents",
+        [],
+        {}
+      ],
+      [
+        "registered_purpose",
+        [
+          "https://example.test/f7a4db98eaeb01f124e675872b31e39f745a31dc.torrent"
+        ],
+        {}
+      ],
+      [
+        "fetch_bytes",
+        [
+          "https://example.test/f7a4db98eaeb01f124e675872b31e39f745a31dc.torrent"
+        ],
+        {
+          "purpose": "mikan"
+        }
+      ],
+      [
+        "torrents",
+        [],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "delete",
+        [
+          "f7a4db98eaeb01f124e675872b31e39f745a31dc"
+        ],
+        {
+          "delete_files": false
+        }
+      ],
+      [
+        "torrents",
+        [],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "add_torrent_bytes",
+        [
+          {
+            "bytes_hex": "64343a696e666f64363a6c656e677468693165343a6e616d65383a53686f772e6d6b766565"
+          },
+          "f7a4db98eaeb01f124e675872b31e39f745a31dc.torrent",
+          "/downloads/Show/Season 1"
+        ],
+        {}
+      ],
+      [
+        "torrents",
+        [],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "resume",
+        [
+          "f7a4db98eaeb01f124e675872b31e39f745a31dc"
+        ],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "force_start",
+        [
+          "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          true
+        ],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "reannounce",
+        [
+          "f7a4db98eaeb01f124e675872b31e39f745a31dc"
+        ],
+        {}
+      ],
+      [
+        "refresh",
+        {
+          "force_refresh": false
+        }
+      ]
+    ]
+  },
+  "retry-valid": {
+    "args": [
+      81
+    ],
+    "kwargs": {},
+    "return": {
+      "hash": "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+      "message": "已有 qB 任务状态正常，已直接继续并重新汇报，没有删除或重建任务",
+      "ok": true,
+      "removed_existing": false,
+      "reused_existing": true,
+      "save_path": "/downloads/Show/Season 1",
+      "source_type": "existing_qb",
+      "title": "Show - 01",
+      "torrent_id": 81
+    },
+    "torrents": [
+      {
+        "content_path": "/downloads/Show/Season 1/Show.mkv",
+        "hash": "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+        "save_path": "/downloads/Show/Season 1",
+        "size": 100,
+        "state": "downloading"
+      }
+    ],
+    "trace": [
+      [
+        "torrents",
+        [],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "resume",
+        [
+          "f7a4db98eaeb01f124e675872b31e39f745a31dc"
+        ],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "force_start",
+        [
+          "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          true
+        ],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "reannounce",
+        [
+          "f7a4db98eaeb01f124e675872b31e39f745a31dc"
+        ],
+        {}
+      ],
+      [
+        "refresh",
+        {
+          "force_refresh": false
+        }
+      ]
+    ]
+  },
+  "retry_download-dry": {
+    "args": [
+      81
+    ],
+    "kwargs": {
+      "dry_run": true
+    },
+    "return": {
+      "dry_run": true,
+      "hash": "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+      "message": "dry_run: 已验证来源和保存路径，未提交到 qB",
+      "ok": true,
+      "save_path": "/downloads/Show/Season 1",
+      "source": "https://example.test/f7a4db98eaeb01f124e675872b31e39f745a31dc.torrent",
+      "source_type": "magnet",
+      "title": "Show - 01",
+      "torrent_id": 81
+    },
+    "torrents": [],
+    "trace": []
+  },
+  "retry_download_from_source-dry": {
+    "args": [
+      7,
+      1
+    ],
+    "kwargs": {
+      "dry_run": true
+    },
+    "return": {
+      "bangumi_id": 7,
+      "dry_run": true,
+      "episode": 1,
+      "hash": "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+      "message": "dry_run: 已验证 RSS 来源和保存路径，未提交到 qB",
+      "ok": true,
+      "save_path": "/downloads/Show/Season 1",
+      "source": "https://example.test/f7a4db98eaeb01f124e675872b31e39f745a31dc.torrent",
+      "source_type": "rss",
+      "title": "Show - 01"
+    },
+    "torrents": [],
+    "trace": []
+  },
+  "source-retry-absent": {
+    "args": [
+      7,
+      1
+    ],
+    "kwargs": {},
+    "return": {
+      "bangumi_id": 7,
+      "episode": 1,
+      "hash": "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+      "message": "已从 RSS 来源重新提交下载任务，qB 会按原保存路径开始下载",
+      "ok": true,
+      "removed_existing": false,
+      "reused_existing": false,
+      "save_path": "/downloads/Show/Season 1",
+      "source_type": "magnet",
+      "submit_source_type": "magnet",
+      "title": "Show - 01"
+    },
+    "torrents": [
+      {
+        "content_path": "/downloads/Show/Season 1/Show.mkv",
+        "hash": "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+        "name": "Show - 01",
+        "save_path": "/downloads/Show/Season 1",
+        "size": 100,
+        "state": "downloading"
+      }
+    ],
+    "trace": [
+      [
+        "torrents",
+        [],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "add_url",
+        [
+          "magnet:?xt=urn:btih:f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          "/downloads/Show/Season 1"
+        ],
+        {}
+      ],
+      [
+        "torrents",
+        [],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "resume",
+        [
+          "f7a4db98eaeb01f124e675872b31e39f745a31dc"
+        ],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "force_start",
+        [
+          "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          true
+        ],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "reannounce",
+        [
+          "f7a4db98eaeb01f124e675872b31e39f745a31dc"
+        ],
+        {}
+      ],
+      [
+        "torrents",
+        [],
+        {}
+      ],
+      [
+        "refresh",
+        {
+          "force_refresh": false
+        }
+      ]
+    ]
+  },
+  "source-retry-metadata": {
+    "args": [
+      7,
+      1
+    ],
+    "kwargs": {},
+    "return": {
+      "bangumi_id": 7,
+      "episode": 1,
+      "hash": "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+      "message": "已从 RSS 来源重新提交下载任务，qB 会按原保存路径开始下载",
+      "ok": true,
+      "removed_existing": true,
+      "reused_existing": false,
+      "save_path": "/downloads/Show/Season 1",
+      "source_type": "torrent",
+      "submit_source_type": "torrent",
+      "title": "Show - 01"
+    },
+    "torrents": [
+      {
+        "content_path": "/downloads/Show/Season 1/Show.mkv",
+        "hash": "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+        "name": "Show - 01",
+        "save_path": "/downloads/Show/Season 1",
+        "size": 100,
+        "state": "downloading"
+      }
+    ],
+    "trace": [
+      [
+        "torrents",
+        [],
+        {}
+      ],
+      [
+        "registered_purpose",
+        [
+          "https://example.test/f7a4db98eaeb01f124e675872b31e39f745a31dc.torrent"
+        ],
+        {}
+      ],
+      [
+        "fetch_bytes",
+        [
+          "https://example.test/f7a4db98eaeb01f124e675872b31e39f745a31dc.torrent"
+        ],
+        {
+          "purpose": "mikan"
+        }
+      ],
+      [
+        "torrents",
+        [],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "delete",
+        [
+          "f7a4db98eaeb01f124e675872b31e39f745a31dc"
+        ],
+        {
+          "delete_files": false
+        }
+      ],
+      [
+        "torrents",
+        [],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "add_torrent_bytes",
+        [
+          {
+            "bytes_hex": "64343a696e666f64363a6c656e677468693165343a6e616d65383a53686f772e6d6b766565"
+          },
+          "f7a4db98eaeb01f124e675872b31e39f745a31dc.torrent",
+          "/downloads/Show/Season 1"
+        ],
+        {}
+      ],
+      [
+        "torrents",
+        [],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "resume",
+        [
+          "f7a4db98eaeb01f124e675872b31e39f745a31dc"
+        ],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "force_start",
+        [
+          "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          true
+        ],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "reannounce",
+        [
+          "f7a4db98eaeb01f124e675872b31e39f745a31dc"
+        ],
+        {}
+      ],
+      [
+        "refresh",
+        {
+          "force_refresh": false
+        }
+      ]
+    ]
+  },
+  "source-retry-valid": {
+    "args": [
+      7,
+      1
+    ],
+    "kwargs": {},
+    "return": {
+      "bangumi_id": 7,
+      "episode": 1,
+      "hash": "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+      "message": "已有 qB 任务状态正常，已直接继续并重新汇报，没有删除或重建任务",
+      "ok": true,
+      "removed_existing": false,
+      "reused_existing": true,
+      "save_path": "/downloads/Show/Season 1",
+      "source_type": "existing_qb",
+      "title": "Show - 01"
+    },
+    "torrents": [
+      {
+        "content_path": "/downloads/Show/Season 1/Show.mkv",
+        "hash": "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+        "save_path": "/downloads/Show/Season 1",
+        "size": 100,
+        "state": "downloading"
+      }
+    ],
+    "trace": [
+      [
+        "torrents",
+        [],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "resume",
+        [
+          "f7a4db98eaeb01f124e675872b31e39f745a31dc"
+        ],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "force_start",
+        [
+          "f7a4db98eaeb01f124e675872b31e39f745a31dc",
+          true
+        ],
+        {}
+      ],
+      [
+        "begin_phase"
+      ],
+      [
+        "reannounce",
+        [
+          "f7a4db98eaeb01f124e675872b31e39f745a31dc"
+        ],
+        {}
+      ],
+      [
+        "refresh",
+        {
+          "force_refresh": false
+        }
+      ]
+    ]
+  }
+}

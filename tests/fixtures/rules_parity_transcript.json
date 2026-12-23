@@ -1,0 +1,801 @@
+{
+  "extract_episode_number:0": 7,
+  "extract_rss_episode_span:0": null,
+  "extract_decimal_episode_label:0": null,
+  "extract_rss_episode_label:0": "7",
+  "extract_special_episode_number:0": null,
+  "is_collection_title:0": false,
+  "episode_alias_pairs:0": [],
+  "title_language_variant:0": "chs",
+  "title_quality_markers:0": {
+    "hd": true,
+    "low": false,
+    "p720": false,
+    "simplified": true,
+    "traditional": false,
+    "chinese": true,
+    "raw": false,
+    "batch": false
+  },
+  "extract_episode_number:1": 7,
+  "extract_rss_episode_span:1": null,
+  "extract_decimal_episode_label:1": null,
+  "extract_rss_episode_label:1": "7",
+  "extract_special_episode_number:1": null,
+  "is_collection_title:1": false,
+  "episode_alias_pairs:1": [],
+  "title_language_variant:1": null,
+  "title_quality_markers:1": {
+    "hd": false,
+    "low": false,
+    "p720": false,
+    "simplified": false,
+    "traditional": false,
+    "chinese": false,
+    "raw": false,
+    "batch": false
+  },
+  "extract_episode_number:2": 7,
+  "extract_rss_episode_span:2": null,
+  "extract_decimal_episode_label:2": null,
+  "extract_rss_episode_label:2": "7",
+  "extract_special_episode_number:2": null,
+  "is_collection_title:2": false,
+  "episode_alias_pairs:2": [],
+  "title_language_variant:2": null,
+  "title_quality_markers:2": {
+    "hd": false,
+    "low": false,
+    "p720": false,
+    "simplified": false,
+    "traditional": false,
+    "chinese": false,
+    "raw": false,
+    "batch": false
+  },
+  "extract_episode_number:3": null,
+  "extract_rss_episode_span:3": [
+    1,
+    12
+  ],
+  "extract_decimal_episode_label:3": null,
+  "extract_rss_episode_label:3": null,
+  "extract_special_episode_number:3": null,
+  "is_collection_title:3": true,
+  "episode_alias_pairs:3": [],
+  "title_language_variant:3": null,
+  "title_quality_markers:3": {
+    "hd": false,
+    "low": false,
+    "p720": false,
+    "simplified": false,
+    "traditional": false,
+    "chinese": false,
+    "raw": false,
+    "batch": false
+  },
+  "extract_episode_number:4": null,
+  "extract_rss_episode_span:4": null,
+  "extract_decimal_episode_label:4": null,
+  "extract_rss_episode_label:4": null,
+  "extract_special_episode_number:4": null,
+  "is_collection_title:4": false,
+  "episode_alias_pairs:4": [],
+  "title_language_variant:4": "cht",
+  "title_quality_markers:4": {
+    "hd": true,
+    "low": false,
+    "p720": false,
+    "simplified": false,
+    "traditional": true,
+    "chinese": true,
+    "raw": false,
+    "batch": false
+  },
+  "extract_episode_number:5": null,
+  "extract_rss_episode_span:5": null,
+  "extract_decimal_episode_label:5": null,
+  "extract_rss_episode_label:5": null,
+  "extract_special_episode_number:5": 3,
+  "is_collection_title:5": false,
+  "episode_alias_pairs:5": [],
+  "title_language_variant:5": null,
+  "title_quality_markers:5": {
+    "hd": false,
+    "low": false,
+    "p720": false,
+    "simplified": false,
+    "traditional": false,
+    "chinese": false,
+    "raw": false,
+    "batch": false
+  },
+  "extract_episode_number:6": null,
+  "extract_rss_episode_span:6": null,
+  "extract_decimal_episode_label:6": null,
+  "extract_rss_episode_label:6": null,
+  "extract_special_episode_number:6": 2,
+  "is_collection_title:6": false,
+  "episode_alias_pairs:6": [],
+  "title_language_variant:6": null,
+  "title_quality_markers:6": {
+    "hd": false,
+    "low": false,
+    "p720": false,
+    "simplified": false,
+    "traditional": false,
+    "chinese": false,
+    "raw": false,
+    "batch": false
+  },
+  "extract_episode_number:7": 12.5,
+  "extract_rss_episode_span:7": null,
+  "extract_decimal_episode_label:7": "12.5",
+  "extract_rss_episode_label:7": "12.5",
+  "extract_special_episode_number:7": null,
+  "is_collection_title:7": false,
+  "episode_alias_pairs:7": [],
+  "title_language_variant:7": null,
+  "title_quality_markers:7": {
+    "hd": false,
+    "low": false,
+    "p720": false,
+    "simplified": false,
+    "traditional": false,
+    "chinese": false,
+    "raw": false,
+    "batch": false
+  },
+  "extract_episode_number:8": 12.5,
+  "extract_rss_episode_span:8": null,
+  "extract_decimal_episode_label:8": "12.5",
+  "extract_rss_episode_label:8": "12.5",
+  "extract_special_episode_number:8": null,
+  "is_collection_title:8": false,
+  "episode_alias_pairs:8": [],
+  "title_language_variant:8": null,
+  "title_quality_markers:8": {
+    "hd": false,
+    "low": false,
+    "p720": false,
+    "simplified": false,
+    "traditional": false,
+    "chinese": false,
+    "raw": false,
+    "batch": false
+  },
+  "extract_episode_number:9": null,
+  "extract_rss_episode_span:9": null,
+  "extract_decimal_episode_label:9": null,
+  "extract_rss_episode_label:9": null,
+  "extract_special_episode_number:9": null,
+  "is_collection_title:9": false,
+  "episode_alias_pairs:9": [],
+  "title_language_variant:9": null,
+  "title_quality_markers:9": {
+    "hd": true,
+    "low": false,
+    "p720": false,
+    "simplified": false,
+    "traditional": false,
+    "chinese": false,
+    "raw": false,
+    "batch": false
+  },
+  "extract_episode_number:10": 78,
+  "extract_rss_episode_span:10": null,
+  "extract_decimal_episode_label:10": null,
+  "extract_rss_episode_label:10": "78",
+  "extract_special_episode_number:10": null,
+  "is_collection_title:10": false,
+  "episode_alias_pairs:10": [
+    [
+      21,
+      78
+    ]
+  ],
+  "title_language_variant:10": null,
+  "title_quality_markers:10": {
+    "hd": false,
+    "low": false,
+    "p720": false,
+    "simplified": false,
+    "traditional": false,
+    "chinese": false,
+    "raw": false,
+    "batch": false
+  },
+  "extract_episode_number:11": null,
+  "extract_rss_episode_span:11": null,
+  "extract_decimal_episode_label:11": null,
+  "extract_rss_episode_label:11": null,
+  "extract_special_episode_number:11": null,
+  "is_collection_title:11": true,
+  "episode_alias_pairs:11": [],
+  "title_language_variant:11": null,
+  "title_quality_markers:11": {
+    "hd": false,
+    "low": false,
+    "p720": false,
+    "simplified": false,
+    "traditional": false,
+    "chinese": false,
+    "raw": false,
+    "batch": true
+  },
+  "extract_episode_number:12": null,
+  "extract_rss_episode_span:12": null,
+  "extract_decimal_episode_label:12": null,
+  "extract_rss_episode_label:12": null,
+  "extract_special_episode_number:12": null,
+  "is_collection_title:12": false,
+  "episode_alias_pairs:12": [],
+  "title_language_variant:12": null,
+  "title_quality_markers:12": {
+    "hd": false,
+    "low": false,
+    "p720": false,
+    "simplified": false,
+    "traditional": false,
+    "chinese": false,
+    "raw": false,
+    "batch": false
+  },
+  "safe_episode_number:0": null,
+  "chinese_numeral_value:0": null,
+  "same_episode_number:0": false,
+  "safe_episode_number:1": null,
+  "chinese_numeral_value:1": null,
+  "same_episode_number:1": false,
+  "safe_episode_number:2": null,
+  "chinese_numeral_value:2": null,
+  "same_episode_number:2": false,
+  "safe_episode_number:3": null,
+  "chinese_numeral_value:3": null,
+  "same_episode_number:3": false,
+  "safe_episode_number:4": 7.0,
+  "chinese_numeral_value:4": null,
+  "same_episode_number:4": false,
+  "safe_episode_number:5": 12.5,
+  "chinese_numeral_value:5": null,
+  "same_episode_number:5": true,
+  "safe_episode_number:6": 12.5,
+  "chinese_numeral_value:6": null,
+  "same_episode_number:6": true,
+  "safe_episode_number:7": null,
+  "chinese_numeral_value:7": null,
+  "same_episode_number:7": false,
+  "safe_episode_number:8": null,
+  "chinese_numeral_value:8": null,
+  "same_episode_number:8": false,
+  "safe_episode_number:9": null,
+  "chinese_numeral_value:9": 12,
+  "same_episode_number:9": false,
+  "safe_episode_number:10": null,
+  "chinese_numeral_value:10": 23,
+  "same_episode_number:10": false,
+  "safe_episode_number:11": null,
+  "chinese_numeral_value:11": 7,
+  "same_episode_number:11": false,
+  "local_episode_aliases_from_texts:0": {},
+  "episode_numbering_plan:0-1": [
+    {},
+    [
+      {
+        "sort": 1.0,
+        "ep": 1,
+        "official_episode": 1.0,
+        "display_episode": 1.0
+      },
+      {
+        "sort": 2.0,
+        "ep": 2,
+        "official_episode": 2.0,
+        "display_episode": 2.0
+      },
+      {
+        "sort": 3.0,
+        "ep": 3,
+        "official_episode": 3.0,
+        "display_episode": 3.0
+      },
+      {
+        "sort": 12.5,
+        "official_episode": 12.5,
+        "display_episode": 12.5
+      }
+    ]
+  ],
+  "episode_numbering_plan:0-73": [
+    {
+      "1.0": 73.0,
+      "2.0": 74.0,
+      "3.0": 75.0
+    },
+    [
+      {
+        "sort": 73.0,
+        "ep": 1,
+        "official_episode": 73.0,
+        "display_episode": 1.0
+      },
+      {
+        "sort": 74.0,
+        "ep": 2,
+        "official_episode": 74.0,
+        "display_episode": 2.0
+      },
+      {
+        "sort": 75.0,
+        "ep": 3,
+        "official_episode": 75.0,
+        "display_episode": 3.0
+      },
+      {
+        "sort": 12.5,
+        "official_episode": 12.5,
+        "display_episode": 12.5
+      }
+    ]
+  ],
+  "local_episode_aliases_from_texts:1": {
+    "1": 73
+  },
+  "episode_numbering_plan:1-1": [
+    {
+      "1": 73
+    },
+    [
+      {
+        "sort": 73,
+        "ep": 1,
+        "official_episode": 1.0,
+        "display_episode": 1.0
+      },
+      {
+        "sort": 2.0,
+        "ep": 2,
+        "official_episode": 2.0,
+        "display_episode": 2.0
+      },
+      {
+        "sort": 3.0,
+        "ep": 3,
+        "official_episode": 3.0,
+        "display_episode": 3.0
+      },
+      {
+        "sort": 12.5,
+        "official_episode": 12.5,
+        "display_episode": 12.5
+      }
+    ]
+  ],
+  "episode_numbering_plan:1-73": [
+    {
+      "1.0": 73,
+      "2.0": 74.0,
+      "3.0": 75.0
+    },
+    [
+      {
+        "sort": 73.0,
+        "ep": 1,
+        "official_episode": 73.0,
+        "display_episode": 1.0
+      },
+      {
+        "sort": 74.0,
+        "ep": 2,
+        "official_episode": 74.0,
+        "display_episode": 2.0
+      },
+      {
+        "sort": 75.0,
+        "ep": 3,
+        "official_episode": 75.0,
+        "display_episode": 3.0
+      },
+      {
+        "sort": 12.5,
+        "official_episode": 12.5,
+        "display_episode": 12.5
+      }
+    ]
+  ],
+  "local_episode_aliases_from_texts:2": {
+    "1": 73,
+    "2": 74
+  },
+  "episode_numbering_plan:2-1": [
+    {
+      "1.0": 73,
+      "2.0": 74,
+      "3.0": 75.0,
+      "12.5": 84.5
+    },
+    [
+      {
+        "sort": 73,
+        "ep": 1,
+        "official_episode": 1.0,
+        "display_episode": 1.0
+      },
+      {
+        "sort": 74,
+        "ep": 2,
+        "official_episode": 2.0,
+        "display_episode": 2.0
+      },
+      {
+        "sort": 75.0,
+        "ep": 3,
+        "official_episode": 3.0,
+        "display_episode": 3.0
+      },
+      {
+        "sort": 84.5,
+        "official_episode": 12.5,
+        "display_episode": 12.5
+      }
+    ]
+  ],
+  "episode_numbering_plan:2-73": [
+    {
+      "1.0": 73,
+      "2.0": 74,
+      "3.0": 75.0
+    },
+    [
+      {
+        "sort": 73.0,
+        "ep": 1,
+        "official_episode": 73.0,
+        "display_episode": 1.0
+      },
+      {
+        "sort": 74.0,
+        "ep": 2,
+        "official_episode": 74.0,
+        "display_episode": 2.0
+      },
+      {
+        "sort": 75.0,
+        "ep": 3,
+        "official_episode": 75.0,
+        "display_episode": 3.0
+      },
+      {
+        "sort": 12.5,
+        "official_episode": 12.5,
+        "display_episode": 12.5
+      }
+    ]
+  ],
+  "local_episode_aliases_from_texts:3": {},
+  "episode_numbering_plan:3-1": [
+    {},
+    [
+      {
+        "sort": 1.0,
+        "ep": 1,
+        "official_episode": 1.0,
+        "display_episode": 1.0
+      },
+      {
+        "sort": 2.0,
+        "ep": 2,
+        "official_episode": 2.0,
+        "display_episode": 2.0
+      },
+      {
+        "sort": 3.0,
+        "ep": 3,
+        "official_episode": 3.0,
+        "display_episode": 3.0
+      },
+      {
+        "sort": 12.5,
+        "official_episode": 12.5,
+        "display_episode": 12.5
+      }
+    ]
+  ],
+  "episode_numbering_plan:3-73": [
+    {
+      "1.0": 73.0,
+      "2.0": 74.0,
+      "3.0": 75.0
+    },
+    [
+      {
+        "sort": 73.0,
+        "ep": 1,
+        "official_episode": 73.0,
+        "display_episode": 1.0
+      },
+      {
+        "sort": 74.0,
+        "ep": 2,
+        "official_episode": 74.0,
+        "display_episode": 2.0
+      },
+      {
+        "sort": 75.0,
+        "ep": 3,
+        "official_episode": 75.0,
+        "display_episode": 3.0
+      },
+      {
+        "sort": 12.5,
+        "official_episode": 12.5,
+        "display_episode": 12.5
+      }
+    ]
+  ],
+  "official_episode_numbers:mixed": [
+    1.0,
+    2.0,
+    12.5
+  ],
+  "episode_number_from_detail:0": 12.5,
+  "episode_number_from_detail:1": 3.0,
+  "episode_number_from_detail:2": null,
+  "requirement_flags:0": {
+    "require_hd": false,
+    "require_chinese": false,
+    "simplified_only": false,
+    "avoid_raw": true,
+    "avoid_batch": true,
+    "accept_720p": false
+  },
+  "item_requirement_rejections:0-0": [],
+  "source_quality_score:0-0": 67.75932,
+  "item_requirement_rejections:0-1": [],
+  "source_quality_score:0-1": 7.75932,
+  "item_requirement_rejections:0-2": [],
+  "source_quality_score:0-2": 7.75932,
+  "item_requirement_rejections:0-3": [
+    "合集资源",
+    "无法识别单集集数"
+  ],
+  "source_quality_score:0-3": -52.24068,
+  "item_requirement_rejections:0-4": [
+    "命中排除词"
+  ],
+  "source_quality_score:0-4": 51.75932,
+  "item_requirement_rejections:0-5": [],
+  "source_quality_score:0-5": 7.75932,
+  "requirement_flags:1": {
+    "require_hd": true,
+    "require_chinese": true,
+    "simplified_only": true,
+    "avoid_raw": true,
+    "avoid_batch": true,
+    "accept_720p": false
+  },
+  "item_requirement_rejections:1-0": [],
+  "source_quality_score:1-0": 67.75932,
+  "item_requirement_rejections:1-1": [
+    "未标记 1080p 或更高清晰度",
+    "不是简体中文字幕"
+  ],
+  "source_quality_score:1-1": 7.75932,
+  "item_requirement_rejections:1-2": [
+    "未标记 1080p 或更高清晰度",
+    "不是简体中文字幕"
+  ],
+  "source_quality_score:1-2": 7.75932,
+  "item_requirement_rejections:1-3": [
+    "合集资源",
+    "无法识别单集集数",
+    "未标记 1080p 或更高清晰度",
+    "不是简体中文字幕"
+  ],
+  "source_quality_score:1-3": -52.24068,
+  "item_requirement_rejections:1-4": [
+    "命中排除词",
+    "不是简体中文字幕"
+  ],
+  "source_quality_score:1-4": 51.75932,
+  "item_requirement_rejections:1-5": [
+    "未标记 1080p 或更高清晰度",
+    "不是简体中文字幕"
+  ],
+  "source_quality_score:1-5": 7.75932,
+  "requirement_flags:2": {
+    "require_hd": false,
+    "require_chinese": false,
+    "simplified_only": false,
+    "avoid_raw": false,
+    "avoid_batch": false,
+    "accept_720p": false
+  },
+  "item_requirement_rejections:2-0": [],
+  "source_quality_score:2-0": 67.75932,
+  "item_requirement_rejections:2-1": [],
+  "source_quality_score:2-1": 7.75932,
+  "item_requirement_rejections:2-2": [],
+  "source_quality_score:2-2": 7.75932,
+  "item_requirement_rejections:2-3": [
+    "合集资源",
+    "无法识别单集集数"
+  ],
+  "source_quality_score:2-3": -52.24068,
+  "item_requirement_rejections:2-4": [
+    "命中排除词"
+  ],
+  "source_quality_score:2-4": 51.75932,
+  "item_requirement_rejections:2-5": [],
+  "source_quality_score:2-5": 7.75932,
+  "requirement_flags:3": {
+    "require_hd": false,
+    "require_chinese": true,
+    "simplified_only": false,
+    "avoid_raw": true,
+    "avoid_batch": true,
+    "accept_720p": false
+  },
+  "item_requirement_rejections:3-0": [],
+  "source_quality_score:3-0": 67.75932,
+  "item_requirement_rejections:3-1": [
+    "未标记中文字幕"
+  ],
+  "source_quality_score:3-1": 7.75932,
+  "item_requirement_rejections:3-2": [
+    "未标记中文字幕"
+  ],
+  "source_quality_score:3-2": 7.75932,
+  "item_requirement_rejections:3-3": [
+    "合集资源",
+    "无法识别单集集数",
+    "未标记中文字幕"
+  ],
+  "source_quality_score:3-3": -52.24068,
+  "item_requirement_rejections:3-4": [
+    "命中排除词"
+  ],
+  "source_quality_score:3-4": 51.75932,
+  "item_requirement_rejections:3-5": [
+    "未标记中文字幕"
+  ],
+  "source_quality_score:3-5": 7.75932,
+  "filter_matches_title:0": false,
+  "filter_matches_title:1": false,
+  "filter_matches_title:2": true,
+  "filter_matches_title:3": true,
+  "filter_matches_title:4": false,
+  "host_path_from_container:0": null,
+  "host_path_from_container:1": null,
+  "host_path_from_container:2": "$ROOT/downloads",
+  "host_path_from_container:3": "$ROOT/downloads/video.mkv",
+  "host_path_from_container:4": "$ROOT/downloads/video.mkv",
+  "host_path_from_container:5": "$ROOT/downloads/media/a.mkv",
+  "host_path_from_container:6": "$ROOT/downloads/a.mkv",
+  "host_path_from_container:7": "/container2/a.mkv",
+  "ensure_under_download_root:0": "$ROOT/downloads/new.mkv",
+  "ensure_under_download_root:1": {
+    "exception": "ValueError",
+    "message": "目标文件是符号链接，拒绝写入"
+  },
+  "ensure_under_download_root:2": {
+    "exception": "ValueError",
+    "message": "目标路径不在下载目录内"
+  },
+  "ensure_under_download_root:3": {
+    "exception": "ValueError",
+    "message": "目标路径不在下载目录内"
+  },
+  "qb_file_entries:multifile": [
+    {
+      "name": "21.mkv",
+      "hash": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "save_path": "/downloads",
+      "content_path": "/downloads/show/21.mkv",
+      "size": 1000,
+      "completed": 250,
+      "progress": 0.25,
+      "availability": null,
+      "priority": null,
+      "file_index": 0,
+      "parent_name": "Bundle",
+      "parent_hash": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "_host_path": "$ROOT/downloads/show/21.mkv",
+      "_qb_file": true
+    },
+    {
+      "name": "22.mkv",
+      "hash": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "save_path": "/downloads",
+      "content_path": "/downloads/show/22.mkv",
+      "size": 1000,
+      "completed": 1000,
+      "progress": 1.0,
+      "availability": null,
+      "priority": null,
+      "file_index": null,
+      "parent_name": "Bundle",
+      "parent_hash": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "_host_path": "$ROOT/downloads/show/22.mkv",
+      "_qb_file": true
+    }
+  ],
+  "aggregate_qb_progress:0": {
+    "ratio": 0.0,
+    "percent": 0.0,
+    "total_size": 0,
+    "completed_size": 0,
+    "download_speed": 0,
+    "eta_seconds": null,
+    "label": "下载进度: 0.0% · 0 B/s"
+  },
+  "aggregate_qb_progress:1": {
+    "ratio": 0.25,
+    "percent": 25.0,
+    "total_size": 1000,
+    "completed_size": 250,
+    "download_speed": 10,
+    "eta_seconds": 75,
+    "label": "下载进度: 25.0% · 250 B / 1000 B · 10 B/s · 预计剩余 1 分钟"
+  },
+  "aggregate_qb_progress:2": {
+    "ratio": 1.0,
+    "percent": 100.0,
+    "total_size": 1000,
+    "completed_size": 1000,
+    "download_speed": 0,
+    "eta_seconds": null,
+    "label": "下载进度: 100.0% · 1000 B / 1000 B · 0 B/s"
+  },
+  "aggregate_qb_progress:3": {
+    "ratio": 0.35,
+    "percent": 35.0,
+    "total_size": 0,
+    "completed_size": 0,
+    "download_speed": 0,
+    "eta_seconds": null,
+    "label": "下载进度: 35.0% · 0 B/s"
+  },
+  "download_progress_line_without_recursing:partial": "下载进度: 25.0% · 250 B / 1000 B · 10 B/s · 预计剩余 1 分钟",
+  "format_size:0": "0 B",
+  "format_speed:0": "0 B/s",
+  "format_size:1": "1.0 KB",
+  "format_speed:1": "1.0 KB/s",
+  "format_size:2": "1.0 GB",
+  "format_speed:2": "1.0 GB/s",
+  "format_size:3": "0 B",
+  "format_speed:3": "0 B/s",
+  "ab_safe_path_segment:0": "Unknown",
+  "ab_safe_path_segment:1": "bad name",
+  "ab_safe_path_segment:2": "Demo 第2季",
+  "ab_safe_path_segment:3": "unsafe",
+  "torrent_hash_from_url:0": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "torrent_hash_from_url:1": null,
+  "torrent_hash_from_url:2": null,
+  "magnet_from_source:0": "magnet:?xt=urn:btih:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&dn=Demo&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce&tr=udp://tracker.dler.org:6969/announce",
+  "magnet_from_source:1": "magnet:?xt=urn:btih:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb&dn=%E7%A4%BA%E4%BE%8B+%26+%E7%AC%AC12.5%E8%AF%9D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce&tr=udp://tracker.dler.org:6969/announce",
+  "magnet_from_source:2": "magnet:?xt=urn:btih:cccccccccccccccccccccccccccccccccccccccc&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce&tr=udp://tracker.dler.org:6969/announce",
+  "magnet_from_source:3": null,
+  "magnet_from_source:4": null,
+  "magnet_from_source:5": null,
+  "provider_installment_identity:0": {
+    "series_key": "series-bgm-74628",
+    "series_title": "伪恋",
+    "season": 2,
+    "installment_kind": "tv",
+    "installment_label": "第 2 季"
+  },
+  "provider_installment_identity:1": {
+    "series_key": "series-bgm-74628",
+    "series_title": "伪恋",
+    "season": 1,
+    "installment_kind": "tv",
+    "installment_label": "第 1 季"
+  },
+  "provider_installment_identity:2": {},
+  "provider_installment_identity:3": {},
+  "provider_installment_identity:4": {
+    "exception": "ValueError",
+    "message": "invalid literal for int() with base 10: 'bad'"
+  }
+}

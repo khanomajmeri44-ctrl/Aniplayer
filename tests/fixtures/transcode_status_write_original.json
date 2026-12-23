@@ -1,0 +1,96 @@
+[
+  {
+    "bytes": "{}",
+    "case": "empty",
+    "mode": 420,
+    "private_stages": 0,
+    "value": null
+  },
+  {
+    "bytes": "{\n  \"name\": \"中文字幕\",\n  \"extra\": {\n    \"未知\": [\n      1,\n      null,\n      false\n    ]\n  }\n}",
+    "case": "unicode",
+    "mode": 420,
+    "private_stages": 0,
+    "value": null
+  },
+  {
+    "bytes": "{\n  \"status\": \"running\",\n  \"pid\": 23,\n  \"pgid\": 23,\n  \"source\": {\n    \"start_time\": 120,\n    \"duration\": 1440\n  },\n  \"ready\": false\n}",
+    "case": "running",
+    "mode": 420,
+    "private_stages": 0,
+    "value": null
+  },
+  {
+    "bytes": "{\n  \"status\": \"queued\",\n  \"queue_reason\": \"槽位已满\",\n  \"updated_at\": \"fixed\"\n}",
+    "case": "queued",
+    "mode": 420,
+    "private_stages": 0,
+    "value": null
+  },
+  {
+    "bytes": "{\n  \"status\": \"failed\",\n  \"error\": \"controlled\",\n  \"log_tail\": \"same\"\n}",
+    "case": "failed",
+    "mode": 420,
+    "private_stages": 0,
+    "value": null
+  },
+  {
+    "bytes": "[\n  1,\n  2\n]",
+    "case": "array",
+    "mode": 420,
+    "private_stages": 0,
+    "value": null
+  },
+  {
+    "bytes": "{\n  \"number\": NaN\n}",
+    "case": "nonfinite",
+    "mode": 420,
+    "private_stages": 0,
+    "value": null
+  },
+  {
+    "bytes": "original state preserved",
+    "case": "not-json",
+    "error": {
+      "message": "Object of type object is not JSON serializable",
+      "type": "TypeError"
+    },
+    "mode": 420,
+    "private_stages": 0
+  },
+  {
+    "case": "invalid-",
+    "error": {
+      "message": "转码 key 无效",
+      "type": "ValueError"
+    }
+  },
+  {
+    "case": "invalid-../bad",
+    "error": {
+      "message": "转码 key 无效",
+      "type": "ValueError"
+    }
+  },
+  {
+    "case": "invalid-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "error": {
+      "message": "转码 key 无效",
+      "type": "ValueError"
+    }
+  },
+  {
+    "case": "invalid-gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg",
+    "error": {
+      "message": "转码 key 无效",
+      "type": "ValueError"
+    }
+  },
+  {
+    "case": "outside-directory",
+    "error": {
+      "message": "转码目录无效",
+      "type": "ValueError"
+    }
+  }
+]

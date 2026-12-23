@@ -1,0 +1,104 @@
+.watch-episode-end {
+  position: absolute;
+  z-index: 27;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background: rgb(2 7 16 / .48);
+  color: #f5f9ff;
+  pointer-events: none;
+}
+
+.watch-episode-end-content {
+  width: min(92%, 440px);
+  pointer-events: auto;
+  cursor: default;
+}
+
+.watch-episode-end-card,
+.watch-episode-end-message {
+  border: 1px solid rgb(173 213 255 / .34);
+  border-radius: 18px;
+  background: rgb(16 31 54 / .9);
+  box-shadow: 0 12px 36px rgb(0 0 0 / .34);
+  backdrop-filter: blur(16px);
+}
+
+.watch-episode-end-card {
+  display: flex;
+  align-items: center;
+  gap: clamp(8px, 2vw, 16px);
+  padding: clamp(9px, 2vw, 16px);
+}
+
+.watch-episode-end-cover {
+  display: block;
+  width: 37%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 10px;
+  flex: none;
+}
+
+.watch-episode-end-details {
+  display: grid;
+  min-width: 0;
+  gap: 5px;
+}
+
+.watch-episode-end-name {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+  overflow-wrap: anywhere;
+  font-size: clamp(14px, 2.2vw, 19px);
+  line-height: 1.25;
+}
+
+.watch-episode-end-meta,
+.watch-episode-end-actions > span {
+  color: #c5ddfa;
+  font-size: clamp(11px, 1.4vw, 13px);
+  font-variant-numeric: tabular-nums;
+}
+
+.watch-episode-end-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 3px 8px;
+}
+
+.watch-episode-end-actions > button {
+  min-height: 44px;
+  padding: 0 13px;
+  border: 1px solid rgb(225 243 255 / .55);
+  border-radius: 11px;
+  background: #b9ddff;
+  color: #10233c;
+  font-size: 14px;
+  font-weight: 700;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.watch-episode-end-actions > button:focus-visible {
+  outline: 2px solid white;
+  outline-offset: 3px;
+}
+
+.watch-episode-end-message {
+  display: grid;
+  justify-items: center;
+  gap: 8px;
+  padding: 16px;
+  text-align: center;
+  font-size: clamp(15px, 2.5vw, 21px);
+}
+
+.watch-episode-end-message > span {
+  color: #ffc7e2;
+  font-size: 1.35em;
+  text-shadow: 0 0 16px rgb(255 164 212 / .28);
+}

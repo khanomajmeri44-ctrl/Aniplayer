@@ -1,0 +1,909 @@
+[
+  {
+    "label": "ass",
+    "reads": [
+      [
+        "embedded_subtitle_vtt",
+        "original-video-key:2:ass:vtt-v4",
+        2592000
+      ],
+      [
+        "embedded_subtitle_vtt",
+        "original-video-key:2:ass:vtt-v4",
+        2592000
+      ]
+    ],
+    "result": "WEBVTT\n\n00:00:01.000 --> 00:00:02.000 line:92% position:50% align:center x-region:bottom\ncontrolled\n",
+    "source_unchanged": true,
+    "stream": {
+      "codec": "ass",
+      "stream_index": 2
+    },
+    "trace": [
+      {
+        "command": [
+          "controlled-ffmpeg",
+          "-nostdin",
+          "-v",
+          "error",
+          "-i",
+          "<ROOT>/video.mkv",
+          "-map",
+          "0:2",
+          "-c:s",
+          "copy",
+          "-f",
+          "ass",
+          "pipe:1"
+        ],
+        "kwargs": {
+          "check": false,
+          "stderr": -1,
+          "stdout": -1,
+          "timeout": 45
+        }
+      }
+    ],
+    "writes": [
+      [
+        "embedded_subtitle_vtt",
+        "original-video-key:2:ass:vtt-v4",
+        "WEBVTT\n\n00:00:01.000 --> 00:00:02.000 line:92% position:50% align:center x-region:bottom\ncontrolled\n"
+      ]
+    ]
+  },
+  {
+    "label": "ssa",
+    "reads": [
+      [
+        "embedded_subtitle_vtt",
+        "original-video-key:2:ssa:vtt-v4",
+        2592000
+      ],
+      [
+        "embedded_subtitle_vtt",
+        "original-video-key:2:ssa:vtt-v4",
+        2592000
+      ]
+    ],
+    "result": "WEBVTT\n\n00:00:01.000 --> 00:00:02.000 line:92% position:50% align:center x-region:bottom\ncontrolled\n",
+    "source_unchanged": true,
+    "stream": {
+      "codec": "ssa",
+      "stream_index": 2
+    },
+    "trace": [
+      {
+        "command": [
+          "controlled-ffmpeg",
+          "-nostdin",
+          "-v",
+          "error",
+          "-i",
+          "<ROOT>/video.mkv",
+          "-map",
+          "0:2",
+          "-c:s",
+          "copy",
+          "-f",
+          "ass",
+          "pipe:1"
+        ],
+        "kwargs": {
+          "check": false,
+          "stderr": -1,
+          "stdout": -1,
+          "timeout": 45
+        }
+      }
+    ],
+    "writes": [
+      [
+        "embedded_subtitle_vtt",
+        "original-video-key:2:ssa:vtt-v4",
+        "WEBVTT\n\n00:00:01.000 --> 00:00:02.000 line:92% position:50% align:center x-region:bottom\ncontrolled\n"
+      ]
+    ]
+  },
+  {
+    "label": "srt",
+    "reads": [
+      [
+        "embedded_subtitle_vtt",
+        "original-video-key:2:srt:vtt-v4",
+        2592000
+      ],
+      [
+        "embedded_subtitle_vtt",
+        "original-video-key:2:srt:vtt-v4",
+        2592000
+      ]
+    ],
+    "result": "WEBVTT\n\n00:00:01.000 --> 00:00:02.000\ncontrolled\n",
+    "source_unchanged": true,
+    "stream": {
+      "codec": "srt",
+      "stream_index": 2
+    },
+    "trace": [
+      {
+        "command": [
+          "controlled-ffmpeg",
+          "-nostdin",
+          "-v",
+          "error",
+          "-i",
+          "<ROOT>/video.mkv",
+          "-map",
+          "0:2",
+          "-c:s",
+          "copy",
+          "-f",
+          "srt",
+          "pipe:1"
+        ],
+        "kwargs": {
+          "check": false,
+          "stderr": -1,
+          "stdout": -1,
+          "timeout": 45
+        }
+      }
+    ],
+    "writes": [
+      [
+        "embedded_subtitle_vtt",
+        "original-video-key:2:srt:vtt-v4",
+        "WEBVTT\n\n00:00:01.000 --> 00:00:02.000\ncontrolled\n"
+      ]
+    ]
+  },
+  {
+    "label": "subrip",
+    "reads": [
+      [
+        "embedded_subtitle_vtt",
+        "original-video-key:2:subrip:vtt-v4",
+        2592000
+      ],
+      [
+        "embedded_subtitle_vtt",
+        "original-video-key:2:subrip:vtt-v4",
+        2592000
+      ]
+    ],
+    "result": "WEBVTT\n\n00:00:01.000 --> 00:00:02.000\ncontrolled\n",
+    "source_unchanged": true,
+    "stream": {
+      "codec": "subrip",
+      "stream_index": 2
+    },
+    "trace": [
+      {
+        "command": [
+          "controlled-ffmpeg",
+          "-nostdin",
+          "-v",
+          "error",
+          "-i",
+          "<ROOT>/video.mkv",
+          "-map",
+          "0:2",
+          "-c:s",
+          "copy",
+          "-f",
+          "srt",
+          "pipe:1"
+        ],
+        "kwargs": {
+          "check": false,
+          "stderr": -1,
+          "stdout": -1,
+          "timeout": 45
+        }
+      }
+    ],
+    "writes": [
+      [
+        "embedded_subtitle_vtt",
+        "original-video-key:2:subrip:vtt-v4",
+        "WEBVTT\n\n00:00:01.000 --> 00:00:02.000\ncontrolled\n"
+      ]
+    ]
+  },
+  {
+    "label": "vtt",
+    "reads": [
+      [
+        "embedded_subtitle_vtt",
+        "original-video-key:2:webvtt:vtt-v4",
+        2592000
+      ],
+      [
+        "embedded_subtitle_vtt",
+        "original-video-key:2:webvtt:vtt-v4",
+        2592000
+      ]
+    ],
+    "result": "WEBVTT\n\n00:00:01.000 --> 00:00:02.000\ncontrolled\n",
+    "source_unchanged": true,
+    "stream": {
+      "codec": "webvtt",
+      "stream_index": 2
+    },
+    "trace": [
+      {
+        "command": [
+          "controlled-ffmpeg",
+          "-nostdin",
+          "-v",
+          "error",
+          "-i",
+          "<ROOT>/video.mkv",
+          "-map",
+          "0:2",
+          "-c:s",
+          "webvtt",
+          "-f",
+          "webvtt",
+          "pipe:1"
+        ],
+        "kwargs": {
+          "check": false,
+          "stderr": -1,
+          "stdout": -1,
+          "timeout": 45
+        }
+      }
+    ],
+    "writes": [
+      [
+        "embedded_subtitle_vtt",
+        "original-video-key:2:webvtt:vtt-v4",
+        "WEBVTT\n\n00:00:01.000 --> 00:00:02.000\ncontrolled\n"
+      ]
+    ]
+  },
+  {
+    "label": "plain-vtt",
+    "reads": [
+      [
+        "embedded_subtitle_vtt",
+        "original-video-key:2:unknown:vtt-v4",
+        2592000
+      ],
+      [
+        "embedded_subtitle_vtt",
+        "original-video-key:2:unknown:vtt-v4",
+        2592000
+      ]
+    ],
+    "result": "WEBVTT\n\n00:00:01.000 --> 00:00:02.000\ncontrolled\n",
+    "source_unchanged": true,
+    "stream": {
+      "codec": "unknown",
+      "stream_index": 2
+    },
+    "trace": [
+      {
+        "command": [
+          "controlled-ffmpeg",
+          "-nostdin",
+          "-v",
+          "error",
+          "-i",
+          "<ROOT>/video.mkv",
+          "-map",
+          "0:2",
+          "-c:s",
+          "webvtt",
+          "-f",
+          "webvtt",
+          "pipe:1"
+        ],
+        "kwargs": {
+          "check": false,
+          "stderr": -1,
+          "stdout": -1,
+          "timeout": 45
+        }
+      }
+    ],
+    "writes": [
+      [
+        "embedded_subtitle_vtt",
+        "original-video-key:2:unknown:vtt-v4",
+        "WEBVTT\n\n00:00:01.000 --> 00:00:02.000\ncontrolled\n"
+      ]
+    ]
+  },
+  {
+    "label": "bom",
+    "reads": [
+      [
+        "embedded_subtitle_vtt",
+        "original-video-key:2:webvtt:vtt-v4",
+        2592000
+      ],
+      [
+        "embedded_subtitle_vtt",
+        "original-video-key:2:webvtt:vtt-v4",
+        2592000
+      ]
+    ],
+    "result": "WEBVTT\n\n00:00:01.000 --> 00:00:02.000\ncontrolled\n",
+    "source_unchanged": true,
+    "stream": {
+      "codec": "webvtt",
+      "stream_index": 2
+    },
+    "trace": [
+      {
+        "command": [
+          "controlled-ffmpeg",
+          "-nostdin",
+          "-v",
+          "error",
+          "-i",
+          "<ROOT>/video.mkv",
+          "-map",
+          "0:2",
+          "-c:s",
+          "webvtt",
+          "-f",
+          "webvtt",
+          "pipe:1"
+        ],
+        "kwargs": {
+          "check": false,
+          "stderr": -1,
+          "stdout": -1,
+          "timeout": 45
+        }
+      }
+    ],
+    "writes": [
+      [
+        "embedded_subtitle_vtt",
+        "original-video-key:2:webvtt:vtt-v4",
+        "WEBVTT\n\n00:00:01.000 --> 00:00:02.000\ncontrolled\n"
+      ]
+    ]
+  },
+  {
+    "error": {
+      "message": "image subtitles require burned-in compatible playback",
+      "type": "ValueError"
+    },
+    "label": "pgs",
+    "reads": [],
+    "source_unchanged": true,
+    "stream": {
+      "codec": "hdmv_pgs_subtitle",
+      "stream_index": 2
+    },
+    "trace": [],
+    "writes": []
+  },
+  {
+    "error": {
+      "message": "invalid embedded subtitle stream",
+      "type": "ValueError"
+    },
+    "label": "invalid-negative",
+    "reads": [],
+    "source_unchanged": true,
+    "stream": {
+      "codec": "srt",
+      "stream_index": -1
+    },
+    "trace": [],
+    "writes": []
+  },
+  {
+    "error": {
+      "message": "invalid embedded subtitle stream",
+      "type": "ValueError"
+    },
+    "label": "zero-index",
+    "reads": [],
+    "source_unchanged": true,
+    "stream": {
+      "codec": "srt",
+      "stream_index": 0
+    },
+    "trace": [],
+    "writes": []
+  },
+  {
+    "label": "cached-empty-webvtt",
+    "reads": [
+      [
+        "embedded_subtitle_vtt",
+        "original-video-key:2:srt:vtt-v4",
+        2592000
+      ]
+    ],
+    "result": "WEBVTT\n",
+    "source_unchanged": true,
+    "stream": {
+      "codec": "srt",
+      "stream_index": 2
+    },
+    "trace": [],
+    "writes": []
+  },
+  {
+    "label": "lock-second-read-hit",
+    "reads": [
+      [
+        "embedded_subtitle_vtt",
+        "original-video-key:2:srt:vtt-v4",
+        2592000
+      ],
+      [
+        "embedded_subtitle_vtt",
+        "original-video-key:2:srt:vtt-v4",
+        2592000
+      ]
+    ],
+    "result": "WEBVTT\n",
+    "source_unchanged": true,
+    "stream": {
+      "codec": "srt",
+      "stream_index": 2
+    },
+    "trace": [],
+    "writes": []
+  },
+  {
+    "error": {
+      "message": "内封字幕提取超时，请稍后重试",
+      "type": "ValueError"
+    },
+    "label": "timeout",
+    "reads": [
+      [
+        "embedded_subtitle_vtt",
+        "original-video-key:2:srt:vtt-v4",
+        2592000
+      ],
+      [
+        "embedded_subtitle_vtt",
+        "original-video-key:2:srt:vtt-v4",
+        2592000
+      ]
+    ],
+    "source_unchanged": true,
+    "stream": {
+      "codec": "srt",
+      "stream_index": 2
+    },
+    "trace": [
+      {
+        "command": [
+          "controlled-ffmpeg",
+          "-nostdin",
+          "-v",
+          "error",
+          "-i",
+          "<ROOT>/video.mkv",
+          "-map",
+          "0:2",
+          "-c:s",
+          "copy",
+          "-f",
+          "srt",
+          "pipe:1"
+        ],
+        "kwargs": {
+          "check": false,
+          "stderr": -1,
+          "stdout": -1,
+          "timeout": 45
+        }
+      }
+    ],
+    "writes": []
+  },
+  {
+    "error": {
+      "message": "内封字幕提取失败: controlled diagnostic",
+      "type": "ValueError"
+    },
+    "label": "process-fail",
+    "reads": [
+      [
+        "embedded_subtitle_vtt",
+        "original-video-key:2:srt:vtt-v4",
+        2592000
+      ],
+      [
+        "embedded_subtitle_vtt",
+        "original-video-key:2:srt:vtt-v4",
+        2592000
+      ]
+    ],
+    "source_unchanged": true,
+    "stream": {
+      "codec": "srt",
+      "stream_index": 2
+    },
+    "trace": [
+      {
+        "command": [
+          "controlled-ffmpeg",
+          "-nostdin",
+          "-v",
+          "error",
+          "-i",
+          "<ROOT>/video.mkv",
+          "-map",
+          "0:2",
+          "-c:s",
+          "copy",
+          "-f",
+          "srt",
+          "pipe:1"
+        ],
+        "kwargs": {
+          "check": false,
+          "stderr": -1,
+          "stdout": -1,
+          "timeout": 45
+        }
+      }
+    ],
+    "writes": []
+  },
+  {
+    "error": {
+      "message": "内封字幕提取失败: controlled diagnostic",
+      "type": "ValueError"
+    },
+    "label": "no-output",
+    "reads": [
+      [
+        "embedded_subtitle_vtt",
+        "original-video-key:2:srt:vtt-v4",
+        2592000
+      ],
+      [
+        "embedded_subtitle_vtt",
+        "original-video-key:2:srt:vtt-v4",
+        2592000
+      ]
+    ],
+    "source_unchanged": true,
+    "stream": {
+      "codec": "srt",
+      "stream_index": 2
+    },
+    "trace": [
+      {
+        "command": [
+          "controlled-ffmpeg",
+          "-nostdin",
+          "-v",
+          "error",
+          "-i",
+          "<ROOT>/video.mkv",
+          "-map",
+          "0:2",
+          "-c:s",
+          "copy",
+          "-f",
+          "srt",
+          "pipe:1"
+        ],
+        "kwargs": {
+          "check": false,
+          "stderr": -1,
+          "stdout": -1,
+          "timeout": 45
+        }
+      }
+    ],
+    "writes": []
+  },
+  {
+    "error": {
+      "message": "内封字幕没有可显示的有效时间轴",
+      "type": "ValueError"
+    },
+    "label": "invalid-timeline",
+    "reads": [
+      [
+        "embedded_subtitle_vtt",
+        "original-video-key:2:srt:vtt-v4",
+        2592000
+      ],
+      [
+        "embedded_subtitle_vtt",
+        "original-video-key:2:srt:vtt-v4",
+        2592000
+      ]
+    ],
+    "source_unchanged": true,
+    "stream": {
+      "codec": "srt",
+      "stream_index": 2
+    },
+    "trace": [
+      {
+        "command": [
+          "controlled-ffmpeg",
+          "-nostdin",
+          "-v",
+          "error",
+          "-i",
+          "<ROOT>/video.mkv",
+          "-map",
+          "0:2",
+          "-c:s",
+          "copy",
+          "-f",
+          "srt",
+          "pipe:1"
+        ],
+        "kwargs": {
+          "check": false,
+          "stderr": -1,
+          "stdout": -1,
+          "timeout": 45
+        }
+      }
+    ],
+    "writes": []
+  },
+  {
+    "error": {
+      "message": "内封字幕数据过大",
+      "type": "ValueError"
+    },
+    "label": "over-16mb",
+    "reads": [
+      [
+        "embedded_subtitle_vtt",
+        "original-video-key:2:srt:vtt-v4",
+        2592000
+      ],
+      [
+        "embedded_subtitle_vtt",
+        "original-video-key:2:srt:vtt-v4",
+        2592000
+      ]
+    ],
+    "source_unchanged": true,
+    "stream": {
+      "codec": "srt",
+      "stream_index": 2
+    },
+    "trace": [
+      {
+        "command": [
+          "controlled-ffmpeg",
+          "-nostdin",
+          "-v",
+          "error",
+          "-i",
+          "<ROOT>/video.mkv",
+          "-map",
+          "0:2",
+          "-c:s",
+          "copy",
+          "-f",
+          "srt",
+          "pipe:1"
+        ],
+        "kwargs": {
+          "check": false,
+          "stderr": -1,
+          "stdout": -1,
+          "timeout": 45
+        }
+      }
+    ],
+    "writes": []
+  },
+  {
+    "error": {
+      "message": "controlled storage failure",
+      "type": "OSError"
+    },
+    "label": "os-error",
+    "reads": [
+      [
+        "embedded_subtitle_vtt",
+        "original-video-key:2:srt:vtt-v4",
+        2592000
+      ],
+      [
+        "embedded_subtitle_vtt",
+        "original-video-key:2:srt:vtt-v4",
+        2592000
+      ]
+    ],
+    "source_unchanged": true,
+    "stream": {
+      "codec": "srt",
+      "stream_index": 2
+    },
+    "trace": [
+      {
+        "command": [
+          "controlled-ffmpeg",
+          "-nostdin",
+          "-v",
+          "error",
+          "-i",
+          "<ROOT>/video.mkv",
+          "-map",
+          "0:2",
+          "-c:s",
+          "copy",
+          "-f",
+          "srt",
+          "pipe:1"
+        ],
+        "kwargs": {
+          "check": false,
+          "stderr": -1,
+          "stdout": -1,
+          "timeout": 45
+        }
+      }
+    ],
+    "writes": []
+  },
+  {
+    "detail": "",
+    "label": "health-18",
+    "previous": null,
+    "reads": [
+      [
+        "subtitle_health",
+        "original-video-key:subtitle-key",
+        2592000
+      ],
+      [
+        "subtitle_health",
+        "original-video-key:subtitle-key",
+        2592000
+      ]
+    ],
+    "result": "unknown",
+    "status": "valid",
+    "writes": [
+      [
+        "subtitle_health",
+        "original-video-key:subtitle-key",
+        {
+          "checked_at": "2000-01-01T00:00:00",
+          "detail": "",
+          "status": "valid"
+        }
+      ]
+    ]
+  },
+  {
+    "detail": "changed",
+    "label": "health-19",
+    "previous": {
+      "status": "valid"
+    },
+    "reads": [
+      [
+        "subtitle_health",
+        "original-video-key:subtitle-key",
+        2592000
+      ],
+      [
+        "subtitle_health",
+        "original-video-key:subtitle-key",
+        2592000
+      ]
+    ],
+    "result": "valid",
+    "status": "valid",
+    "writes": []
+  },
+  {
+    "detail": "bad",
+    "label": "health-20",
+    "previous": {
+      "detail": "bad",
+      "status": "invalid"
+    },
+    "reads": [
+      [
+        "subtitle_health",
+        "original-video-key:subtitle-key",
+        2592000
+      ],
+      [
+        "subtitle_health",
+        "original-video-key:subtitle-key",
+        2592000
+      ]
+    ],
+    "result": "unknown",
+    "status": "invalid",
+    "writes": [
+      [
+        "subtitle_health",
+        "original-video-key:subtitle-key",
+        {
+          "checked_at": "2000-01-01T00:00:00",
+          "detail": "bad",
+          "status": "invalid"
+        }
+      ]
+    ]
+  },
+  {
+    "detail": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "label": "health-21",
+    "previous": {
+      "detail": "old",
+      "status": "invalid"
+    },
+    "reads": [
+      [
+        "subtitle_health",
+        "original-video-key:subtitle-key",
+        2592000
+      ],
+      [
+        "subtitle_health",
+        "original-video-key:subtitle-key",
+        2592000
+      ]
+    ],
+    "result": "unknown",
+    "status": "invalid",
+    "writes": [
+      [
+        "subtitle_health",
+        "original-video-key:subtitle-key",
+        {
+          "checked_at": "2000-01-01T00:00:00",
+          "detail": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+          "status": "invalid"
+        }
+      ]
+    ]
+  },
+  {
+    "detail": "",
+    "label": "health-22",
+    "previous": {
+      "status": "unknown"
+    },
+    "reads": [
+      [
+        "subtitle_health",
+        "original-video-key:subtitle-key",
+        2592000
+      ],
+      [
+        "subtitle_health",
+        "original-video-key:subtitle-key",
+        2592000
+      ]
+    ],
+    "result": "unknown",
+    "status": "valid",
+    "writes": [
+      [
+        "subtitle_health",
+        "original-video-key:subtitle-key",
+        {
+          "checked_at": "2000-01-01T00:00:00",
+          "detail": "",
+          "status": "valid"
+        }
+      ]
+    ]
+  }
+]

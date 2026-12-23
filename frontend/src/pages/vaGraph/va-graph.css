@@ -1,0 +1,155 @@
+/* ===== 声优关系图(VA Constellation): 画布/节点/连线/工具条/详情面板 ===== */
+/* 颜色全部走主题 token(--accent/-rgb/-wash-rgb/--ink/--muted/--line/--glass),
+   液态玻璃态由 .glass-surface + .theme-glass 全局覆盖层自动适配。 */
+
+.va-graph-page { display: grid; gap: 16px; }
+
+/* ---- 工具条 ---- */
+.va-graph-toolbar { display: flex; align-items: center; flex-wrap: wrap; gap: 12px 18px; padding: 12px 16px; border-radius: 18px; }
+.va-graph-search { flex: 1 1 220px; min-width: 200px; display: flex; align-items: center; gap: 9px; padding: 9px 13px; border: 1px solid var(--line); border-radius: 13px; background: rgba(255,255,255,.6); color: var(--muted); position: relative; }
+.va-graph-search:focus-within { border-color: rgba(var(--accent-rgb), .55); box-shadow: 0 0 0 3px rgba(var(--accent-rgb), .14); }
+.va-graph-search input { flex: 1; min-width: 0; border: 0; outline: 0; background: transparent; color: var(--ink); font-size: 13.5px; }
+.va-search-clear { display: grid; place-items: center; width: 24px; height: 24px; border: 0; border-radius: 99px; background: rgba(var(--accent-rgb), .14); color: var(--accent-text); cursor: pointer; }
+.va-visible-slider { display: flex; align-items: center; gap: 10px; font-size: 12px; color: var(--muted); }
+.va-visible-slider input[type="range"] { width: 170px; accent-color: var(--accent); }
+.va-graph-toolbar .glass-button { min-height: 38px; }
+
+/* ---- 画布舞台 ---- */
+.va-graph-holder { position: relative; }
+.va-graph-stage {
+  position: relative; overflow: hidden; border-radius: 22px;
+  border: 1px solid var(--line); background:
+    radial-gradient(rgba(var(--accent-rgb), .10) 1px, transparent 1.6px) 0 0 / 26px 26px,
+    radial-gradient(rgba(var(--accent-wash-rgb), .35), transparent 62%),
+    var(--glass);
+  box-shadow: var(--shadow);
+  touch-action: none;
+}
+.va-graph-svg { display: block; cursor: grab; user-select: none; }
+.va-graph-svg:active { cursor: grabbing; }
+.va-world { will-change: transform; }
+
+/* ---- 连线 ---- */
+.va-edge { fill: none; stroke: rgba(var(--accent-rgb), .30); stroke-linecap: round; transition: stroke .25s ease, opacity .25s ease; }
+.va-edge-group { transition: opacity .3s ease; }
+.va-edge-hit { fill: none; stroke: rgba(0,0,0,0); stroke-width: 15; cursor: pointer; pointer-events: stroke; }
+.va-edge-spark { fill: none; stroke: rgba(var(--accent-rgb), .85); stroke-width: 1.6; stroke-linecap: round; stroke-dasharray: 0.006 0.14; stroke-dashoffset: 0; animation: va-edge-flow 3.2s linear infinite; opacity: .5; pointer-events: none; }
+.va-edge-group.active .va-edge { stroke: rgba(var(--accent-rgb), .8); filter: drop-shadow(0 0 5px rgba(var(--accent-rgb), .45)); }
+.va-edge-group.active .va-edge-spark { animation-duration: 1.3s; opacity: .95; }
+.va-graph-svg.focused .va-edge-group:not(.active) { opacity: .1; }
+/* 入场描线: pathLength=1 归一化, 仅 .entering 期间有 dasharray。 */
+.va-graph-svg.entering .va-edge { stroke-dasharray: 1; stroke-dashoffset: 1; animation: va-edge-draw .9s cubic-bezier(.4, 0, .2, 1) forwards; animation-delay: calc(var(--ei, 0) * 7ms); }
+@keyframes va-edge-draw { to { stroke-dashoffset: 0; } }
+@keyframes va-edge-flow { to { stroke-dashoffset: -1; } }
+
+/* ---- 节点 ---- */
+.va-node { cursor: pointer; transition: opacity .3s ease; }
+.va-node.unrelated { opacity: .14; }
+.va-node-pop { transform-box: fill-box; transform-origin: center; transition: scale .22s ease; }
+.va-node:hover .va-node-pop { scale: 1.14; }
+.va-node-halo { animation: va-halo 4.2s ease-in-out infinite; animation-delay: calc(var(--i, 0) * -240ms); transform-box: fill-box; transform-origin: center; }
+@keyframes va-halo { 0%, 100% { opacity: .35; scale: .92; } 50% { opacity: .8; scale: 1.06; } }
+.va-node-avatar { pointer-events: none; }
+.va-node-border { fill: none; stroke: rgba(var(--accent-rgb), .55); stroke-width: 2; pointer-events: none; }
+.va-node.no-avatar .va-node-avatar { display: none; }
+.va-node.no-avatar .va-node-border { fill: color-mix(in srgb, var(--accent) 16%, white); }
+.va-node-initial { display: none; font-size: 14px; font-weight: 800; fill: var(--accent-text); text-anchor: middle; pointer-events: none; }
+.va-node.no-avatar .va-node-initial { display: block; }
+.va-node-label { font-size: 11px; font-weight: 650; fill: var(--ink); paint-order: stroke; stroke: color-mix(in srgb, var(--page-bg) 82%, transparent); stroke-width: 3px; pointer-events: none; }
+.va-node-ring { fill: none; stroke: var(--accent); stroke-width: 2.4; opacity: .9; transform-box: fill-box; transform-origin: center; animation: va-ring-pulse 1.8s ease-out infinite; }
+.va-node.matched .va-node-ring { stroke: var(--accent-strong, var(--accent)); }
+@keyframes va-ring-pulse { 0% { scale: 1; opacity: .9; } 70% { scale: 1.35; opacity: 0; } 100% { scale: 1.35; opacity: 0; } }
+/* 入场弹入: 内层 pop 组做 scale, 不干扰外层 JS 位移。 */
+.va-graph-svg.entering .va-node-pop { animation: va-node-pop .5s cubic-bezier(.34, 1.4, .44, 1) backwards; animation-delay: calc(var(--i, 0) * 16ms); }
+@keyframes va-node-pop { from { opacity: 0; scale: .3; } to { opacity: 1; scale: 1; } }
+
+/* ---- 悬停提示 ---- */
+.va-graph-tip { position: absolute; z-index: 6; transform: translate(-50%, calc(-100% - 14px)); pointer-events: none; display: grid; gap: 2px; max-width: 220px; padding: 9px 12px; border-radius: 13px; }
+.va-graph-tip b { font-size: 13px; color: var(--ink); }
+.va-graph-tip small { color: var(--muted); font-size: 11px; }
+.va-graph-tip span { color: var(--accent-text); font-size: 11px; font-weight: 700; }
+
+/* ---- 详情面板 ---- */
+.va-detail-panel {
+  position: absolute; z-index: 7; top: 12px; right: 12px; bottom: 12px;
+  width: min(380px, calc(100% - 24px));
+  display: flex; flex-direction: column; gap: 0;
+  border-radius: 18px; overflow: hidden;
+  animation: va-panel-in .32s cubic-bezier(.2, .8, .2, 1);
+}
+@keyframes va-panel-in { from { opacity: 0; transform: translateX(26px); } to { opacity: 1; transform: none; } }
+.va-detail-head { display: flex; align-items: center; gap: 12px; padding: 14px 14px 12px; border-bottom: 1px solid var(--line); }
+.va-detail-head img { width: 52px; height: 52px; border-radius: 16px; object-fit: cover; box-shadow: 0 6px 16px rgba(var(--accent-rgb), .25); }
+.va-detail-title { flex: 1; min-width: 0; display: grid; gap: 4px; }
+.va-detail-title h2 { margin: 0; font-size: 16px; color: var(--ink); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.va-detail-title small { color: var(--muted); font-size: 11.5px; }
+.va-detail-badges { display: flex; flex-wrap: wrap; gap: 6px; }
+.va-badge { padding: 3px 9px; border-radius: 99px; font-size: 10.5px; font-weight: 800; background: rgba(var(--accent-rgb), .12); color: var(--accent-text); }
+.va-badge.accent { background: color-mix(in srgb, var(--accent) 78%, white); color: var(--theme-on-primary, #fff); }
+.va-detail-close { flex: 0 0 auto; display: grid; place-items: center; width: 30px; height: 30px; border: 1px solid var(--line); border-radius: 10px; background: rgba(255,255,255,.55); color: var(--muted); cursor: pointer; }
+.va-detail-close:hover { color: var(--accent-text); border-color: rgba(var(--accent-rgb), .5); }
+.va-costars { padding: 11px 14px; border-bottom: 1px solid var(--line); display: grid; gap: 8px; }
+.va-costars h3 { margin: 0; font-size: 12px; color: var(--muted); text-transform: none; }
+.va-costar-row { display: flex; flex-wrap: wrap; gap: 7px; max-height: 108px; overflow-y: auto; }
+.va-costar-chip { display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px 4px 5px; border: 1px solid var(--line); border-radius: 99px; background: rgba(255,255,255,.6); font-size: 12px; color: var(--ink); cursor: pointer; transition: border-color .16s ease, transform .16s ease, background .16s ease; }
+.va-costar-chip:hover { transform: translateY(-1px); border-color: rgba(var(--accent-rgb), .5); background: rgba(var(--accent-wash-rgb), .5); }
+.va-costar-chip img { width: 22px; height: 22px; border-radius: 99px; object-fit: cover; }
+.va-costar-chip em { font-style: normal; font-size: 10.5px; font-weight: 800; color: var(--accent-text); }
+.va-detail-body { flex: 1; min-height: 0; overflow-y: auto; padding: 12px 14px; }
+.va-detail-foot { padding: 10px 14px; border-top: 1px solid var(--line); }
+.va-detail-foot .glass-button { width: 100%; }
+
+/* PersonDetail 在窄面板里的自适应(复用全局样式, 仅收紧留白)。 */
+.va-detail-body .person-hero { padding: 13px; gap: 12px; }
+.va-detail-body .person-hero img { width: 74px; height: 74px; }
+.va-detail-body .person-work-grid { grid-template-columns: 1fr; }
+
+/* ---- 共同作品弹层 ---- */
+.va-edge-pop { position: absolute; z-index: 8; transform: translate(-50%, calc(-100% - 14px)); width: min(320px, 88%); display: grid; gap: 8px; padding: 12px 13px; border-radius: 16px; animation: va-pop-in .2s cubic-bezier(.2, .8, .2, 1); }
+@keyframes va-pop-in { from { opacity: 0; transform: translate(-50%, calc(-100% - 6px)); } to { opacity: 1; transform: translate(-50%, calc(-100% - 14px)); } }
+.va-edge-pop > header { display: flex; align-items: center; gap: 6px; font-size: 12.5px; color: var(--ink); }
+.va-edge-pop > header b { max-width: 108px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.va-edge-pop > header > button { margin-left: auto; }
+.va-edge-pop > p { margin: 0; font-size: 11px; color: var(--muted); }
+.va-edge-works { display: grid; gap: 7px; max-height: 216px; overflow-y: auto; }
+.va-edge-work-card { display: flex; align-items: center; gap: 10px; padding: 7px 9px; border: 1px solid var(--line); border-radius: 12px; background: rgba(255,255,255,.6); cursor: pointer; text-align: left; transition: border-color .16s ease, transform .16s ease; }
+.va-edge-work-card:hover { border-color: rgba(var(--accent-rgb), .5); transform: translateX(2px); }
+.va-edge-work-card img { width: 40px; height: 54px; border-radius: 8px; object-fit: cover; flex: 0 0 auto; }
+.va-edge-work-card span { min-width: 0; display: grid; gap: 3px; }
+.va-edge-work-card strong { font-size: 12.5px; color: var(--ink); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.va-edge-work-card em { font-style: normal; font-size: 10.5px; color: var(--accent-text); display: inline-flex; align-items: center; gap: 4px; }
+
+.va-graph-hint { margin: 0; font-size: 11.5px; color: var(--muted); text-align: center; }
+.va-graph-loading { padding: 30px 6px; }
+
+/* ---- 发现页底部入口卡 ---- */
+.va-graph-entry {
+  width: 100%; display: flex; align-items: center; gap: 13px;
+  margin-top: 18px; padding: 14px 18px; border-radius: 20px;
+  text-align: left; cursor: pointer;
+  transition: transform .16s ease, border-color .16s ease, background .16s ease, box-shadow .16s ease;
+}
+.va-graph-entry:hover { transform: translateY(-1px); border-color: rgba(var(--accent-rgb), .45); background: rgba(255,255,255,.92); box-shadow: 0 10px 26px rgba(var(--accent-rgb), .16); }
+.va-graph-entry-icon {
+  width: 42px; height: 42px; flex: 0 0 auto; display: grid; place-items: center; border-radius: 14px; color: #fff;
+  background: linear-gradient(145deg, color-mix(in srgb, var(--accent) 45%, white), color-mix(in srgb, var(--accent) 70%, white));
+  box-shadow: 0 8px 20px rgba(var(--accent-rgb), .28);
+}
+.va-graph-entry > span:nth-of-type(1) { flex: 1; min-width: 0; display: grid; gap: 3px; }
+.va-graph-entry b { font-size: 14px; color: var(--ink); }
+.va-graph-entry small { color: var(--muted); font-size: 12px; }
+.va-graph-entry > svg { flex: 0 0 auto; color: var(--accent-text); }
+.va-graph-entry-deco { flex: 0 0 auto; width: 86px; height: 44px; opacity: .9; }
+.va-graph-entry-deco line { stroke: rgba(var(--accent-rgb), .5); stroke-width: 1.4; stroke-dasharray: 4 4; animation: va-deco-dash 5s linear infinite; }
+.va-graph-entry-deco circle { fill: rgba(var(--accent-rgb), .8); }
+.va-graph-entry-deco circle.pulse { animation: va-deco-pulse 2.6s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+.va-graph-entry-deco circle.pulse.d2 { animation-delay: .9s; }
+.va-graph-entry-deco circle.pulse.d3 { animation-delay: 1.7s; }
+@keyframes va-deco-pulse { 0%, 100% { opacity: .45; } 50% { opacity: 1; } }
+@keyframes va-deco-dash { to { stroke-dashoffset: -16; } }
+
+@media (max-width: 900px) {
+  .va-graph-entry-deco { display: none; }
+  .va-detail-panel { top: 8px; right: 8px; bottom: 8px; width: min(340px, calc(100% - 16px)); }
+  .va-visible-slider input[type="range"] { width: 130px; }
+}

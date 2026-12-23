@@ -1,0 +1,90 @@
+[
+  {
+    "files": {
+      "Demo S01E01.OpenSubtitles.remote.srt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "Demo S01E01.mkv": "25a099d2c1e70ae2407dffc5477ae7cebf2e6560be48c934ad2afc3314de6429"
+    },
+    "label": "download-empty",
+    "result": {
+      "ok": true,
+      "query": "controlled-query",
+      "selected": {
+        "downloads": 4,
+        "file_id": 23,
+        "language": "zh-cn",
+        "name": "controlled.zh.srt",
+        "ratings": "",
+        "source": "opensubtitles"
+      },
+      "subtitle": {
+        "format": "srt",
+        "id": "<ID:Demo S01E01.OpenSubtitles.remote.srt>",
+        "language": "本地字幕",
+        "name": "Demo S01E01.OpenSubtitles.remote.srt",
+        "size": 0,
+        "source": "opensubtitles"
+      },
+      "subtitles": [
+        {
+          "id": "controlled-local"
+        }
+      ]
+    },
+    "source_unchanged": true,
+    "trace": [
+      {
+        "data": {
+          "file_id": 23
+        },
+        "path": "/download"
+      },
+      {
+        "download": "https://controlled.invalid/file"
+      }
+    ]
+  },
+  {
+    "files": {
+      "Demo S01E01.OpenSubtitles.remote.srt": "511f483c81a0e6231b4df37b482e8c69f88edaa5c7215b14af49e4c2e17e1254",
+      "Demo S01E01.mkv": "25a099d2c1e70ae2407dffc5477ae7cebf2e6560be48c934ad2afc3314de6429"
+    },
+    "label": "download-large",
+    "result": {
+      "ok": true,
+      "query": "controlled-query",
+      "selected": {
+        "downloads": 4,
+        "file_id": 23,
+        "language": "zh-cn",
+        "name": "controlled.zh.srt",
+        "ratings": "",
+        "source": "opensubtitles"
+      },
+      "subtitle": {
+        "format": "srt",
+        "id": "<ID:Demo S01E01.OpenSubtitles.remote.srt>",
+        "language": "本地字幕",
+        "name": "Demo S01E01.OpenSubtitles.remote.srt",
+        "size": 20971521,
+        "source": "opensubtitles"
+      },
+      "subtitles": [
+        {
+          "id": "controlled-local"
+        }
+      ]
+    },
+    "source_unchanged": true,
+    "trace": [
+      {
+        "data": {
+          "file_id": 23
+        },
+        "path": "/download"
+      },
+      {
+        "download": "https://controlled.invalid/file"
+      }
+    ]
+  }
+]

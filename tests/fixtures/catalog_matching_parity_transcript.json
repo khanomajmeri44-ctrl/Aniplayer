@@ -1,0 +1,524 @@
+{
+  "matches": {
+    "mikan-detail-error-empty": {
+      "error": null,
+      "result": {
+        "error": "ValueError: detail unavailable",
+        "query": "mikan:88"
+      },
+      "trace": [
+        [
+          "detail",
+          88,
+          false
+        ],
+        [
+          "search_subject",
+          "星の旅 S2",
+          true
+        ],
+        [
+          "search_subject",
+          "Starlight Journey S2",
+          true
+        ],
+        [
+          "search_subject",
+          "星の旅",
+          true
+        ],
+        [
+          "search_subject",
+          "Starlight Journey",
+          true
+        ]
+      ]
+    },
+    "mikan-detail-error-search": {
+      "error": null,
+      "result": {
+        "mikan_error": "ValueError: detail unavailable",
+        "override": false,
+        "query": "星の旅 S2",
+        "score": 1.0,
+        "subject": {
+          "id": 501,
+          "name": "星の旅"
+        }
+      },
+      "trace": [
+        [
+          "detail",
+          88,
+          false
+        ],
+        [
+          "search_subject",
+          "星の旅 S2",
+          true
+        ]
+      ]
+    },
+    "mikan-direct": {
+      "error": null,
+      "result": {
+        "override": false,
+        "query": "mikan:88",
+        "score": 1.0,
+        "source": "mikan",
+        "subject": {
+          "id": 301
+        }
+      },
+      "trace": [
+        [
+          "detail",
+          88,
+          false
+        ],
+        [
+          "subject",
+          301,
+          true
+        ]
+      ]
+    },
+    "mikan-fallback": {
+      "error": null,
+      "result": {
+        "fallback": true,
+        "override": false,
+        "query": "mikan:88",
+        "score": 1.0,
+        "source": "mikan",
+        "subject": {
+          "eps": null,
+          "id": 301,
+          "name": "Starlight Journey",
+          "name_cn": "星の旅",
+          "rank": 25,
+          "rating": {
+            "score": 7.1,
+            "total": 9
+          },
+          "total_episodes": null
+        }
+      },
+      "trace": [
+        [
+          "detail",
+          88,
+          false
+        ],
+        [
+          "subject",
+          301,
+          true
+        ],
+        [
+          "search_subject",
+          "星の旅 S2",
+          true
+        ],
+        [
+          "search_subject",
+          "Starlight Journey S2",
+          true
+        ],
+        [
+          "search_subject",
+          "星の旅",
+          true
+        ],
+        [
+          "search_subject",
+          "Starlight Journey",
+          true
+        ]
+      ]
+    },
+    "mikan-fallback-search-error": {
+      "error": null,
+      "result": {
+        "fallback": true,
+        "mikan_error": "ValueError: search unavailable",
+        "override": false,
+        "query": "mikan:88",
+        "score": 1.0,
+        "source": "mikan",
+        "subject": {
+          "eps": null,
+          "id": 301,
+          "name": "Starlight Journey",
+          "name_cn": "星の旅",
+          "rank": null,
+          "rating": {
+            "score": null,
+            "total": null
+          },
+          "total_episodes": null
+        }
+      },
+      "trace": [
+        [
+          "detail",
+          88,
+          false
+        ],
+        [
+          "subject",
+          301,
+          true
+        ],
+        [
+          "search_subject",
+          "星の旅 S2",
+          true
+        ]
+      ]
+    },
+    "mikan-invalid-id-search": {
+      "error": null,
+      "result": {
+        "mikan_error": "ValueError: invalid literal for int() with base 10: 'bad'",
+        "override": false,
+        "query": "星の旅 S2",
+        "score": 1.0,
+        "subject": {
+          "id": 901,
+          "name": "星の旅"
+        }
+      },
+      "trace": [
+        [
+          "detail",
+          88,
+          false
+        ],
+        [
+          "search_subject",
+          "星の旅 S2",
+          true
+        ]
+      ]
+    },
+    "mikan-subject-error-fallback": {
+      "error": null,
+      "result": {
+        "fallback": true,
+        "mikan_error": "ValueError: subject unavailable",
+        "override": false,
+        "query": "mikan:88",
+        "score": 1.0,
+        "source": "mikan",
+        "subject": {
+          "eps": null,
+          "id": 301,
+          "name": "Starlight Journey",
+          "name_cn": "星の旅",
+          "rank": null,
+          "rating": {
+            "score": null,
+            "total": null
+          },
+          "total_episodes": null
+        }
+      },
+      "trace": [
+        [
+          "detail",
+          88,
+          false
+        ],
+        [
+          "subject",
+          301,
+          true
+        ],
+        [
+          "search_subject",
+          "星の旅 S2",
+          true
+        ],
+        [
+          "search_subject",
+          "Starlight Journey S2",
+          true
+        ],
+        [
+          "search_subject",
+          "星の旅",
+          true
+        ],
+        [
+          "search_subject",
+          "Starlight Journey",
+          true
+        ]
+      ]
+    },
+    "override-empty-search": {
+      "error": null,
+      "result": {
+        "override": false,
+        "query": "星の旅 S2",
+        "score": 1.0,
+        "subject": {
+          "id": 201,
+          "name": "星の旅"
+        }
+      },
+      "trace": [
+        [
+          "subject",
+          103,
+          true
+        ],
+        [
+          "search_subject",
+          "星の旅 S2",
+          true
+        ]
+      ]
+    },
+    "override-id": {
+      "error": null,
+      "result": {
+        "override": true,
+        "query": "override",
+        "score": 1.0,
+        "subject": {
+          "id": 101,
+          "name": "星の旅"
+        }
+      },
+      "trace": [
+        [
+          "subject",
+          101,
+          true
+        ]
+      ]
+    },
+    "override-invalid": {
+      "error": "ValueError: invalid literal for int() with base 10: 'bad'",
+      "result": null,
+      "trace": []
+    },
+    "override-title": {
+      "error": null,
+      "result": {
+        "override": true,
+        "query": "override",
+        "score": 1.0,
+        "subject": {
+          "id": 102
+        }
+      },
+      "trace": [
+        [
+          "subject",
+          102,
+          true
+        ]
+      ]
+    },
+    "query-dedup": {
+      "error": null,
+      "result": null,
+      "trace": [
+        [
+          "search_subject",
+          "星の旅",
+          true
+        ]
+      ]
+    },
+    "query-none": {
+      "error": null,
+      "result": null,
+      "trace": []
+    },
+    "search-alias": {
+      "error": null,
+      "result": {
+        "override": false,
+        "query": "星の旅 S2",
+        "score": 1.0,
+        "subject": {
+          "id": 801,
+          "infobox": [
+            null,
+            {
+              "value": [
+                "星の旅"
+              ]
+            },
+            {
+              "value": "星の旅"
+            }
+          ],
+          "name": "other"
+        }
+      },
+      "trace": [
+        [
+          "search_subject",
+          "星の旅 S2",
+          true
+        ]
+      ]
+    },
+    "search-candidate-filter": {
+      "error": null,
+      "result": {
+        "override": false,
+        "query": "星の旅 S2",
+        "score": 1.0,
+        "subject": {
+          "id": 701,
+          "name_cn": "星の旅"
+        }
+      },
+      "trace": [
+        [
+          "search_subject",
+          "星の旅 S2",
+          true
+        ]
+      ]
+    },
+    "search-empty": {
+      "error": null,
+      "result": null,
+      "trace": [
+        [
+          "search_subject",
+          "星の旅 S2",
+          true
+        ],
+        [
+          "search_subject",
+          "Starlight Journey S2",
+          true
+        ],
+        [
+          "search_subject",
+          "星の旅",
+          true
+        ],
+        [
+          "search_subject",
+          "Starlight Journey",
+          true
+        ]
+      ]
+    },
+    "search-error": {
+      "error": null,
+      "result": {
+        "error": "ValueError: search unavailable",
+        "query": "星の旅 S2"
+      },
+      "trace": [
+        [
+          "search_subject",
+          "星の旅 S2",
+          true
+        ]
+      ]
+    },
+    "search-first-eight": {
+      "error": null,
+      "result": {
+        "override": false,
+        "query": "星の旅 S2",
+        "score": 0.196,
+        "subject": {
+          "id": 1,
+          "name": "different"
+        }
+      },
+      "trace": [
+        [
+          "search_subject",
+          "星の旅 S2",
+          true
+        ],
+        [
+          "search_subject",
+          "Starlight Journey S2",
+          true
+        ],
+        [
+          "search_subject",
+          "星の旅",
+          true
+        ],
+        [
+          "search_subject",
+          "Starlight Journey",
+          true
+        ]
+      ]
+    },
+    "search-list": {
+      "error": null,
+      "result": {
+        "override": false,
+        "query": "星の旅 S2",
+        "score": 1.0,
+        "subject": {
+          "id": 601,
+          "name": "星の旅"
+        }
+      },
+      "trace": [
+        [
+          "search_subject",
+          "星の旅 S2",
+          true
+        ]
+      ]
+    },
+    "search-malformed": {
+      "error": null,
+      "result": null,
+      "trace": [
+        [
+          "search_subject",
+          "星の旅 S2",
+          true
+        ],
+        [
+          "search_subject",
+          "Starlight Journey S2",
+          true
+        ],
+        [
+          "search_subject",
+          "星の旅",
+          true
+        ],
+        [
+          "search_subject",
+          "Starlight Journey",
+          true
+        ]
+      ]
+    }
+  },
+  "scores": [
+    1.0,
+    1.0,
+    1.0,
+    0.78,
+    0.275,
+    0.275,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.55
+  ]
+}

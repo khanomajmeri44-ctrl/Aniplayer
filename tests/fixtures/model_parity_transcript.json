@@ -1,0 +1,1675 @@
+{
+  "json": {
+    "result": {
+      "answer": "示例"
+    },
+    "requests": [
+      {
+        "url": "https://primary.example.test/v1/chat/completions",
+        "method": "POST",
+        "headers": {
+          "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)",
+          "Accept": "application/json",
+          "Content-type": "application/json",
+          "Authorization": "Bearer fixture-model-key"
+        },
+        "body": {
+          "model": "primary-model",
+          "messages": [
+            {
+              "role": "user",
+              "content": "示例"
+            }
+          ],
+          "temperature": 0,
+          "max_tokens": 600,
+          "response_format": {
+            "type": "json_object"
+          }
+        },
+        "timeout": 45
+      }
+    ],
+    "deltas": [],
+    "trace": "primary-model",
+    "model": "primary-model"
+  },
+  "thinking": {
+    "result": {
+      "answer": "示例"
+    },
+    "requests": [
+      {
+        "url": "https://primary.example.test/v1/chat/completions",
+        "method": "POST",
+        "headers": {
+          "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)",
+          "Accept": "application/json",
+          "Content-type": "application/json",
+          "Authorization": "Bearer fixture-model-key"
+        },
+        "body": {
+          "model": "primary-model",
+          "messages": [
+            {
+              "role": "user",
+              "content": "示例"
+            }
+          ],
+          "temperature": 0.6,
+          "max_tokens": 3600,
+          "enable_thinking": true,
+          "response_format": {
+            "type": "json_object"
+          }
+        },
+        "timeout": 45
+      }
+    ],
+    "deltas": [],
+    "trace": "primary-model",
+    "model": "primary-model"
+  },
+  "glm": {
+    "result": {
+      "answer": "示例"
+    },
+    "requests": [
+      {
+        "url": "https://primary.example.test/v1/chat/completions",
+        "method": "POST",
+        "headers": {
+          "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)",
+          "Accept": "application/json",
+          "Content-type": "application/json",
+          "Authorization": "Bearer fixture-model-key"
+        },
+        "body": {
+          "model": "glm-fixture",
+          "messages": [
+            {
+              "role": "user",
+              "content": "示例"
+            }
+          ],
+          "temperature": 0,
+          "max_tokens": 600
+        },
+        "timeout": 45
+      }
+    ],
+    "deltas": [],
+    "trace": "glm-fixture",
+    "model": "glm-fixture"
+  },
+  "search_dashscope": {
+    "result": {
+      "answer": "示例"
+    },
+    "requests": [
+      {
+        "url": "https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions",
+        "method": "POST",
+        "headers": {
+          "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)",
+          "Accept": "application/json",
+          "Content-type": "application/json",
+          "Authorization": "Bearer fixture-model-key"
+        },
+        "body": {
+          "model": "primary-model",
+          "messages": [
+            {
+              "role": "user",
+              "content": "示例"
+            }
+          ],
+          "temperature": 0,
+          "max_tokens": 600,
+          "response_format": {
+            "type": "json_object"
+          },
+          "enable_search": true,
+          "search_options": {
+            "forced_search": true,
+            "search_strategy": "max"
+          }
+        },
+        "timeout": 45
+      }
+    ],
+    "deltas": [],
+    "trace": "primary-model",
+    "model": "primary-model"
+  },
+  "temperature_rejected": {
+    "result": {
+      "answer": "示例"
+    },
+    "requests": [
+      {
+        "url": "https://primary.example.test/v1/chat/completions",
+        "method": "POST",
+        "headers": {
+          "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)",
+          "Accept": "application/json",
+          "Content-type": "application/json",
+          "Authorization": "Bearer fixture-model-key"
+        },
+        "body": {
+          "model": "primary-model",
+          "messages": [
+            {
+              "role": "user",
+              "content": "示例"
+            }
+          ],
+          "temperature": 0,
+          "max_tokens": 600,
+          "response_format": {
+            "type": "json_object"
+          }
+        },
+        "timeout": 45
+      },
+      {
+        "url": "https://primary.example.test/v1/chat/completions",
+        "method": "POST",
+        "headers": {
+          "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)",
+          "Accept": "application/json",
+          "Content-type": "application/json",
+          "Authorization": "Bearer fixture-model-key"
+        },
+        "body": {
+          "model": "primary-model",
+          "messages": [
+            {
+              "role": "user",
+              "content": "示例"
+            }
+          ],
+          "max_tokens": 600,
+          "response_format": {
+            "type": "json_object"
+          }
+        },
+        "timeout": 45
+      }
+    ],
+    "deltas": [],
+    "trace": "primary-model",
+    "model": "primary-model"
+  },
+  "response_format_rejected": {
+    "result": {
+      "answer": "示例"
+    },
+    "requests": [
+      {
+        "url": "https://primary.example.test/v1/chat/completions",
+        "method": "POST",
+        "headers": {
+          "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)",
+          "Accept": "application/json",
+          "Content-type": "application/json",
+          "Authorization": "Bearer fixture-model-key"
+        },
+        "body": {
+          "model": "primary-model",
+          "messages": [
+            {
+              "role": "user",
+              "content": "示例"
+            }
+          ],
+          "temperature": 0,
+          "max_tokens": 600,
+          "response_format": {
+            "type": "json_object"
+          }
+        },
+        "timeout": 45
+      },
+      {
+        "url": "https://primary.example.test/v1/chat/completions",
+        "method": "POST",
+        "headers": {
+          "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)",
+          "Accept": "application/json",
+          "Content-type": "application/json",
+          "Authorization": "Bearer fixture-model-key"
+        },
+        "body": {
+          "model": "primary-model",
+          "messages": [
+            {
+              "role": "user",
+              "content": "示例"
+            }
+          ],
+          "temperature": 0,
+          "max_tokens": 600
+        },
+        "timeout": 45
+      }
+    ],
+    "deltas": [],
+    "trace": "primary-model",
+    "model": "primary-model"
+  },
+  "search_rejected": {
+    "result": {
+      "answer": "示例"
+    },
+    "requests": [
+      {
+        "url": "https://primary.example.test/v1/chat/completions",
+        "method": "POST",
+        "headers": {
+          "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)",
+          "Accept": "application/json",
+          "Content-type": "application/json",
+          "Authorization": "Bearer fixture-model-key"
+        },
+        "body": {
+          "model": "primary-model",
+          "messages": [
+            {
+              "role": "user",
+              "content": "示例"
+            }
+          ],
+          "temperature": 0,
+          "max_tokens": 600,
+          "response_format": {
+            "type": "json_object"
+          },
+          "enable_search": true
+        },
+        "timeout": 45
+      },
+      {
+        "url": "https://primary.example.test/v1/chat/completions",
+        "method": "POST",
+        "headers": {
+          "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)",
+          "Accept": "application/json",
+          "Content-type": "application/json",
+          "Authorization": "Bearer fixture-model-key"
+        },
+        "body": {
+          "model": "primary-model",
+          "messages": [
+            {
+              "role": "user",
+              "content": "示例"
+            }
+          ],
+          "temperature": 0,
+          "max_tokens": 600,
+          "response_format": {
+            "type": "json_object"
+          }
+        },
+        "timeout": 45
+      }
+    ],
+    "deltas": [],
+    "trace": "primary-model",
+    "model": "primary-model"
+  },
+  "thinking_rejected": {
+    "result": {
+      "answer": "示例"
+    },
+    "requests": [
+      {
+        "url": "https://primary.example.test/v1/chat/completions",
+        "method": "POST",
+        "headers": {
+          "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)",
+          "Accept": "application/json",
+          "Content-type": "application/json",
+          "Authorization": "Bearer fixture-model-key"
+        },
+        "body": {
+          "model": "primary-model",
+          "messages": [
+            {
+              "role": "user",
+              "content": "示例"
+            }
+          ],
+          "temperature": 0.6,
+          "max_tokens": 3600,
+          "enable_thinking": true,
+          "response_format": {
+            "type": "json_object"
+          }
+        },
+        "timeout": 45
+      },
+      {
+        "url": "https://primary.example.test/v1/chat/completions",
+        "method": "POST",
+        "headers": {
+          "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)",
+          "Accept": "application/json",
+          "Content-type": "application/json",
+          "Authorization": "Bearer fixture-model-key"
+        },
+        "body": {
+          "model": "primary-model",
+          "messages": [
+            {
+              "role": "user",
+              "content": "示例"
+            }
+          ],
+          "temperature": 0.6,
+          "max_tokens": 3600,
+          "response_format": {
+            "type": "json_object"
+          }
+        },
+        "timeout": 45
+      }
+    ],
+    "deltas": [],
+    "trace": "primary-model",
+    "model": "primary-model"
+  },
+  "no_choices": {
+    "result": {
+      "type": "ValueError",
+      "message": "AI response has no choices"
+    },
+    "requests": [
+      {
+        "url": "https://primary.example.test/v1/chat/completions",
+        "method": "POST",
+        "headers": {
+          "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)",
+          "Accept": "application/json",
+          "Content-type": "application/json",
+          "Authorization": "Bearer fixture-model-key"
+        },
+        "body": {
+          "model": "primary-model",
+          "messages": [
+            {
+              "role": "user",
+              "content": "示例"
+            }
+          ],
+          "temperature": 0,
+          "max_tokens": 600,
+          "response_format": {
+            "type": "json_object"
+          }
+        },
+        "timeout": 45
+      }
+    ],
+    "deltas": [],
+    "trace": "primary-model",
+    "model": "primary-model"
+  },
+  "not_object": {
+    "result": {
+      "type": "ValueError",
+      "message": "AI response must be a JSON object"
+    },
+    "requests": [
+      {
+        "url": "https://primary.example.test/v1/chat/completions",
+        "method": "POST",
+        "headers": {
+          "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)",
+          "Accept": "application/json",
+          "Content-type": "application/json",
+          "Authorization": "Bearer fixture-model-key"
+        },
+        "body": {
+          "model": "primary-model",
+          "messages": [
+            {
+              "role": "user",
+              "content": "示例"
+            }
+          ],
+          "temperature": 0,
+          "max_tokens": 600,
+          "response_format": {
+            "type": "json_object"
+          }
+        },
+        "timeout": 45
+      }
+    ],
+    "deltas": [],
+    "trace": "",
+    "model": "primary-model"
+  },
+  "invalid_json": {
+    "result": {
+      "type": "JSONDecodeError",
+      "message": "Expecting value: line 1 column 1 (char 0)"
+    },
+    "requests": [
+      {
+        "url": "https://primary.example.test/v1/chat/completions",
+        "method": "POST",
+        "headers": {
+          "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)",
+          "Accept": "application/json",
+          "Content-type": "application/json",
+          "Authorization": "Bearer fixture-model-key"
+        },
+        "body": {
+          "model": "primary-model",
+          "messages": [
+            {
+              "role": "user",
+              "content": "示例"
+            }
+          ],
+          "temperature": 0,
+          "max_tokens": 600,
+          "response_format": {
+            "type": "json_object"
+          }
+        },
+        "timeout": 45
+      }
+    ],
+    "deltas": [],
+    "trace": "",
+    "model": "primary-model"
+  },
+  "content_list": {
+    "result": {
+      "answer": "示例"
+    },
+    "requests": [
+      {
+        "url": "https://primary.example.test/v1/chat/completions",
+        "method": "POST",
+        "headers": {
+          "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)",
+          "Accept": "application/json",
+          "Content-type": "application/json",
+          "Authorization": "Bearer fixture-model-key"
+        },
+        "body": {
+          "model": "primary-model",
+          "messages": [
+            {
+              "role": "user",
+              "content": "示例"
+            }
+          ],
+          "temperature": 0,
+          "max_tokens": 600,
+          "response_format": {
+            "type": "json_object"
+          }
+        },
+        "timeout": 45
+      }
+    ],
+    "deltas": [],
+    "trace": "primary-model",
+    "model": "primary-model"
+  },
+  "empty_then_no_format": {
+    "result": {
+      "answer": "示例"
+    },
+    "requests": [
+      {
+        "url": "https://primary.example.test/v1/chat/completions",
+        "method": "POST",
+        "headers": {
+          "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)",
+          "Accept": "application/json",
+          "Content-type": "application/json",
+          "Authorization": "Bearer fixture-model-key"
+        },
+        "body": {
+          "model": "primary-model",
+          "messages": [
+            {
+              "role": "user",
+              "content": "示例"
+            }
+          ],
+          "temperature": 0,
+          "max_tokens": 600,
+          "response_format": {
+            "type": "json_object"
+          }
+        },
+        "timeout": 45
+      },
+      {
+        "url": "https://primary.example.test/v1/chat/completions",
+        "method": "POST",
+        "headers": {
+          "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)",
+          "Accept": "application/json",
+          "Content-type": "application/json",
+          "Authorization": "Bearer fixture-model-key"
+        },
+        "body": {
+          "model": "primary-model",
+          "messages": [
+            {
+              "role": "user",
+              "content": "示例"
+            }
+          ],
+          "temperature": 0,
+          "max_tokens": 600
+        },
+        "timeout": 45
+      }
+    ],
+    "deltas": [],
+    "trace": "primary-model",
+    "model": "primary-model"
+  },
+  "length_retry": {
+    "result": {
+      "answer": "示例"
+    },
+    "requests": [
+      {
+        "url": "https://primary.example.test/v1/chat/completions",
+        "method": "POST",
+        "headers": {
+          "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)",
+          "Accept": "application/json",
+          "Content-type": "application/json",
+          "Authorization": "Bearer fixture-model-key"
+        },
+        "body": {
+          "model": "glm-fixture",
+          "messages": [
+            {
+              "role": "user",
+              "content": "示例"
+            }
+          ],
+          "temperature": 0,
+          "max_tokens": 600
+        },
+        "timeout": 45
+      },
+      {
+        "url": "https://primary.example.test/v1/chat/completions",
+        "method": "POST",
+        "headers": {
+          "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)",
+          "Accept": "application/json",
+          "Content-type": "application/json",
+          "Authorization": "Bearer fixture-model-key"
+        },
+        "body": {
+          "model": "glm-fixture",
+          "messages": [
+            {
+              "role": "user",
+              "content": "示例"
+            }
+          ],
+          "temperature": 0,
+          "max_tokens": 1200
+        },
+        "timeout": 45
+      }
+    ],
+    "deltas": [],
+    "trace": "glm-fixture",
+    "model": "glm-fixture"
+  },
+  "json_fences": {
+    "result": {
+      "a": 1
+    },
+    "requests": [],
+    "deltas": [],
+    "trace": "",
+    "model": "primary-model"
+  },
+  "json_prefix": {
+    "result": {
+      "a": 1
+    },
+    "requests": [],
+    "deltas": [],
+    "trace": "",
+    "model": "primary-model"
+  },
+  "parse_empty": {
+    "result": {
+      "type": "ValueError",
+      "message": "AI response is empty"
+    },
+    "requests": [],
+    "deltas": [],
+    "trace": "",
+    "model": "primary-model"
+  },
+  "parse_array": {
+    "result": {
+      "type": "ValueError",
+      "message": "AI JSON response must be an object"
+    },
+    "requests": [],
+    "deltas": [],
+    "trace": "",
+    "model": "primary-model"
+  },
+  "parse_invalid": {
+    "result": {
+      "type": "JSONDecodeError",
+      "message": "Expecting value: line 1 column 1 (char 0)"
+    },
+    "requests": [],
+    "deltas": [],
+    "trace": "",
+    "model": "primary-model"
+  },
+  "test_chat": {
+    "result": {
+      "content": "pong"
+    },
+    "requests": [
+      {
+        "url": "https://primary.example.test/v1/chat/completions",
+        "method": "POST",
+        "headers": {
+          "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)",
+          "Accept": "application/json",
+          "Content-type": "application/json",
+          "Authorization": "Bearer fixture-model-key"
+        },
+        "body": {
+          "model": "primary-model",
+          "messages": [
+            {
+              "role": "system",
+              "content": "You are a connectivity test endpoint. Reply briefly."
+            },
+            {
+              "role": "user",
+              "content": "请回复 pong"
+            }
+          ],
+          "temperature": 0,
+          "max_tokens": 64
+        },
+        "timeout": 45
+      }
+    ],
+    "deltas": [],
+    "trace": "primary-model",
+    "model": "primary-model"
+  },
+  "test_reasoning": {
+    "result": {
+      "content": "reasoning-fixture"
+    },
+    "requests": [
+      {
+        "url": "https://primary.example.test/v1/chat/completions",
+        "method": "POST",
+        "headers": {
+          "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)",
+          "Accept": "application/json",
+          "Content-type": "application/json",
+          "Authorization": "Bearer fixture-model-key"
+        },
+        "body": {
+          "model": "primary-model",
+          "messages": [
+            {
+              "role": "system",
+              "content": "You are a connectivity test endpoint. Reply briefly."
+            },
+            {
+              "role": "user",
+              "content": "请回复 pong"
+            }
+          ],
+          "temperature": 0,
+          "max_tokens": 64
+        },
+        "timeout": 45
+      }
+    ],
+    "deltas": [],
+    "trace": "primary-model",
+    "model": "primary-model"
+  },
+  "test_finish": {
+    "result": {
+      "content": "finish_reason=length"
+    },
+    "requests": [
+      {
+        "url": "https://primary.example.test/v1/chat/completions",
+        "method": "POST",
+        "headers": {
+          "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)",
+          "Accept": "application/json",
+          "Content-type": "application/json",
+          "Authorization": "Bearer fixture-model-key"
+        },
+        "body": {
+          "model": "primary-model",
+          "messages": [
+            {
+              "role": "system",
+              "content": "You are a connectivity test endpoint. Reply briefly."
+            },
+            {
+              "role": "user",
+              "content": "请回复 pong"
+            }
+          ],
+          "temperature": 0,
+          "max_tokens": 64
+        },
+        "timeout": 45
+      }
+    ],
+    "deltas": [],
+    "trace": "primary-model",
+    "model": "primary-model"
+  },
+  "http_redacted": {
+    "result": {
+      "type": "ValueError",
+      "message": "AI HTTP 401"
+    },
+    "requests": [
+      {
+        "url": "https://primary.example.test/v1/chat/completions",
+        "method": "POST",
+        "headers": {
+          "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)",
+          "Accept": "application/json",
+          "Content-type": "application/json",
+          "Authorization": "Bearer fixture-model-key"
+        },
+        "body": {
+          "model": "primary-model",
+          "messages": [
+            {
+              "role": "user",
+              "content": "示例"
+            }
+          ],
+          "temperature": 0,
+          "max_tokens": 600,
+          "response_format": {
+            "type": "json_object"
+          }
+        },
+        "timeout": 45
+      }
+    ],
+    "deltas": [],
+    "trace": "",
+    "model": "primary-model"
+  },
+  "timeout": {
+    "result": {
+      "type": "TimeoutError",
+      "message": "fixture-timeout"
+    },
+    "requests": [
+      {
+        "url": "https://primary.example.test/v1/chat/completions",
+        "method": "POST",
+        "headers": {
+          "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)",
+          "Accept": "application/json",
+          "Content-type": "application/json",
+          "Authorization": "Bearer fixture-model-key"
+        },
+        "body": {
+          "model": "primary-model",
+          "messages": [
+            {
+              "role": "user",
+              "content": "示例"
+            }
+          ],
+          "temperature": 0,
+          "max_tokens": 600,
+          "response_format": {
+            "type": "json_object"
+          }
+        },
+        "timeout": 45
+      }
+    ],
+    "deltas": [],
+    "trace": "",
+    "model": "primary-model"
+  },
+  "fallback_timeout": {
+    "result": {
+      "answer": "备用"
+    },
+    "requests": [
+      {
+        "url": "https://primary.example.test/v1/chat/completions",
+        "method": "POST",
+        "headers": {
+          "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)",
+          "Accept": "application/json",
+          "Content-type": "application/json",
+          "Authorization": "Bearer fixture-model-key"
+        },
+        "body": {
+          "model": "primary-model",
+          "messages": [
+            {
+              "role": "user",
+              "content": "示例"
+            }
+          ],
+          "temperature": 0,
+          "max_tokens": 600,
+          "response_format": {
+            "type": "json_object"
+          }
+        },
+        "timeout": 45
+      },
+      {
+        "url": "https://backup.example.test/v1/chat/completions",
+        "method": "POST",
+        "headers": {
+          "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)",
+          "Accept": "application/json",
+          "Content-type": "application/json",
+          "Authorization": "Bearer backup-fixture-key"
+        },
+        "body": {
+          "model": "backup-model",
+          "messages": [
+            {
+              "role": "user",
+              "content": "示例"
+            }
+          ],
+          "temperature": 0,
+          "max_tokens": 600,
+          "response_format": {
+            "type": "json_object"
+          }
+        },
+        "timeout": 45
+      }
+    ],
+    "deltas": [],
+    "trace": "backup-model",
+    "model": "primary-model"
+  },
+  "fallback_401": {
+    "result": {
+      "answer": "备用"
+    },
+    "requests": [
+      {
+        "url": "https://primary.example.test/v1/chat/completions",
+        "method": "POST",
+        "headers": {
+          "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)",
+          "Accept": "application/json",
+          "Content-type": "application/json",
+          "Authorization": "Bearer fixture-model-key"
+        },
+        "body": {
+          "model": "primary-model",
+          "messages": [
+            {
+              "role": "user",
+              "content": "示例"
+            }
+          ],
+          "temperature": 0,
+          "max_tokens": 600,
+          "response_format": {
+            "type": "json_object"
+          }
+        },
+        "timeout": 45
+      },
+      {
+        "url": "https://backup.example.test/v1/chat/completions",
+        "method": "POST",
+        "headers": {
+          "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)",
+          "Accept": "application/json",
+          "Content-type": "application/json",
+          "Authorization": "Bearer backup-fixture-key"
+        },
+        "body": {
+          "model": "backup-model",
+          "messages": [
+            {
+              "role": "user",
+              "content": "示例"
+            }
+          ],
+          "temperature": 0,
+          "max_tokens": 600,
+          "response_format": {
+            "type": "json_object"
+          }
+        },
+        "timeout": 45
+      }
+    ],
+    "deltas": [],
+    "trace": "backup-model",
+    "model": "primary-model"
+  },
+  "fallback_no_400": {
+    "result": {
+      "answer": "备用"
+    },
+    "requests": [
+      {
+        "url": "https://primary.example.test/v1/chat/completions",
+        "method": "POST",
+        "headers": {
+          "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)",
+          "Accept": "application/json",
+          "Content-type": "application/json",
+          "Authorization": "Bearer fixture-model-key"
+        },
+        "body": {
+          "model": "primary-model",
+          "messages": [
+            {
+              "role": "user",
+              "content": "示例"
+            }
+          ],
+          "temperature": 0,
+          "max_tokens": 600,
+          "response_format": {
+            "type": "json_object"
+          }
+        },
+        "timeout": 45
+      },
+      {
+        "url": "https://primary.example.test/v1/chat/completions",
+        "method": "POST",
+        "headers": {
+          "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)",
+          "Accept": "application/json",
+          "Content-type": "application/json",
+          "Authorization": "Bearer fixture-model-key"
+        },
+        "body": {
+          "model": "primary-model",
+          "messages": [
+            {
+              "role": "user",
+              "content": "示例"
+            }
+          ],
+          "temperature": 0,
+          "max_tokens": 600
+        },
+        "timeout": 45
+      }
+    ],
+    "deltas": [],
+    "trace": "primary-model",
+    "model": "primary-model"
+  },
+  "providers_chain": {
+    "result": {
+      "answer": "第三"
+    },
+    "requests": [
+      {
+        "url": "https://one.example.test/v1/chat/completions",
+        "method": "POST",
+        "headers": {
+          "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)",
+          "Accept": "application/json",
+          "Content-type": "application/json",
+          "Authorization": "Bearer one-fixture-key"
+        },
+        "body": {
+          "model": "one",
+          "messages": [
+            {
+              "role": "user",
+              "content": "示例"
+            }
+          ],
+          "temperature": 0,
+          "max_tokens": 600,
+          "response_format": {
+            "type": "json_object"
+          }
+        },
+        "timeout": 45
+      },
+      {
+        "url": "https://two.example.test/v1/chat/completions",
+        "method": "POST",
+        "headers": {
+          "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)",
+          "Accept": "application/json",
+          "Content-type": "application/json",
+          "Authorization": "Bearer two-fixture-key"
+        },
+        "body": {
+          "model": "two",
+          "messages": [
+            {
+              "role": "user",
+              "content": "示例"
+            }
+          ],
+          "temperature": 0,
+          "max_tokens": 600,
+          "response_format": {
+            "type": "json_object"
+          }
+        },
+        "timeout": 45
+      },
+      {
+        "url": "https://three.example.test/v1/chat/completions",
+        "method": "POST",
+        "headers": {
+          "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)",
+          "Accept": "application/json",
+          "Content-type": "application/json",
+          "Authorization": "Bearer three-fixture-key"
+        },
+        "body": {
+          "model": "three",
+          "messages": [
+            {
+              "role": "user",
+              "content": "示例"
+            }
+          ],
+          "temperature": 0,
+          "max_tokens": 600,
+          "response_format": {
+            "type": "json_object"
+          }
+        },
+        "timeout": 45
+      }
+    ],
+    "deltas": [],
+    "trace": "three",
+    "model": "one"
+  },
+  "disabled": {
+    "result": {
+      "type": "ValueError",
+      "message": "AI API is not configured"
+    },
+    "requests": [],
+    "deltas": [],
+    "trace": "",
+    "model": "primary-model"
+  },
+  "invalid_url": {
+    "result": {
+      "type": "ValueError",
+      "message": "AI base_url is invalid"
+    },
+    "requests": [],
+    "deltas": [],
+    "trace": "",
+    "model": "primary-model"
+  },
+  "tools": {
+    "result": {
+      "content": null,
+      "tool_calls": [
+        {
+          "id": "fixture-call",
+          "type": "function",
+          "function": {
+            "name": "find",
+            "arguments": "{}"
+          }
+        }
+      ]
+    },
+    "requests": [
+      {
+        "url": "https://primary.example.test/v1/chat/completions",
+        "method": "POST",
+        "headers": {
+          "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)",
+          "Accept": "application/json",
+          "Content-type": "application/json",
+          "Authorization": "Bearer fixture-model-key"
+        },
+        "body": {
+          "model": "primary-model",
+          "messages": [
+            {
+              "role": "user",
+              "content": "示例"
+            }
+          ],
+          "temperature": 0.2,
+          "max_tokens": 600,
+          "tools": [
+            {
+              "type": "function",
+              "function": {
+                "name": "find"
+              }
+            }
+          ],
+          "tool_choice": "auto"
+        },
+        "timeout": 45
+      }
+    ],
+    "deltas": [],
+    "trace": "primary-model",
+    "model": "primary-model"
+  },
+  "tools_list_content": {
+    "result": {
+      "content": "hello fixture"
+    },
+    "requests": [
+      {
+        "url": "https://primary.example.test/v1/chat/completions",
+        "method": "POST",
+        "headers": {
+          "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)",
+          "Accept": "application/json",
+          "Content-type": "application/json",
+          "Authorization": "Bearer fixture-model-key"
+        },
+        "body": {
+          "model": "primary-model",
+          "messages": [
+            {
+              "role": "user",
+              "content": "示例"
+            }
+          ],
+          "temperature": 0.2,
+          "max_tokens": 600,
+          "tools": [
+            {
+              "type": "function",
+              "function": {
+                "name": "find"
+              }
+            }
+          ],
+          "tool_choice": "auto"
+        },
+        "timeout": 45
+      }
+    ],
+    "deltas": [],
+    "trace": "primary-model",
+    "model": "primary-model"
+  },
+  "tools_length_retry": {
+    "result": {
+      "content": "after-retry"
+    },
+    "requests": [
+      {
+        "url": "https://primary.example.test/v1/chat/completions",
+        "method": "POST",
+        "headers": {
+          "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)",
+          "Accept": "application/json",
+          "Content-type": "application/json",
+          "Authorization": "Bearer fixture-model-key"
+        },
+        "body": {
+          "model": "primary-model",
+          "messages": [
+            {
+              "role": "user",
+              "content": "示例"
+            }
+          ],
+          "temperature": 0.2,
+          "max_tokens": 600,
+          "tools": [
+            {
+              "type": "function",
+              "function": {
+                "name": "find"
+              }
+            }
+          ],
+          "tool_choice": "auto"
+        },
+        "timeout": 45
+      },
+      {
+        "url": "https://primary.example.test/v1/chat/completions",
+        "method": "POST",
+        "headers": {
+          "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)",
+          "Accept": "application/json",
+          "Content-type": "application/json",
+          "Authorization": "Bearer fixture-model-key"
+        },
+        "body": {
+          "model": "primary-model",
+          "messages": [
+            {
+              "role": "user",
+              "content": "示例"
+            }
+          ],
+          "temperature": 0.2,
+          "max_tokens": 1200,
+          "tools": [
+            {
+              "type": "function",
+              "function": {
+                "name": "find"
+              }
+            }
+          ],
+          "tool_choice": "auto"
+        },
+        "timeout": 45
+      }
+    ],
+    "deltas": [],
+    "trace": "primary-model",
+    "model": "primary-model"
+  },
+  "stream": {
+    "result": {
+      "content": "hello"
+    },
+    "requests": [
+      {
+        "url": "https://primary.example.test/v1/chat/completions",
+        "method": "POST",
+        "headers": {
+          "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)",
+          "Accept": "text/event-stream",
+          "Content-type": "application/json",
+          "Authorization": "Bearer fixture-model-key"
+        },
+        "body": {
+          "model": "primary-model",
+          "messages": [
+            {
+              "role": "user",
+              "content": "示例"
+            }
+          ],
+          "temperature": 0.2,
+          "max_tokens": 1400,
+          "stream": true,
+          "stream_options": {
+            "include_usage": true
+          },
+          "tools": [
+            {
+              "type": "function",
+              "function": {
+                "name": "find"
+              }
+            }
+          ],
+          "tool_choice": "auto"
+        },
+        "timeout": 120
+      }
+    ],
+    "deltas": [
+      "hel",
+      "hello"
+    ],
+    "trace": "primary-model",
+    "model": "primary-model"
+  },
+  "stream_reasoning": {
+    "result": {
+      "content": "answer",
+      "reasoning_content": "reason"
+    },
+    "requests": [
+      {
+        "url": "https://primary.example.test/v1/chat/completions",
+        "method": "POST",
+        "headers": {
+          "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)",
+          "Accept": "text/event-stream",
+          "Content-type": "application/json",
+          "Authorization": "Bearer fixture-model-key"
+        },
+        "body": {
+          "model": "primary-model",
+          "messages": [
+            {
+              "role": "user",
+              "content": "示例"
+            }
+          ],
+          "temperature": 0.2,
+          "max_tokens": 1400,
+          "stream": true,
+          "stream_options": {
+            "include_usage": true
+          },
+          "tools": [
+            {
+              "type": "function",
+              "function": {
+                "name": "find"
+              }
+            }
+          ],
+          "tool_choice": "auto"
+        },
+        "timeout": 120
+      }
+    ],
+    "deltas": [
+      "answer"
+    ],
+    "trace": "primary-model",
+    "model": "primary-model"
+  },
+  "stream_tools": {
+    "result": {
+      "tool_calls": [
+        {
+          "id": "call-1",
+          "type": "function",
+          "function": {
+            "name": "find",
+            "arguments": "{\"x\":1}"
+          }
+        }
+      ]
+    },
+    "requests": [
+      {
+        "url": "https://primary.example.test/v1/chat/completions",
+        "method": "POST",
+        "headers": {
+          "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)",
+          "Accept": "text/event-stream",
+          "Content-type": "application/json",
+          "Authorization": "Bearer fixture-model-key"
+        },
+        "body": {
+          "model": "primary-model",
+          "messages": [
+            {
+              "role": "user",
+              "content": "示例"
+            }
+          ],
+          "temperature": 0.2,
+          "max_tokens": 1400,
+          "stream": true,
+          "stream_options": {
+            "include_usage": true
+          },
+          "tools": [
+            {
+              "type": "function",
+              "function": {
+                "name": "find"
+              }
+            }
+          ],
+          "tool_choice": "auto"
+        },
+        "timeout": 120
+      }
+    ],
+    "deltas": [],
+    "trace": "primary-model",
+    "model": "primary-model"
+  },
+  "stream_noise": {
+    "result": {
+      "content": "answer"
+    },
+    "requests": [
+      {
+        "url": "https://primary.example.test/v1/chat/completions",
+        "method": "POST",
+        "headers": {
+          "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)",
+          "Accept": "text/event-stream",
+          "Content-type": "application/json",
+          "Authorization": "Bearer fixture-model-key"
+        },
+        "body": {
+          "model": "primary-model",
+          "messages": [
+            {
+              "role": "user",
+              "content": "示例"
+            }
+          ],
+          "temperature": 0.2,
+          "max_tokens": 1400,
+          "stream": true,
+          "stream_options": {
+            "include_usage": true
+          },
+          "tools": [
+            {
+              "type": "function",
+              "function": {
+                "name": "find"
+              }
+            }
+          ],
+          "tool_choice": "auto"
+        },
+        "timeout": 120
+      }
+    ],
+    "deltas": [
+      "answer"
+    ],
+    "trace": "primary-model",
+    "model": "primary-model"
+  },
+  "stream_empty": {
+    "result": {},
+    "requests": [
+      {
+        "url": "https://primary.example.test/v1/chat/completions",
+        "method": "POST",
+        "headers": {
+          "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)",
+          "Accept": "text/event-stream",
+          "Content-type": "application/json",
+          "Authorization": "Bearer fixture-model-key"
+        },
+        "body": {
+          "model": "primary-model",
+          "messages": [
+            {
+              "role": "user",
+              "content": "示例"
+            }
+          ],
+          "temperature": 0.2,
+          "max_tokens": 1400,
+          "stream": true,
+          "stream_options": {
+            "include_usage": true
+          },
+          "tools": [
+            {
+              "type": "function",
+              "function": {
+                "name": "find"
+              }
+            }
+          ],
+          "tool_choice": "auto"
+        },
+        "timeout": 120
+      }
+    ],
+    "deltas": [],
+    "trace": "primary-model",
+    "model": "primary-model"
+  },
+  "stream_timeout_fallback": {
+    "result": {
+      "content": "fallback-answer"
+    },
+    "requests": [
+      {
+        "url": "https://primary.example.test/v1/chat/completions",
+        "method": "POST",
+        "headers": {
+          "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)",
+          "Accept": "text/event-stream",
+          "Content-type": "application/json",
+          "Authorization": "Bearer fixture-model-key"
+        },
+        "body": {
+          "model": "primary-model",
+          "messages": [
+            {
+              "role": "user",
+              "content": "示例"
+            }
+          ],
+          "temperature": 0.2,
+          "max_tokens": 1400,
+          "stream": true,
+          "stream_options": {
+            "include_usage": true
+          },
+          "tools": [
+            {
+              "type": "function",
+              "function": {
+                "name": "find"
+              }
+            }
+          ],
+          "tool_choice": "auto"
+        },
+        "timeout": 120
+      },
+      {
+        "url": "https://primary.example.test/v1/chat/completions",
+        "method": "POST",
+        "headers": {
+          "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)",
+          "Accept": "application/json",
+          "Content-type": "application/json",
+          "Authorization": "Bearer fixture-model-key"
+        },
+        "body": {
+          "model": "primary-model",
+          "messages": [
+            {
+              "role": "user",
+              "content": "示例"
+            }
+          ],
+          "temperature": 0.2,
+          "max_tokens": 1400,
+          "tools": [
+            {
+              "type": "function",
+              "function": {
+                "name": "find"
+              }
+            }
+          ],
+          "tool_choice": "auto"
+        },
+        "timeout": 45
+      }
+    ],
+    "deltas": [],
+    "trace": "primary-model",
+    "model": "primary-model"
+  },
+  "stream_callback_error": {
+    "result": {
+      "content": "hello"
+    },
+    "requests": [
+      {
+        "url": "https://primary.example.test/v1/chat/completions",
+        "method": "POST",
+        "headers": {
+          "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)",
+          "Accept": "text/event-stream",
+          "Content-type": "application/json",
+          "Authorization": "Bearer fixture-model-key"
+        },
+        "body": {
+          "model": "primary-model",
+          "messages": [
+            {
+              "role": "user",
+              "content": "示例"
+            }
+          ],
+          "temperature": 0.2,
+          "max_tokens": 1400,
+          "stream": true,
+          "stream_options": {
+            "include_usage": true
+          },
+          "tools": [
+            {
+              "type": "function",
+              "function": {
+                "name": "find"
+              }
+            }
+          ],
+          "tool_choice": "auto"
+        },
+        "timeout": 120
+      }
+    ],
+    "deltas": [
+      "hel",
+      "hello"
+    ],
+    "trace": "primary-model",
+    "model": "primary-model"
+  }
+}

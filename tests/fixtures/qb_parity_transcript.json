@@ -1,0 +1,559 @@
+{
+  "delete_files": {
+    "authed_at": 1000.0,
+    "requests": [
+      {
+        "body": "757365726e616d653d666978747572652d757365722670617373776f72643d666978747572652d70617373776f7264",
+        "headers": {
+          "Content-type": "application/x-www-form-urlencoded"
+        },
+        "method": "POST",
+        "timeout": 10,
+        "url": "http://qb.example.test:8080/api/v2/auth/login"
+      },
+      {
+        "body": "6861736865733d686173682664656c65746546696c65733d74727565",
+        "headers": {
+          "Content-type": "application/x-www-form-urlencoded; charset=UTF-8"
+        },
+        "method": "POST",
+        "timeout": 20,
+        "url": "http://qb.example.test:8080/api/v2/torrents/delete"
+      }
+    ],
+    "result": null
+  },
+  "delete_keep": {
+    "authed_at": 1000.0,
+    "requests": [
+      {
+        "body": "757365726e616d653d666978747572652d757365722670617373776f72643d666978747572652d70617373776f7264",
+        "headers": {
+          "Content-type": "application/x-www-form-urlencoded"
+        },
+        "method": "POST",
+        "timeout": 10,
+        "url": "http://qb.example.test:8080/api/v2/auth/login"
+      },
+      {
+        "body": "6861736865733d686173682664656c65746546696c65733d66616c7365",
+        "headers": {
+          "Content-type": "application/x-www-form-urlencoded; charset=UTF-8"
+        },
+        "method": "POST",
+        "timeout": 20,
+        "url": "http://qb.example.test:8080/api/v2/torrents/delete"
+      }
+    ],
+    "result": null
+  },
+  "file_credentials": {
+    "authed_at": 0.0,
+    "requests": [],
+    "result": {
+      "exception": "ValueError",
+      "message": "qB 凭据未配置，请到设置页或首装向导填写 qB 用户名和密码"
+    }
+  },
+  "file_priority": {
+    "authed_at": 1000.0,
+    "requests": [
+      {
+        "body": "757365726e616d653d666978747572652d757365722670617373776f72643d666978747572652d70617373776f7264",
+        "headers": {
+          "Content-type": "application/x-www-form-urlencoded"
+        },
+        "method": "POST",
+        "timeout": 10,
+        "url": "http://qb.example.test:8080/api/v2/auth/login"
+      },
+      {
+        "body": "686173683d686173682669643d32267072696f726974793d30",
+        "headers": {
+          "Content-type": "application/x-www-form-urlencoded; charset=UTF-8"
+        },
+        "method": "POST",
+        "timeout": 20,
+        "url": "http://qb.example.test:8080/api/v2/torrents/filePrio"
+      }
+    ],
+    "result": null
+  },
+  "files": {
+    "authed_at": 1000.0,
+    "requests": [
+      {
+        "body": "757365726e616d653d666978747572652d757365722670617373776f72643d666978747572652d70617373776f7264",
+        "headers": {
+          "Content-type": "application/x-www-form-urlencoded"
+        },
+        "method": "POST",
+        "timeout": 10,
+        "url": "http://qb.example.test:8080/api/v2/auth/login"
+      },
+      {
+        "body": null,
+        "headers": {},
+        "method": "GET",
+        "timeout": 15,
+        "url": "http://qb.example.test:8080/api/v2/torrents/files?hash=a%26b"
+      }
+    ],
+    "result": [
+      {
+        "name": "21.mkv"
+      }
+    ]
+  },
+  "force_start": {
+    "authed_at": 1000.0,
+    "requests": [
+      {
+        "body": "757365726e616d653d666978747572652d757365722670617373776f72643d666978747572652d70617373776f7264",
+        "headers": {
+          "Content-type": "application/x-www-form-urlencoded"
+        },
+        "method": "POST",
+        "timeout": 10,
+        "url": "http://qb.example.test:8080/api/v2/auth/login"
+      },
+      {
+        "body": "6861736865733d686173682676616c75653d74727565",
+        "headers": {
+          "Content-type": "application/x-www-form-urlencoded; charset=UTF-8"
+        },
+        "method": "POST",
+        "timeout": 20,
+        "url": "http://qb.example.test:8080/api/v2/torrents/setForceStart"
+      }
+    ],
+    "result": null
+  },
+  "force_stop": {
+    "authed_at": 1000.0,
+    "requests": [
+      {
+        "body": "757365726e616d653d666978747572652d757365722670617373776f72643d666978747572652d70617373776f7264",
+        "headers": {
+          "Content-type": "application/x-www-form-urlencoded"
+        },
+        "method": "POST",
+        "timeout": 10,
+        "url": "http://qb.example.test:8080/api/v2/auth/login"
+      },
+      {
+        "body": "6861736865733d686173682676616c75653d66616c7365",
+        "headers": {
+          "Content-type": "application/x-www-form-urlencoded; charset=UTF-8"
+        },
+        "method": "POST",
+        "timeout": 20,
+        "url": "http://qb.example.test:8080/api/v2/torrents/setForceStart"
+      }
+    ],
+    "result": null
+  },
+  "json_failure": {
+    "authed_at": 1000.0,
+    "requests": [
+      {
+        "body": "757365726e616d653d666978747572652d757365722670617373776f72643d666978747572652d70617373776f7264",
+        "headers": {
+          "Content-type": "application/x-www-form-urlencoded"
+        },
+        "method": "POST",
+        "timeout": 10,
+        "url": "http://qb.example.test:8080/api/v2/auth/login"
+      },
+      {
+        "body": null,
+        "headers": {},
+        "method": "GET",
+        "timeout": 15,
+        "url": "http://qb.example.test:8080/api/v2/torrents/info"
+      }
+    ],
+    "result": {
+      "exception": "JSONDecodeError",
+      "message": "Expecting value: line 1 column 1 (char 0)"
+    }
+  },
+  "location": {
+    "authed_at": 1000.0,
+    "requests": [
+      {
+        "body": "757365726e616d653d666978747572652d757365722670617373776f72643d666978747572652d70617373776f7264",
+        "headers": {
+          "Content-type": "application/x-www-form-urlencoded"
+        },
+        "method": "POST",
+        "timeout": 10,
+        "url": "http://qb.example.test:8080/api/v2/auth/login"
+      },
+      {
+        "body": "6861736865733d68617368266c6f636174696f6e3d253246646f776e6c6f61647325324653686f77",
+        "headers": {
+          "Content-type": "application/x-www-form-urlencoded; charset=UTF-8"
+        },
+        "method": "POST",
+        "timeout": 20,
+        "url": "http://qb.example.test:8080/api/v2/torrents/setLocation"
+      }
+    ],
+    "result": null
+  },
+  "login_failure": {
+    "authed_at": 0.0,
+    "requests": [
+      {
+        "body": "757365726e616d653d666978747572652d757365722670617373776f72643d666978747572652d70617373776f7264",
+        "headers": {
+          "Content-type": "application/x-www-form-urlencoded"
+        },
+        "method": "POST",
+        "timeout": 10,
+        "url": "http://qb.example.test:8080/api/v2/auth/login"
+      }
+    ],
+    "result": {
+      "exception": "RuntimeError",
+      "message": "qBittorrent login failed"
+    }
+  },
+  "login_reuse": {
+    "authed_at": 1000.0,
+    "requests": [
+      {
+        "body": "757365726e616d653d666978747572652d757365722670617373776f72643d666978747572652d70617373776f7264",
+        "headers": {
+          "Content-type": "application/x-www-form-urlencoded"
+        },
+        "method": "POST",
+        "timeout": 10,
+        "url": "http://qb.example.test:8080/api/v2/auth/login"
+      },
+      {
+        "body": null,
+        "headers": {},
+        "method": "GET",
+        "timeout": 15,
+        "url": "http://qb.example.test:8080/api/v2/torrents/info"
+      },
+      {
+        "body": null,
+        "headers": {},
+        "method": "GET",
+        "timeout": 15,
+        "url": "http://qb.example.test:8080/api/v2/torrents/info"
+      }
+    ],
+    "result": [
+      [],
+      []
+    ]
+  },
+  "network_failure": {
+    "authed_at": 0.0,
+    "requests": [
+      {
+        "body": "757365726e616d653d666978747572652d757365722670617373776f72643d666978747572652d70617373776f7264",
+        "headers": {
+          "Content-type": "application/x-www-form-urlencoded"
+        },
+        "method": "POST",
+        "timeout": 10,
+        "url": "http://qb.example.test:8080/api/v2/auth/login"
+      }
+    ],
+    "result": {
+      "exception": "OSError",
+      "message": "offline"
+    }
+  },
+  "pause": {
+    "authed_at": 1000.0,
+    "requests": [
+      {
+        "body": "757365726e616d653d666978747572652d757365722670617373776f72643d666978747572652d70617373776f7264",
+        "headers": {
+          "Content-type": "application/x-www-form-urlencoded"
+        },
+        "method": "POST",
+        "timeout": 10,
+        "url": "http://qb.example.test:8080/api/v2/auth/login"
+      },
+      {
+        "body": "6861736865733d68617368",
+        "headers": {
+          "Content-type": "application/x-www-form-urlencoded; charset=UTF-8"
+        },
+        "method": "POST",
+        "timeout": 20,
+        "url": "http://qb.example.test:8080/api/v2/torrents/pause"
+      }
+    ],
+    "result": null
+  },
+  "priority": {
+    "authed_at": 1000.0,
+    "requests": [
+      {
+        "body": "757365726e616d653d666978747572652d757365722670617373776f72643d666978747572652d70617373776f7264",
+        "headers": {
+          "Content-type": "application/x-www-form-urlencoded"
+        },
+        "method": "POST",
+        "timeout": 10,
+        "url": "http://qb.example.test:8080/api/v2/auth/login"
+      },
+      {
+        "body": "6861736865733d68617368",
+        "headers": {
+          "Content-type": "application/x-www-form-urlencoded; charset=UTF-8"
+        },
+        "method": "POST",
+        "timeout": 20,
+        "url": "http://qb.example.test:8080/api/v2/torrents/topPrio"
+      }
+    ],
+    "result": null
+  },
+  "reannounce": {
+    "authed_at": 1000.0,
+    "requests": [
+      {
+        "body": "757365726e616d653d666978747572652d757365722670617373776f72643d666978747572652d70617373776f7264",
+        "headers": {
+          "Content-type": "application/x-www-form-urlencoded"
+        },
+        "method": "POST",
+        "timeout": 10,
+        "url": "http://qb.example.test:8080/api/v2/auth/login"
+      },
+      {
+        "body": "6861736865733d68617368",
+        "headers": {
+          "Content-type": "application/x-www-form-urlencoded; charset=UTF-8"
+        },
+        "method": "POST",
+        "timeout": 20,
+        "url": "http://qb.example.test:8080/api/v2/torrents/reannounce"
+      }
+    ],
+    "result": null
+  },
+  "recheck": {
+    "authed_at": 1000.0,
+    "requests": [
+      {
+        "body": "757365726e616d653d666978747572652d757365722670617373776f72643d666978747572652d70617373776f7264",
+        "headers": {
+          "Content-type": "application/x-www-form-urlencoded"
+        },
+        "method": "POST",
+        "timeout": 10,
+        "url": "http://qb.example.test:8080/api/v2/auth/login"
+      },
+      {
+        "body": "6861736865733d68617368",
+        "headers": {
+          "Content-type": "application/x-www-form-urlencoded; charset=UTF-8"
+        },
+        "method": "POST",
+        "timeout": 20,
+        "url": "http://qb.example.test:8080/api/v2/torrents/recheck"
+      }
+    ],
+    "result": null
+  },
+  "resume": {
+    "authed_at": 1000.0,
+    "requests": [
+      {
+        "body": "757365726e616d653d666978747572652d757365722670617373776f72643d666978747572652d70617373776f7264",
+        "headers": {
+          "Content-type": "application/x-www-form-urlencoded"
+        },
+        "method": "POST",
+        "timeout": 10,
+        "url": "http://qb.example.test:8080/api/v2/auth/login"
+      },
+      {
+        "body": "6861736865733d68617368",
+        "headers": {
+          "Content-type": "application/x-www-form-urlencoded; charset=UTF-8"
+        },
+        "method": "POST",
+        "timeout": 20,
+        "url": "http://qb.example.test:8080/api/v2/torrents/resume"
+      }
+    ],
+    "result": null
+  },
+  "server": {
+    "authed_at": 1000.0,
+    "requests": [
+      {
+        "body": "757365726e616d653d666978747572652d757365722670617373776f72643d666978747572652d70617373776f7264",
+        "headers": {
+          "Content-type": "application/x-www-form-urlencoded"
+        },
+        "method": "POST",
+        "timeout": 10,
+        "url": "http://qb.example.test:8080/api/v2/auth/login"
+      },
+      {
+        "body": null,
+        "headers": {},
+        "method": "GET",
+        "timeout": 15,
+        "url": "http://qb.example.test:8080/api/v2/sync/maindata"
+      }
+    ],
+    "result": {
+      "dl_info_speed": 10
+    }
+  },
+  "server_empty": {
+    "authed_at": 1000.0,
+    "requests": [
+      {
+        "body": "757365726e616d653d666978747572652d757365722670617373776f72643d666978747572652d70617373776f7264",
+        "headers": {
+          "Content-type": "application/x-www-form-urlencoded"
+        },
+        "method": "POST",
+        "timeout": 10,
+        "url": "http://qb.example.test:8080/api/v2/auth/login"
+      },
+      {
+        "body": null,
+        "headers": {},
+        "method": "GET",
+        "timeout": 15,
+        "url": "http://qb.example.test:8080/api/v2/sync/maindata"
+      }
+    ],
+    "result": {}
+  },
+  "torrent": {
+    "authed_at": 1000.0,
+    "requests": [
+      {
+        "body": "757365726e616d653d666978747572652d757365722670617373776f72643d666978747572652d70617373776f7264",
+        "headers": {
+          "Content-type": "application/x-www-form-urlencoded"
+        },
+        "method": "POST",
+        "timeout": 10,
+        "url": "http://qb.example.test:8080/api/v2/auth/login"
+      },
+      {
+        "body": "2d2d2d2d2d2d61626d6f6e666978747572652d626f756e646172790d0a436f6e74656e742d446973706f736974696f6e3a20666f726d2d646174613b206e616d653d22706175736564220d0a0d0a66616c73650d0a2d2d2d2d2d2d61626d6f6e666978747572652d626f756e646172790d0a436f6e74656e742d446973706f736974696f6e3a20666f726d2d646174613b206e616d653d226175746f544d4d220d0a0d0a66616c73650d0a2d2d2d2d2d2d61626d6f6e666978747572652d626f756e646172790d0a436f6e74656e742d446973706f736974696f6e3a20666f726d2d646174613b206e616d653d227361766570617468220d0a0d0a2f646f776e6c6f6164732f53686f770d0a2d2d2d2d2d2d61626d6f6e666978747572652d626f756e646172790d0a436f6e74656e742d446973706f736974696f6e3a20666f726d2d646174613b206e616d653d22746f7272656e7473223b2066696c656e616d653d2253686f772e746f7272656e74220d0a436f6e74656e742d547970653a206170706c69636174696f6e2f782d626974746f7272656e740d0a0d0a64343a696e666f64363a6c656e677468693165343a6e616d65383a53686f772e6d6b7665650d0a2d2d2d2d2d2d61626d6f6e666978747572652d626f756e646172792d2d0d0a",
+        "headers": {
+          "Content-type": "multipart/form-data; boundary=----abmonfixture-boundary"
+        },
+        "method": "POST",
+        "timeout": 30,
+        "url": "http://qb.example.test:8080/api/v2/torrents/add"
+      }
+    ],
+    "result": "Ok."
+  },
+  "torrents": {
+    "authed_at": 1000.0,
+    "requests": [
+      {
+        "body": "757365726e616d653d666978747572652d757365722670617373776f72643d666978747572652d70617373776f7264",
+        "headers": {
+          "Content-type": "application/x-www-form-urlencoded"
+        },
+        "method": "POST",
+        "timeout": 10,
+        "url": "http://qb.example.test:8080/api/v2/auth/login"
+      },
+      {
+        "body": null,
+        "headers": {},
+        "method": "GET",
+        "timeout": 15,
+        "url": "http://qb.example.test:8080/api/v2/torrents/info"
+      }
+    ],
+    "result": [
+      {
+        "hash": "example"
+      }
+    ]
+  },
+  "torrents_empty": {
+    "authed_at": 1000.0,
+    "requests": [
+      {
+        "body": "757365726e616d653d666978747572652d757365722670617373776f72643d666978747572652d70617373776f7264",
+        "headers": {
+          "Content-type": "application/x-www-form-urlencoded"
+        },
+        "method": "POST",
+        "timeout": 10,
+        "url": "http://qb.example.test:8080/api/v2/auth/login"
+      },
+      {
+        "body": null,
+        "headers": {},
+        "method": "GET",
+        "timeout": 15,
+        "url": "http://qb.example.test:8080/api/v2/torrents/info"
+      }
+    ],
+    "result": []
+  },
+  "url": {
+    "authed_at": 1000.0,
+    "requests": [
+      {
+        "body": "757365726e616d653d666978747572652d757365722670617373776f72643d666978747572652d70617373776f7264",
+        "headers": {
+          "Content-type": "application/x-www-form-urlencoded"
+        },
+        "method": "POST",
+        "timeout": 10,
+        "url": "http://qb.example.test:8080/api/v2/auth/login"
+      },
+      {
+        "body": "75726c733d6d61676e6574253341253346787425334475726e2533416274696825334161616161616161616161616161616161616161616161616161616161616161616161616161616161267061757365643d66616c7365266175746f544d4d3d66616c73652673617665706174683d253246646f776e6c6f61647325324653686f77",
+        "headers": {
+          "Content-type": "application/x-www-form-urlencoded; charset=UTF-8"
+        },
+        "method": "POST",
+        "timeout": 20,
+        "url": "http://qb.example.test:8080/api/v2/torrents/add"
+      }
+    ],
+    "result": "Ok."
+  },
+  "url_unicode": {
+    "authed_at": 1000.0,
+    "requests": [
+      {
+        "body": "757365726e616d653d666978747572652d757365722670617373776f72643d666978747572652d70617373776f7264",
+        "headers": {
+          "Content-type": "application/x-www-form-urlencoded"
+        },
+        "method": "POST",
+        "timeout": 10,
+        "url": "http://qb.example.test:8080/api/v2/auth/login"
+      },
+      {
+        "body": "75726c733d68747470732533412532462532466578616d706c652e74657374253246612e746f7272656e74267061757365643d66616c7365266175746f544d4d3d66616c73652673617665706174683d253246646f776e6c6f6164732532462e71622d616c6961736573253246706174682d38663739663935636564353837386666",
+        "headers": {
+          "Content-type": "application/x-www-form-urlencoded; charset=UTF-8"
+        },
+        "method": "POST",
+        "timeout": 20,
+        "url": "http://qb.example.test:8080/api/v2/torrents/add"
+      }
+    ],
+    "result": "Ok."
+  }
+}

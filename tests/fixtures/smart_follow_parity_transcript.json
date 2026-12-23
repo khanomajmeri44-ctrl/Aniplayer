@@ -1,0 +1,2174 @@
+{
+  "add-filters-retained": {
+    "clock_calls": 2,
+    "effects": [
+      [
+        "write",
+        "smart_follow",
+        "queue",
+        {
+          "7": {
+            "attempts": 0,
+            "created_at": "2026-10-06T00:00:01+00:00",
+            "filters": [
+              "720",
+              "RAW"
+            ],
+            "last_checked_at": "2026-10-06T00:00:02+00:00",
+            "last_message": "等待资源",
+            "mikan_bangumi_id": 7,
+            "requirements": "1080p 中文",
+            "title": "番剧"
+          }
+        }
+      ]
+    ],
+    "error": null,
+    "result": {
+      "attempts": 0,
+      "created_at": "2026-10-06T00:00:01+00:00",
+      "filters": [
+        "720",
+        "RAW"
+      ],
+      "last_checked_at": "2026-10-06T00:00:02+00:00",
+      "last_message": "等待资源",
+      "mikan_bangumi_id": 7,
+      "requirements": "1080p 中文",
+      "title": "番剧"
+    },
+    "stored": {
+      "7": {
+        "attempts": 0,
+        "created_at": "2026-10-06T00:00:01+00:00",
+        "filters": [
+          "720",
+          "RAW"
+        ],
+        "last_checked_at": "2026-10-06T00:00:02+00:00",
+        "last_message": "等待资源",
+        "mikan_bangumi_id": 7,
+        "requirements": "1080p 中文",
+        "title": "番剧"
+      }
+    }
+  },
+  "add-invalid-attempts": {
+    "clock_calls": 1,
+    "effects": [],
+    "error": "ValueError: invalid literal for int() with base 10: 'bad'",
+    "result": null,
+    "stored": {
+      "7": {
+        "attempts": "bad",
+        "created_at": "old",
+        "extension": {
+          "keep": true
+        },
+        "filters": [
+          "720"
+        ],
+        "last_checked_at": "yesterday",
+        "last_message": "等待",
+        "mikan_bangumi_id": 7,
+        "requirements": "1080p",
+        "title": "番剧"
+      }
+    }
+  },
+  "add-invalid-id": {
+    "clock_calls": 0,
+    "effects": [],
+    "error": "ValueError: invalid literal for int() with base 10: 'bad'",
+    "result": null,
+    "stored": null
+  },
+  "add-missing-id-zero": {
+    "clock_calls": 2,
+    "effects": [
+      [
+        "write",
+        "smart_follow",
+        "queue",
+        {
+          "0": {
+            "attempts": 0,
+            "created_at": "2026-10-06T00:00:01+00:00",
+            "filters": [
+              "720"
+            ],
+            "last_checked_at": "2026-10-06T00:00:02+00:00",
+            "last_message": "等待资源",
+            "mikan_bangumi_id": 0,
+            "requirements": "1080p 中文",
+            "title": "no id"
+          }
+        }
+      ]
+    ],
+    "error": null,
+    "result": {
+      "attempts": 0,
+      "created_at": "2026-10-06T00:00:01+00:00",
+      "filters": [
+        "720"
+      ],
+      "last_checked_at": "2026-10-06T00:00:02+00:00",
+      "last_message": "等待资源",
+      "mikan_bangumi_id": 0,
+      "requirements": "1080p 中文",
+      "title": "no id"
+    },
+    "stored": {
+      "0": {
+        "attempts": 0,
+        "created_at": "2026-10-06T00:00:01+00:00",
+        "filters": [
+          "720"
+        ],
+        "last_checked_at": "2026-10-06T00:00:02+00:00",
+        "last_message": "等待资源",
+        "mikan_bangumi_id": 0,
+        "requirements": "1080p 中文",
+        "title": "no id"
+      }
+    }
+  },
+  "add-new": {
+    "clock_calls": 2,
+    "effects": [
+      [
+        "write",
+        "smart_follow",
+        "queue",
+        {
+          "7": {
+            "attempts": 0,
+            "created_at": "2026-10-06T00:00:01+00:00",
+            "filters": [
+              "720"
+            ],
+            "last_checked_at": "2026-10-06T00:00:02+00:00",
+            "last_message": "等待资源",
+            "mikan_bangumi_id": 7,
+            "requirements": "1080p 中文",
+            "title": "番剧"
+          }
+        }
+      ]
+    ],
+    "error": null,
+    "result": {
+      "attempts": 0,
+      "created_at": "2026-10-06T00:00:01+00:00",
+      "filters": [
+        "720"
+      ],
+      "last_checked_at": "2026-10-06T00:00:02+00:00",
+      "last_message": "等待资源",
+      "mikan_bangumi_id": 7,
+      "requirements": "1080p 中文",
+      "title": "番剧"
+    },
+    "stored": {
+      "7": {
+        "attempts": 0,
+        "created_at": "2026-10-06T00:00:01+00:00",
+        "filters": [
+          "720"
+        ],
+        "last_checked_at": "2026-10-06T00:00:02+00:00",
+        "last_message": "等待资源",
+        "mikan_bangumi_id": 7,
+        "requirements": "1080p 中文",
+        "title": "番剧"
+      }
+    }
+  },
+  "add-preserves-creation-not-old-extension": {
+    "clock_calls": 1,
+    "effects": [
+      [
+        "write",
+        "smart_follow",
+        "queue",
+        {
+          "7": {
+            "attempts": 2,
+            "created_at": "old",
+            "filters": [
+              "720"
+            ],
+            "last_checked_at": "2026-10-06T00:00:01+00:00",
+            "last_message": "等待资源",
+            "mikan_bangumi_id": 7,
+            "requirements": "1080p 中文",
+            "title": "番剧"
+          }
+        }
+      ]
+    ],
+    "error": null,
+    "result": {
+      "attempts": 2,
+      "created_at": "old",
+      "filters": [
+        "720"
+      ],
+      "last_checked_at": "2026-10-06T00:00:01+00:00",
+      "last_message": "等待资源",
+      "mikan_bangumi_id": 7,
+      "requirements": "1080p 中文",
+      "title": "番剧"
+    },
+    "stored": {
+      "7": {
+        "attempts": 2,
+        "created_at": "old",
+        "filters": [
+          "720"
+        ],
+        "last_checked_at": "2026-10-06T00:00:01+00:00",
+        "last_message": "等待资源",
+        "mikan_bangumi_id": 7,
+        "requirements": "1080p 中文",
+        "title": "番剧"
+      }
+    }
+  },
+  "add-repairs-malformed": {
+    "clock_calls": 2,
+    "effects": [
+      [
+        "write",
+        "smart_follow",
+        "queue",
+        {
+          "7": {
+            "attempts": 0,
+            "created_at": "2026-10-06T00:00:01+00:00",
+            "filters": [
+              "720"
+            ],
+            "last_checked_at": "2026-10-06T00:00:02+00:00",
+            "last_message": "等待资源",
+            "mikan_bangumi_id": 7,
+            "requirements": "1080p 中文",
+            "title": "番剧"
+          },
+          "8": {
+            "attempts": 2,
+            "created_at": "old",
+            "extension": {
+              "keep": true
+            },
+            "filters": [
+              "720"
+            ],
+            "last_checked_at": "yesterday",
+            "last_message": "等待",
+            "mikan_bangumi_id": 7,
+            "requirements": "1080p",
+            "title": "番剧"
+          }
+        }
+      ]
+    ],
+    "error": null,
+    "result": {
+      "attempts": 0,
+      "created_at": "2026-10-06T00:00:01+00:00",
+      "filters": [
+        "720"
+      ],
+      "last_checked_at": "2026-10-06T00:00:02+00:00",
+      "last_message": "等待资源",
+      "mikan_bangumi_id": 7,
+      "requirements": "1080p 中文",
+      "title": "番剧"
+    },
+    "stored": {
+      "7": {
+        "attempts": 0,
+        "created_at": "2026-10-06T00:00:01+00:00",
+        "filters": [
+          "720"
+        ],
+        "last_checked_at": "2026-10-06T00:00:02+00:00",
+        "last_message": "等待资源",
+        "mikan_bangumi_id": 7,
+        "requirements": "1080p 中文",
+        "title": "番剧"
+      },
+      "8": {
+        "attempts": 2,
+        "created_at": "old",
+        "extension": {
+          "keep": true
+        },
+        "filters": [
+          "720"
+        ],
+        "last_checked_at": "yesterday",
+        "last_message": "等待",
+        "mikan_bangumi_id": 7,
+        "requirements": "1080p",
+        "title": "番剧"
+      }
+    }
+  },
+  "process-bad-attempts-aborts": {
+    "clock_calls": 0,
+    "effects": [],
+    "error": "ValueError: invalid literal for int() with base 10: 'bad'",
+    "result": null,
+    "stored": {
+      "7": {
+        "attempts": "bad",
+        "created_at": "old",
+        "extension": {
+          "keep": true
+        },
+        "filters": [
+          "720"
+        ],
+        "last_checked_at": "yesterday",
+        "last_message": "等待",
+        "mikan_bangumi_id": 7,
+        "requirements": "1080p",
+        "title": "番剧"
+      }
+    }
+  },
+  "process-bad-next-check-aborts": {
+    "clock_calls": 0,
+    "effects": [],
+    "error": "ValueError: could not convert string to float: 'bad'",
+    "result": null,
+    "stored": {
+      "7": {
+        "attempts": 2,
+        "created_at": "old",
+        "extension": {
+          "keep": true
+        },
+        "filters": [
+          "720"
+        ],
+        "last_checked_at": "yesterday",
+        "last_message": "等待",
+        "mikan_bangumi_id": 7,
+        "next_check_ts": "bad",
+        "requirements": "1080p",
+        "title": "番剧"
+      }
+    }
+  },
+  "process-default-requirements-filters": {
+    "clock_calls": 0,
+    "effects": [
+      [
+        "default-requirements"
+      ],
+      [
+        "default-filters"
+      ],
+      [
+        "subscribe",
+        {
+          "auto_select": true,
+          "dry_run": false,
+          "filters": [
+            "720",
+            "RAW"
+          ],
+          "mikan_bangumi_id": 7,
+          "queue_if_waiting": false,
+          "requirements": "1080p 中文"
+        }
+      ],
+      [
+        "write",
+        "smart_follow",
+        "queue",
+        {}
+      ]
+    ],
+    "error": null,
+    "result": {
+      "checked": 1,
+      "errors": [],
+      "submitted": 1,
+      "waiting": 0
+    },
+    "stored": {}
+  },
+  "process-duplicate-0": {
+    "clock_calls": 0,
+    "effects": [
+      [
+        "subscribe",
+        {
+          "auto_select": true,
+          "dry_run": false,
+          "filters": [
+            "720"
+          ],
+          "mikan_bangumi_id": 7,
+          "queue_if_waiting": false,
+          "requirements": "1080p"
+        }
+      ],
+      [
+        "write",
+        "smart_follow",
+        "queue",
+        {}
+      ]
+    ],
+    "error": null,
+    "result": {
+      "checked": 1,
+      "errors": [],
+      "submitted": 0,
+      "waiting": 0
+    },
+    "stored": {}
+  },
+  "process-duplicate-1": {
+    "clock_calls": 0,
+    "effects": [
+      [
+        "subscribe",
+        {
+          "auto_select": true,
+          "dry_run": false,
+          "filters": [
+            "720"
+          ],
+          "mikan_bangumi_id": 7,
+          "queue_if_waiting": false,
+          "requirements": "1080p"
+        }
+      ],
+      [
+        "write",
+        "smart_follow",
+        "queue",
+        {}
+      ]
+    ],
+    "error": null,
+    "result": {
+      "checked": 1,
+      "errors": [],
+      "submitted": 0,
+      "waiting": 0
+    },
+    "stored": {}
+  },
+  "process-duplicate-2": {
+    "clock_calls": 0,
+    "effects": [
+      [
+        "subscribe",
+        {
+          "auto_select": true,
+          "dry_run": false,
+          "filters": [
+            "720"
+          ],
+          "mikan_bangumi_id": 7,
+          "queue_if_waiting": false,
+          "requirements": "1080p"
+        }
+      ],
+      [
+        "write",
+        "smart_follow",
+        "queue",
+        {}
+      ]
+    ],
+    "error": null,
+    "result": {
+      "checked": 1,
+      "errors": [],
+      "submitted": 0,
+      "waiting": 0
+    },
+    "stored": {}
+  },
+  "process-empty": {
+    "clock_calls": 0,
+    "effects": [],
+    "error": null,
+    "result": {
+      "checked": 0,
+      "errors": [],
+      "submitted": 0,
+      "waiting": 0
+    },
+    "stored": null
+  },
+  "process-errors-first-five": {
+    "clock_calls": 7,
+    "effects": [
+      [
+        "subscribe",
+        {
+          "auto_select": true,
+          "dry_run": false,
+          "filters": [
+            "720"
+          ],
+          "mikan_bangumi_id": 1,
+          "queue_if_waiting": false,
+          "requirements": "1080p"
+        }
+      ],
+      [
+        "subscribe",
+        {
+          "auto_select": true,
+          "dry_run": false,
+          "filters": [
+            "720"
+          ],
+          "mikan_bangumi_id": 2,
+          "queue_if_waiting": false,
+          "requirements": "1080p"
+        }
+      ],
+      [
+        "subscribe",
+        {
+          "auto_select": true,
+          "dry_run": false,
+          "filters": [
+            "720"
+          ],
+          "mikan_bangumi_id": 3,
+          "queue_if_waiting": false,
+          "requirements": "1080p"
+        }
+      ],
+      [
+        "subscribe",
+        {
+          "auto_select": true,
+          "dry_run": false,
+          "filters": [
+            "720"
+          ],
+          "mikan_bangumi_id": 4,
+          "queue_if_waiting": false,
+          "requirements": "1080p"
+        }
+      ],
+      [
+        "subscribe",
+        {
+          "auto_select": true,
+          "dry_run": false,
+          "filters": [
+            "720"
+          ],
+          "mikan_bangumi_id": 5,
+          "queue_if_waiting": false,
+          "requirements": "1080p"
+        }
+      ],
+      [
+        "subscribe",
+        {
+          "auto_select": true,
+          "dry_run": false,
+          "filters": [
+            "720"
+          ],
+          "mikan_bangumi_id": 6,
+          "queue_if_waiting": false,
+          "requirements": "1080p"
+        }
+      ],
+      [
+        "subscribe",
+        {
+          "auto_select": true,
+          "dry_run": false,
+          "filters": [
+            "720"
+          ],
+          "mikan_bangumi_id": 7,
+          "queue_if_waiting": false,
+          "requirements": "1080p"
+        }
+      ],
+      [
+        "write",
+        "smart_follow",
+        "queue",
+        {
+          "1": {
+            "attempts": 3,
+            "created_at": "old",
+            "extension": {
+              "keep": true
+            },
+            "filters": [
+              "720"
+            ],
+            "last_checked_at": "2026-10-06T00:00:01+00:00",
+            "last_message": "RuntimeError: fail-1",
+            "mikan_bangumi_id": 1,
+            "next_check_ts": 1000540.0,
+            "requirements": "1080p",
+            "title": "番剧"
+          },
+          "2": {
+            "attempts": 3,
+            "created_at": "old",
+            "extension": {
+              "keep": true
+            },
+            "filters": [
+              "720"
+            ],
+            "last_checked_at": "2026-10-06T00:00:02+00:00",
+            "last_message": "RuntimeError: fail-2",
+            "mikan_bangumi_id": 2,
+            "next_check_ts": 1000540.0,
+            "requirements": "1080p",
+            "title": "番剧"
+          },
+          "3": {
+            "attempts": 3,
+            "created_at": "old",
+            "extension": {
+              "keep": true
+            },
+            "filters": [
+              "720"
+            ],
+            "last_checked_at": "2026-10-06T00:00:03+00:00",
+            "last_message": "RuntimeError: fail-3",
+            "mikan_bangumi_id": 3,
+            "next_check_ts": 1000540.0,
+            "requirements": "1080p",
+            "title": "番剧"
+          },
+          "4": {
+            "attempts": 3,
+            "created_at": "old",
+            "extension": {
+              "keep": true
+            },
+            "filters": [
+              "720"
+            ],
+            "last_checked_at": "2026-10-06T00:00:04+00:00",
+            "last_message": "RuntimeError: fail-4",
+            "mikan_bangumi_id": 4,
+            "next_check_ts": 1000540.0,
+            "requirements": "1080p",
+            "title": "番剧"
+          },
+          "5": {
+            "attempts": 3,
+            "created_at": "old",
+            "extension": {
+              "keep": true
+            },
+            "filters": [
+              "720"
+            ],
+            "last_checked_at": "2026-10-06T00:00:05+00:00",
+            "last_message": "RuntimeError: fail-5",
+            "mikan_bangumi_id": 5,
+            "next_check_ts": 1000540.0,
+            "requirements": "1080p",
+            "title": "番剧"
+          },
+          "6": {
+            "attempts": 3,
+            "created_at": "old",
+            "extension": {
+              "keep": true
+            },
+            "filters": [
+              "720"
+            ],
+            "last_checked_at": "2026-10-06T00:00:06+00:00",
+            "last_message": "RuntimeError: fail-6",
+            "mikan_bangumi_id": 6,
+            "next_check_ts": 1000540.0,
+            "requirements": "1080p",
+            "title": "番剧"
+          },
+          "7": {
+            "attempts": 3,
+            "created_at": "old",
+            "extension": {
+              "keep": true
+            },
+            "filters": [
+              "720"
+            ],
+            "last_checked_at": "2026-10-06T00:00:07+00:00",
+            "last_message": "RuntimeError: fail-7",
+            "mikan_bangumi_id": 7,
+            "next_check_ts": 1000540.0,
+            "requirements": "1080p",
+            "title": "番剧"
+          }
+        }
+      ]
+    ],
+    "error": null,
+    "result": {
+      "checked": 7,
+      "errors": [
+        "RuntimeError: fail-1",
+        "RuntimeError: fail-2",
+        "RuntimeError: fail-3",
+        "RuntimeError: fail-4",
+        "RuntimeError: fail-5"
+      ],
+      "submitted": 0,
+      "waiting": 0
+    },
+    "stored": {
+      "1": {
+        "attempts": 3,
+        "created_at": "old",
+        "extension": {
+          "keep": true
+        },
+        "filters": [
+          "720"
+        ],
+        "last_checked_at": "2026-10-06T00:00:01+00:00",
+        "last_message": "RuntimeError: fail-1",
+        "mikan_bangumi_id": 1,
+        "next_check_ts": 1000540.0,
+        "requirements": "1080p",
+        "title": "番剧"
+      },
+      "2": {
+        "attempts": 3,
+        "created_at": "old",
+        "extension": {
+          "keep": true
+        },
+        "filters": [
+          "720"
+        ],
+        "last_checked_at": "2026-10-06T00:00:02+00:00",
+        "last_message": "RuntimeError: fail-2",
+        "mikan_bangumi_id": 2,
+        "next_check_ts": 1000540.0,
+        "requirements": "1080p",
+        "title": "番剧"
+      },
+      "3": {
+        "attempts": 3,
+        "created_at": "old",
+        "extension": {
+          "keep": true
+        },
+        "filters": [
+          "720"
+        ],
+        "last_checked_at": "2026-10-06T00:00:03+00:00",
+        "last_message": "RuntimeError: fail-3",
+        "mikan_bangumi_id": 3,
+        "next_check_ts": 1000540.0,
+        "requirements": "1080p",
+        "title": "番剧"
+      },
+      "4": {
+        "attempts": 3,
+        "created_at": "old",
+        "extension": {
+          "keep": true
+        },
+        "filters": [
+          "720"
+        ],
+        "last_checked_at": "2026-10-06T00:00:04+00:00",
+        "last_message": "RuntimeError: fail-4",
+        "mikan_bangumi_id": 4,
+        "next_check_ts": 1000540.0,
+        "requirements": "1080p",
+        "title": "番剧"
+      },
+      "5": {
+        "attempts": 3,
+        "created_at": "old",
+        "extension": {
+          "keep": true
+        },
+        "filters": [
+          "720"
+        ],
+        "last_checked_at": "2026-10-06T00:00:05+00:00",
+        "last_message": "RuntimeError: fail-5",
+        "mikan_bangumi_id": 5,
+        "next_check_ts": 1000540.0,
+        "requirements": "1080p",
+        "title": "番剧"
+      },
+      "6": {
+        "attempts": 3,
+        "created_at": "old",
+        "extension": {
+          "keep": true
+        },
+        "filters": [
+          "720"
+        ],
+        "last_checked_at": "2026-10-06T00:00:06+00:00",
+        "last_message": "RuntimeError: fail-6",
+        "mikan_bangumi_id": 6,
+        "next_check_ts": 1000540.0,
+        "requirements": "1080p",
+        "title": "番剧"
+      },
+      "7": {
+        "attempts": 3,
+        "created_at": "old",
+        "extension": {
+          "keep": true
+        },
+        "filters": [
+          "720"
+        ],
+        "last_checked_at": "2026-10-06T00:00:07+00:00",
+        "last_message": "RuntimeError: fail-7",
+        "mikan_bangumi_id": 7,
+        "next_check_ts": 1000540.0,
+        "requirements": "1080p",
+        "title": "番剧"
+      }
+    }
+  },
+  "process-failure-retry": {
+    "clock_calls": 1,
+    "effects": [
+      [
+        "subscribe",
+        {
+          "auto_select": true,
+          "dry_run": false,
+          "filters": [
+            "720"
+          ],
+          "mikan_bangumi_id": 7,
+          "queue_if_waiting": false,
+          "requirements": "1080p"
+        }
+      ],
+      [
+        "write",
+        "smart_follow",
+        "queue",
+        {
+          "7": {
+            "attempts": 3,
+            "created_at": "old",
+            "extension": {
+              "keep": true
+            },
+            "filters": [
+              "720"
+            ],
+            "last_checked_at": "2026-10-06T00:00:01+00:00",
+            "last_message": "RuntimeError: failure",
+            "mikan_bangumi_id": 7,
+            "next_check_ts": 1000540.0,
+            "requirements": "1080p",
+            "title": "番剧"
+          }
+        }
+      ]
+    ],
+    "error": null,
+    "result": {
+      "checked": 1,
+      "errors": [
+        "RuntimeError: failure"
+      ],
+      "submitted": 0,
+      "waiting": 0
+    },
+    "stored": {
+      "7": {
+        "attempts": 3,
+        "created_at": "old",
+        "extension": {
+          "keep": true
+        },
+        "filters": [
+          "720"
+        ],
+        "last_checked_at": "2026-10-06T00:00:01+00:00",
+        "last_message": "RuntimeError: failure",
+        "mikan_bangumi_id": 7,
+        "next_check_ts": 1000540.0,
+        "requirements": "1080p",
+        "title": "番剧"
+      }
+    }
+  },
+  "process-future-skip": {
+    "clock_calls": 0,
+    "effects": [],
+    "error": null,
+    "result": {
+      "checked": 0,
+      "errors": [],
+      "submitted": 0,
+      "waiting": 0
+    },
+    "stored": {
+      "7": {
+        "attempts": 2,
+        "created_at": "old",
+        "extension": {
+          "keep": true
+        },
+        "filters": [
+          "720"
+        ],
+        "last_checked_at": "yesterday",
+        "last_message": "等待",
+        "mikan_bangumi_id": 7,
+        "next_check_ts": 1000001,
+        "requirements": "1080p",
+        "title": "番剧"
+      }
+    }
+  },
+  "process-invalid-entry-cleanup": {
+    "clock_calls": 0,
+    "effects": [
+      [
+        "subscribe",
+        {
+          "auto_select": true,
+          "dry_run": false,
+          "filters": [
+            "720"
+          ],
+          "mikan_bangumi_id": 7,
+          "queue_if_waiting": false,
+          "requirements": "1080p"
+        }
+      ],
+      [
+        "write",
+        "smart_follow",
+        "queue",
+        {}
+      ]
+    ],
+    "error": null,
+    "result": {
+      "checked": 1,
+      "errors": [],
+      "submitted": 1,
+      "waiting": 0
+    },
+    "stored": {}
+  },
+  "process-one-limit": {
+    "clock_calls": 0,
+    "effects": [
+      [
+        "subscribe",
+        {
+          "auto_select": true,
+          "dry_run": false,
+          "filters": [
+            "720"
+          ],
+          "mikan_bangumi_id": 7,
+          "queue_if_waiting": false,
+          "requirements": "1080p"
+        }
+      ],
+      [
+        "write",
+        "smart_follow",
+        "queue",
+        {
+          "8": {
+            "attempts": 2,
+            "created_at": "new",
+            "extension": {
+              "keep": true
+            },
+            "filters": [
+              "720"
+            ],
+            "last_checked_at": "yesterday",
+            "last_message": "等待",
+            "mikan_bangumi_id": 8,
+            "requirements": "1080p",
+            "title": "番剧"
+          },
+          "bad": null
+        }
+      ]
+    ],
+    "error": null,
+    "result": {
+      "checked": 1,
+      "errors": [],
+      "submitted": 1,
+      "waiting": 0
+    },
+    "stored": {
+      "8": {
+        "attempts": 2,
+        "created_at": "new",
+        "extension": {
+          "keep": true
+        },
+        "filters": [
+          "720"
+        ],
+        "last_checked_at": "yesterday",
+        "last_message": "等待",
+        "mikan_bangumi_id": 8,
+        "requirements": "1080p",
+        "title": "番剧"
+      },
+      "bad": null
+    }
+  },
+  "process-retry-cap": {
+    "clock_calls": 1,
+    "effects": [
+      [
+        "subscribe",
+        {
+          "auto_select": true,
+          "dry_run": false,
+          "filters": [
+            "720"
+          ],
+          "mikan_bangumi_id": 7,
+          "queue_if_waiting": false,
+          "requirements": "1080p"
+        }
+      ],
+      [
+        "write",
+        "smart_follow",
+        "queue",
+        {
+          "7": {
+            "attempts": 31,
+            "created_at": "old",
+            "extension": {
+              "keep": true
+            },
+            "filters": [
+              "720"
+            ],
+            "last_checked_at": "2026-10-06T00:00:01+00:00",
+            "last_message": "RuntimeError: failure",
+            "mikan_bangumi_id": 7,
+            "next_check_ts": 1001800.0,
+            "requirements": "1080p",
+            "title": "番剧"
+          }
+        }
+      ]
+    ],
+    "error": null,
+    "result": {
+      "checked": 1,
+      "errors": [
+        "RuntimeError: failure"
+      ],
+      "submitted": 0,
+      "waiting": 0
+    },
+    "stored": {
+      "7": {
+        "attempts": 31,
+        "created_at": "old",
+        "extension": {
+          "keep": true
+        },
+        "filters": [
+          "720"
+        ],
+        "last_checked_at": "2026-10-06T00:00:01+00:00",
+        "last_message": "RuntimeError: failure",
+        "mikan_bangumi_id": 7,
+        "next_check_ts": 1001800.0,
+        "requirements": "1080p",
+        "title": "番剧"
+      }
+    }
+  },
+  "process-submit": {
+    "clock_calls": 0,
+    "effects": [
+      [
+        "subscribe",
+        {
+          "auto_select": true,
+          "dry_run": false,
+          "filters": [
+            "720"
+          ],
+          "mikan_bangumi_id": 7,
+          "queue_if_waiting": false,
+          "requirements": "1080p"
+        }
+      ],
+      [
+        "write",
+        "smart_follow",
+        "queue",
+        {}
+      ]
+    ],
+    "error": null,
+    "result": {
+      "checked": 1,
+      "errors": [],
+      "submitted": 1,
+      "waiting": 0
+    },
+    "stored": {}
+  },
+  "process-waiting": {
+    "clock_calls": 1,
+    "effects": [
+      [
+        "subscribe",
+        {
+          "auto_select": true,
+          "dry_run": false,
+          "filters": [
+            "720"
+          ],
+          "mikan_bangumi_id": 7,
+          "queue_if_waiting": false,
+          "requirements": "1080p"
+        }
+      ],
+      [
+        "write",
+        "smart_follow",
+        "queue",
+        {
+          "7": {
+            "attempts": 3,
+            "created_at": "old",
+            "extension": {
+              "keep": true
+            },
+            "filters": [
+              "720"
+            ],
+            "last_checked_at": "2026-10-06T00:00:01+00:00",
+            "last_message": "仍在等待",
+            "mikan_bangumi_id": 7,
+            "next_check_ts": 1000180.0,
+            "requirements": "1080p",
+            "title": "番剧"
+          }
+        }
+      ]
+    ],
+    "error": null,
+    "result": {
+      "checked": 1,
+      "errors": [],
+      "submitted": 0,
+      "waiting": 1
+    },
+    "stored": {
+      "7": {
+        "attempts": 3,
+        "created_at": "old",
+        "extension": {
+          "keep": true
+        },
+        "filters": [
+          "720"
+        ],
+        "last_checked_at": "2026-10-06T00:00:01+00:00",
+        "last_message": "仍在等待",
+        "mikan_bangumi_id": 7,
+        "next_check_ts": 1000180.0,
+        "requirements": "1080p",
+        "title": "番剧"
+      }
+    }
+  },
+  "process-zero-limit-no-cleanup": {
+    "clock_calls": 0,
+    "effects": [],
+    "error": null,
+    "result": {
+      "checked": 0,
+      "errors": [],
+      "submitted": 0,
+      "waiting": 0
+    },
+    "stored": {
+      "7": {
+        "attempts": 2,
+        "created_at": "old",
+        "extension": {
+          "keep": true
+        },
+        "filters": [
+          "720"
+        ],
+        "last_checked_at": "yesterday",
+        "last_message": "等待",
+        "mikan_bangumi_id": 7,
+        "requirements": "1080p",
+        "title": "番剧"
+      },
+      "bad": null
+    }
+  },
+  "public-empty": {
+    "clock_calls": 0,
+    "effects": [],
+    "error": null,
+    "result": [],
+    "stored": null
+  },
+  "public-existing": {
+    "clock_calls": 0,
+    "effects": [],
+    "error": null,
+    "result": [
+      {
+        "created_at": "old",
+        "last_checked_at": "yesterday",
+        "last_message": "等待",
+        "mikan_bangumi_id": 7,
+        "requirements": "1080p",
+        "title": "番剧"
+      }
+    ],
+    "stored": {
+      "7": {
+        "attempts": 2,
+        "created_at": "old",
+        "extension": {
+          "keep": true
+        },
+        "filters": [
+          "720"
+        ],
+        "last_checked_at": "yesterday",
+        "last_message": "等待",
+        "mikan_bangumi_id": 7,
+        "requirements": "1080p",
+        "title": "番剧"
+      }
+    }
+  },
+  "public-future": {
+    "clock_calls": 0,
+    "effects": [],
+    "error": null,
+    "result": [
+      {
+        "created_at": "old",
+        "last_checked_at": "yesterday",
+        "last_message": "等待",
+        "mikan_bangumi_id": 7,
+        "requirements": "1080p",
+        "title": "番剧"
+      }
+    ],
+    "stored": {
+      "7": {
+        "attempts": 2,
+        "created_at": "old",
+        "extension": {
+          "keep": true
+        },
+        "filters": [
+          "720"
+        ],
+        "last_checked_at": "yesterday",
+        "last_message": "等待",
+        "mikan_bangumi_id": 7,
+        "next_check_ts": 1000001,
+        "requirements": "1080p",
+        "title": "番剧"
+      }
+    }
+  },
+  "public-list": {
+    "clock_calls": 0,
+    "effects": [],
+    "error": null,
+    "result": [],
+    "stored": []
+  },
+  "public-mixed": {
+    "clock_calls": 0,
+    "effects": [],
+    "error": null,
+    "result": [
+      {
+        "created_at": "old",
+        "last_checked_at": "yesterday",
+        "last_message": "等待",
+        "mikan_bangumi_id": 7,
+        "requirements": "1080p",
+        "title": "番剧"
+      },
+      {
+        "created_at": "new",
+        "last_checked_at": "yesterday",
+        "last_message": "等待",
+        "mikan_bangumi_id": 8,
+        "requirements": "1080p",
+        "title": "番剧"
+      }
+    ],
+    "stored": {
+      "7": {
+        "attempts": 2,
+        "created_at": "old",
+        "extension": {
+          "keep": true
+        },
+        "filters": [
+          "720"
+        ],
+        "last_checked_at": "yesterday",
+        "last_message": "等待",
+        "mikan_bangumi_id": 7,
+        "requirements": "1080p",
+        "title": "番剧"
+      },
+      "8": {
+        "attempts": 2,
+        "created_at": "new",
+        "extension": {
+          "keep": true
+        },
+        "filters": [
+          "720"
+        ],
+        "last_checked_at": "yesterday",
+        "last_message": "等待",
+        "mikan_bangumi_id": 8,
+        "requirements": "1080p",
+        "title": "番剧"
+      },
+      "bad": null
+    }
+  },
+  "public-partial": {
+    "clock_calls": 0,
+    "effects": [],
+    "error": null,
+    "result": [
+      {
+        "created_at": null,
+        "last_checked_at": null,
+        "last_message": null,
+        "mikan_bangumi_id": null,
+        "requirements": null,
+        "title": "partial"
+      },
+      {
+        "created_at": "",
+        "last_checked_at": null,
+        "last_message": null,
+        "mikan_bangumi_id": null,
+        "requirements": null,
+        "title": null
+      }
+    ],
+    "stored": {
+      "7": {
+        "title": "partial"
+      },
+      "8": {
+        "created_at": "",
+        "requirements": null
+      }
+    }
+  },
+  "public-scalar": {
+    "clock_calls": 0,
+    "effects": [],
+    "error": null,
+    "result": [],
+    "stored": "invalid"
+  },
+  "read-empty": {
+    "clock_calls": 0,
+    "effects": [],
+    "error": null,
+    "result": {},
+    "stored": null
+  },
+  "read-existing": {
+    "clock_calls": 0,
+    "effects": [],
+    "error": null,
+    "result": {
+      "7": {
+        "attempts": 2,
+        "created_at": "old",
+        "extension": {
+          "keep": true
+        },
+        "filters": [
+          "720"
+        ],
+        "last_checked_at": "yesterday",
+        "last_message": "等待",
+        "mikan_bangumi_id": 7,
+        "requirements": "1080p",
+        "title": "番剧"
+      }
+    },
+    "stored": {
+      "7": {
+        "attempts": 2,
+        "created_at": "old",
+        "extension": {
+          "keep": true
+        },
+        "filters": [
+          "720"
+        ],
+        "last_checked_at": "yesterday",
+        "last_message": "等待",
+        "mikan_bangumi_id": 7,
+        "requirements": "1080p",
+        "title": "番剧"
+      }
+    }
+  },
+  "read-future": {
+    "clock_calls": 0,
+    "effects": [],
+    "error": null,
+    "result": {
+      "7": {
+        "attempts": 2,
+        "created_at": "old",
+        "extension": {
+          "keep": true
+        },
+        "filters": [
+          "720"
+        ],
+        "last_checked_at": "yesterday",
+        "last_message": "等待",
+        "mikan_bangumi_id": 7,
+        "next_check_ts": 1000001,
+        "requirements": "1080p",
+        "title": "番剧"
+      }
+    },
+    "stored": {
+      "7": {
+        "attempts": 2,
+        "created_at": "old",
+        "extension": {
+          "keep": true
+        },
+        "filters": [
+          "720"
+        ],
+        "last_checked_at": "yesterday",
+        "last_message": "等待",
+        "mikan_bangumi_id": 7,
+        "next_check_ts": 1000001,
+        "requirements": "1080p",
+        "title": "番剧"
+      }
+    }
+  },
+  "read-list": {
+    "clock_calls": 0,
+    "effects": [],
+    "error": null,
+    "result": {},
+    "stored": []
+  },
+  "read-mixed": {
+    "clock_calls": 0,
+    "effects": [],
+    "error": null,
+    "result": {
+      "7": {
+        "attempts": 2,
+        "created_at": "old",
+        "extension": {
+          "keep": true
+        },
+        "filters": [
+          "720"
+        ],
+        "last_checked_at": "yesterday",
+        "last_message": "等待",
+        "mikan_bangumi_id": 7,
+        "requirements": "1080p",
+        "title": "番剧"
+      },
+      "8": {
+        "attempts": 2,
+        "created_at": "new",
+        "extension": {
+          "keep": true
+        },
+        "filters": [
+          "720"
+        ],
+        "last_checked_at": "yesterday",
+        "last_message": "等待",
+        "mikan_bangumi_id": 8,
+        "requirements": "1080p",
+        "title": "番剧"
+      },
+      "bad": null
+    },
+    "stored": {
+      "7": {
+        "attempts": 2,
+        "created_at": "old",
+        "extension": {
+          "keep": true
+        },
+        "filters": [
+          "720"
+        ],
+        "last_checked_at": "yesterday",
+        "last_message": "等待",
+        "mikan_bangumi_id": 7,
+        "requirements": "1080p",
+        "title": "番剧"
+      },
+      "8": {
+        "attempts": 2,
+        "created_at": "new",
+        "extension": {
+          "keep": true
+        },
+        "filters": [
+          "720"
+        ],
+        "last_checked_at": "yesterday",
+        "last_message": "等待",
+        "mikan_bangumi_id": 8,
+        "requirements": "1080p",
+        "title": "番剧"
+      },
+      "bad": null
+    }
+  },
+  "read-partial": {
+    "clock_calls": 0,
+    "effects": [],
+    "error": null,
+    "result": {
+      "7": {
+        "title": "partial"
+      },
+      "8": {
+        "created_at": "",
+        "requirements": null
+      }
+    },
+    "stored": {
+      "7": {
+        "title": "partial"
+      },
+      "8": {
+        "created_at": "",
+        "requirements": null
+      }
+    }
+  },
+  "read-scalar": {
+    "clock_calls": 0,
+    "effects": [],
+    "error": null,
+    "result": {},
+    "stored": "invalid"
+  },
+  "save-explicit-replacement": {
+    "clock_calls": 0,
+    "effects": [
+      [
+        "write",
+        "smart_follow",
+        "queue",
+        {
+          "9": {
+            "title": "replacement"
+          }
+        }
+      ]
+    ],
+    "error": null,
+    "result": null,
+    "stored": {
+      "9": {
+        "title": "replacement"
+      }
+    }
+  },
+  "waiting-candidates-limit-eight": {
+    "clock_calls": 2,
+    "effects": [
+      [
+        "begin-commit"
+      ],
+      [
+        "write",
+        "smart_follow",
+        "queue",
+        {
+          "7": {
+            "attempts": 0,
+            "created_at": "2026-10-06T00:00:01+00:00",
+            "filters": [
+              "720"
+            ],
+            "last_checked_at": "2026-10-06T00:00:02+00:00",
+            "last_message": "当前还没有任意满足资源要求的可用单集资源，已等待后续字幕组更新。原因",
+            "mikan_bangumi_id": 7,
+            "requirements": "1080p 中文",
+            "title": "番剧"
+          }
+        }
+      ]
+    ],
+    "error": null,
+    "result": {
+      "auto_select": true,
+      "candidates": [
+        {
+          "acceptable": null,
+          "acceptable_count": null,
+          "acceptable_items": null,
+          "acceptable_titles": null,
+          "error": null,
+          "first_episode": null,
+          "group_id": 0,
+          "group_name": "0",
+          "initial_episode_count": null,
+          "initial_episodes": null,
+          "initial_missing_after_start": null,
+          "initial_start_episode": null,
+          "latest_episode": null,
+          "reasons": null,
+          "rejected_examples": null,
+          "score": 0,
+          "special_episode_count": null,
+          "target_episode": null
+        },
+        {
+          "acceptable": null,
+          "acceptable_count": null,
+          "acceptable_items": null,
+          "acceptable_titles": null,
+          "error": null,
+          "first_episode": null,
+          "group_id": 1,
+          "group_name": "1",
+          "initial_episode_count": null,
+          "initial_episodes": null,
+          "initial_missing_after_start": null,
+          "initial_start_episode": null,
+          "latest_episode": null,
+          "reasons": null,
+          "rejected_examples": null,
+          "score": 1,
+          "special_episode_count": null,
+          "target_episode": null
+        },
+        {
+          "acceptable": null,
+          "acceptable_count": null,
+          "acceptable_items": null,
+          "acceptable_titles": null,
+          "error": null,
+          "first_episode": null,
+          "group_id": 2,
+          "group_name": "2",
+          "initial_episode_count": null,
+          "initial_episodes": null,
+          "initial_missing_after_start": null,
+          "initial_start_episode": null,
+          "latest_episode": null,
+          "reasons": null,
+          "rejected_examples": null,
+          "score": 2,
+          "special_episode_count": null,
+          "target_episode": null
+        },
+        {
+          "acceptable": null,
+          "acceptable_count": null,
+          "acceptable_items": null,
+          "acceptable_titles": null,
+          "error": null,
+          "first_episode": null,
+          "group_id": 3,
+          "group_name": "3",
+          "initial_episode_count": null,
+          "initial_episodes": null,
+          "initial_missing_after_start": null,
+          "initial_start_episode": null,
+          "latest_episode": null,
+          "reasons": null,
+          "rejected_examples": null,
+          "score": 3,
+          "special_episode_count": null,
+          "target_episode": null
+        },
+        {
+          "acceptable": null,
+          "acceptable_count": null,
+          "acceptable_items": null,
+          "acceptable_titles": null,
+          "error": null,
+          "first_episode": null,
+          "group_id": 4,
+          "group_name": "4",
+          "initial_episode_count": null,
+          "initial_episodes": null,
+          "initial_missing_after_start": null,
+          "initial_start_episode": null,
+          "latest_episode": null,
+          "reasons": null,
+          "rejected_examples": null,
+          "score": 4,
+          "special_episode_count": null,
+          "target_episode": null
+        },
+        {
+          "acceptable": null,
+          "acceptable_count": null,
+          "acceptable_items": null,
+          "acceptable_titles": null,
+          "error": null,
+          "first_episode": null,
+          "group_id": 5,
+          "group_name": "5",
+          "initial_episode_count": null,
+          "initial_episodes": null,
+          "initial_missing_after_start": null,
+          "initial_start_episode": null,
+          "latest_episode": null,
+          "reasons": null,
+          "rejected_examples": null,
+          "score": 5,
+          "special_episode_count": null,
+          "target_episode": null
+        },
+        {
+          "acceptable": null,
+          "acceptable_count": null,
+          "acceptable_items": null,
+          "acceptable_titles": null,
+          "error": null,
+          "first_episode": null,
+          "group_id": 6,
+          "group_name": "6",
+          "initial_episode_count": null,
+          "initial_episodes": null,
+          "initial_missing_after_start": null,
+          "initial_start_episode": null,
+          "latest_episode": null,
+          "reasons": null,
+          "rejected_examples": null,
+          "score": 6,
+          "special_episode_count": null,
+          "target_episode": null
+        },
+        {
+          "acceptable": null,
+          "acceptable_count": null,
+          "acceptable_items": null,
+          "acceptable_titles": null,
+          "error": null,
+          "first_episode": null,
+          "group_id": 7,
+          "group_name": "7",
+          "initial_episode_count": null,
+          "initial_episodes": null,
+          "initial_missing_after_start": null,
+          "initial_start_episode": null,
+          "latest_episode": null,
+          "reasons": null,
+          "rejected_examples": null,
+          "score": 7,
+          "special_episode_count": null,
+          "target_episode": null
+        }
+      ],
+      "dry_run": false,
+      "filters": [
+        "720"
+      ],
+      "message": "当前还没有任意满足资源要求的可用单集资源，已等待后续字幕组更新。原因",
+      "mikan": {
+        "bangumi": {
+          "id": 101
+        },
+        "fallback_group": false,
+        "group": null,
+        "id": 7,
+        "requested_group": null,
+        "title": "番剧"
+      },
+      "ok": true,
+      "parse_errors": [],
+      "queue_item": {
+        "attempts": 0,
+        "created_at": "2026-10-06T00:00:01+00:00",
+        "filters": [
+          "720"
+        ],
+        "last_checked_at": "2026-10-06T00:00:02+00:00",
+        "last_message": "当前还没有任意满足资源要求的可用单集资源，已等待后续字幕组更新。原因",
+        "mikan_bangumi_id": 7,
+        "requirements": "1080p 中文",
+        "title": "番剧"
+      },
+      "queued": true,
+      "requirements": "1080p 中文",
+      "waiting": true
+    },
+    "stored": {
+      "7": {
+        "attempts": 0,
+        "created_at": "2026-10-06T00:00:01+00:00",
+        "filters": [
+          "720"
+        ],
+        "last_checked_at": "2026-10-06T00:00:02+00:00",
+        "last_message": "当前还没有任意满足资源要求的可用单集资源，已等待后续字幕组更新。原因",
+        "mikan_bangumi_id": 7,
+        "requirements": "1080p 中文",
+        "title": "番剧"
+      }
+    }
+  },
+  "waiting-dry-run": {
+    "clock_calls": 0,
+    "effects": [],
+    "error": null,
+    "result": {
+      "auto_select": true,
+      "candidates": [],
+      "dry_run": true,
+      "filters": [
+        "720"
+      ],
+      "message": "dry_run: 当前还没有任意满足资源要求的可用单集资源，已等待后续字幕组更新。原因",
+      "mikan": {
+        "bangumi": {
+          "id": 101
+        },
+        "fallback_group": false,
+        "group": null,
+        "id": 7,
+        "requested_group": null,
+        "title": "番剧"
+      },
+      "ok": true,
+      "parse_errors": [],
+      "queue_item": null,
+      "queued": false,
+      "requirements": "1080p 中文",
+      "waiting": true
+    },
+    "stored": null
+  },
+  "waiting-no-queue": {
+    "clock_calls": 0,
+    "effects": [],
+    "error": null,
+    "result": {
+      "auto_select": true,
+      "candidates": [],
+      "dry_run": false,
+      "filters": [
+        "720"
+      ],
+      "message": "当前还没有任意满足资源要求的可用单集资源，已等待后续字幕组更新。原因",
+      "mikan": {
+        "bangumi": {
+          "id": 101
+        },
+        "fallback_group": false,
+        "group": null,
+        "id": 7,
+        "requested_group": null,
+        "title": "番剧"
+      },
+      "ok": true,
+      "parse_errors": [],
+      "queue_item": null,
+      "queued": false,
+      "requirements": "1080p 中文",
+      "waiting": true
+    },
+    "stored": null
+  },
+  "waiting-parse-errors": {
+    "clock_calls": 2,
+    "effects": [
+      [
+        "begin-commit"
+      ],
+      [
+        "write",
+        "smart_follow",
+        "queue",
+        {
+          "7": {
+            "attempts": 0,
+            "created_at": "2026-10-06T00:00:01+00:00",
+            "filters": [
+              "720"
+            ],
+            "last_checked_at": "2026-10-06T00:00:02+00:00",
+            "last_message": "当前还没有任意满足资源要求的可用单集资源，已等待后续字幕组更新。原因",
+            "mikan_bangumi_id": 7,
+            "requirements": "1080p 中文",
+            "title": "番剧"
+          }
+        }
+      ]
+    ],
+    "error": null,
+    "result": {
+      "auto_select": true,
+      "candidates": [],
+      "dry_run": false,
+      "filters": [
+        "720"
+      ],
+      "message": "当前还没有任意满足资源要求的可用单集资源，已等待后续字幕组更新。原因",
+      "mikan": {
+        "bangumi": {
+          "id": 101
+        },
+        "fallback_group": false,
+        "group": null,
+        "id": 7,
+        "requested_group": null,
+        "title": "番剧"
+      },
+      "ok": true,
+      "parse_errors": [
+        "parser failure"
+      ],
+      "queue_item": {
+        "attempts": 0,
+        "created_at": "2026-10-06T00:00:01+00:00",
+        "filters": [
+          "720"
+        ],
+        "last_checked_at": "2026-10-06T00:00:02+00:00",
+        "last_message": "当前还没有任意满足资源要求的可用单集资源，已等待后续字幕组更新。原因",
+        "mikan_bangumi_id": 7,
+        "requirements": "1080p 中文",
+        "title": "番剧"
+      },
+      "queued": true,
+      "requirements": "1080p 中文",
+      "waiting": true
+    },
+    "stored": {
+      "7": {
+        "attempts": 0,
+        "created_at": "2026-10-06T00:00:01+00:00",
+        "filters": [
+          "720"
+        ],
+        "last_checked_at": "2026-10-06T00:00:02+00:00",
+        "last_message": "当前还没有任意满足资源要求的可用单集资源，已等待后续字幕组更新。原因",
+        "mikan_bangumi_id": 7,
+        "requirements": "1080p 中文",
+        "title": "番剧"
+      }
+    }
+  },
+  "waiting-preserves-entry-creation": {
+    "clock_calls": 1,
+    "effects": [
+      [
+        "begin-commit"
+      ],
+      [
+        "write",
+        "smart_follow",
+        "queue",
+        {
+          "7": {
+            "attempts": 2,
+            "created_at": "old",
+            "filters": [
+              "720"
+            ],
+            "last_checked_at": "2026-10-06T00:00:01+00:00",
+            "last_message": "当前还没有任意满足资源要求的可用单集资源，已等待后续字幕组更新。原因",
+            "mikan_bangumi_id": 7,
+            "requirements": "1080p 中文",
+            "title": "番剧"
+          }
+        }
+      ]
+    ],
+    "error": null,
+    "result": {
+      "auto_select": true,
+      "candidates": [],
+      "dry_run": false,
+      "filters": [
+        "720"
+      ],
+      "message": "当前还没有任意满足资源要求的可用单集资源，已等待后续字幕组更新。原因",
+      "mikan": {
+        "bangumi": {
+          "id": 101
+        },
+        "fallback_group": false,
+        "group": null,
+        "id": 7,
+        "requested_group": null,
+        "title": "番剧"
+      },
+      "ok": true,
+      "parse_errors": [],
+      "queue_item": {
+        "attempts": 2,
+        "created_at": "old",
+        "filters": [
+          "720"
+        ],
+        "last_checked_at": "2026-10-06T00:00:01+00:00",
+        "last_message": "当前还没有任意满足资源要求的可用单集资源，已等待后续字幕组更新。原因",
+        "mikan_bangumi_id": 7,
+        "requirements": "1080p 中文",
+        "title": "番剧"
+      },
+      "queued": true,
+      "requirements": "1080p 中文",
+      "waiting": true
+    },
+    "stored": {
+      "7": {
+        "attempts": 2,
+        "created_at": "old",
+        "filters": [
+          "720"
+        ],
+        "last_checked_at": "2026-10-06T00:00:01+00:00",
+        "last_message": "当前还没有任意满足资源要求的可用单集资源，已等待后续字幕组更新。原因",
+        "mikan_bangumi_id": 7,
+        "requirements": "1080p 中文",
+        "title": "番剧"
+      }
+    }
+  },
+  "waiting-queue": {
+    "clock_calls": 2,
+    "effects": [
+      [
+        "begin-commit"
+      ],
+      [
+        "write",
+        "smart_follow",
+        "queue",
+        {
+          "7": {
+            "attempts": 0,
+            "created_at": "2026-10-06T00:00:01+00:00",
+            "filters": [
+              "720"
+            ],
+            "last_checked_at": "2026-10-06T00:00:02+00:00",
+            "last_message": "当前还没有任意满足资源要求的可用单集资源，已等待后续字幕组更新。原因",
+            "mikan_bangumi_id": 7,
+            "requirements": "1080p 中文",
+            "title": "番剧"
+          }
+        }
+      ]
+    ],
+    "error": null,
+    "result": {
+      "auto_select": true,
+      "candidates": [],
+      "dry_run": false,
+      "filters": [
+        "720"
+      ],
+      "message": "当前还没有任意满足资源要求的可用单集资源，已等待后续字幕组更新。原因",
+      "mikan": {
+        "bangumi": {
+          "id": 101
+        },
+        "fallback_group": false,
+        "group": null,
+        "id": 7,
+        "requested_group": null,
+        "title": "番剧"
+      },
+      "ok": true,
+      "parse_errors": [],
+      "queue_item": {
+        "attempts": 0,
+        "created_at": "2026-10-06T00:00:01+00:00",
+        "filters": [
+          "720"
+        ],
+        "last_checked_at": "2026-10-06T00:00:02+00:00",
+        "last_message": "当前还没有任意满足资源要求的可用单集资源，已等待后续字幕组更新。原因",
+        "mikan_bangumi_id": 7,
+        "requirements": "1080p 中文",
+        "title": "番剧"
+      },
+      "queued": true,
+      "requirements": "1080p 中文",
+      "waiting": true
+    },
+    "stored": {
+      "7": {
+        "attempts": 0,
+        "created_at": "2026-10-06T00:00:01+00:00",
+        "filters": [
+          "720"
+        ],
+        "last_checked_at": "2026-10-06T00:00:02+00:00",
+        "last_message": "当前还没有任意满足资源要求的可用单集资源，已等待后续字幕组更新。原因",
+        "mikan_bangumi_id": 7,
+        "requirements": "1080p 中文",
+        "title": "番剧"
+      }
+    }
+  }
+}

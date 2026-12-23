@@ -1,0 +1,1927 @@
+{
+  "calendar": {
+    "result": {
+      "ok": true,
+      "generated_at": "2026-10-05T00:00:00+00:00",
+      "labels": {
+        "Sun": "Sun 星期日",
+        "Sat": "Sat 星期六",
+        "Fri": "Fri 星期五",
+        "Thu": "Thu 星期四",
+        "Wed": "Wed 星期三",
+        "Tue": "Tue 星期二",
+        "Mon": "Mon 星期一",
+        "Mov": "Mov 剧场版",
+        "OVA": "OVA OVA"
+      },
+      "counts": {
+        "Sun": 0,
+        "Sat": 0,
+        "Fri": 1,
+        "Thu": 0,
+        "Wed": 0,
+        "Tue": 0,
+        "Mon": 0,
+        "Mov": 0,
+        "OVA": 0
+      },
+      "days": {
+        "Sun": [],
+        "Sat": [],
+        "Fri": [
+          {
+            "id": 123,
+            "title": "Demo 第二季",
+            "cover": "https://mikanani.me/images/a.webp",
+            "mikan_url": "https://mikanani.me/Home/Bangumi/123",
+            "updated_text": "今天",
+            "day": "Fri",
+            "cover_remote": "https://mikanani.me/images/a.webp",
+            "cover_cached": false
+          }
+        ],
+        "Thu": [],
+        "Wed": [],
+        "Tue": [],
+        "Mon": [],
+        "Mov": [],
+        "OVA": []
+      },
+      "cache_age_seconds": 0
+    },
+    "requests": [
+      [
+        "https://mikanani.me/",
+        {
+          "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)",
+          "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+        },
+        10
+      ]
+    ],
+    "metadata": [],
+    "writes": [
+      [
+        "mikan_calendar",
+        "home",
+        {
+          "generated_at": "2026-10-05T00:00:00+00:00",
+          "labels": {
+            "Sun": "Sun 星期日",
+            "Sat": "Sat 星期六",
+            "Fri": "Fri 星期五",
+            "Thu": "Thu 星期四",
+            "Wed": "Wed 星期三",
+            "Tue": "Tue 星期二",
+            "Mon": "Mon 星期一",
+            "Mov": "Mov 剧场版",
+            "OVA": "OVA OVA"
+          },
+          "counts": {
+            "Sun": 0,
+            "Sat": 0,
+            "Fri": 1,
+            "Thu": 0,
+            "Wed": 0,
+            "Tue": 0,
+            "Mon": 0,
+            "Mov": 0,
+            "OVA": 0
+          },
+          "days": {
+            "Sun": [],
+            "Sat": [],
+            "Fri": [
+              {
+                "id": 123,
+                "title": "Demo 第二季",
+                "cover": "https://mikanani.me/images/a.webp",
+                "mikan_url": "https://mikanani.me/Home/Bangumi/123",
+                "updated_text": "今天",
+                "day": "Fri"
+              }
+            ],
+            "Thu": [],
+            "Wed": [],
+            "Tue": [],
+            "Mon": [],
+            "Mov": [],
+            "OVA": []
+          },
+          "cache_age_seconds": 0
+        }
+      ]
+    ],
+    "rows": {
+      "mikan_calendar:home": {
+        "ts": 1000000.0,
+        "value": {
+          "generated_at": "2026-10-05T00:00:00+00:00",
+          "labels": {
+            "Sun": "Sun 星期日",
+            "Sat": "Sat 星期六",
+            "Fri": "Fri 星期五",
+            "Thu": "Thu 星期四",
+            "Wed": "Wed 星期三",
+            "Tue": "Tue 星期二",
+            "Mon": "Mon 星期一",
+            "Mov": "Mov 剧场版",
+            "OVA": "OVA OVA"
+          },
+          "counts": {
+            "Sun": 0,
+            "Sat": 0,
+            "Fri": 1,
+            "Thu": 0,
+            "Wed": 0,
+            "Tue": 0,
+            "Mon": 0,
+            "Mov": 0,
+            "OVA": 0
+          },
+          "days": {
+            "Sun": [],
+            "Sat": [],
+            "Fri": [
+              {
+                "id": 123,
+                "title": "Demo 第二季",
+                "cover": "https://mikanani.me/images/a.webp",
+                "mikan_url": "https://mikanani.me/Home/Bangumi/123",
+                "updated_text": "今天",
+                "day": "Fri"
+              }
+            ],
+            "Thu": [],
+            "Wed": [],
+            "Tue": [],
+            "Mon": [],
+            "Mov": [],
+            "OVA": []
+          },
+          "cache_age_seconds": 0
+        }
+      }
+    }
+  },
+  "calendar_day": {
+    "result": {
+      "ok": true,
+      "day": "Fri",
+      "label": "Fri 星期五",
+      "items": [
+        {
+          "id": 123,
+          "title": "Demo 第二季",
+          "cover": "https://mikanani.me/images/a.webp",
+          "mikan_url": "https://mikanani.me/Home/Bangumi/123",
+          "updated_text": "今天",
+          "day": "Fri",
+          "cover_remote": "https://mikanani.me/images/a.webp",
+          "cover_cached": false
+        }
+      ],
+      "count": 1,
+      "generated_at": "2026-10-05T00:00:00+00:00",
+      "stale_error": null,
+      "cache_stale": false,
+      "cache_age_seconds": 0
+    },
+    "requests": [
+      [
+        "https://mikanani.me/",
+        {
+          "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)",
+          "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+        },
+        10
+      ]
+    ],
+    "metadata": [],
+    "writes": [
+      [
+        "mikan_calendar",
+        "home",
+        {
+          "generated_at": "2026-10-05T00:00:00+00:00",
+          "labels": {
+            "Sun": "Sun 星期日",
+            "Sat": "Sat 星期六",
+            "Fri": "Fri 星期五",
+            "Thu": "Thu 星期四",
+            "Wed": "Wed 星期三",
+            "Tue": "Tue 星期二",
+            "Mon": "Mon 星期一",
+            "Mov": "Mov 剧场版",
+            "OVA": "OVA OVA"
+          },
+          "counts": {
+            "Sun": 0,
+            "Sat": 0,
+            "Fri": 1,
+            "Thu": 0,
+            "Wed": 0,
+            "Tue": 0,
+            "Mon": 0,
+            "Mov": 0,
+            "OVA": 0
+          },
+          "days": {
+            "Sun": [],
+            "Sat": [],
+            "Fri": [
+              {
+                "id": 123,
+                "title": "Demo 第二季",
+                "cover": "https://mikanani.me/images/a.webp",
+                "mikan_url": "https://mikanani.me/Home/Bangumi/123",
+                "updated_text": "今天",
+                "day": "Fri"
+              }
+            ],
+            "Thu": [],
+            "Wed": [],
+            "Tue": [],
+            "Mon": [],
+            "Mov": [],
+            "OVA": []
+          },
+          "cache_age_seconds": 0
+        }
+      ]
+    ],
+    "rows": {
+      "mikan_calendar:home": {
+        "ts": 1000000.0,
+        "value": {
+          "generated_at": "2026-10-05T00:00:00+00:00",
+          "labels": {
+            "Sun": "Sun 星期日",
+            "Sat": "Sat 星期六",
+            "Fri": "Fri 星期五",
+            "Thu": "Thu 星期四",
+            "Wed": "Wed 星期三",
+            "Tue": "Tue 星期二",
+            "Mon": "Mon 星期一",
+            "Mov": "Mov 剧场版",
+            "OVA": "OVA OVA"
+          },
+          "counts": {
+            "Sun": 0,
+            "Sat": 0,
+            "Fri": 1,
+            "Thu": 0,
+            "Wed": 0,
+            "Tue": 0,
+            "Mon": 0,
+            "Mov": 0,
+            "OVA": 0
+          },
+          "days": {
+            "Sun": [],
+            "Sat": [],
+            "Fri": [
+              {
+                "id": 123,
+                "title": "Demo 第二季",
+                "cover": "https://mikanani.me/images/a.webp",
+                "mikan_url": "https://mikanani.me/Home/Bangumi/123",
+                "updated_text": "今天",
+                "day": "Fri"
+              }
+            ],
+            "Thu": [],
+            "Wed": [],
+            "Tue": [],
+            "Mon": [],
+            "Mov": [],
+            "OVA": []
+          },
+          "cache_age_seconds": 0
+        }
+      }
+    }
+  },
+  "invalid_day": {
+    "result": {
+      "exception": "ValueError",
+      "message": "未知 Mikan 分类"
+    },
+    "requests": [
+      [
+        "https://mikanani.me/",
+        {
+          "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)",
+          "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+        },
+        10
+      ]
+    ],
+    "metadata": [],
+    "writes": [
+      [
+        "mikan_calendar",
+        "home",
+        {
+          "generated_at": "2026-10-05T00:00:00+00:00",
+          "labels": {
+            "Sun": "Sun 星期日",
+            "Sat": "Sat 星期六",
+            "Fri": "Fri 星期五",
+            "Thu": "Thu 星期四",
+            "Wed": "Wed 星期三",
+            "Tue": "Tue 星期二",
+            "Mon": "Mon 星期一",
+            "Mov": "Mov 剧场版",
+            "OVA": "OVA OVA"
+          },
+          "counts": {
+            "Sun": 0,
+            "Sat": 0,
+            "Fri": 1,
+            "Thu": 0,
+            "Wed": 0,
+            "Tue": 0,
+            "Mon": 0,
+            "Mov": 0,
+            "OVA": 0
+          },
+          "days": {
+            "Sun": [],
+            "Sat": [],
+            "Fri": [
+              {
+                "id": 123,
+                "title": "Demo 第二季",
+                "cover": "https://mikanani.me/images/a.webp",
+                "mikan_url": "https://mikanani.me/Home/Bangumi/123",
+                "updated_text": "今天",
+                "day": "Fri"
+              }
+            ],
+            "Thu": [],
+            "Wed": [],
+            "Tue": [],
+            "Mon": [],
+            "Mov": [],
+            "OVA": []
+          },
+          "cache_age_seconds": 0
+        }
+      ]
+    ],
+    "rows": {
+      "mikan_calendar:home": {
+        "ts": 1000000.0,
+        "value": {
+          "generated_at": "2026-10-05T00:00:00+00:00",
+          "labels": {
+            "Sun": "Sun 星期日",
+            "Sat": "Sat 星期六",
+            "Fri": "Fri 星期五",
+            "Thu": "Thu 星期四",
+            "Wed": "Wed 星期三",
+            "Tue": "Tue 星期二",
+            "Mon": "Mon 星期一",
+            "Mov": "Mov 剧场版",
+            "OVA": "OVA OVA"
+          },
+          "counts": {
+            "Sun": 0,
+            "Sat": 0,
+            "Fri": 1,
+            "Thu": 0,
+            "Wed": 0,
+            "Tue": 0,
+            "Mon": 0,
+            "Mov": 0,
+            "OVA": 0
+          },
+          "days": {
+            "Sun": [],
+            "Sat": [],
+            "Fri": [
+              {
+                "id": 123,
+                "title": "Demo 第二季",
+                "cover": "https://mikanani.me/images/a.webp",
+                "mikan_url": "https://mikanani.me/Home/Bangumi/123",
+                "updated_text": "今天",
+                "day": "Fri"
+              }
+            ],
+            "Thu": [],
+            "Wed": [],
+            "Tue": [],
+            "Mon": [],
+            "Mov": [],
+            "OVA": []
+          },
+          "cache_age_seconds": 0
+        }
+      }
+    }
+  },
+  "calendar_hit": {
+    "result": {
+      "ok": true,
+      "days": {
+        "Fri": [
+          {
+            "id": 123,
+            "title": "Demo 第二季"
+          }
+        ]
+      },
+      "generated_at": "old",
+      "cache_age_seconds": 0
+    },
+    "requests": [],
+    "metadata": [],
+    "writes": [],
+    "rows": {
+      "mikan_calendar:home": {
+        "ts": 1000000.0,
+        "value": {
+          "days": {
+            "Fri": [
+              {
+                "id": 123,
+                "title": "Demo 第二季"
+              }
+            ]
+          },
+          "generated_at": "old"
+        }
+      }
+    }
+  },
+  "calendar_stale": {
+    "result": {
+      "ok": true,
+      "days": {
+        "Fri": [
+          {
+            "id": 123,
+            "title": "Demo 第二季"
+          }
+        ]
+      },
+      "generated_at": "old",
+      "cache_age_seconds": 500,
+      "cache_stale": true
+    },
+    "requests": [],
+    "metadata": [],
+    "writes": [],
+    "rows": {
+      "mikan_calendar:home": {
+        "ts": 999500.0,
+        "value": {
+          "days": {
+            "Fri": [
+              {
+                "id": 123,
+                "title": "Demo 第二季"
+              }
+            ]
+          },
+          "generated_at": "old"
+        }
+      }
+    }
+  },
+  "calendar_failure": {
+    "result": {
+      "ok": true,
+      "days": {
+        "Fri": [
+          {
+            "id": 123,
+            "title": "Demo 第二季"
+          }
+        ]
+      },
+      "generated_at": "old",
+      "stale_error": "OSError: offline",
+      "cache_stale": true,
+      "cache_age_seconds": 500
+    },
+    "requests": [
+      [
+        "https://mikanani.me/",
+        {
+          "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)",
+          "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+        },
+        10
+      ],
+      [
+        "https://mikanani.me/",
+        {
+          "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)",
+          "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+        },
+        10
+      ]
+    ],
+    "metadata": [],
+    "writes": [],
+    "rows": {
+      "mikan_calendar:home": {
+        "ts": 999500.0,
+        "value": {
+          "days": {
+            "Fri": [
+              {
+                "id": 123,
+                "title": "Demo 第二季"
+              }
+            ]
+          },
+          "generated_at": "old"
+        }
+      }
+    }
+  },
+  "search": {
+    "result": {
+      "ok": true,
+      "query": "Demo 第二季",
+      "items": [
+        {
+          "id": 123,
+          "title": "Demo 第二季",
+          "cover": "https://mikanani.me/images/a.webp",
+          "mikan_url": "https://mikanani.me/Home/Bangumi/123",
+          "updated_text": "今天",
+          "cover_remote": "https://mikanani.me/images/a.webp",
+          "cover_cached": false
+        }
+      ],
+      "generated_at": "2026-10-05T00:00:00+00:00"
+    },
+    "requests": [
+      [
+        "https://mikanani.me/Home/Search?searchstr=Demo+%E7%AC%AC%E4%BA%8C%E5%AD%A3",
+        {
+          "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)",
+          "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+        },
+        10
+      ]
+    ],
+    "metadata": [],
+    "writes": [
+      [
+        "mikan_search",
+        "Demo 第二季",
+        {
+          "query": "Demo 第二季",
+          "items": [
+            {
+              "id": 123,
+              "title": "Demo 第二季",
+              "cover": "https://mikanani.me/images/a.webp",
+              "mikan_url": "https://mikanani.me/Home/Bangumi/123",
+              "updated_text": "今天"
+            }
+          ],
+          "generated_at": "2026-10-05T00:00:00+00:00"
+        }
+      ]
+    ],
+    "rows": {
+      "mikan_search:Demo 第二季": {
+        "ts": 1000000.0,
+        "value": {
+          "query": "Demo 第二季",
+          "items": [
+            {
+              "id": 123,
+              "title": "Demo 第二季",
+              "cover": "https://mikanani.me/images/a.webp",
+              "mikan_url": "https://mikanani.me/Home/Bangumi/123",
+              "updated_text": "今天"
+            }
+          ],
+          "generated_at": "2026-10-05T00:00:00+00:00"
+        }
+      }
+    }
+  },
+  "search_broad": {
+    "result": {
+      "ok": true,
+      "query": "Demo 第二季",
+      "items": [
+        {
+          "id": 123,
+          "title": "Demo 第二季",
+          "cover": "https://mikanani.me/images/a.webp",
+          "mikan_url": "https://mikanani.me/Home/Bangumi/123",
+          "updated_text": "今天",
+          "cover_remote": "https://mikanani.me/images/a.webp",
+          "cover_cached": false
+        }
+      ],
+      "generated_at": "2026-10-05T00:00:00+00:00",
+      "fallback_query": "Demo"
+    },
+    "requests": [
+      [
+        "https://mikanani.me/Home/Search?searchstr=Demo+%E7%AC%AC%E4%BA%8C%E5%AD%A3",
+        {
+          "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)",
+          "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+        },
+        10
+      ],
+      [
+        "https://mikanani.me/Home/Search?searchstr=Demo",
+        {
+          "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)",
+          "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+        },
+        10
+      ]
+    ],
+    "metadata": [],
+    "writes": [
+      [
+        "mikan_search",
+        "Demo 第二季",
+        {
+          "query": "Demo 第二季",
+          "items": [
+            {
+              "id": 123,
+              "title": "Demo 第二季",
+              "cover": "https://mikanani.me/images/a.webp",
+              "mikan_url": "https://mikanani.me/Home/Bangumi/123",
+              "updated_text": "今天"
+            }
+          ],
+          "generated_at": "2026-10-05T00:00:00+00:00",
+          "fallback_query": "Demo"
+        }
+      ]
+    ],
+    "rows": {
+      "mikan_search:Demo 第二季": {
+        "ts": 1000000.0,
+        "value": {
+          "query": "Demo 第二季",
+          "items": [
+            {
+              "id": 123,
+              "title": "Demo 第二季",
+              "cover": "https://mikanani.me/images/a.webp",
+              "mikan_url": "https://mikanani.me/Home/Bangumi/123",
+              "updated_text": "今天"
+            }
+          ],
+          "generated_at": "2026-10-05T00:00:00+00:00",
+          "fallback_query": "Demo"
+        }
+      }
+    }
+  },
+  "search_empty": {
+    "result": {
+      "ok": true,
+      "query": "Demo 第二季",
+      "items": [],
+      "generated_at": "2026-10-05T00:00:00+00:00"
+    },
+    "requests": [
+      [
+        "https://mikanani.me/Home/Search?searchstr=Demo+%E7%AC%AC%E4%BA%8C%E5%AD%A3",
+        {
+          "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)",
+          "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+        },
+        10
+      ],
+      [
+        "https://mikanani.me/Home/Search?searchstr=Demo",
+        {
+          "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)",
+          "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+        },
+        10
+      ],
+      [
+        "https://mikanani.me/",
+        {
+          "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)",
+          "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+        },
+        10
+      ]
+    ],
+    "metadata": [],
+    "writes": [
+      [
+        "mikan_calendar",
+        "home",
+        {
+          "generated_at": "2026-10-05T00:00:00+00:00",
+          "labels": {
+            "Sun": "Sun 星期日",
+            "Sat": "Sat 星期六",
+            "Fri": "Fri 星期五",
+            "Thu": "Thu 星期四",
+            "Wed": "Wed 星期三",
+            "Tue": "Tue 星期二",
+            "Mon": "Mon 星期一",
+            "Mov": "Mov 剧场版",
+            "OVA": "OVA OVA"
+          },
+          "counts": {
+            "Sun": 0,
+            "Sat": 0,
+            "Fri": 0,
+            "Thu": 0,
+            "Wed": 0,
+            "Tue": 0,
+            "Mon": 0,
+            "Mov": 0,
+            "OVA": 0
+          },
+          "days": {
+            "Sun": [],
+            "Sat": [],
+            "Fri": [],
+            "Thu": [],
+            "Wed": [],
+            "Tue": [],
+            "Mon": [],
+            "Mov": [],
+            "OVA": []
+          },
+          "cache_age_seconds": 0
+        }
+      ],
+      [
+        "mikan_search",
+        "Demo 第二季",
+        {
+          "query": "Demo 第二季",
+          "items": [],
+          "generated_at": "2026-10-05T00:00:00+00:00"
+        }
+      ]
+    ],
+    "rows": {
+      "mikan_calendar:home": {
+        "ts": 1000000.0,
+        "value": {
+          "generated_at": "2026-10-05T00:00:00+00:00",
+          "labels": {
+            "Sun": "Sun 星期日",
+            "Sat": "Sat 星期六",
+            "Fri": "Fri 星期五",
+            "Thu": "Thu 星期四",
+            "Wed": "Wed 星期三",
+            "Tue": "Tue 星期二",
+            "Mon": "Mon 星期一",
+            "Mov": "Mov 剧场版",
+            "OVA": "OVA OVA"
+          },
+          "counts": {
+            "Sun": 0,
+            "Sat": 0,
+            "Fri": 0,
+            "Thu": 0,
+            "Wed": 0,
+            "Tue": 0,
+            "Mon": 0,
+            "Mov": 0,
+            "OVA": 0
+          },
+          "days": {
+            "Sun": [],
+            "Sat": [],
+            "Fri": [],
+            "Thu": [],
+            "Wed": [],
+            "Tue": [],
+            "Mon": [],
+            "Mov": [],
+            "OVA": []
+          },
+          "cache_age_seconds": 0
+        }
+      },
+      "mikan_search:Demo 第二季": {
+        "ts": 1000000.0,
+        "value": {
+          "query": "Demo 第二季",
+          "items": [],
+          "generated_at": "2026-10-05T00:00:00+00:00"
+        }
+      }
+    }
+  },
+  "search_hit": {
+    "result": {
+      "ok": true,
+      "query": "Demo 第二季",
+      "items": [
+        {
+          "id": 123,
+          "title": "Demo"
+        }
+      ]
+    },
+    "requests": [],
+    "metadata": [],
+    "writes": [],
+    "rows": {
+      "mikan_search:Demo 第二季": {
+        "ts": 1000000.0,
+        "value": {
+          "query": "Demo 第二季",
+          "items": [
+            {
+              "id": 123,
+              "title": "Demo"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "search_stale": {
+    "result": {
+      "ok": true,
+      "query": "Demo 第二季",
+      "items": [
+        {
+          "id": 123,
+          "title": "Demo"
+        }
+      ],
+      "stale_error": "OSError: offline"
+    },
+    "requests": [
+      [
+        "https://mikanani.me/Home/Search?searchstr=Demo+%E7%AC%AC%E4%BA%8C%E5%AD%A3",
+        {
+          "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)",
+          "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+        },
+        10
+      ],
+      [
+        "https://mikanani.me/Home/Search?searchstr=Demo+%E7%AC%AC%E4%BA%8C%E5%AD%A3",
+        {
+          "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)",
+          "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+        },
+        10
+      ]
+    ],
+    "metadata": [],
+    "writes": [],
+    "rows": {
+      "mikan_search:Demo 第二季": {
+        "ts": 995000.0,
+        "value": {
+          "query": "Demo 第二季",
+          "items": [
+            {
+              "id": 123,
+              "title": "Demo"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "search_calendar": {
+    "result": {
+      "ok": true,
+      "query": "Demo 第二季",
+      "items": [
+        {
+          "id": 123,
+          "title": "Demo 第二季",
+          "source": "calendar_fallback"
+        }
+      ],
+      "generated_at": "2026-10-05T00:00:00+00:00",
+      "fallback": "calendar"
+    },
+    "requests": [
+      [
+        "https://mikanani.me/Home/Search?searchstr=Demo+%E7%AC%AC%E4%BA%8C%E5%AD%A3",
+        {
+          "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)",
+          "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+        },
+        10
+      ],
+      [
+        "https://mikanani.me/Home/Search?searchstr=Demo",
+        {
+          "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)",
+          "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+        },
+        10
+      ]
+    ],
+    "metadata": [],
+    "writes": [
+      [
+        "mikan_search",
+        "Demo 第二季",
+        {
+          "query": "Demo 第二季",
+          "items": [
+            {
+              "id": 123,
+              "title": "Demo 第二季",
+              "source": "calendar_fallback"
+            }
+          ],
+          "generated_at": "2026-10-05T00:00:00+00:00",
+          "fallback": "calendar"
+        }
+      ]
+    ],
+    "rows": {
+      "mikan_calendar:home": {
+        "ts": 1000000.0,
+        "value": {
+          "days": {
+            "Fri": [
+              {
+                "id": 123,
+                "title": "Demo 第二季"
+              }
+            ]
+          },
+          "generated_at": "old"
+        }
+      },
+      "mikan_search:Demo 第二季": {
+        "ts": 1000000.0,
+        "value": {
+          "query": "Demo 第二季",
+          "items": [
+            {
+              "id": 123,
+              "title": "Demo 第二季",
+              "source": "calendar_fallback"
+            }
+          ],
+          "generated_at": "2026-10-05T00:00:00+00:00",
+          "fallback": "calendar"
+        }
+      }
+    }
+  },
+  "empty_query": {
+    "result": {
+      "exception": "ValueError",
+      "message": "搜索关键词不能为空"
+    },
+    "requests": [],
+    "metadata": [],
+    "writes": [],
+    "rows": {}
+  },
+  "detail": {
+    "result": {
+      "ok": true,
+      "id": 123,
+      "title": "Demo 第二季",
+      "cover": "https://mikanani.me/images/a.webp",
+      "mikan_url": "https://mikanani.me/Home/Bangumi/123",
+      "bangumi": {
+        "id": 456,
+        "url": "https://bangumi.tv/subject/456",
+        "rating_score": null,
+        "rating_total": null,
+        "rank": null
+      },
+      "info_lines": [
+        "总集数：12"
+      ],
+      "total_episodes": 12,
+      "groups": [
+        {
+          "id": 9,
+          "name": "字幕组",
+          "updated_text": "今天",
+          "rss_url": "https://mikanani.me/RSS/Bangumi?bangumiId=123&subgroupid=9"
+        }
+      ],
+      "generated_at": "2026-10-05T00:00:00+00:00",
+      "cover_remote": "https://mikanani.me/images/a.webp",
+      "cover_cached": false
+    },
+    "requests": [
+      [
+        "https://mikanani.me/Home/Bangumi/123",
+        {
+          "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)",
+          "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+        },
+        10
+      ]
+    ],
+    "metadata": [],
+    "writes": [
+      [
+        "mikan_detail",
+        "123",
+        {
+          "id": 123,
+          "title": "Demo 第二季",
+          "cover": "https://mikanani.me/images/a.webp",
+          "mikan_url": "https://mikanani.me/Home/Bangumi/123",
+          "bangumi": {
+            "id": 456,
+            "url": "https://bangumi.tv/subject/456",
+            "rating_score": null,
+            "rating_total": null,
+            "rank": null
+          },
+          "info_lines": [
+            "总集数：12"
+          ],
+          "total_episodes": 12,
+          "groups": [
+            {
+              "id": 9,
+              "name": "字幕组",
+              "updated_text": "今天",
+              "rss_url": "https://mikanani.me/RSS/Bangumi?bangumiId=123&subgroupid=9"
+            }
+          ],
+          "generated_at": "2026-10-05T00:00:00+00:00"
+        }
+      ]
+    ],
+    "rows": {
+      "mikan_detail:123": {
+        "ts": 1000000.0,
+        "value": {
+          "id": 123,
+          "title": "Demo 第二季",
+          "cover": "https://mikanani.me/images/a.webp",
+          "mikan_url": "https://mikanani.me/Home/Bangumi/123",
+          "bangumi": {
+            "id": 456,
+            "url": "https://bangumi.tv/subject/456",
+            "rating_score": null,
+            "rating_total": null,
+            "rank": null
+          },
+          "info_lines": [
+            "总集数：12"
+          ],
+          "total_episodes": 12,
+          "groups": [
+            {
+              "id": 9,
+              "name": "字幕组",
+              "updated_text": "今天",
+              "rss_url": "https://mikanani.me/RSS/Bangumi?bangumiId=123&subgroupid=9"
+            }
+          ],
+          "generated_at": "2026-10-05T00:00:00+00:00"
+        }
+      }
+    }
+  },
+  "detail_enriched": {
+    "result": {
+      "ok": true,
+      "id": 123,
+      "title": "Demo 第二季",
+      "cover": "https://mikanani.me/images/a.webp",
+      "mikan_url": "https://mikanani.me/Home/Bangumi/123",
+      "bangumi": {
+        "id": 456,
+        "url": "https://bangumi.tv/subject/456",
+        "rating_score": 7.6,
+        "rating_total": 321,
+        "rank": 100,
+        "name": "Demo",
+        "name_cn": "示例"
+      },
+      "info_lines": [
+        "总集数：12"
+      ],
+      "total_episodes": 12,
+      "groups": [
+        {
+          "id": 9,
+          "name": "字幕组",
+          "updated_text": "今天",
+          "rss_url": "https://mikanani.me/RSS/Bangumi?bangumiId=123&subgroupid=9"
+        }
+      ],
+      "generated_at": "2026-10-05T00:00:00+00:00",
+      "cover_remote": "https://mikanani.me/images/a.webp",
+      "cover_cached": false
+    },
+    "requests": [
+      [
+        "https://mikanani.me/Home/Bangumi/123",
+        {
+          "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)",
+          "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+        },
+        10
+      ]
+    ],
+    "metadata": [
+      [
+        456,
+        false
+      ]
+    ],
+    "writes": [
+      [
+        "mikan_detail",
+        "123",
+        {
+          "id": 123,
+          "title": "Demo 第二季",
+          "cover": "https://mikanani.me/images/a.webp",
+          "mikan_url": "https://mikanani.me/Home/Bangumi/123",
+          "bangumi": {
+            "id": 456,
+            "url": "https://bangumi.tv/subject/456",
+            "rating_score": 7.6,
+            "rating_total": 321,
+            "rank": 100,
+            "name": "Demo",
+            "name_cn": "示例"
+          },
+          "info_lines": [
+            "总集数：12"
+          ],
+          "total_episodes": 12,
+          "groups": [
+            {
+              "id": 9,
+              "name": "字幕组",
+              "updated_text": "今天",
+              "rss_url": "https://mikanani.me/RSS/Bangumi?bangumiId=123&subgroupid=9"
+            }
+          ],
+          "generated_at": "2026-10-05T00:00:00+00:00"
+        }
+      ]
+    ],
+    "rows": {
+      "mikan_detail:123": {
+        "ts": 1000000.0,
+        "value": {
+          "id": 123,
+          "title": "Demo 第二季",
+          "cover": "https://mikanani.me/images/a.webp",
+          "mikan_url": "https://mikanani.me/Home/Bangumi/123",
+          "bangumi": {
+            "id": 456,
+            "url": "https://bangumi.tv/subject/456",
+            "rating_score": 7.6,
+            "rating_total": 321,
+            "rank": 100,
+            "name": "Demo",
+            "name_cn": "示例"
+          },
+          "info_lines": [
+            "总集数：12"
+          ],
+          "total_episodes": 12,
+          "groups": [
+            {
+              "id": 9,
+              "name": "字幕组",
+              "updated_text": "今天",
+              "rss_url": "https://mikanani.me/RSS/Bangumi?bangumiId=123&subgroupid=9"
+            }
+          ],
+          "generated_at": "2026-10-05T00:00:00+00:00"
+        }
+      }
+    }
+  },
+  "detail_hit": {
+    "result": {
+      "ok": true,
+      "id": 123,
+      "title": "Demo",
+      "bangumi": {
+        "id": 456,
+        "rating_score": null
+      },
+      "groups": []
+    },
+    "requests": [],
+    "metadata": [],
+    "writes": [],
+    "rows": {
+      "mikan_detail:123": {
+        "ts": 1000000.0,
+        "value": {
+          "id": 123,
+          "title": "Demo",
+          "bangumi": {
+            "id": 456,
+            "rating_score": null
+          },
+          "groups": []
+        }
+      }
+    }
+  },
+  "detail_hydrate": {
+    "result": {
+      "ok": true,
+      "id": 123,
+      "title": "Demo",
+      "bangumi": {
+        "id": 456,
+        "rating_score": 7.6,
+        "url": "https://bangumi.tv/subject/456",
+        "name": "Demo",
+        "name_cn": "示例",
+        "rating_total": 321,
+        "rank": 100
+      },
+      "groups": []
+    },
+    "requests": [],
+    "metadata": [],
+    "writes": [
+      [
+        "mikan_detail",
+        "123",
+        {
+          "id": 123,
+          "title": "Demo",
+          "bangumi": {
+            "id": 456,
+            "rating_score": 7.6,
+            "url": "https://bangumi.tv/subject/456",
+            "name": "Demo",
+            "name_cn": "示例",
+            "rating_total": 321,
+            "rank": 100
+          },
+          "groups": []
+        }
+      ]
+    ],
+    "rows": {
+      "mikan_detail:123": {
+        "ts": 1000000.0,
+        "value": {
+          "id": 123,
+          "title": "Demo",
+          "bangumi": {
+            "id": 456,
+            "rating_score": 7.6,
+            "url": "https://bangumi.tv/subject/456",
+            "name": "Demo",
+            "name_cn": "示例",
+            "rating_total": 321,
+            "rank": 100
+          },
+          "groups": []
+        }
+      },
+      "subjects:456": {
+        "ts": 1000000.0,
+        "value": {
+          "name": "Demo",
+          "name_cn": "示例",
+          "rating": {
+            "score": 7.6,
+            "total": 321,
+            "rank": 100
+          }
+        }
+      }
+    }
+  },
+  "detail_refresh": {
+    "result": {
+      "ok": true,
+      "id": 123,
+      "title": "Demo",
+      "bangumi": {
+        "id": 456,
+        "rating_score": 7.6,
+        "url": "https://bangumi.tv/subject/456",
+        "name": "Demo",
+        "name_cn": "示例",
+        "rating_total": 321,
+        "rank": 100
+      },
+      "groups": []
+    },
+    "requests": [],
+    "metadata": [
+      [
+        456,
+        true
+      ]
+    ],
+    "writes": [
+      [
+        "mikan_detail",
+        "123",
+        {
+          "id": 123,
+          "title": "Demo",
+          "bangumi": {
+            "id": 456,
+            "rating_score": 7.6,
+            "url": "https://bangumi.tv/subject/456",
+            "name": "Demo",
+            "name_cn": "示例",
+            "rating_total": 321,
+            "rank": 100
+          },
+          "groups": []
+        }
+      ]
+    ],
+    "rows": {
+      "mikan_detail:123": {
+        "ts": 1000000.0,
+        "value": {
+          "id": 123,
+          "title": "Demo",
+          "bangumi": {
+            "id": 456,
+            "rating_score": 7.6,
+            "url": "https://bangumi.tv/subject/456",
+            "name": "Demo",
+            "name_cn": "示例",
+            "rating_total": 321,
+            "rank": 100
+          },
+          "groups": []
+        }
+      }
+    }
+  },
+  "detail_stale": {
+    "result": {
+      "ok": true,
+      "id": 123,
+      "title": "Demo",
+      "bangumi": {
+        "id": 456,
+        "rating_score": null
+      },
+      "groups": [],
+      "stale_error": "OSError: offline"
+    },
+    "requests": [
+      [
+        "https://mikanani.me/Home/Bangumi/123",
+        {
+          "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)",
+          "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+        },
+        10
+      ],
+      [
+        "https://mikanani.me/Home/Bangumi/123",
+        {
+          "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)",
+          "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+        },
+        10
+      ]
+    ],
+    "metadata": [],
+    "writes": [],
+    "rows": {
+      "mikan_detail:123": {
+        "ts": 910000.0,
+        "value": {
+          "id": 123,
+          "title": "Demo",
+          "bangumi": {
+            "id": 456,
+            "rating_score": null
+          },
+          "groups": []
+        }
+      }
+    }
+  },
+  "invalid_id": {
+    "result": {
+      "exception": "ValueError",
+      "message": "Mikan bangumiId 无效"
+    },
+    "requests": [],
+    "metadata": [],
+    "writes": [],
+    "rows": {}
+  },
+  "cards_parse": {
+    "result": [
+      {
+        "id": 123,
+        "title": "Demo 第二季",
+        "cover": "https://mikanani.me/images/a.webp",
+        "mikan_url": "https://mikanani.me/Home/Bangumi/123",
+        "updated_text": "今天"
+      },
+      {
+        "id": 125,
+        "title": "Other",
+        "cover": null,
+        "mikan_url": "https://mikanani.me/Home/Bangumi/125",
+        "updated_text": ""
+      }
+    ],
+    "requests": [],
+    "metadata": [],
+    "writes": [],
+    "rows": {}
+  },
+  "detail_metadata_failure": {
+    "result": {
+      "ok": true,
+      "id": 123,
+      "title": "Demo 第二季",
+      "cover": "https://mikanani.me/images/a.webp",
+      "mikan_url": "https://mikanani.me/Home/Bangumi/123",
+      "bangumi": {
+        "id": 456,
+        "url": "https://bangumi.tv/subject/456",
+        "rating_score": null,
+        "rating_total": null,
+        "rank": null,
+        "error": "OSError: metadata offline"
+      },
+      "info_lines": [
+        "总集数：12"
+      ],
+      "total_episodes": 12,
+      "groups": [
+        {
+          "id": 9,
+          "name": "字幕组",
+          "updated_text": "今天",
+          "rss_url": "https://mikanani.me/RSS/Bangumi?bangumiId=123&subgroupid=9"
+        }
+      ],
+      "generated_at": "2026-10-05T00:00:00+00:00",
+      "cover_remote": "https://mikanani.me/images/a.webp",
+      "cover_cached": false
+    },
+    "requests": [
+      [
+        "https://mikanani.me/Home/Bangumi/123",
+        {
+          "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)",
+          "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+        },
+        10
+      ]
+    ],
+    "metadata": [
+      [
+        456,
+        false
+      ]
+    ],
+    "writes": [
+      [
+        "mikan_detail",
+        "123",
+        {
+          "id": 123,
+          "title": "Demo 第二季",
+          "cover": "https://mikanani.me/images/a.webp",
+          "mikan_url": "https://mikanani.me/Home/Bangumi/123",
+          "bangumi": {
+            "id": 456,
+            "url": "https://bangumi.tv/subject/456",
+            "rating_score": null,
+            "rating_total": null,
+            "rank": null,
+            "error": "OSError: metadata offline"
+          },
+          "info_lines": [
+            "总集数：12"
+          ],
+          "total_episodes": 12,
+          "groups": [
+            {
+              "id": 9,
+              "name": "字幕组",
+              "updated_text": "今天",
+              "rss_url": "https://mikanani.me/RSS/Bangumi?bangumiId=123&subgroupid=9"
+            }
+          ],
+          "generated_at": "2026-10-05T00:00:00+00:00"
+        }
+      ]
+    ],
+    "rows": {
+      "mikan_detail:123": {
+        "ts": 1000000.0,
+        "value": {
+          "id": 123,
+          "title": "Demo 第二季",
+          "cover": "https://mikanani.me/images/a.webp",
+          "mikan_url": "https://mikanani.me/Home/Bangumi/123",
+          "bangumi": {
+            "id": 456,
+            "url": "https://bangumi.tv/subject/456",
+            "rating_score": null,
+            "rating_total": null,
+            "rank": null,
+            "error": "OSError: metadata offline"
+          },
+          "info_lines": [
+            "总集数：12"
+          ],
+          "total_episodes": 12,
+          "groups": [
+            {
+              "id": 9,
+              "name": "字幕组",
+              "updated_text": "今天",
+              "rss_url": "https://mikanani.me/RSS/Bangumi?bangumiId=123&subgroupid=9"
+            }
+          ],
+          "generated_at": "2026-10-05T00:00:00+00:00"
+        }
+      }
+    }
+  },
+  "detail_cached_metadata_failure": {
+    "result": {
+      "ok": true,
+      "id": 123,
+      "title": "Demo",
+      "bangumi": {
+        "id": 456
+      },
+      "groups": []
+    },
+    "requests": [],
+    "metadata": [
+      [
+        456,
+        true
+      ]
+    ],
+    "writes": [],
+    "rows": {
+      "mikan_detail:123": {
+        "ts": 1000000.0,
+        "value": {
+          "id": 123,
+          "title": "Demo",
+          "bangumi": {
+            "id": 456
+          },
+          "groups": []
+        }
+      }
+    }
+  },
+  "prefetch_partial": {
+    "result": {
+      "covers": 2,
+      "details": 1
+    },
+    "requests": [
+      [
+        "https://mikanani.me/Home/Bangumi/123",
+        {
+          "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)",
+          "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+        },
+        10
+      ],
+      [
+        "https://mikanani.me/Home/Bangumi/124",
+        {
+          "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)",
+          "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+        },
+        10
+      ],
+      [
+        "https://mikanani.me/Home/Bangumi/124",
+        {
+          "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)",
+          "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+        },
+        10
+      ]
+    ],
+    "metadata": [
+      [
+        456,
+        false
+      ]
+    ],
+    "writes": [
+      [
+        "mikan_detail",
+        "123",
+        {
+          "id": 123,
+          "title": "Demo 第二季",
+          "cover": "https://mikanani.me/images/a.webp",
+          "mikan_url": "https://mikanani.me/Home/Bangumi/123",
+          "bangumi": {
+            "id": 456,
+            "url": "https://bangumi.tv/subject/456",
+            "rating_score": 7.6,
+            "rating_total": 321,
+            "rank": 100,
+            "name": "Demo",
+            "name_cn": "示例"
+          },
+          "info_lines": [
+            "总集数：12"
+          ],
+          "total_episodes": 12,
+          "groups": [
+            {
+              "id": 9,
+              "name": "字幕组",
+              "updated_text": "今天",
+              "rss_url": "https://mikanani.me/RSS/Bangumi?bangumiId=123&subgroupid=9"
+            }
+          ],
+          "generated_at": "2026-10-05T00:00:00+00:00"
+        }
+      ]
+    ],
+    "rows": {
+      "mikan_detail:123": {
+        "ts": 1000000.0,
+        "value": {
+          "id": 123,
+          "title": "Demo 第二季",
+          "cover": "https://mikanani.me/images/a.webp",
+          "mikan_url": "https://mikanani.me/Home/Bangumi/123",
+          "bangumi": {
+            "id": 456,
+            "url": "https://bangumi.tv/subject/456",
+            "rating_score": 7.6,
+            "rating_total": 321,
+            "rank": 100,
+            "name": "Demo",
+            "name_cn": "示例"
+          },
+          "info_lines": [
+            "总集数：12"
+          ],
+          "total_episodes": 12,
+          "groups": [
+            {
+              "id": 9,
+              "name": "字幕组",
+              "updated_text": "今天",
+              "rss_url": "https://mikanani.me/RSS/Bangumi?bangumiId=123&subgroupid=9"
+            }
+          ],
+          "generated_at": "2026-10-05T00:00:00+00:00"
+        }
+      }
+    },
+    "cover_requests": [
+      "/images/a.webp",
+      "https://mikanani.me/images/a.webp",
+      null
+    ]
+  },
+  "prefetch_calendar_limited": {
+    "result": {
+      "covers": 2,
+      "details": 1
+    },
+    "requests": [
+      [
+        "https://mikanani.me/",
+        {
+          "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)",
+          "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+        },
+        10
+      ],
+      [
+        "https://mikanani.me/Home/Bangumi/123",
+        {
+          "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)",
+          "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+        },
+        10
+      ]
+    ],
+    "metadata": [
+      [
+        456,
+        false
+      ]
+    ],
+    "writes": [
+      [
+        "mikan_calendar",
+        "home",
+        {
+          "generated_at": "2026-10-05T00:00:00+00:00",
+          "labels": {
+            "Sun": "Sun 星期日",
+            "Sat": "Sat 星期六",
+            "Fri": "Fri 星期五",
+            "Thu": "Thu 星期四",
+            "Wed": "Wed 星期三",
+            "Tue": "Tue 星期二",
+            "Mon": "Mon 星期一",
+            "Mov": "Mov 剧场版",
+            "OVA": "OVA OVA"
+          },
+          "counts": {
+            "Sun": 0,
+            "Sat": 0,
+            "Fri": 1,
+            "Thu": 0,
+            "Wed": 0,
+            "Tue": 0,
+            "Mon": 0,
+            "Mov": 0,
+            "OVA": 0
+          },
+          "days": {
+            "Sun": [],
+            "Sat": [],
+            "Fri": [
+              {
+                "id": 123,
+                "title": "Demo 第二季",
+                "cover": "https://mikanani.me/images/a.webp",
+                "mikan_url": "https://mikanani.me/Home/Bangumi/123",
+                "updated_text": "今天",
+                "day": "Fri"
+              }
+            ],
+            "Thu": [],
+            "Wed": [],
+            "Tue": [],
+            "Mon": [],
+            "Mov": [],
+            "OVA": []
+          },
+          "cache_age_seconds": 0
+        }
+      ],
+      [
+        "mikan_detail",
+        "123",
+        {
+          "id": 123,
+          "title": "Demo 第二季",
+          "cover": "https://mikanani.me/images/a.webp",
+          "mikan_url": "https://mikanani.me/Home/Bangumi/123",
+          "bangumi": {
+            "id": 456,
+            "url": "https://bangumi.tv/subject/456",
+            "rating_score": 7.6,
+            "rating_total": 321,
+            "rank": 100,
+            "name": "Demo",
+            "name_cn": "示例"
+          },
+          "info_lines": [
+            "总集数：12"
+          ],
+          "total_episodes": 12,
+          "groups": [
+            {
+              "id": 9,
+              "name": "字幕组",
+              "updated_text": "今天",
+              "rss_url": "https://mikanani.me/RSS/Bangumi?bangumiId=123&subgroupid=9"
+            }
+          ],
+          "generated_at": "2026-10-05T00:00:00+00:00"
+        }
+      ]
+    ],
+    "rows": {
+      "mikan_calendar:home": {
+        "ts": 1000000.0,
+        "value": {
+          "generated_at": "2026-10-05T00:00:00+00:00",
+          "labels": {
+            "Sun": "Sun 星期日",
+            "Sat": "Sat 星期六",
+            "Fri": "Fri 星期五",
+            "Thu": "Thu 星期四",
+            "Wed": "Wed 星期三",
+            "Tue": "Tue 星期二",
+            "Mon": "Mon 星期一",
+            "Mov": "Mov 剧场版",
+            "OVA": "OVA OVA"
+          },
+          "counts": {
+            "Sun": 0,
+            "Sat": 0,
+            "Fri": 1,
+            "Thu": 0,
+            "Wed": 0,
+            "Tue": 0,
+            "Mon": 0,
+            "Mov": 0,
+            "OVA": 0
+          },
+          "days": {
+            "Sun": [],
+            "Sat": [],
+            "Fri": [
+              {
+                "id": 123,
+                "title": "Demo 第二季",
+                "cover": "https://mikanani.me/images/a.webp",
+                "mikan_url": "https://mikanani.me/Home/Bangumi/123",
+                "updated_text": "今天",
+                "day": "Fri"
+              }
+            ],
+            "Thu": [],
+            "Wed": [],
+            "Tue": [],
+            "Mon": [],
+            "Mov": [],
+            "OVA": []
+          },
+          "cache_age_seconds": 0
+        }
+      },
+      "mikan_detail:123": {
+        "ts": 1000000.0,
+        "value": {
+          "id": 123,
+          "title": "Demo 第二季",
+          "cover": "https://mikanani.me/images/a.webp",
+          "mikan_url": "https://mikanani.me/Home/Bangumi/123",
+          "bangumi": {
+            "id": 456,
+            "url": "https://bangumi.tv/subject/456",
+            "rating_score": 7.6,
+            "rating_total": 321,
+            "rank": 100,
+            "name": "Demo",
+            "name_cn": "示例"
+          },
+          "info_lines": [
+            "总集数：12"
+          ],
+          "total_episodes": 12,
+          "groups": [
+            {
+              "id": 9,
+              "name": "字幕组",
+              "updated_text": "今天",
+              "rss_url": "https://mikanani.me/RSS/Bangumi?bangumiId=123&subgroupid=9"
+            }
+          ],
+          "generated_at": "2026-10-05T00:00:00+00:00"
+        }
+      }
+    },
+    "cover_requests": [
+      "https://mikanani.me/images/a.webp",
+      "https://mikanani.me/images/a.webp"
+    ]
+  },
+  "prefetch_no_details": {
+    "result": {
+      "covers": 1,
+      "details": 0
+    },
+    "requests": [],
+    "metadata": [],
+    "writes": [],
+    "rows": {},
+    "cover_requests": [
+      "/images/a.webp",
+      null
+    ]
+  }
+}

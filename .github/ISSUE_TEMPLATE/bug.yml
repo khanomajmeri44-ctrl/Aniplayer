@@ -1,0 +1,63 @@
+name: 故障报告 · Bug report
+description: 安装、播放、同步或客户端出现异常
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        如果涉及未修复的安全问题，请使用 [私下报告流程](https://github.com/khanomajmeri44-ctrl/Aniplayer/blob/main/SECURITY.md)。
+        请移除真实地址、个人路径、媒体名、账户和鉴权信息。
+  - type: input
+    id: version
+    attributes:
+      label: 服务端与客户端版本
+      placeholder: "v1.30.0 · Web 或 Android 客户端版本"
+    validations:
+      required: true
+  - type: dropdown
+    id: install
+    attributes:
+      label: 安装方式
+      options:
+        - 安装器 / 在线
+        - 安装器 / 离线
+        - 从源码构建 Docker 镜像
+        - 直接使用 Compose
+        - 原生 Python
+        - Android 或其他
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: 系统环境
+      description: 系统版本、CPU 架构、Docker Compose 版本、浏览器或 Android 版本
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 最短复现步骤
+      description: 请尽量用演示文件说明，播放问题可附上编码格式和播放方式。
+    validations:
+      required: true
+  - type: textarea
+    id: results
+    attributes:
+      label: 预期结果和实际表现
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: 可选的脱敏错误片段
+      description: 请勿添加数据库、备份、完整配置或含有敏感信息的截图。
+      render: text
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: 发布前确认
+      options:
+        - label: 已经检查正文、日志和附件，移除了私有地址与凭据。
+          required: true

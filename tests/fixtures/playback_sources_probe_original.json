@@ -1,0 +1,1925 @@
+{
+  "probe-bad-dimensions": {
+    "duration": 2.0,
+    "return": {
+      "audio_codec": "",
+      "audio_tracks": [],
+      "codec_name": "",
+      "duration": 2.0,
+      "height": 1080,
+      "mtime": 1000.0,
+      "name": "1080p.mkv",
+      "pix_fmt": "",
+      "profile": "",
+      "size": 7,
+      "width": null
+    },
+    "trace": [
+      [
+        "get",
+        "video_meta",
+        "$FILEKEY",
+        2592000
+      ],
+      [
+        "probe",
+        [
+          "fixture-ffprobe",
+          "-v",
+          "error",
+          "-show_entries",
+          "format=duration:stream=codec_type,codec_name,pix_fmt,profile,width,height",
+          "-of",
+          "json",
+          "$ROOT/1080p.mkv"
+        ],
+        "$ROOT/1080p.mkv",
+        12
+      ],
+      [
+        "set",
+        "video_meta",
+        "$FILEKEY",
+        {
+          "audio_codec": "",
+          "audio_tracks": [],
+          "codec_name": "",
+          "duration": 2.0,
+          "height": 1080,
+          "mtime": 1000.0,
+          "name": "1080p.mkv",
+          "pix_fmt": "",
+          "profile": "",
+          "size": 7,
+          "width": null
+        }
+      ],
+      [
+        "get",
+        "video_meta",
+        "$FILEKEY",
+        2592000
+      ],
+      [
+        "probe",
+        [
+          "fixture-ffprobe",
+          "-v",
+          "error",
+          "-show_entries",
+          "format=duration:stream=codec_type,codec_name,pix_fmt,profile,width,height",
+          "-of",
+          "json",
+          "$ROOT/1080p.mkv"
+        ],
+        "$ROOT/1080p.mkv",
+        12
+      ],
+      [
+        "set",
+        "video_meta",
+        "$FILEKEY",
+        {
+          "audio_codec": "",
+          "audio_tracks": [],
+          "codec_name": "",
+          "duration": 2.0,
+          "height": 1080,
+          "mtime": 1000.0,
+          "name": "1080p.mkv",
+          "pix_fmt": "",
+          "profile": "",
+          "size": 7,
+          "width": null
+        }
+      ]
+    ]
+  },
+  "probe-bad-json": {
+    "duration": null,
+    "return": {
+      "audio_codec": "",
+      "audio_tracks": null,
+      "height": 1080
+    },
+    "trace": [
+      [
+        "get",
+        "video_meta",
+        "$FILEKEY",
+        2592000
+      ],
+      [
+        "probe",
+        [
+          "fixture-ffprobe",
+          "-v",
+          "error",
+          "-show_entries",
+          "format=duration:stream=codec_type,codec_name,pix_fmt,profile,width,height",
+          "-of",
+          "json",
+          "$ROOT/1080p.mkv"
+        ],
+        "$ROOT/1080p.mkv",
+        12
+      ],
+      [
+        "set",
+        "video_meta",
+        "$FILEKEY",
+        {
+          "audio_codec": "",
+          "audio_tracks": null,
+          "height": 1080
+        }
+      ],
+      [
+        "get",
+        "video_meta",
+        "$FILEKEY",
+        2592000
+      ],
+      [
+        "probe",
+        [
+          "fixture-ffprobe",
+          "-v",
+          "error",
+          "-show_entries",
+          "format=duration:stream=codec_type,codec_name,pix_fmt,profile,width,height",
+          "-of",
+          "json",
+          "$ROOT/1080p.mkv"
+        ],
+        "$ROOT/1080p.mkv",
+        12
+      ],
+      [
+        "set",
+        "video_meta",
+        "$FILEKEY",
+        {
+          "audio_codec": "",
+          "audio_tracks": null,
+          "height": 1080
+        }
+      ]
+    ]
+  },
+  "probe-cached": {
+    "duration": 1234.5,
+    "return": {
+      "audio_codec": "aac",
+      "audio_tracks": null,
+      "codec_name": "h264",
+      "duration": 1234.5,
+      "height": 1080,
+      "mtime": 1000.0,
+      "name": "1080p.mkv",
+      "pix_fmt": "yuv420p",
+      "profile": "High",
+      "size": 7,
+      "width": 1920
+    },
+    "trace": [
+      [
+        "get",
+        "video_meta",
+        "$FILEKEY",
+        2592000
+      ],
+      [
+        "get",
+        "video_meta",
+        "$FILEKEY",
+        2592000
+      ]
+    ]
+  },
+  "probe-cached-inferred": {
+    "duration": 30.0,
+    "return": {
+      "audio_codec": "aac",
+      "audio_tracks": null,
+      "codec_name": "h264",
+      "duration": 30,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "width": 1920
+    },
+    "trace": [
+      [
+        "get",
+        "video_meta",
+        "$FILEKEY",
+        2592000
+      ],
+      [
+        "get",
+        "video_meta",
+        "$FILEKEY",
+        2592000
+      ]
+    ]
+  },
+  "probe-empty": {
+    "duration": null,
+    "return": {
+      "audio_codec": "",
+      "audio_tracks": [],
+      "codec_name": "",
+      "duration": null,
+      "height": 1080,
+      "mtime": 1000.0,
+      "name": "1080p.mkv",
+      "pix_fmt": "",
+      "profile": "",
+      "size": 7,
+      "width": null
+    },
+    "trace": [
+      [
+        "get",
+        "video_meta",
+        "$FILEKEY",
+        2592000
+      ],
+      [
+        "probe",
+        [
+          "fixture-ffprobe",
+          "-v",
+          "error",
+          "-show_entries",
+          "format=duration:stream=codec_type,codec_name,pix_fmt,profile,width,height",
+          "-of",
+          "json",
+          "$ROOT/1080p.mkv"
+        ],
+        "$ROOT/1080p.mkv",
+        12
+      ],
+      [
+        "set",
+        "video_meta",
+        "$FILEKEY",
+        {
+          "audio_codec": "",
+          "audio_tracks": [],
+          "codec_name": "",
+          "duration": null,
+          "height": 1080,
+          "mtime": 1000.0,
+          "name": "1080p.mkv",
+          "pix_fmt": "",
+          "profile": "",
+          "size": 7,
+          "width": null
+        }
+      ],
+      [
+        "get",
+        "video_meta",
+        "$FILEKEY",
+        2592000
+      ],
+      [
+        "probe",
+        [
+          "fixture-ffprobe",
+          "-v",
+          "error",
+          "-show_entries",
+          "format=duration:stream=codec_type,codec_name,pix_fmt,profile,width,height",
+          "-of",
+          "json",
+          "$ROOT/1080p.mkv"
+        ],
+        "$ROOT/1080p.mkv",
+        12
+      ],
+      [
+        "set",
+        "video_meta",
+        "$FILEKEY",
+        {
+          "audio_codec": "",
+          "audio_tracks": [],
+          "codec_name": "",
+          "duration": null,
+          "height": 1080,
+          "mtime": 1000.0,
+          "name": "1080p.mkv",
+          "pix_fmt": "",
+          "profile": "",
+          "size": 7,
+          "width": null
+        }
+      ]
+    ]
+  },
+  "probe-invalid-duration": {
+    "duration": null,
+    "return": {
+      "audio_codec": "",
+      "audio_tracks": [],
+      "codec_name": "h264",
+      "duration": null,
+      "height": 1080,
+      "mtime": 1000.0,
+      "name": "1080p.mkv",
+      "pix_fmt": "",
+      "profile": "",
+      "size": 7,
+      "width": null
+    },
+    "trace": [
+      [
+        "get",
+        "video_meta",
+        "$FILEKEY",
+        2592000
+      ],
+      [
+        "probe",
+        [
+          "fixture-ffprobe",
+          "-v",
+          "error",
+          "-show_entries",
+          "format=duration:stream=codec_type,codec_name,pix_fmt,profile,width,height",
+          "-of",
+          "json",
+          "$ROOT/1080p.mkv"
+        ],
+        "$ROOT/1080p.mkv",
+        12
+      ],
+      [
+        "set",
+        "video_meta",
+        "$FILEKEY",
+        {
+          "audio_codec": "",
+          "audio_tracks": [],
+          "codec_name": "h264",
+          "duration": null,
+          "height": 1080,
+          "mtime": 1000.0,
+          "name": "1080p.mkv",
+          "pix_fmt": "",
+          "profile": "",
+          "size": 7,
+          "width": null
+        }
+      ],
+      [
+        "get",
+        "video_meta",
+        "$FILEKEY",
+        2592000
+      ],
+      [
+        "probe",
+        [
+          "fixture-ffprobe",
+          "-v",
+          "error",
+          "-show_entries",
+          "format=duration:stream=codec_type,codec_name,pix_fmt,profile,width,height",
+          "-of",
+          "json",
+          "$ROOT/1080p.mkv"
+        ],
+        "$ROOT/1080p.mkv",
+        12
+      ],
+      [
+        "set",
+        "video_meta",
+        "$FILEKEY",
+        {
+          "audio_codec": "",
+          "audio_tracks": [],
+          "codec_name": "h264",
+          "duration": null,
+          "height": 1080,
+          "mtime": 1000.0,
+          "name": "1080p.mkv",
+          "pix_fmt": "",
+          "profile": "",
+          "size": 7,
+          "width": null
+        }
+      ]
+    ]
+  },
+  "probe-legacy-audio": {
+    "duration": 1234.5,
+    "return": {
+      "audio_codec": "",
+      "audio_tracks": null,
+      "codec_name": "h264",
+      "duration": 1234.5,
+      "height": 1080,
+      "mtime": 1000.0,
+      "name": "1080p.mkv",
+      "pix_fmt": "yuv420p",
+      "profile": "High",
+      "size": 7,
+      "width": 1920
+    },
+    "trace": [
+      [
+        "get",
+        "video_meta",
+        "$FILEKEY",
+        2592000
+      ],
+      [
+        "probe",
+        [
+          "fixture-ffprobe",
+          "-v",
+          "error",
+          "-show_entries",
+          "format=duration:stream=codec_type,codec_name,pix_fmt,profile,width,height",
+          "-of",
+          "json",
+          "$ROOT/1080p.mkv"
+        ],
+        "$ROOT/1080p.mkv",
+        12
+      ],
+      [
+        "set",
+        "video_meta",
+        "$FILEKEY",
+        {
+          "audio_codec": "",
+          "audio_tracks": null,
+          "codec_name": "h264",
+          "duration": 1234.5,
+          "height": 1080,
+          "mtime": 1000.0,
+          "name": "1080p.mkv",
+          "pix_fmt": "yuv420p",
+          "profile": "High",
+          "size": 7,
+          "width": 1920
+        }
+      ],
+      [
+        "get",
+        "video_meta",
+        "$FILEKEY",
+        2592000
+      ],
+      [
+        "probe",
+        [
+          "fixture-ffprobe",
+          "-v",
+          "error",
+          "-show_entries",
+          "format=duration:stream=codec_type,codec_name,pix_fmt,profile,width,height",
+          "-of",
+          "json",
+          "$ROOT/1080p.mkv"
+        ],
+        "$ROOT/1080p.mkv",
+        12
+      ],
+      [
+        "set",
+        "video_meta",
+        "$FILEKEY",
+        {
+          "audio_codec": "",
+          "audio_tracks": null,
+          "codec_name": "h264",
+          "duration": 1234.5,
+          "height": 1080,
+          "mtime": 1000.0,
+          "name": "1080p.mkv",
+          "pix_fmt": "yuv420p",
+          "profile": "High",
+          "size": 7,
+          "width": 1920
+        }
+      ]
+    ]
+  },
+  "probe-legacy-success": {
+    "duration": 1234.5,
+    "return": {
+      "audio_codec": "mp3",
+      "audio_tracks": [],
+      "codec_name": "hevc",
+      "duration": 1234.5,
+      "height": 720,
+      "mtime": 1000.0,
+      "name": "1080p.mkv",
+      "pix_fmt": "yuv420p10le",
+      "profile": "",
+      "size": 7,
+      "width": 1280
+    },
+    "trace": [
+      [
+        "get",
+        "video_meta",
+        "$FILEKEY",
+        2592000
+      ],
+      [
+        "probe",
+        [
+          "fixture-ffprobe",
+          "-v",
+          "error",
+          "-show_entries",
+          "format=duration:stream=codec_type,codec_name,pix_fmt,profile,width,height",
+          "-of",
+          "json",
+          "$ROOT/1080p.mkv"
+        ],
+        "$ROOT/1080p.mkv",
+        12
+      ],
+      [
+        "set",
+        "video_meta",
+        "$FILEKEY",
+        {
+          "audio_codec": "mp3",
+          "audio_tracks": [],
+          "codec_name": "hevc",
+          "duration": 1234.5,
+          "height": 720,
+          "mtime": 1000.0,
+          "name": "1080p.mkv",
+          "pix_fmt": "yuv420p10le",
+          "profile": "",
+          "size": 7,
+          "width": 1280
+        }
+      ],
+      [
+        "get",
+        "video_meta",
+        "$FILEKEY",
+        2592000
+      ],
+      [
+        "probe",
+        [
+          "fixture-ffprobe",
+          "-v",
+          "error",
+          "-show_entries",
+          "format=duration:stream=codec_type,codec_name,pix_fmt,profile,width,height",
+          "-of",
+          "json",
+          "$ROOT/1080p.mkv"
+        ],
+        "$ROOT/1080p.mkv",
+        12
+      ],
+      [
+        "set",
+        "video_meta",
+        "$FILEKEY",
+        {
+          "audio_codec": "mp3",
+          "audio_tracks": [],
+          "codec_name": "hevc",
+          "duration": 1234.5,
+          "height": 720,
+          "mtime": 1000.0,
+          "name": "1080p.mkv",
+          "pix_fmt": "yuv420p10le",
+          "profile": "",
+          "size": 7,
+          "width": 1280
+        }
+      ]
+    ]
+  },
+  "probe-missing-audio": {
+    "duration": 42.0,
+    "return": {
+      "audio_codec": "",
+      "audio_tracks": [],
+      "codec_name": "",
+      "duration": 42.0,
+      "has_audio": false,
+      "height": 720,
+      "mtime": 1000.0,
+      "name": "1080p.mkv",
+      "pix_fmt": "",
+      "profile": "",
+      "size": 7,
+      "width": 1280
+    },
+    "trace": [
+      [
+        "get",
+        "video_meta",
+        "$FILEKEY",
+        2592000
+      ],
+      [
+        "probe",
+        [
+          "fixture-ffprobe",
+          "-v",
+          "error",
+          "-show_entries",
+          "format=duration:stream=codec_type,codec_name,pix_fmt,profile,width,height",
+          "-of",
+          "json",
+          "$ROOT/1080p.mkv"
+        ],
+        "$ROOT/1080p.mkv",
+        12
+      ],
+      [
+        "set",
+        "video_meta",
+        "$FILEKEY",
+        {
+          "audio_codec": "",
+          "audio_tracks": [],
+          "codec_name": "",
+          "duration": 42.0,
+          "has_audio": false,
+          "height": 720,
+          "mtime": 1000.0,
+          "name": "1080p.mkv",
+          "pix_fmt": "",
+          "profile": "",
+          "size": 7,
+          "width": 1280
+        }
+      ],
+      [
+        "get",
+        "video_meta",
+        "$FILEKEY",
+        2592000
+      ],
+      [
+        "probe",
+        [
+          "fixture-ffprobe",
+          "-v",
+          "error",
+          "-show_entries",
+          "format=duration:stream=codec_type,codec_name,pix_fmt,profile,width,height",
+          "-of",
+          "json",
+          "$ROOT/1080p.mkv"
+        ],
+        "$ROOT/1080p.mkv",
+        12
+      ],
+      [
+        "set",
+        "video_meta",
+        "$FILEKEY",
+        {
+          "audio_codec": "",
+          "audio_tracks": [],
+          "codec_name": "",
+          "duration": 42.0,
+          "has_audio": false,
+          "height": 720,
+          "mtime": 1000.0,
+          "name": "1080p.mkv",
+          "pix_fmt": "",
+          "profile": "",
+          "size": 7,
+          "width": 1280
+        }
+      ]
+    ]
+  },
+  "probe-missing-format": {
+    "duration": null,
+    "return": {
+      "audio_codec": "",
+      "audio_tracks": [],
+      "codec_name": "",
+      "duration": null,
+      "height": 1080,
+      "mtime": 1000.0,
+      "name": "1080p.mkv",
+      "pix_fmt": "",
+      "profile": "",
+      "size": 7,
+      "width": null
+    },
+    "trace": [
+      [
+        "get",
+        "video_meta",
+        "$FILEKEY",
+        2592000
+      ],
+      [
+        "probe",
+        [
+          "fixture-ffprobe",
+          "-v",
+          "error",
+          "-show_entries",
+          "format=duration:stream=codec_type,codec_name,pix_fmt,profile,width,height",
+          "-of",
+          "json",
+          "$ROOT/1080p.mkv"
+        ],
+        "$ROOT/1080p.mkv",
+        12
+      ],
+      [
+        "set",
+        "video_meta",
+        "$FILEKEY",
+        {
+          "audio_codec": "",
+          "audio_tracks": [],
+          "codec_name": "",
+          "duration": null,
+          "height": 1080,
+          "mtime": 1000.0,
+          "name": "1080p.mkv",
+          "pix_fmt": "",
+          "profile": "",
+          "size": 7,
+          "width": null
+        }
+      ],
+      [
+        "get",
+        "video_meta",
+        "$FILEKEY",
+        2592000
+      ],
+      [
+        "probe",
+        [
+          "fixture-ffprobe",
+          "-v",
+          "error",
+          "-show_entries",
+          "format=duration:stream=codec_type,codec_name,pix_fmt,profile,width,height",
+          "-of",
+          "json",
+          "$ROOT/1080p.mkv"
+        ],
+        "$ROOT/1080p.mkv",
+        12
+      ],
+      [
+        "set",
+        "video_meta",
+        "$FILEKEY",
+        {
+          "audio_codec": "",
+          "audio_tracks": [],
+          "codec_name": "",
+          "duration": null,
+          "height": 1080,
+          "mtime": 1000.0,
+          "name": "1080p.mkv",
+          "pix_fmt": "",
+          "profile": "",
+          "size": 7,
+          "width": null
+        }
+      ]
+    ]
+  },
+  "probe-normal": {
+    "duration": 1234.5,
+    "return": {
+      "audio_codec": "aac",
+      "audio_tracks": [],
+      "codec_name": "h264",
+      "duration": 1234.5,
+      "height": 1080,
+      "mtime": 1000.0,
+      "name": "1080p.mkv",
+      "pix_fmt": "yuv420p",
+      "profile": "High",
+      "size": 7,
+      "width": 1920
+    },
+    "trace": [
+      [
+        "get",
+        "video_meta",
+        "$FILEKEY",
+        2592000
+      ],
+      [
+        "probe",
+        [
+          "fixture-ffprobe",
+          "-v",
+          "error",
+          "-show_entries",
+          "format=duration:stream=codec_type,codec_name,pix_fmt,profile,width,height",
+          "-of",
+          "json",
+          "$ROOT/1080p.mkv"
+        ],
+        "$ROOT/1080p.mkv",
+        12
+      ],
+      [
+        "set",
+        "video_meta",
+        "$FILEKEY",
+        {
+          "audio_codec": "aac",
+          "audio_tracks": [],
+          "codec_name": "h264",
+          "duration": 1234.5,
+          "height": 1080,
+          "mtime": 1000.0,
+          "name": "1080p.mkv",
+          "pix_fmt": "yuv420p",
+          "profile": "High",
+          "size": 7,
+          "width": 1920
+        }
+      ],
+      [
+        "get",
+        "video_meta",
+        "$FILEKEY",
+        2592000
+      ],
+      [
+        "probe",
+        [
+          "fixture-ffprobe",
+          "-v",
+          "error",
+          "-show_entries",
+          "format=duration:stream=codec_type,codec_name,pix_fmt,profile,width,height",
+          "-of",
+          "json",
+          "$ROOT/1080p.mkv"
+        ],
+        "$ROOT/1080p.mkv",
+        12
+      ],
+      [
+        "set",
+        "video_meta",
+        "$FILEKEY",
+        {
+          "audio_codec": "aac",
+          "audio_tracks": [],
+          "codec_name": "h264",
+          "duration": 1234.5,
+          "height": 1080,
+          "mtime": 1000.0,
+          "name": "1080p.mkv",
+          "pix_fmt": "yuv420p",
+          "profile": "High",
+          "size": 7,
+          "width": 1920
+        }
+      ]
+    ]
+  },
+  "probe-probe-error": {
+    "duration": null,
+    "return": {
+      "audio_codec": "",
+      "audio_tracks": null,
+      "height": 1080
+    },
+    "trace": [
+      [
+        "get",
+        "video_meta",
+        "$FILEKEY",
+        2592000
+      ],
+      [
+        "probe",
+        [
+          "fixture-ffprobe",
+          "-v",
+          "error",
+          "-show_entries",
+          "format=duration:stream=codec_type,codec_name,pix_fmt,profile,width,height",
+          "-of",
+          "json",
+          "$ROOT/1080p.mkv"
+        ],
+        "$ROOT/1080p.mkv",
+        12
+      ],
+      [
+        "set",
+        "video_meta",
+        "$FILEKEY",
+        {
+          "audio_codec": "",
+          "audio_tracks": null,
+          "height": 1080
+        }
+      ],
+      [
+        "get",
+        "video_meta",
+        "$FILEKEY",
+        2592000
+      ],
+      [
+        "probe",
+        [
+          "fixture-ffprobe",
+          "-v",
+          "error",
+          "-show_entries",
+          "format=duration:stream=codec_type,codec_name,pix_fmt,profile,width,height",
+          "-of",
+          "json",
+          "$ROOT/1080p.mkv"
+        ],
+        "$ROOT/1080p.mkv",
+        12
+      ],
+      [
+        "set",
+        "video_meta",
+        "$FILEKEY",
+        {
+          "audio_codec": "",
+          "audio_tracks": null,
+          "height": 1080
+        }
+      ]
+    ]
+  },
+  "probe-probe-return-error": {
+    "duration": null,
+    "return": {
+      "audio_codec": "",
+      "audio_tracks": null,
+      "height": 1080
+    },
+    "trace": [
+      [
+        "get",
+        "video_meta",
+        "$FILEKEY",
+        2592000
+      ],
+      [
+        "probe",
+        [
+          "fixture-ffprobe",
+          "-v",
+          "error",
+          "-show_entries",
+          "format=duration:stream=codec_type,codec_name,pix_fmt,profile,width,height",
+          "-of",
+          "json",
+          "$ROOT/1080p.mkv"
+        ],
+        "$ROOT/1080p.mkv",
+        12
+      ],
+      [
+        "set",
+        "video_meta",
+        "$FILEKEY",
+        {
+          "audio_codec": "",
+          "audio_tracks": null,
+          "height": 1080
+        }
+      ],
+      [
+        "get",
+        "video_meta",
+        "$FILEKEY",
+        2592000
+      ],
+      [
+        "probe",
+        [
+          "fixture-ffprobe",
+          "-v",
+          "error",
+          "-show_entries",
+          "format=duration:stream=codec_type,codec_name,pix_fmt,profile,width,height",
+          "-of",
+          "json",
+          "$ROOT/1080p.mkv"
+        ],
+        "$ROOT/1080p.mkv",
+        12
+      ],
+      [
+        "set",
+        "video_meta",
+        "$FILEKEY",
+        {
+          "audio_codec": "",
+          "audio_tracks": null,
+          "height": 1080
+        }
+      ]
+    ]
+  },
+  "source-alias": {
+    "candidates": [
+      {
+        "index": 0,
+        "manual_upload": false,
+        "media_info": {},
+        "mtime": 1000.0,
+        "name": "normal.mkv",
+        "path": "$ROOT/media/normal.mkv",
+        "relative": "normal.mkv",
+        "size": 7,
+        "source_id": "",
+        "source_label": ""
+      }
+    ],
+    "payload": {
+      "episode": 1,
+      "episode_status": {
+        "episode": 1,
+        "status": "landed"
+      },
+      "file": {
+        "index": 0,
+        "manual_upload": false,
+        "media_info": {},
+        "mtime": 1000.0,
+        "name": "normal.mkv",
+        "path": "$ROOT/media/normal.mkv",
+        "relative": "normal.mkv",
+        "size": 7,
+        "source_id": "",
+        "source_label": ""
+      },
+      "files": [
+        {
+          "index": 0,
+          "manual_upload": false,
+          "media_info": {},
+          "name": "normal.mkv",
+          "size": 7,
+          "source_id": "managed-0107e73cfe0c15c2",
+          "source_label": "AniPlayer 订阅"
+        }
+      ],
+      "item": {
+        "episode_statuses": [
+          {
+            "episode": 1,
+            "status": "landed"
+          }
+        ],
+        "id": 7,
+        "local": {
+          "files": [
+            {
+              "completed": true,
+              "episode": 11,
+              "kind": "video",
+              "name": "normal.mkv",
+              "relative": "normal.mkv",
+              "scan_path_index": 0
+            }
+          ],
+          "paths": [
+            "$ROOT/media"
+          ]
+        },
+        "numbering": {
+          "episode_aliases": {
+            "11": 1
+          }
+        },
+        "title": "Show"
+      },
+      "ok": true
+    },
+    "trace": [
+      [
+        "status",
+        7
+      ]
+    ]
+  },
+  "source-bad-file-index": {
+    "exception": "ValueError",
+    "message": "视频文件序号无效",
+    "trace": [
+      [
+        "status",
+        7
+      ]
+    ]
+  },
+  "source-bad-index": {
+    "candidates": [
+      {
+        "index": 0,
+        "manual_upload": false,
+        "media_info": {},
+        "mtime": 1000.0,
+        "name": "normal.mkv",
+        "path": "$ROOT/media/normal.mkv",
+        "relative": "normal.mkv",
+        "size": 7,
+        "source_id": "",
+        "source_label": ""
+      }
+    ],
+    "payload": {
+      "episode": 1,
+      "episode_status": {
+        "episode": 1,
+        "status": "landed"
+      },
+      "file": {
+        "index": 0,
+        "manual_upload": false,
+        "media_info": {},
+        "mtime": 1000.0,
+        "name": "normal.mkv",
+        "path": "$ROOT/media/normal.mkv",
+        "relative": "normal.mkv",
+        "size": 7,
+        "source_id": "",
+        "source_label": ""
+      },
+      "files": [
+        {
+          "index": 0,
+          "manual_upload": false,
+          "media_info": {},
+          "name": "normal.mkv",
+          "size": 7,
+          "source_id": "managed-0107e73cfe0c15c2",
+          "source_label": "AniPlayer 订阅"
+        }
+      ],
+      "item": {
+        "episode_statuses": [
+          {
+            "episode": 1,
+            "status": "landed"
+          }
+        ],
+        "id": 7,
+        "local": {
+          "files": [
+            {
+              "completed": true,
+              "episode": 1,
+              "kind": "video",
+              "name": "normal.mkv",
+              "relative": "normal.mkv",
+              "scan_path_index": "bad"
+            }
+          ],
+          "paths": [
+            "$ROOT/media"
+          ]
+        },
+        "numbering": {
+          "episode_aliases": {}
+        },
+        "title": "Show"
+      },
+      "ok": true
+    },
+    "trace": [
+      [
+        "status",
+        7
+      ]
+    ]
+  },
+  "source-decimal": {
+    "exception": "FileNotFoundError",
+    "message": "这一集没有找到已完成落盘的视频文件",
+    "trace": [
+      [
+        "status",
+        7
+      ],
+      [
+        "refresh",
+        {
+          "refresh_now": true
+        }
+      ],
+      [
+        "status",
+        7
+      ]
+    ]
+  },
+  "source-escape": {
+    "exception": "FileNotFoundError",
+    "message": "这一集没有找到已完成落盘的视频文件",
+    "trace": [
+      [
+        "status",
+        7
+      ],
+      [
+        "refresh",
+        {
+          "refresh_now": true
+        }
+      ],
+      [
+        "status",
+        7
+      ]
+    ]
+  },
+  "source-invalid-index": {
+    "exception": "FileNotFoundError",
+    "message": "这一集没有找到已完成落盘的视频文件",
+    "trace": [
+      [
+        "status",
+        7
+      ],
+      [
+        "refresh",
+        {
+          "refresh_now": true
+        }
+      ],
+      [
+        "status",
+        7
+      ]
+    ]
+  },
+  "source-legacy-alias": {
+    "candidates": [
+      {
+        "index": 0,
+        "manual_upload": false,
+        "media_info": {},
+        "mtime": 1000.0,
+        "name": "normal.mkv",
+        "path": "$ROOT/media/normal.mkv",
+        "relative": "normal.mkv",
+        "size": 7,
+        "source_id": "",
+        "source_label": ""
+      }
+    ],
+    "payload": {
+      "episode": 1,
+      "episode_status": {
+        "episode": 1,
+        "status": "landed"
+      },
+      "file": {
+        "index": 0,
+        "manual_upload": false,
+        "media_info": {},
+        "mtime": 1000.0,
+        "name": "normal.mkv",
+        "path": "$ROOT/media/normal.mkv",
+        "relative": "normal.mkv",
+        "size": 7,
+        "source_id": "",
+        "source_label": ""
+      },
+      "files": [
+        {
+          "index": 0,
+          "manual_upload": false,
+          "media_info": {},
+          "name": "normal.mkv",
+          "size": 7,
+          "source_id": "managed-0107e73cfe0c15c2",
+          "source_label": "AniPlayer 订阅"
+        }
+      ],
+      "item": {
+        "episode_statuses": [
+          {
+            "episode": 1,
+            "status": "landed"
+          }
+        ],
+        "id": 7,
+        "local": {
+          "files": [
+            {
+              "completed": true,
+              "episode": 11.0,
+              "kind": "video",
+              "name": "normal.mkv",
+              "relative": "normal.mkv",
+              "scan_path_index": 0
+            }
+          ],
+          "paths": [
+            "$ROOT/media"
+          ]
+        },
+        "numbering": {
+          "episode_aliases": {
+            "11.0": 1
+          }
+        },
+        "title": "Show"
+      },
+      "ok": true
+    },
+    "trace": [
+      [
+        "status",
+        7
+      ]
+    ]
+  },
+  "source-missing-file": {
+    "exception": "FileNotFoundError",
+    "message": "这一集没有找到已完成落盘的视频文件",
+    "trace": [
+      [
+        "status",
+        7
+      ],
+      [
+        "refresh",
+        {
+          "refresh_now": true
+        }
+      ],
+      [
+        "status",
+        7
+      ]
+    ]
+  },
+  "source-missing-item": {
+    "exception": "ValueError",
+    "message": "状态缓存中找不到该番剧，请先刷新监控页面",
+    "trace": [
+      [
+        "status",
+        7
+      ],
+      [
+        "refresh",
+        {
+          "refresh_now": true
+        }
+      ],
+      [
+        "status",
+        7
+      ]
+    ]
+  },
+  "source-negative-index": {
+    "exception": "ValueError",
+    "message": "视频文件序号无效",
+    "trace": [
+      [
+        "status",
+        7
+      ]
+    ]
+  },
+  "source-normal": {
+    "candidates": [
+      {
+        "index": 0,
+        "manual_upload": false,
+        "media_info": {},
+        "mtime": 1000.0,
+        "name": "normal.mkv",
+        "path": "$ROOT/media/normal.mkv",
+        "relative": "normal.mkv",
+        "size": 7,
+        "source_id": "",
+        "source_label": ""
+      }
+    ],
+    "payload": {
+      "episode": 1,
+      "episode_status": {
+        "episode": 1,
+        "status": "landed"
+      },
+      "file": {
+        "index": 0,
+        "manual_upload": false,
+        "media_info": {},
+        "mtime": 1000.0,
+        "name": "normal.mkv",
+        "path": "$ROOT/media/normal.mkv",
+        "relative": "normal.mkv",
+        "size": 7,
+        "source_id": "",
+        "source_label": ""
+      },
+      "files": [
+        {
+          "index": 0,
+          "manual_upload": false,
+          "media_info": {},
+          "name": "normal.mkv",
+          "size": 7,
+          "source_id": "managed-0107e73cfe0c15c2",
+          "source_label": "AniPlayer 订阅"
+        }
+      ],
+      "item": {
+        "episode_statuses": [
+          {
+            "episode": 1,
+            "status": "landed"
+          }
+        ],
+        "id": 7,
+        "local": {
+          "files": [
+            {
+              "completed": true,
+              "episode": 1,
+              "kind": "video",
+              "name": "normal.mkv",
+              "relative": "normal.mkv",
+              "scan_path_index": 0
+            }
+          ],
+          "paths": [
+            "$ROOT/media"
+          ]
+        },
+        "numbering": {
+          "episode_aliases": {}
+        },
+        "title": "Show"
+      },
+      "ok": true
+    },
+    "trace": [
+      [
+        "status",
+        7
+      ]
+    ]
+  },
+  "source-not-completed": {
+    "exception": "FileNotFoundError",
+    "message": "这一集没有找到已完成落盘的视频文件",
+    "trace": [
+      [
+        "status",
+        7
+      ],
+      [
+        "refresh",
+        {
+          "refresh_now": true
+        }
+      ],
+      [
+        "status",
+        7
+      ]
+    ]
+  },
+  "source-outside-root": {
+    "exception": "FileNotFoundError",
+    "message": "这一集没有找到已完成落盘的视频文件",
+    "trace": [
+      [
+        "status",
+        7
+      ],
+      [
+        "refresh",
+        {
+          "refresh_now": true
+        }
+      ],
+      [
+        "status",
+        7
+      ]
+    ]
+  },
+  "source-path-relative": {
+    "candidates": [
+      {
+        "index": 0,
+        "manual_upload": false,
+        "media_info": {},
+        "mtime": 1000.0,
+        "name": "normal.mkv",
+        "path": "$ROOT/media/normal.mkv",
+        "relative": "normal.mkv",
+        "size": 7,
+        "source_id": "",
+        "source_label": ""
+      }
+    ],
+    "payload": {
+      "episode": 1,
+      "episode_status": {
+        "episode": 1,
+        "status": "landed"
+      },
+      "file": {
+        "index": 0,
+        "manual_upload": false,
+        "media_info": {},
+        "mtime": 1000.0,
+        "name": "normal.mkv",
+        "path": "$ROOT/media/normal.mkv",
+        "relative": "normal.mkv",
+        "size": 7,
+        "source_id": "",
+        "source_label": ""
+      },
+      "files": [
+        {
+          "index": 0,
+          "manual_upload": false,
+          "media_info": {},
+          "name": "normal.mkv",
+          "size": 7,
+          "source_id": "managed-0107e73cfe0c15c2",
+          "source_label": "AniPlayer 订阅"
+        }
+      ],
+      "item": {
+        "episode_statuses": [
+          {
+            "episode": 1,
+            "status": "landed"
+          }
+        ],
+        "id": 7,
+        "local": {
+          "files": [
+            {
+              "completed": true,
+              "episode": 1,
+              "kind": "video",
+              "name": "normal.mkv",
+              "path_relative": "normal.mkv",
+              "relative": "normal.mkv",
+              "scan_path_index": 0
+            }
+          ],
+          "paths": [
+            "$ROOT/media"
+          ]
+        },
+        "numbering": {
+          "episode_aliases": {}
+        },
+        "title": "Show"
+      },
+      "ok": true
+    },
+    "trace": [
+      [
+        "status",
+        7
+      ]
+    ]
+  },
+  "source-refresh-candidate": {
+    "candidates": [],
+    "payload": {
+      "episode": 1,
+      "episode_status": {
+        "episode": 1,
+        "status": "landed"
+      },
+      "file": {
+        "index": 0,
+        "manual_upload": false,
+        "media_info": {},
+        "mtime": 1000.0,
+        "name": "normal.mkv",
+        "path": "$ROOT/media/normal.mkv",
+        "relative": "normal.mkv",
+        "size": 7,
+        "source_id": "",
+        "source_label": ""
+      },
+      "files": [
+        {
+          "index": 0,
+          "manual_upload": false,
+          "media_info": {},
+          "name": "normal.mkv",
+          "size": 7,
+          "source_id": "managed-0107e73cfe0c15c2",
+          "source_label": "AniPlayer 订阅"
+        }
+      ],
+      "item": {
+        "episode_statuses": [
+          {
+            "episode": 1,
+            "status": "landed"
+          }
+        ],
+        "id": 7,
+        "local": {
+          "files": [
+            {
+              "completed": true,
+              "episode": 1,
+              "kind": "video",
+              "name": "normal.mkv",
+              "relative": "normal.mkv",
+              "scan_path_index": 0
+            }
+          ],
+          "paths": [
+            "$ROOT/media"
+          ]
+        },
+        "numbering": {
+          "episode_aliases": {}
+        },
+        "title": "Show"
+      },
+      "ok": true
+    },
+    "trace": [
+      [
+        "status",
+        7
+      ],
+      [
+        "refresh",
+        {
+          "refresh_now": true
+        }
+      ],
+      [
+        "status",
+        7
+      ]
+    ]
+  },
+  "source-refresh-item": {
+    "candidates": [
+      {
+        "index": 0,
+        "manual_upload": false,
+        "media_info": {},
+        "mtime": 1000.0,
+        "name": "normal.mkv",
+        "path": "$ROOT/media/normal.mkv",
+        "relative": "normal.mkv",
+        "size": 7,
+        "source_id": "",
+        "source_label": ""
+      }
+    ],
+    "payload": {
+      "episode": 1,
+      "episode_status": {
+        "episode": 1,
+        "status": "landed"
+      },
+      "file": {
+        "index": 0,
+        "manual_upload": false,
+        "media_info": {},
+        "mtime": 1000.0,
+        "name": "normal.mkv",
+        "path": "$ROOT/media/normal.mkv",
+        "relative": "normal.mkv",
+        "size": 7,
+        "source_id": "",
+        "source_label": ""
+      },
+      "files": [
+        {
+          "index": 0,
+          "manual_upload": false,
+          "media_info": {},
+          "name": "normal.mkv",
+          "size": 7,
+          "source_id": "managed-0107e73cfe0c15c2",
+          "source_label": "AniPlayer 订阅"
+        }
+      ],
+      "item": {
+        "episode_statuses": [
+          {
+            "episode": 1,
+            "status": "landed"
+          }
+        ],
+        "id": 7,
+        "local": {
+          "files": [
+            {
+              "completed": true,
+              "episode": 1,
+              "kind": "video",
+              "name": "normal.mkv",
+              "relative": "normal.mkv",
+              "scan_path_index": 0
+            }
+          ],
+          "paths": [
+            "$ROOT/media"
+          ]
+        },
+        "numbering": {
+          "episode_aliases": {}
+        },
+        "title": "Show"
+      },
+      "ok": true
+    },
+    "trace": [
+      [
+        "status",
+        7
+      ],
+      [
+        "refresh",
+        {
+          "refresh_now": true
+        }
+      ],
+      [
+        "status",
+        7
+      ]
+    ]
+  },
+  "source-secondary-root": {
+    "candidates": [
+      {
+        "index": 0,
+        "manual_upload": false,
+        "media_info": {},
+        "mtime": 1000.0,
+        "name": "normal.mkv",
+        "path": "$ROOT/media/normal.mkv",
+        "relative": "normal.mkv",
+        "size": 7,
+        "source_id": "",
+        "source_label": ""
+      }
+    ],
+    "payload": {
+      "episode": 1,
+      "episode_status": {
+        "episode": 1,
+        "status": "landed"
+      },
+      "file": {
+        "index": 0,
+        "manual_upload": false,
+        "media_info": {},
+        "mtime": 1000.0,
+        "name": "normal.mkv",
+        "path": "$ROOT/media/normal.mkv",
+        "relative": "normal.mkv",
+        "size": 7,
+        "source_id": "",
+        "source_label": ""
+      },
+      "files": [
+        {
+          "index": 0,
+          "manual_upload": false,
+          "media_info": {},
+          "name": "normal.mkv",
+          "size": 7,
+          "source_id": "managed-0107e73cfe0c15c2",
+          "source_label": "AniPlayer 订阅"
+        }
+      ],
+      "item": {
+        "episode_statuses": [
+          {
+            "episode": 1,
+            "status": "landed"
+          }
+        ],
+        "id": 7,
+        "local": {
+          "files": [
+            {
+              "completed": true,
+              "episode": 1,
+              "kind": "video",
+              "name": "normal.mkv",
+              "relative": "normal.mkv",
+              "scan_path_index": 0
+            }
+          ],
+          "paths": [
+            "$ROOT/media"
+          ]
+        },
+        "numbering": {
+          "episode_aliases": {}
+        },
+        "title": "Show"
+      },
+      "ok": true
+    },
+    "trace": [
+      [
+        "status",
+        7
+      ]
+    ]
+  },
+  "source-symlink-parent": {
+    "exception": "FileNotFoundError",
+    "message": "这一集没有找到已完成落盘的视频文件",
+    "trace": [
+      [
+        "status",
+        7
+      ],
+      [
+        "refresh",
+        {
+          "refresh_now": true
+        }
+      ],
+      [
+        "status",
+        7
+      ]
+    ]
+  },
+  "source-two-roots": {
+    "exception": "FileNotFoundError",
+    "message": "这一集没有找到已完成落盘的视频文件",
+    "trace": [
+      [
+        "status",
+        7
+      ],
+      [
+        "refresh",
+        {
+          "refresh_now": true
+        }
+      ],
+      [
+        "status",
+        7
+      ]
+    ]
+  },
+  "source-wrong-kind": {
+    "exception": "FileNotFoundError",
+    "message": "这一集没有找到已完成落盘的视频文件",
+    "trace": [
+      [
+        "status",
+        7
+      ],
+      [
+        "refresh",
+        {
+          "refresh_now": true
+        }
+      ],
+      [
+        "status",
+        7
+      ]
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+.app-language-notice {
+  position: fixed;
+  z-index: 1100;
+  inset-block-start: max(12px, env(safe-area-inset-top));
+  inset-inline-end: max(12px, env(safe-area-inset-right));
+  max-width: calc(100vw - 24px);
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 12px;
+  border: 1px solid var(--line);
+  border-radius: var(--card-radius);
+  color: var(--ink);
+  background: var(--glass-strong);
+  box-shadow: var(--shadow);
+}
+
+.app-language-notice p {
+  margin: 0 6px;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}

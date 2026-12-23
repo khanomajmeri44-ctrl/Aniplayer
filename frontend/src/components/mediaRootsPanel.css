@@ -1,0 +1,13 @@
+.media-root-main > div {
+  flex-wrap: wrap;
+  row-gap: 4px;
+}
+
+.media-root-main > div :is(.smb-badge, em) {
+  white-space: nowrap;
+}
+
+.media-root-main .root-validation {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}

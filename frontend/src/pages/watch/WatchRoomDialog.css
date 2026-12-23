@@ -1,0 +1,138 @@
+.watch-room-switcher {
+  display: grid;
+  gap: 10px;
+  padding: 12px;
+  border-radius: 14px;
+  background: rgba(138, 205, 243, 0.08);
+  border: 1px solid rgba(138, 205, 243, 0.24);
+}
+
+.watch-room-switcher-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.watch-room-switcher-head strong {
+  font-size: 13px;
+}
+
+.watch-room-switcher-search {
+  width: 100%;
+  padding: 8px 11px;
+  border-radius: 10px;
+  border: 1px solid rgba(138, 205, 243, 0.28);
+  background: rgba(15, 23, 42, 0.06);
+  color: inherit;
+  font-size: 13px;
+}
+
+.watch-room-switcher-list {
+  display: grid;
+  gap: 6px;
+  max-height: 220px;
+  overflow-y: auto;
+  padding-right: 2px;
+}
+
+.watch-room-switcher-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 6px 8px;
+  border-radius: 10px;
+  border: 1px solid transparent;
+  background: rgba(255, 255, 255, 0.04);
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.watch-room-switcher-item:hover,
+.watch-room-switcher-item.active {
+  border-color: rgba(138, 205, 243, 0.55);
+  background: rgba(138, 205, 243, 0.14);
+}
+
+.watch-room-switcher-item img {
+  width: 34px;
+  height: 46px;
+  border-radius: 6px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.watch-room-switcher-meta {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+}
+
+.watch-room-switcher-meta b {
+  font-size: 13px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.watch-room-switcher-meta small {
+  font-size: 11px;
+  opacity: 0.72;
+}
+
+.watch-room-switcher-episodes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  max-height: 150px;
+  overflow-y: auto;
+}
+
+.watch-room-switcher-ep {
+  min-width: 44px;
+  padding: 6px 10px;
+  border-radius: 9px;
+  border: 1px solid rgba(138, 205, 243, 0.32);
+  background: rgba(138, 205, 243, 0.12);
+  color: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.watch-room-switcher-ep:hover:not(:disabled) {
+  background: rgba(138, 205, 243, 0.28);
+}
+
+.watch-room-switcher-ep:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.watch-room-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.detail-host-room-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 14px;
+  margin-bottom: 12px;
+  border-radius: 14px;
+  background: rgba(138, 205, 243, 0.16);
+  border: 1px solid rgba(138, 205, 243, 0.42);
+  font-size: 13px;
+}
+
+.detail-host-room-banner span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}

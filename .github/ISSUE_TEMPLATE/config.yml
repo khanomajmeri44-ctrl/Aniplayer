@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 安装、备份与常见问题
+    url: https://github.com/khanomajmeri44-ctrl/Aniplayer/blob/main/docs/guide/maintenance.md
+    about: 先查看常见问题和恢复步骤
+  - name: 安全与隐私
+    url: https://github.com/khanomajmeri44-ctrl/Aniplayer/blob/main/SECURITY.md
+    about: 请勿在普通 Issue 发布敏感信息

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="180dp"
+    android:viewportWidth="320"
+    android:viewportHeight="180">
+    <!-- 柔和淡蓝背景底色 -->
+    <path
+        android:fillColor="#162230"
+        android:pathData="M0,0h320v180h-320z" />
+    <!-- 右上光晕装饰 -->
+    <path
+        android:fillColor="#228ACDF3"
+        android:pathData="M240,10 a96,96 0 1,0 1,0 z" />
+    <!-- 左下光晕装饰 -->
+    <path
+        android:fillColor="#1A67B9E9"
+        android:pathData="M56,164 a76,76 0 1,0 1,0 z" />
+    <!-- 中心圆角播放徽章 -->
+    <path
+        android:fillColor="#8ACDF3"
+        android:pathData="M116,52 L204,52 Q216,52 216,64 L216,116 Q216,128 204,128 L116,128 Q104,128 104,116 L104,64 Q104,52 116,52 Z" />
+    <!-- 播放三角形 -->
+    <path
+        android:fillColor="#162230"
+        android:pathData="M148,72 L182,90 L148,108 Z" />
+    <!-- 底部淡蓝细饰条 -->
+    <path
+        android:fillColor="#67B9E9"
+        android:pathData="M108,146 L212,146 Q215,146 215,149 L215,149 Q215,152 212,152 L108,152 Q105,152 105,149 L105,149 Q105,146 108,146 Z" />
+</vector>

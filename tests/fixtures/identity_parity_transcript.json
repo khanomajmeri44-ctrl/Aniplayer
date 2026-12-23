@@ -1,0 +1,1535 @@
+{
+  "uninitialized": {
+    "ok": true,
+    "initialized": false,
+    "authenticated": false,
+    "user": null,
+    "email": "",
+    "permissions": [
+      {
+        "id": "monitor",
+        "label": "监控面板",
+        "permissions": [
+          {
+            "id": "monitor.view",
+            "label": "查看监控",
+            "description": "查看番剧状态、官方进度和下载状态"
+          },
+          {
+            "id": "monitor.refresh",
+            "label": "刷新状态",
+            "description": "触发普通状态刷新"
+          },
+          {
+            "id": "monitor.force_refresh",
+            "label": "强制刷新 Bangumi",
+            "description": "绕过缓存刷新 Bangumi/剧集数据"
+          }
+        ]
+      },
+      {
+        "id": "mikan",
+        "label": "追番来源",
+        "permissions": [
+          {
+            "id": "mikan.browse",
+            "label": "浏览 Mikan",
+            "description": "浏览当季、搜索番剧、查看字幕组和 RSS 预览"
+          },
+          {
+            "id": "mikan.refresh",
+            "label": "刷新 Mikan 缓存",
+            "description": "主动刷新 Mikan 首页/搜索/详情缓存"
+          },
+          {
+            "id": "subscription.create",
+            "label": "添加追番",
+            "description": "添加追番订阅"
+          },
+          {
+            "id": "subscription.rss",
+            "label": "手动 RSS 订阅",
+            "description": "手动输入 RSS/Atom 地址并添加追番订阅"
+          },
+          {
+            "id": "subscription.duplicate",
+            "label": "允许重复下载",
+            "description": "允许在作品已订阅时确认后继续添加其他字幕组订阅"
+          }
+        ]
+      },
+      {
+        "id": "agent",
+        "label": "星光助手",
+        "permissions": [
+          {
+            "id": "agent.use",
+            "label": "AI 找番",
+            "description": "在发现页使用只读 AI 助手检索片库与公开番剧元数据"
+          },
+          {
+            "id": "agent.mcp",
+            "label": "MCP 扩展工具",
+            "description": "在小寻对话中使用管理员配置的 MCP 扩展工具（含联网搜索增强）；默认不授予"
+          }
+        ]
+      },
+      {
+        "id": "download",
+        "label": "下载操作",
+        "permissions": [
+          {
+            "id": "download.retry",
+            "label": "刷新下载",
+            "description": "重新提交缺失集下载"
+          },
+          {
+            "id": "download.priority",
+            "label": "优先下载",
+            "description": "把指定集的 qB 任务排到下载队列最前并恢复传输"
+          },
+          {
+            "id": "download.replace",
+            "label": "番剧换源",
+            "description": "为剧集更换或补齐字幕组资源并提交到 qB；换源会删除被替换集的旧任务与残留文件"
+          },
+          {
+            "id": "upload.submit",
+            "label": "上传文件",
+            "description": "上传本机下载好的视频/字幕并交给 qB 校验做种"
+          }
+        ]
+      },
+      {
+        "id": "playback",
+        "label": "播放设置",
+        "permissions": [
+          {
+            "id": "playback.client_transcode",
+            "label": "修改客户端转码",
+            "description": "更改本人播放器的客户端转码开关"
+          }
+        ]
+      },
+      {
+        "id": "subtitles",
+        "label": "字幕操作",
+        "permissions": [
+          {
+            "id": "subtitle.upload",
+            "label": "上传字幕",
+            "description": "为剧集上传本地字幕文件"
+          },
+          {
+            "id": "subtitle.search",
+            "label": "在线搜索字幕",
+            "description": "使用 OpenSubtitles 搜索并下载中文字幕"
+          },
+          {
+            "id": "subtitle.ai_generate",
+            "label": "AI 生成字幕",
+            "description": "用语音识别与小寻翻译为剧集后台生成中日双语字幕（消耗 ASR/翻译额度）"
+          },
+          {
+            "id": "subtitle.hardsub_generate",
+            "label": "画面文字翻译",
+            "description": "识别画面内嵌文字并原位替换为中文译文，生成翻译版视频（长任务，原片保留）"
+          }
+        ]
+      },
+      {
+        "id": "admin",
+        "label": "账户管理",
+        "permissions": [
+          {
+            "id": "users.manage",
+            "label": "用户管理",
+            "description": "创建账户、停用账户、分配权限、重置密码"
+          },
+          {
+            "id": "settings.manage",
+            "label": "系统设置",
+            "description": "配置智能追番的大模型 API、模型版本和默认资源要求"
+          }
+        ]
+      }
+    ],
+    "permission_tree": [
+      {
+        "id": "library",
+        "label": "片库与播放",
+        "children": [
+          {
+            "id": "monitor",
+            "label": "状态与刷新",
+            "children": [
+              {
+                "id": "monitor.view",
+                "label": "查看监控",
+                "description": "查看番剧状态、官方进度和下载状态"
+              },
+              {
+                "id": "monitor.refresh",
+                "label": "刷新状态",
+                "description": "触发普通状态刷新"
+              },
+              {
+                "id": "monitor.force_refresh",
+                "label": "强制刷新 Bangumi",
+                "description": "绕过缓存刷新 Bangumi/剧集数据"
+              }
+            ]
+          },
+          {
+            "id": "playback",
+            "label": "播放设置",
+            "children": [
+              {
+                "id": "playback.client_transcode",
+                "label": "修改客户端转码",
+                "description": "更改本人播放器的客户端转码开关"
+              }
+            ]
+          },
+          {
+            "id": "subtitle",
+            "label": "字幕",
+            "children": [
+              {
+                "id": "subtitle.upload",
+                "label": "上传字幕",
+                "description": "为剧集上传本地字幕文件"
+              },
+              {
+                "id": "subtitle.search",
+                "label": "在线搜索字幕",
+                "description": "使用 OpenSubtitles 搜索并下载中文字幕"
+              },
+              {
+                "id": "subtitle.ai_generate",
+                "label": "AI 生成字幕",
+                "description": "用语音识别与小寻翻译为剧集后台生成中日双语字幕（消耗 ASR/翻译额度）"
+              },
+              {
+                "id": "subtitle.hardsub_generate",
+                "label": "画面文字翻译",
+                "description": "识别画面内嵌文字并原位替换为中文译文，生成翻译版视频（长任务，原片保留）"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "discover",
+        "label": "发现与追番",
+        "children": [
+          {
+            "id": "mikan.view",
+            "label": "Mikan 浏览与刷新",
+            "children": [
+              {
+                "id": "mikan.browse",
+                "label": "浏览 Mikan",
+                "description": "浏览当季、搜索番剧、查看字幕组和 RSS 预览"
+              },
+              {
+                "id": "mikan.refresh",
+                "label": "刷新 Mikan 缓存",
+                "description": "主动刷新 Mikan 首页/搜索/详情缓存"
+              }
+            ]
+          },
+          {
+            "id": "subscription",
+            "label": "订阅",
+            "children": [
+              {
+                "id": "subscription.create",
+                "label": "添加追番",
+                "description": "添加追番订阅"
+              },
+              {
+                "id": "subscription.rss",
+                "label": "手动 RSS 订阅",
+                "description": "手动输入 RSS/Atom 地址并添加追番订阅"
+              },
+              {
+                "id": "subscription.duplicate",
+                "label": "允许重复下载",
+                "description": "允许在作品已订阅时确认后继续添加其他字幕组订阅"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "download",
+        "label": "下载与上传",
+        "children": [
+          {
+            "id": "download.retry",
+            "label": "刷新下载",
+            "description": "重新提交缺失集下载"
+          },
+          {
+            "id": "download.priority",
+            "label": "优先下载",
+            "description": "把指定集的 qB 任务排到下载队列最前并恢复传输"
+          },
+          {
+            "id": "download.replace",
+            "label": "番剧换源",
+            "description": "为剧集更换或补齐字幕组资源并提交到 qB；换源会删除被替换集的旧任务与残留文件"
+          },
+          {
+            "id": "upload.submit",
+            "label": "上传文件",
+            "description": "上传本机下载好的视频/字幕并交给 qB 校验做种"
+          }
+        ]
+      },
+      {
+        "id": "agent",
+        "label": "星光助手",
+        "children": [
+          {
+            "id": "agent.use",
+            "label": "AI 找番",
+            "description": "在发现页使用只读 AI 助手检索片库与公开番剧元数据"
+          },
+          {
+            "id": "agent.mcp",
+            "label": "MCP 扩展工具",
+            "description": "在小寻对话中使用管理员配置的 MCP 扩展工具（含联网搜索增强）；默认不授予"
+          }
+        ]
+      },
+      {
+        "id": "media",
+        "label": "媒体库与诊断",
+        "children": [
+          {
+            "id": "media.manage",
+            "label": "媒体目录管理",
+            "description": "添加/编辑/扫描媒体目录、处理刮削确认与 SMB 连接"
+          },
+          {
+            "id": "diagnostics.view",
+            "label": "查看运行诊断",
+            "description": "查看服务运行状态与审计日志（只读）"
+          }
+        ]
+      },
+      {
+        "id": "services",
+        "label": "网盘与外部服务",
+        "children": [
+          {
+            "id": "quark.manage",
+            "label": "夸克网盘管理",
+            "description": "夸克 TV 登录、网盘取回与 OpenList 同步"
+          }
+        ]
+      },
+      {
+        "id": "admin",
+        "label": "系统管理",
+        "children": [
+          {
+            "id": "settings.manage",
+            "label": "系统设置",
+            "description": "配置智能追番的大模型 API、模型版本和默认资源要求"
+          },
+          {
+            "id": "users.manage",
+            "label": "用户管理",
+            "description": "创建账户、停用账户、分配权限、重置密码"
+          }
+        ]
+      }
+    ],
+    "auth_error": null
+  },
+  "username: ab c ": "abc",
+  "username:ab": {
+    "exception": "ValueError",
+    "message": "用户名需为 3-32 位字母、数字、点、下划线或短横线"
+  },
+  "username:with/slash": {
+    "exception": "ValueError",
+    "message": "用户名需为 3-32 位字母、数字、点、下划线或短横线"
+  },
+  "username:viewer.test": "viewer.test",
+  "password:short": {
+    "exception": "ValueError",
+    "message": "密码至少需要 8 位"
+  },
+  "password:fixture-password": "fixture-password",
+  "permissions:None": [
+    "monitor.view",
+    "mikan.browse",
+    "agent.use"
+  ],
+  "permissions:['agent.use', 'invalid', 'agent.use', ' monitor.view ']": [
+    "agent.use",
+    "monitor.view"
+  ],
+  "permissions:'monitor.view'": {
+    "exception": "ValueError",
+    "message": "权限必须是数组"
+  },
+  "traffic:-1": {
+    "exception": "ValueError",
+    "message": "每日流量限制需在 0-100000 GB 之间"
+  },
+  "traffic:'bad'": {
+    "exception": "ValueError",
+    "message": "每日流量限制必须是数字"
+  },
+  "traffic:nan": {
+    "exception": "ValueError",
+    "message": "每日流量限制需在 0-100000 GB 之间"
+  },
+  "traffic:100001": {
+    "exception": "ValueError",
+    "message": "每日流量限制需在 0-100000 GB 之间"
+  },
+  "traffic:'1.23456'": 1.235,
+  "traffic:0": 0.0,
+  "first_user": {
+    "id": "0202020202020202",
+    "username": "owner",
+    "role": "admin",
+    "enabled": true,
+    "permissions": [
+      "agent.mcp",
+      "agent.use",
+      "diagnostics.view",
+      "download.priority",
+      "download.replace",
+      "download.retry",
+      "media.manage",
+      "mikan.browse",
+      "mikan.refresh",
+      "monitor.force_refresh",
+      "monitor.refresh",
+      "monitor.view",
+      "playback.client_transcode",
+      "quark.manage",
+      "settings.manage",
+      "subscription.create",
+      "subscription.duplicate",
+      "subscription.rss",
+      "subtitle.ai_generate",
+      "subtitle.hardsub_generate",
+      "subtitle.search",
+      "subtitle.upload",
+      "upload.submit",
+      "users.manage"
+    ],
+    "password_hash": "pbkdf2_sha256$260000$AwMDAwMDAwMDAwMDAwMDAw$10rDJfhMk5nXwFQU5lbMU0Y8gMwAg2oqWQzMe8ynMKY",
+    "created_at": "2023-11-14T22:13:20+00:00"
+  },
+  "second_setup_rejected": {
+    "exception": "ValueError",
+    "message": "已经创建过账户，请直接登录"
+  },
+  "duplicate_user": {
+    "exception": "ValueError",
+    "message": "用户名已存在"
+  },
+  "auth_case_insensitive": {
+    "id": "0505050505050505",
+    "username": "viewer",
+    "role": "user",
+    "enabled": true,
+    "permissions": [
+      "monitor.view",
+      "agent.use"
+    ],
+    "password_hash": "pbkdf2_sha256$260000$BgYGBgYGBgYGBgYGBgYGBg$BNAN8wIiI-amUNiISltnvPELS9LUvcYHSKMztcirMHs",
+    "created_at": "2023-11-14T22:13:20+00:00",
+    "daily_traffic_limit_gb": 1.5
+  },
+  "wrong_password": {
+    "exception": "ValueError",
+    "message": "用户名或密码错误"
+  },
+  "bad_hash": false,
+  "email_push_unbound": {
+    "exception": "ValueError",
+    "message": "请先绑定邮箱"
+  },
+  "email_binding": "viewer@example.test",
+  "email_taken": {
+    "exception": "ValueError",
+    "message": "该邮箱已被其他账户绑定"
+  },
+  "email_lookup": {
+    "id": "0505050505050505",
+    "username": "viewer",
+    "role": "user",
+    "enabled": true,
+    "permissions": [
+      "monitor.view",
+      "agent.use"
+    ],
+    "password_hash": "pbkdf2_sha256$260000$BgYGBgYGBgYGBgYGBgYGBg$BNAN8wIiI-amUNiISltnvPELS9LUvcYHSKMztcirMHs",
+    "created_at": "2023-11-14T22:13:20+00:00",
+    "daily_traffic_limit_gb": 1.5,
+    "email": "viewer@example.test",
+    "updated_at": "2023-11-14T22:13:20+00:00"
+  },
+  "email_push": true,
+  "safe_user": {
+    "id": "0505050505050505",
+    "username": "viewer",
+    "role": "user",
+    "enabled": true,
+    "permissions": [
+      "monitor.view",
+      "agent.use"
+    ],
+    "is_admin": false,
+    "created_at": "2023-11-14T22:13:20+00:00",
+    "email_push_enabled": true,
+    "email": "v***@example.test",
+    "daily_traffic_limit_gb": 1.5,
+    "daily_traffic_used_bytes": 0,
+    "daily_traffic_date": "2023-11-14"
+  },
+  "request_admin_flag_not_authority": false,
+  "public_authenticated": {
+    "ok": true,
+    "initialized": true,
+    "authenticated": true,
+    "user": {
+      "id": "0505050505050505",
+      "username": "viewer",
+      "role": "user",
+      "enabled": true,
+      "permissions": [
+        "monitor.view",
+        "agent.use"
+      ],
+      "is_admin": false,
+      "created_at": "2023-11-14T22:13:20+00:00",
+      "email_push_enabled": true,
+      "email": "v***@example.test",
+      "daily_traffic_limit_gb": 1.5,
+      "daily_traffic_used_bytes": 0,
+      "daily_traffic_date": "2023-11-14"
+    },
+    "email": "viewer@example.test",
+    "permissions": [
+      {
+        "id": "monitor",
+        "label": "监控面板",
+        "permissions": [
+          {
+            "id": "monitor.view",
+            "label": "查看监控",
+            "description": "查看番剧状态、官方进度和下载状态"
+          },
+          {
+            "id": "monitor.refresh",
+            "label": "刷新状态",
+            "description": "触发普通状态刷新"
+          },
+          {
+            "id": "monitor.force_refresh",
+            "label": "强制刷新 Bangumi",
+            "description": "绕过缓存刷新 Bangumi/剧集数据"
+          }
+        ]
+      },
+      {
+        "id": "mikan",
+        "label": "追番来源",
+        "permissions": [
+          {
+            "id": "mikan.browse",
+            "label": "浏览 Mikan",
+            "description": "浏览当季、搜索番剧、查看字幕组和 RSS 预览"
+          },
+          {
+            "id": "mikan.refresh",
+            "label": "刷新 Mikan 缓存",
+            "description": "主动刷新 Mikan 首页/搜索/详情缓存"
+          },
+          {
+            "id": "subscription.create",
+            "label": "添加追番",
+            "description": "添加追番订阅"
+          },
+          {
+            "id": "subscription.rss",
+            "label": "手动 RSS 订阅",
+            "description": "手动输入 RSS/Atom 地址并添加追番订阅"
+          },
+          {
+            "id": "subscription.duplicate",
+            "label": "允许重复下载",
+            "description": "允许在作品已订阅时确认后继续添加其他字幕组订阅"
+          }
+        ]
+      },
+      {
+        "id": "agent",
+        "label": "星光助手",
+        "permissions": [
+          {
+            "id": "agent.use",
+            "label": "AI 找番",
+            "description": "在发现页使用只读 AI 助手检索片库与公开番剧元数据"
+          },
+          {
+            "id": "agent.mcp",
+            "label": "MCP 扩展工具",
+            "description": "在小寻对话中使用管理员配置的 MCP 扩展工具（含联网搜索增强）；默认不授予"
+          }
+        ]
+      },
+      {
+        "id": "download",
+        "label": "下载操作",
+        "permissions": [
+          {
+            "id": "download.retry",
+            "label": "刷新下载",
+            "description": "重新提交缺失集下载"
+          },
+          {
+            "id": "download.priority",
+            "label": "优先下载",
+            "description": "把指定集的 qB 任务排到下载队列最前并恢复传输"
+          },
+          {
+            "id": "download.replace",
+            "label": "番剧换源",
+            "description": "为剧集更换或补齐字幕组资源并提交到 qB；换源会删除被替换集的旧任务与残留文件"
+          },
+          {
+            "id": "upload.submit",
+            "label": "上传文件",
+            "description": "上传本机下载好的视频/字幕并交给 qB 校验做种"
+          }
+        ]
+      },
+      {
+        "id": "playback",
+        "label": "播放设置",
+        "permissions": [
+          {
+            "id": "playback.client_transcode",
+            "label": "修改客户端转码",
+            "description": "更改本人播放器的客户端转码开关"
+          }
+        ]
+      },
+      {
+        "id": "subtitles",
+        "label": "字幕操作",
+        "permissions": [
+          {
+            "id": "subtitle.upload",
+            "label": "上传字幕",
+            "description": "为剧集上传本地字幕文件"
+          },
+          {
+            "id": "subtitle.search",
+            "label": "在线搜索字幕",
+            "description": "使用 OpenSubtitles 搜索并下载中文字幕"
+          },
+          {
+            "id": "subtitle.ai_generate",
+            "label": "AI 生成字幕",
+            "description": "用语音识别与小寻翻译为剧集后台生成中日双语字幕（消耗 ASR/翻译额度）"
+          },
+          {
+            "id": "subtitle.hardsub_generate",
+            "label": "画面文字翻译",
+            "description": "识别画面内嵌文字并原位替换为中文译文，生成翻译版视频（长任务，原片保留）"
+          }
+        ]
+      },
+      {
+        "id": "admin",
+        "label": "账户管理",
+        "permissions": [
+          {
+            "id": "users.manage",
+            "label": "用户管理",
+            "description": "创建账户、停用账户、分配权限、重置密码"
+          },
+          {
+            "id": "settings.manage",
+            "label": "系统设置",
+            "description": "配置智能追番的大模型 API、模型版本和默认资源要求"
+          }
+        ]
+      }
+    ],
+    "permission_tree": [
+      {
+        "id": "library",
+        "label": "片库与播放",
+        "children": [
+          {
+            "id": "monitor",
+            "label": "状态与刷新",
+            "children": [
+              {
+                "id": "monitor.view",
+                "label": "查看监控",
+                "description": "查看番剧状态、官方进度和下载状态"
+              },
+              {
+                "id": "monitor.refresh",
+                "label": "刷新状态",
+                "description": "触发普通状态刷新"
+              },
+              {
+                "id": "monitor.force_refresh",
+                "label": "强制刷新 Bangumi",
+                "description": "绕过缓存刷新 Bangumi/剧集数据"
+              }
+            ]
+          },
+          {
+            "id": "playback",
+            "label": "播放设置",
+            "children": [
+              {
+                "id": "playback.client_transcode",
+                "label": "修改客户端转码",
+                "description": "更改本人播放器的客户端转码开关"
+              }
+            ]
+          },
+          {
+            "id": "subtitle",
+            "label": "字幕",
+            "children": [
+              {
+                "id": "subtitle.upload",
+                "label": "上传字幕",
+                "description": "为剧集上传本地字幕文件"
+              },
+              {
+                "id": "subtitle.search",
+                "label": "在线搜索字幕",
+                "description": "使用 OpenSubtitles 搜索并下载中文字幕"
+              },
+              {
+                "id": "subtitle.ai_generate",
+                "label": "AI 生成字幕",
+                "description": "用语音识别与小寻翻译为剧集后台生成中日双语字幕（消耗 ASR/翻译额度）"
+              },
+              {
+                "id": "subtitle.hardsub_generate",
+                "label": "画面文字翻译",
+                "description": "识别画面内嵌文字并原位替换为中文译文，生成翻译版视频（长任务，原片保留）"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "discover",
+        "label": "发现与追番",
+        "children": [
+          {
+            "id": "mikan.view",
+            "label": "Mikan 浏览与刷新",
+            "children": [
+              {
+                "id": "mikan.browse",
+                "label": "浏览 Mikan",
+                "description": "浏览当季、搜索番剧、查看字幕组和 RSS 预览"
+              },
+              {
+                "id": "mikan.refresh",
+                "label": "刷新 Mikan 缓存",
+                "description": "主动刷新 Mikan 首页/搜索/详情缓存"
+              }
+            ]
+          },
+          {
+            "id": "subscription",
+            "label": "订阅",
+            "children": [
+              {
+                "id": "subscription.create",
+                "label": "添加追番",
+                "description": "添加追番订阅"
+              },
+              {
+                "id": "subscription.rss",
+                "label": "手动 RSS 订阅",
+                "description": "手动输入 RSS/Atom 地址并添加追番订阅"
+              },
+              {
+                "id": "subscription.duplicate",
+                "label": "允许重复下载",
+                "description": "允许在作品已订阅时确认后继续添加其他字幕组订阅"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "download",
+        "label": "下载与上传",
+        "children": [
+          {
+            "id": "download.retry",
+            "label": "刷新下载",
+            "description": "重新提交缺失集下载"
+          },
+          {
+            "id": "download.priority",
+            "label": "优先下载",
+            "description": "把指定集的 qB 任务排到下载队列最前并恢复传输"
+          },
+          {
+            "id": "download.replace",
+            "label": "番剧换源",
+            "description": "为剧集更换或补齐字幕组资源并提交到 qB；换源会删除被替换集的旧任务与残留文件"
+          },
+          {
+            "id": "upload.submit",
+            "label": "上传文件",
+            "description": "上传本机下载好的视频/字幕并交给 qB 校验做种"
+          }
+        ]
+      },
+      {
+        "id": "agent",
+        "label": "星光助手",
+        "children": [
+          {
+            "id": "agent.use",
+            "label": "AI 找番",
+            "description": "在发现页使用只读 AI 助手检索片库与公开番剧元数据"
+          },
+          {
+            "id": "agent.mcp",
+            "label": "MCP 扩展工具",
+            "description": "在小寻对话中使用管理员配置的 MCP 扩展工具（含联网搜索增强）；默认不授予"
+          }
+        ]
+      },
+      {
+        "id": "media",
+        "label": "媒体库与诊断",
+        "children": [
+          {
+            "id": "media.manage",
+            "label": "媒体目录管理",
+            "description": "添加/编辑/扫描媒体目录、处理刮削确认与 SMB 连接"
+          },
+          {
+            "id": "diagnostics.view",
+            "label": "查看运行诊断",
+            "description": "查看服务运行状态与审计日志（只读）"
+          }
+        ]
+      },
+      {
+        "id": "services",
+        "label": "网盘与外部服务",
+        "children": [
+          {
+            "id": "quark.manage",
+            "label": "夸克网盘管理",
+            "description": "夸克 TV 登录、网盘取回与 OpenList 同步"
+          }
+        ]
+      },
+      {
+        "id": "admin",
+        "label": "系统管理",
+        "children": [
+          {
+            "id": "settings.manage",
+            "label": "系统设置",
+            "description": "配置智能追番的大模型 API、模型版本和默认资源要求"
+          },
+          {
+            "id": "users.manage",
+            "label": "用户管理",
+            "description": "创建账户、停用账户、分配权限、重置密码"
+          }
+        ]
+      }
+    ],
+    "auth_error": null
+  },
+  "session_token": "eyJ1aWQiOiIwNTA1MDUwNTA1MDUwNTA1IiwidXNlcm5hbWUiOiJ2aWV3ZXIiLCJpYXQiOjE3MDAwMDAwMDAsImV4cCI6MTcwMDYwNDgwMCwic3YiOjB9.RGf2kxgD1cokqm3j_Tt5YRiv_L-gs8aq5aLCS29iHx0",
+  "session_valid": {
+    "id": "0505050505050505",
+    "username": "viewer",
+    "role": "user",
+    "enabled": true,
+    "permissions": [
+      "monitor.view",
+      "agent.use"
+    ],
+    "password_hash": "pbkdf2_sha256$260000$BgYGBgYGBgYGBgYGBgYGBg$BNAN8wIiI-amUNiISltnvPELS9LUvcYHSKMztcirMHs",
+    "created_at": "2023-11-14T22:13:20+00:00",
+    "daily_traffic_limit_gb": 1.5,
+    "email": "viewer@example.test",
+    "updated_at": "2023-11-14T22:13:20+00:00",
+    "email_push_enabled": true
+  },
+  "session_tampered": null,
+  "session_expired": null,
+  "logout_revokes_session": null,
+  "password_revokes_session": null,
+  "changed_password_auth": {
+    "id": "0505050505050505",
+    "username": "viewer",
+    "role": "user",
+    "enabled": true,
+    "permissions": [
+      "monitor.view",
+      "agent.use"
+    ],
+    "password_hash": "pbkdf2_sha256$260000$Dg4ODg4ODg4ODg4ODg4ODg$zY0JZewJnCL0dn_PKZD0WrgbSoLlNLuI9noHF6CBwPc",
+    "created_at": "2023-11-14T22:13:20+00:00",
+    "daily_traffic_limit_gb": 1.5,
+    "email": "viewer@example.test",
+    "updated_at": "2023-11-14T22:13:20+00:00",
+    "email_push_enabled": true,
+    "session_epoch": 2
+  },
+  "admin_disable_rejected": {
+    "exception": "ValueError",
+    "message": "不能停用管理员账户"
+  },
+  "self_disable_rejected": {
+    "exception": "ValueError",
+    "message": "不能停用当前登录账户"
+  },
+  "self_delete_rejected": {
+    "exception": "IdentityError",
+    "message": "不能删除当前登录账户"
+  },
+  "last_admin_delete_rejected": {
+    "exception": "IdentityError",
+    "message": "不能删除最后一个管理员账户"
+  },
+  "unknown_user_rejected": {
+    "exception": "ValueError",
+    "message": "用户不存在"
+  },
+  "traffic_status": {
+    "daily_traffic_limit_gb": 1.5,
+    "daily_traffic_used_bytes": 2048,
+    "daily_traffic_date": "2023-11-14"
+  },
+  "traffic_remaining": 1610610688,
+  "admin_unlimited": null,
+  "session_cookie": "ab_monitor_session=fixture-token; Path=/; Max-Age=604800; HttpOnly; SameSite=Strict",
+  "clear_cookie": "ab_monitor_session=; Path=/; Max-Age=0; HttpOnly; SameSite=Strict",
+  "disabled_auth": {
+    "exception": "ValueError",
+    "message": "账户已被停用"
+  },
+  "delete_other": {
+    "id": "0808080808080808",
+    "username": "other",
+    "role": "user",
+    "enabled": true,
+    "permissions": [
+      "monitor.view",
+      "mikan.browse",
+      "agent.use"
+    ],
+    "password_hash": "pbkdf2_sha256$260000$CQkJCQkJCQkJCQkJCQkJCQ$xntCbpvob9wzkauVk7iPAC1-hVMAWpw867ZVHvkDZL8",
+    "created_at": "2023-11-14T22:13:20+00:00",
+    "daily_traffic_limit_gb": 0.0
+  },
+  "email_clear": null,
+  "users_final": [
+    {
+      "id": "0202020202020202",
+      "username": "owner",
+      "role": "admin",
+      "enabled": true,
+      "permissions": [
+        "agent.mcp",
+        "agent.use",
+        "diagnostics.view",
+        "download.priority",
+        "download.replace",
+        "download.retry",
+        "media.manage",
+        "mikan.browse",
+        "mikan.refresh",
+        "monitor.force_refresh",
+        "monitor.refresh",
+        "monitor.view",
+        "playback.client_transcode",
+        "quark.manage",
+        "settings.manage",
+        "subscription.create",
+        "subscription.duplicate",
+        "subscription.rss",
+        "subtitle.ai_generate",
+        "subtitle.hardsub_generate",
+        "subtitle.search",
+        "subtitle.upload",
+        "upload.submit",
+        "users.manage"
+      ],
+      "is_admin": true,
+      "created_at": "2023-11-14T22:13:20+00:00",
+      "email_push_enabled": false,
+      "email": "",
+      "daily_traffic_limit_gb": 0.0,
+      "daily_traffic_used_bytes": 0,
+      "daily_traffic_date": "2023-11-14"
+    },
+    {
+      "id": "0505050505050505",
+      "username": "viewer",
+      "role": "user",
+      "enabled": false,
+      "permissions": [
+        "monitor.view",
+        "agent.use"
+      ],
+      "is_admin": false,
+      "created_at": "2023-11-14T22:13:20+00:00",
+      "email_push_enabled": true,
+      "email": "",
+      "daily_traffic_limit_gb": 1.5,
+      "daily_traffic_used_bytes": 2048,
+      "daily_traffic_date": "2023-11-14"
+    }
+  ],
+  "state_final": {
+    "version": 1,
+    "session_secret": "0101010101010101010101010101010101010101010101010101010101010101",
+    "users": [
+      {
+        "id": "0202020202020202",
+        "username": "owner",
+        "role": "admin",
+        "enabled": true,
+        "permissions": [
+          "agent.mcp",
+          "agent.use",
+          "diagnostics.view",
+          "download.priority",
+          "download.replace",
+          "download.retry",
+          "media.manage",
+          "mikan.browse",
+          "mikan.refresh",
+          "monitor.force_refresh",
+          "monitor.refresh",
+          "monitor.view",
+          "playback.client_transcode",
+          "quark.manage",
+          "settings.manage",
+          "subscription.create",
+          "subscription.duplicate",
+          "subscription.rss",
+          "subtitle.ai_generate",
+          "subtitle.hardsub_generate",
+          "subtitle.search",
+          "subtitle.upload",
+          "upload.submit",
+          "users.manage"
+        ],
+        "password_hash": "pbkdf2_sha256$260000$AwMDAwMDAwMDAwMDAwMDAw$10rDJfhMk5nXwFQU5lbMU0Y8gMwAg2oqWQzMe8ynMKY",
+        "created_at": "2023-11-14T22:13:20+00:00"
+      },
+      {
+        "id": "0505050505050505",
+        "username": "viewer",
+        "role": "user",
+        "enabled": false,
+        "permissions": [
+          "monitor.view",
+          "agent.use"
+        ],
+        "password_hash": "pbkdf2_sha256$260000$Dg4ODg4ODg4ODg4ODg4ODg$zY0JZewJnCL0dn_PKZD0WrgbSoLlNLuI9noHF6CBwPc",
+        "created_at": "2023-11-14T22:13:20+00:00",
+        "daily_traffic_limit_gb": 1.5,
+        "updated_at": "2023-11-14T22:13:20+00:00",
+        "email_push_enabled": true,
+        "session_epoch": 2,
+        "daily_traffic_date": "2023-11-14",
+        "daily_traffic_used_bytes": 2048
+      }
+    ]
+  },
+  "state_disk": {
+    "version": 1,
+    "session_secret": "0101010101010101010101010101010101010101010101010101010101010101",
+    "users": [
+      {
+        "id": "0202020202020202",
+        "username": "owner",
+        "role": "admin",
+        "enabled": true,
+        "permissions": [
+          "agent.mcp",
+          "agent.use",
+          "diagnostics.view",
+          "download.priority",
+          "download.replace",
+          "download.retry",
+          "media.manage",
+          "mikan.browse",
+          "mikan.refresh",
+          "monitor.force_refresh",
+          "monitor.refresh",
+          "monitor.view",
+          "playback.client_transcode",
+          "quark.manage",
+          "settings.manage",
+          "subscription.create",
+          "subscription.duplicate",
+          "subscription.rss",
+          "subtitle.ai_generate",
+          "subtitle.hardsub_generate",
+          "subtitle.search",
+          "subtitle.upload",
+          "upload.submit",
+          "users.manage"
+        ],
+        "password_hash": "pbkdf2_sha256$260000$AwMDAwMDAwMDAwMDAwMDAw$10rDJfhMk5nXwFQU5lbMU0Y8gMwAg2oqWQzMe8ynMKY",
+        "created_at": "2023-11-14T22:13:20+00:00"
+      },
+      {
+        "id": "0505050505050505",
+        "username": "viewer",
+        "role": "user",
+        "enabled": false,
+        "permissions": [
+          "monitor.view",
+          "agent.use"
+        ],
+        "password_hash": "pbkdf2_sha256$260000$Dg4ODg4ODg4ODg4ODg4ODg$zY0JZewJnCL0dn_PKZD0WrgbSoLlNLuI9noHF6CBwPc",
+        "created_at": "2023-11-14T22:13:20+00:00",
+        "daily_traffic_limit_gb": 1.5,
+        "updated_at": "2023-11-14T22:13:20+00:00",
+        "email_push_enabled": true,
+        "session_epoch": 2,
+        "daily_traffic_date": "2023-11-14",
+        "daily_traffic_used_bytes": 2048
+      }
+    ]
+  },
+  "historical_normalized": {
+    "version": 1,
+    "session_secret": "fixture-historical-secret",
+    "users": [
+      {
+        "id": "admin-historical",
+        "username": "older",
+        "role": "admin",
+        "enabled": true,
+        "permissions": [
+          "agent.mcp",
+          "agent.use",
+          "diagnostics.view",
+          "download.priority",
+          "download.replace",
+          "download.retry",
+          "media.manage",
+          "mikan.browse",
+          "mikan.refresh",
+          "monitor.force_refresh",
+          "monitor.refresh",
+          "monitor.view",
+          "playback.client_transcode",
+          "quark.manage",
+          "settings.manage",
+          "subscription.create",
+          "subscription.duplicate",
+          "subscription.rss",
+          "subtitle.ai_generate",
+          "subtitle.hardsub_generate",
+          "subtitle.search",
+          "subtitle.upload",
+          "upload.submit",
+          "users.manage"
+        ]
+      },
+      {
+        "id": "user-historical",
+        "username": "olduser",
+        "permissions": [
+          "monitor.view"
+        ],
+        "extension": "kept",
+        "role": "user",
+        "enabled": true
+      }
+    ],
+    "extension": {
+      "kept": true
+    }
+  },
+  "corrupt_public": {
+    "ok": true,
+    "initialized": true,
+    "authenticated": false,
+    "user": null,
+    "email": "",
+    "permissions": [
+      {
+        "id": "monitor",
+        "label": "监控面板",
+        "permissions": [
+          {
+            "id": "monitor.view",
+            "label": "查看监控",
+            "description": "查看番剧状态、官方进度和下载状态"
+          },
+          {
+            "id": "monitor.refresh",
+            "label": "刷新状态",
+            "description": "触发普通状态刷新"
+          },
+          {
+            "id": "monitor.force_refresh",
+            "label": "强制刷新 Bangumi",
+            "description": "绕过缓存刷新 Bangumi/剧集数据"
+          }
+        ]
+      },
+      {
+        "id": "mikan",
+        "label": "追番来源",
+        "permissions": [
+          {
+            "id": "mikan.browse",
+            "label": "浏览 Mikan",
+            "description": "浏览当季、搜索番剧、查看字幕组和 RSS 预览"
+          },
+          {
+            "id": "mikan.refresh",
+            "label": "刷新 Mikan 缓存",
+            "description": "主动刷新 Mikan 首页/搜索/详情缓存"
+          },
+          {
+            "id": "subscription.create",
+            "label": "添加追番",
+            "description": "添加追番订阅"
+          },
+          {
+            "id": "subscription.rss",
+            "label": "手动 RSS 订阅",
+            "description": "手动输入 RSS/Atom 地址并添加追番订阅"
+          },
+          {
+            "id": "subscription.duplicate",
+            "label": "允许重复下载",
+            "description": "允许在作品已订阅时确认后继续添加其他字幕组订阅"
+          }
+        ]
+      },
+      {
+        "id": "agent",
+        "label": "星光助手",
+        "permissions": [
+          {
+            "id": "agent.use",
+            "label": "AI 找番",
+            "description": "在发现页使用只读 AI 助手检索片库与公开番剧元数据"
+          },
+          {
+            "id": "agent.mcp",
+            "label": "MCP 扩展工具",
+            "description": "在小寻对话中使用管理员配置的 MCP 扩展工具（含联网搜索增强）；默认不授予"
+          }
+        ]
+      },
+      {
+        "id": "download",
+        "label": "下载操作",
+        "permissions": [
+          {
+            "id": "download.retry",
+            "label": "刷新下载",
+            "description": "重新提交缺失集下载"
+          },
+          {
+            "id": "download.priority",
+            "label": "优先下载",
+            "description": "把指定集的 qB 任务排到下载队列最前并恢复传输"
+          },
+          {
+            "id": "download.replace",
+            "label": "番剧换源",
+            "description": "为剧集更换或补齐字幕组资源并提交到 qB；换源会删除被替换集的旧任务与残留文件"
+          },
+          {
+            "id": "upload.submit",
+            "label": "上传文件",
+            "description": "上传本机下载好的视频/字幕并交给 qB 校验做种"
+          }
+        ]
+      },
+      {
+        "id": "playback",
+        "label": "播放设置",
+        "permissions": [
+          {
+            "id": "playback.client_transcode",
+            "label": "修改客户端转码",
+            "description": "更改本人播放器的客户端转码开关"
+          }
+        ]
+      },
+      {
+        "id": "subtitles",
+        "label": "字幕操作",
+        "permissions": [
+          {
+            "id": "subtitle.upload",
+            "label": "上传字幕",
+            "description": "为剧集上传本地字幕文件"
+          },
+          {
+            "id": "subtitle.search",
+            "label": "在线搜索字幕",
+            "description": "使用 OpenSubtitles 搜索并下载中文字幕"
+          },
+          {
+            "id": "subtitle.ai_generate",
+            "label": "AI 生成字幕",
+            "description": "用语音识别与小寻翻译为剧集后台生成中日双语字幕（消耗 ASR/翻译额度）"
+          },
+          {
+            "id": "subtitle.hardsub_generate",
+            "label": "画面文字翻译",
+            "description": "识别画面内嵌文字并原位替换为中文译文，生成翻译版视频（长任务，原片保留）"
+          }
+        ]
+      },
+      {
+        "id": "admin",
+        "label": "账户管理",
+        "permissions": [
+          {
+            "id": "users.manage",
+            "label": "用户管理",
+            "description": "创建账户、停用账户、分配权限、重置密码"
+          },
+          {
+            "id": "settings.manage",
+            "label": "系统设置",
+            "description": "配置智能追番的大模型 API、模型版本和默认资源要求"
+          }
+        ]
+      }
+    ],
+    "permission_tree": [
+      {
+        "id": "library",
+        "label": "片库与播放",
+        "children": [
+          {
+            "id": "monitor",
+            "label": "状态与刷新",
+            "children": [
+              {
+                "id": "monitor.view",
+                "label": "查看监控",
+                "description": "查看番剧状态、官方进度和下载状态"
+              },
+              {
+                "id": "monitor.refresh",
+                "label": "刷新状态",
+                "description": "触发普通状态刷新"
+              },
+              {
+                "id": "monitor.force_refresh",
+                "label": "强制刷新 Bangumi",
+                "description": "绕过缓存刷新 Bangumi/剧集数据"
+              }
+            ]
+          },
+          {
+            "id": "playback",
+            "label": "播放设置",
+            "children": [
+              {
+                "id": "playback.client_transcode",
+                "label": "修改客户端转码",
+                "description": "更改本人播放器的客户端转码开关"
+              }
+            ]
+          },
+          {
+            "id": "subtitle",
+            "label": "字幕",
+            "children": [
+              {
+                "id": "subtitle.upload",
+                "label": "上传字幕",
+                "description": "为剧集上传本地字幕文件"
+              },
+              {
+                "id": "subtitle.search",
+                "label": "在线搜索字幕",
+                "description": "使用 OpenSubtitles 搜索并下载中文字幕"
+              },
+              {
+                "id": "subtitle.ai_generate",
+                "label": "AI 生成字幕",
+                "description": "用语音识别与小寻翻译为剧集后台生成中日双语字幕（消耗 ASR/翻译额度）"
+              },
+              {
+                "id": "subtitle.hardsub_generate",
+                "label": "画面文字翻译",
+                "description": "识别画面内嵌文字并原位替换为中文译文，生成翻译版视频（长任务，原片保留）"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "discover",
+        "label": "发现与追番",
+        "children": [
+          {
+            "id": "mikan.view",
+            "label": "Mikan 浏览与刷新",
+            "children": [
+              {
+                "id": "mikan.browse",
+                "label": "浏览 Mikan",
+                "description": "浏览当季、搜索番剧、查看字幕组和 RSS 预览"
+              },
+              {
+                "id": "mikan.refresh",
+                "label": "刷新 Mikan 缓存",
+                "description": "主动刷新 Mikan 首页/搜索/详情缓存"
+              }
+            ]
+          },
+          {
+            "id": "subscription",
+            "label": "订阅",
+            "children": [
+              {
+                "id": "subscription.create",
+                "label": "添加追番",
+                "description": "添加追番订阅"
+              },
+              {
+                "id": "subscription.rss",
+                "label": "手动 RSS 订阅",
+                "description": "手动输入 RSS/Atom 地址并添加追番订阅"
+              },
+              {
+                "id": "subscription.duplicate",
+                "label": "允许重复下载",
+                "description": "允许在作品已订阅时确认后继续添加其他字幕组订阅"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "download",
+        "label": "下载与上传",
+        "children": [
+          {
+            "id": "download.retry",
+            "label": "刷新下载",
+            "description": "重新提交缺失集下载"
+          },
+          {
+            "id": "download.priority",
+            "label": "优先下载",
+            "description": "把指定集的 qB 任务排到下载队列最前并恢复传输"
+          },
+          {
+            "id": "download.replace",
+            "label": "番剧换源",
+            "description": "为剧集更换或补齐字幕组资源并提交到 qB；换源会删除被替换集的旧任务与残留文件"
+          },
+          {
+            "id": "upload.submit",
+            "label": "上传文件",
+            "description": "上传本机下载好的视频/字幕并交给 qB 校验做种"
+          }
+        ]
+      },
+      {
+        "id": "agent",
+        "label": "星光助手",
+        "children": [
+          {
+            "id": "agent.use",
+            "label": "AI 找番",
+            "description": "在发现页使用只读 AI 助手检索片库与公开番剧元数据"
+          },
+          {
+            "id": "agent.mcp",
+            "label": "MCP 扩展工具",
+            "description": "在小寻对话中使用管理员配置的 MCP 扩展工具（含联网搜索增强）；默认不授予"
+          }
+        ]
+      },
+      {
+        "id": "media",
+        "label": "媒体库与诊断",
+        "children": [
+          {
+            "id": "media.manage",
+            "label": "媒体目录管理",
+            "description": "添加/编辑/扫描媒体目录、处理刮削确认与 SMB 连接"
+          },
+          {
+            "id": "diagnostics.view",
+            "label": "查看运行诊断",
+            "description": "查看服务运行状态与审计日志（只读）"
+          }
+        ]
+      },
+      {
+        "id": "services",
+        "label": "网盘与外部服务",
+        "children": [
+          {
+            "id": "quark.manage",
+            "label": "夸克网盘管理",
+            "description": "夸克 TV 登录、网盘取回与 OpenList 同步"
+          }
+        ]
+      },
+      {
+        "id": "admin",
+        "label": "系统管理",
+        "children": [
+          {
+            "id": "settings.manage",
+            "label": "系统设置",
+            "description": "配置智能追番的大模型 API、模型版本和默认资源要求"
+          },
+          {
+            "id": "users.manage",
+            "label": "用户管理",
+            "description": "创建账户、停用账户、分配权限、重置密码"
+          }
+        ]
+      }
+    ],
+    "auth_error": "auth store could not be loaded"
+  },
+  "corrupt_refuses_replacement_admin": {
+    "exception": "ValueError",
+    "message": "auth store could not be loaded; refuse to create a replacement admin account"
+  }
+}

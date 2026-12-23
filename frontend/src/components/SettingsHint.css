@@ -1,0 +1,36 @@
+.settings-hint {
+  display: inline-flex;
+  vertical-align: middle;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  margin-block: -3px;
+  margin-inline-start: 3px;
+  color: color-mix(in srgb, var(--accent-text) 45%, var(--muted));
+  border-radius: 50%;
+  cursor: help;
+  flex-shrink: 0;
+}
+.settings-hint:hover, .settings-hint:focus-visible, .settings-hint[aria-describedby] {
+  color: var(--accent-deep);
+  background: rgba(var(--accent-rgb), .27);
+}
+.settings-hint:focus-visible { outline: 2px solid var(--accent-text); }
+.settings-hint-bubble {
+  position: fixed;
+  z-index: 12000;
+  width: max-content;
+  max-width: min(340px, calc(100vw - 20px));
+  overflow: auto;
+  overflow-wrap: anywhere;
+  padding: 10px 14px;
+  font-size: 13px;
+  line-height: 1.65;
+  font-weight: 500;
+  color: #fff;
+  background: color-mix(in srgb, #172a40 88%, var(--accent-deep));
+  border: 1px solid rgba(255,255,255,.22);
+  border-radius: 12px;
+  box-shadow: 0 6px 24px rgba(14, 39, 59, .2);
+}

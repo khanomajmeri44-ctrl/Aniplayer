@@ -1,0 +1,14 @@
+# Android Studio and Gradle local state
+.gradle/
+local.properties
+*.iml
+build/
+androidApp/build/
+androidApp/.cxx/
+shared/build/
+captures/
+
+# Local signing material must never be committed.
+*.jks
+*.keystore
+keystore.properties

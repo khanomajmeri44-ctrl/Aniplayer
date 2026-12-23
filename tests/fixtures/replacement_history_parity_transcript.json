@@ -1,0 +1,1425 @@
+{
+  "duplicate-last-wins": {
+    "error": null,
+    "input_unchanged": true,
+    "other_namespace_unchanged": true,
+    "result": null,
+    "stored": {
+      "episodes": {
+        "2": {
+          "episode": 2,
+          "group_id": 3,
+          "group_name": "替换组",
+          "hash": null,
+          "rss_url": "https://feeds.example/group",
+          "submitted_at": "2026-10-06T00:00:02+00:00",
+          "title": "last"
+        }
+      },
+      "updated_at": "2026-10-06T00:00:03+00:00"
+    },
+    "trace": [
+      [
+        "read",
+        "replacement_history",
+        "7"
+      ],
+      [
+        "write",
+        "replacement_history",
+        "7",
+        {
+          "episodes": {
+            "2": {
+              "episode": 2,
+              "group_id": 3,
+              "group_name": "替换组",
+              "hash": null,
+              "rss_url": "https://feeds.example/group",
+              "submitted_at": "2026-10-06T00:00:02+00:00",
+              "title": "last"
+            }
+          },
+          "updated_at": "2026-10-06T00:00:03+00:00"
+        }
+      ]
+    ]
+  },
+  "empty-submit-still-timestamps": {
+    "error": null,
+    "input_unchanged": true,
+    "other_namespace_unchanged": true,
+    "result": null,
+    "stored": {
+      "episodes": {},
+      "updated_at": "2026-10-06T00:00:01+00:00"
+    },
+    "trace": [
+      [
+        "read",
+        "replacement_history",
+        "7"
+      ],
+      [
+        "write",
+        "replacement_history",
+        "7",
+        {
+          "episodes": {},
+          "updated_at": "2026-10-06T00:00:01+00:00"
+        }
+      ]
+    ]
+  },
+  "explicit-magnet": {
+    "error": null,
+    "input_unchanged": true,
+    "other_namespace_unchanged": true,
+    "result": [
+      {
+        "bangumi_id": 7,
+        "episode": 2,
+        "group_id": 3,
+        "group_name": "替换组",
+        "hash": null,
+        "magnet": "magnet:?xt=urn:btih:custom",
+        "name": "[替换组] 动画 E02",
+        "rss_url": "https://mikanani.me/RSS/Bangumi?bangumiId=77&subgroupid=3",
+        "source_type": "replacement_history",
+        "submitted_at": "2026-01-01",
+        "url": ""
+      }
+    ],
+    "stored": {
+      "episodes": {
+        "2": {
+          "episode": 2,
+          "group_id": 3,
+          "group_name": "替换组",
+          "hash": "",
+          "magnet": "magnet:?xt=urn:btih:custom",
+          "rss_url": "https://mikanani.me/RSS/Bangumi?bangumiId=77&subgroupid=3",
+          "submitted_at": "2026-01-01",
+          "title": "[替换组] 动画 E02",
+          "url": ""
+        }
+      }
+    },
+    "trace": [
+      [
+        "read",
+        "replacement_history",
+        "7"
+      ]
+    ]
+  },
+  "fallback-key-zero-episode": {
+    "error": null,
+    "input_unchanged": true,
+    "other_namespace_unchanged": true,
+    "result": [
+      {
+        "bangumi_id": 7,
+        "episode": 5,
+        "group_id": 3,
+        "group_name": "替换组",
+        "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "magnet": "magnet:?xt=urn:btih:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&dn=%5B%E6%9B%BF%E6%8D%A2%E7%BB%84%5D+%E5%8A%A8%E7%94%BB+E02&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce&tr=udp://tracker.dler.org:6969/announce",
+        "name": "[替换组] 动画 E02",
+        "rss_url": "https://mikanani.me/RSS/Bangumi?bangumiId=77&subgroupid=3",
+        "source_type": "replacement_history",
+        "submitted_at": "2026-01-01",
+        "url": ""
+      }
+    ],
+    "stored": {
+      "episodes": {
+        "5": {
+          "episode": 0,
+          "group_id": 3,
+          "group_name": "替换组",
+          "hash": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+          "rss_url": "https://mikanani.me/RSS/Bangumi?bangumiId=77&subgroupid=3",
+          "submitted_at": "2026-01-01",
+          "title": "[替换组] 动画 E02"
+        }
+      }
+    },
+    "trace": [
+      [
+        "read",
+        "replacement_history",
+        "7"
+      ]
+    ]
+  },
+  "fractional-legacy-truncation": {
+    "error": null,
+    "input_unchanged": true,
+    "other_namespace_unchanged": true,
+    "result": null,
+    "stored": {
+      "episodes": {
+        "2": {
+          "episode": 2,
+          "group_id": 3,
+          "group_name": "替换组",
+          "hash": null,
+          "rss_url": "https://feeds.example/group",
+          "submitted_at": "2026-10-06T00:00:01+00:00",
+          "title": "decimal"
+        },
+        "3": {
+          "episode": 3,
+          "group_id": 3,
+          "group_name": "替换组",
+          "hash": null,
+          "rss_url": "https://feeds.example/group",
+          "submitted_at": "2026-10-06T00:00:02+00:00",
+          "title": "string"
+        }
+      },
+      "updated_at": "2026-10-06T00:00:03+00:00"
+    },
+    "trace": [
+      [
+        "read",
+        "replacement_history",
+        "7"
+      ],
+      [
+        "write",
+        "replacement_history",
+        "7",
+        {
+          "episodes": {
+            "2": {
+              "episode": 2,
+              "group_id": 3,
+              "group_name": "替换组",
+              "hash": null,
+              "rss_url": "https://feeds.example/group",
+              "submitted_at": "2026-10-06T00:00:01+00:00",
+              "title": "decimal"
+            },
+            "3": {
+              "episode": 3,
+              "group_id": 3,
+              "group_name": "替换组",
+              "hash": null,
+              "rss_url": "https://feeds.example/group",
+              "submitted_at": "2026-10-06T00:00:02+00:00",
+              "title": "string"
+            }
+          },
+          "updated_at": "2026-10-06T00:00:03+00:00"
+        }
+      ]
+    ]
+  },
+  "invalid-ab-id": {
+    "error": "ValueError: invalid literal for int() with base 10: 'bad'",
+    "input_unchanged": true,
+    "other_namespace_unchanged": true,
+    "result": null,
+    "stored": null,
+    "trace": []
+  },
+  "invalid-ab-refuses-write": {
+    "error": "ValueError: invalid literal for int() with base 10: 'bad'",
+    "input_unchanged": true,
+    "other_namespace_unchanged": true,
+    "result": null,
+    "stored": null,
+    "trace": []
+  },
+  "invalid-episode-skipped": {
+    "error": null,
+    "input_unchanged": true,
+    "other_namespace_unchanged": true,
+    "result": null,
+    "stored": {
+      "episodes": {},
+      "updated_at": "2026-10-06T00:00:01+00:00"
+    },
+    "trace": [
+      [
+        "read",
+        "replacement_history",
+        "7"
+      ],
+      [
+        "write",
+        "replacement_history",
+        "7",
+        {
+          "episodes": {},
+          "updated_at": "2026-10-06T00:00:01+00:00"
+        }
+      ]
+    ]
+  },
+  "invalid-group-empty-submit": {
+    "error": null,
+    "input_unchanged": true,
+    "other_namespace_unchanged": true,
+    "result": null,
+    "stored": {
+      "episodes": {},
+      "updated_at": "2026-10-06T00:00:01+00:00"
+    },
+    "trace": [
+      [
+        "read",
+        "replacement_history",
+        "7"
+      ],
+      [
+        "write",
+        "replacement_history",
+        "7",
+        {
+          "episodes": {},
+          "updated_at": "2026-10-06T00:00:01+00:00"
+        }
+      ]
+    ]
+  },
+  "invalid-group-refuses-write": {
+    "error": "ValueError: invalid literal for int() with base 10: 'bad'",
+    "input_unchanged": true,
+    "other_namespace_unchanged": true,
+    "result": null,
+    "stored": null,
+    "trace": [
+      [
+        "read",
+        "replacement_history",
+        "7"
+      ]
+    ]
+  },
+  "labels-bad-episodes": {
+    "error": null,
+    "input_unchanged": true,
+    "other_namespace_unchanged": true,
+    "result": {
+      "current": {
+        "group_name": "当前组",
+        "mikan_id": 77,
+        "rss_link": "https://mikanani.me/RSS/Bangumi?bangumiId=77&subgroupid=2",
+        "subgroup_id": 2
+      },
+      "replacements": [],
+      "updated_at": null
+    },
+    "stored": {
+      "episodes": [
+        "invalid"
+      ],
+      "extension": 42
+    },
+    "trace": [
+      [
+        "read",
+        "replacement_history",
+        "7"
+      ]
+    ]
+  },
+  "labels-complete-history": {
+    "error": null,
+    "input_unchanged": true,
+    "other_namespace_unchanged": true,
+    "result": {
+      "current": {
+        "group_name": "当前组",
+        "mikan_id": 77,
+        "rss_link": "https://mikanani.me/RSS/Bangumi?bangumiId=77&subgroupid=2",
+        "subgroup_id": 2
+      },
+      "replacements": [
+        {
+          "episode": 2,
+          "group_id": 3,
+          "group_name": "替换组",
+          "hash": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+          "rss_url": "https://mikanani.me/RSS/Bangumi?bangumiId=77&subgroupid=3",
+          "submitted_at": "2026-01-01",
+          "title": "[替换组] 动画 E02"
+        }
+      ],
+      "updated_at": "yesterday"
+    },
+    "stored": {
+      "episodes": {
+        "2": {
+          "episode": 2,
+          "group_id": 3,
+          "group_name": "替换组",
+          "hash": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+          "rss_url": "https://mikanani.me/RSS/Bangumi?bangumiId=77&subgroupid=3",
+          "submitted_at": "2026-01-01",
+          "title": "[替换组] 动画 E02"
+        }
+      },
+      "extension": 42,
+      "updated_at": "yesterday"
+    },
+    "trace": [
+      [
+        "read",
+        "replacement_history",
+        "7"
+      ]
+    ]
+  },
+  "labels-empty": {
+    "error": null,
+    "input_unchanged": true,
+    "other_namespace_unchanged": true,
+    "result": {
+      "current": {
+        "group_name": "当前组",
+        "mikan_id": 77,
+        "rss_link": "https://mikanani.me/RSS/Bangumi?bangumiId=77&subgroupid=2",
+        "subgroup_id": 2
+      },
+      "replacements": [],
+      "updated_at": null
+    },
+    "stored": null,
+    "trace": [
+      [
+        "read",
+        "replacement_history",
+        "7"
+      ]
+    ]
+  },
+  "labels-list": {
+    "error": null,
+    "input_unchanged": true,
+    "other_namespace_unchanged": true,
+    "result": {
+      "current": {
+        "group_name": "当前组",
+        "mikan_id": 77,
+        "rss_link": "https://mikanani.me/RSS/Bangumi?bangumiId=77&subgroupid=2",
+        "subgroup_id": 2
+      },
+      "replacements": [],
+      "updated_at": null
+    },
+    "stored": [],
+    "trace": [
+      [
+        "read",
+        "replacement_history",
+        "7"
+      ]
+    ]
+  },
+  "labels-missing-episodes": {
+    "error": null,
+    "input_unchanged": true,
+    "other_namespace_unchanged": true,
+    "result": {
+      "current": {
+        "group_name": "当前组",
+        "mikan_id": 77,
+        "rss_link": "https://mikanani.me/RSS/Bangumi?bangumiId=77&subgroupid=2",
+        "subgroup_id": 2
+      },
+      "replacements": [],
+      "updated_at": null
+    },
+    "stored": {
+      "extension": {
+        "keep": true
+      }
+    },
+    "trace": [
+      [
+        "read",
+        "replacement_history",
+        "7"
+      ]
+    ]
+  },
+  "labels-mixed-entries": {
+    "error": null,
+    "input_unchanged": true,
+    "other_namespace_unchanged": true,
+    "result": {
+      "current": {
+        "group_name": "当前组",
+        "mikan_id": 77,
+        "rss_link": "https://mikanani.me/RSS/Bangumi?bangumiId=77&subgroupid=2",
+        "subgroup_id": 2
+      },
+      "replacements": [
+        {
+          "episode": 3,
+          "group_id": 3,
+          "group_name": "替换组",
+          "hash": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+          "rss_url": "https://mikanani.me/RSS/Bangumi?bangumiId=77&subgroupid=3",
+          "submitted_at": "2026-01-01",
+          "title": "[替换组] 动画 E02"
+        },
+        {
+          "episode": 4,
+          "group_id": 3,
+          "group_name": "替换组",
+          "hash": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+          "rss_url": "https://mikanani.me/RSS/Bangumi?bangumiId=77&subgroupid=3",
+          "submitted_at": "2026-01-01",
+          "title": "[替换组] 动画 E02"
+        },
+        {
+          "episode": 10,
+          "group_id": 3,
+          "group_name": "替换组",
+          "hash": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+          "rss_url": "https://mikanani.me/RSS/Bangumi?bangumiId=77&subgroupid=3",
+          "submitted_at": "2026-01-01",
+          "title": "[替换组] 动画 E02"
+        }
+      ],
+      "updated_at": "old"
+    },
+    "stored": {
+      "episodes": {
+        "10": {
+          "episode": 10,
+          "group_id": 3,
+          "group_name": "替换组",
+          "hash": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+          "rss_url": "https://mikanani.me/RSS/Bangumi?bangumiId=77&subgroupid=3",
+          "submitted_at": "2026-01-01",
+          "title": "[替换组] 动画 E02"
+        },
+        "2": null,
+        "3": {
+          "episode": null,
+          "group_id": 3,
+          "group_name": "替换组",
+          "hash": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+          "rss_url": "https://mikanani.me/RSS/Bangumi?bangumiId=77&subgroupid=3",
+          "submitted_at": "2026-01-01",
+          "title": "[替换组] 动画 E02"
+        },
+        "4": {
+          "episode": "4.5",
+          "group_id": 3,
+          "group_name": "替换组",
+          "hash": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+          "rss_url": "https://mikanani.me/RSS/Bangumi?bangumiId=77&subgroupid=3",
+          "submitted_at": "2026-01-01",
+          "title": "[替换组] 动画 E02"
+        },
+        "x": {
+          "episode": "bad",
+          "group_id": 3,
+          "group_name": "替换组",
+          "hash": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+          "rss_url": "https://mikanani.me/RSS/Bangumi?bangumiId=77&subgroupid=3",
+          "submitted_at": "2026-01-01",
+          "title": "[替换组] 动画 E02"
+        }
+      },
+      "updated_at": "old"
+    },
+    "trace": [
+      [
+        "read",
+        "replacement_history",
+        "7"
+      ]
+    ]
+  },
+  "labels-scalar": {
+    "error": null,
+    "input_unchanged": true,
+    "other_namespace_unchanged": true,
+    "result": {
+      "current": {
+        "group_name": "当前组",
+        "mikan_id": 77,
+        "rss_link": "https://mikanani.me/RSS/Bangumi?bangumiId=77&subgroupid=2",
+        "subgroup_id": 2
+      },
+      "replacements": [],
+      "updated_at": null
+    },
+    "stored": "invalid",
+    "trace": [
+      [
+        "read",
+        "replacement_history",
+        "7"
+      ]
+    ]
+  },
+  "malformed-hash-error": {
+    "error": "AttributeError: 'int' object has no attribute 'lower'",
+    "input_unchanged": true,
+    "other_namespace_unchanged": true,
+    "result": null,
+    "stored": {
+      "episodes": {
+        "2": {
+          "episode": 2,
+          "group_id": 3,
+          "group_name": "替换组",
+          "hash": 3,
+          "rss_url": "https://mikanani.me/RSS/Bangumi?bangumiId=77&subgroupid=3",
+          "submitted_at": "2026-01-01",
+          "title": "[替换组] 动画 E02"
+        }
+      }
+    },
+    "trace": [
+      [
+        "read",
+        "replacement_history",
+        "7"
+      ]
+    ]
+  },
+  "malformed-history-replaced": {
+    "error": null,
+    "input_unchanged": true,
+    "other_namespace_unchanged": true,
+    "result": null,
+    "stored": {
+      "episodes": {
+        "1": {
+          "episode": 1,
+          "group_id": 3,
+          "group_name": "替换组",
+          "hash": null,
+          "rss_url": "https://feeds.example/group",
+          "submitted_at": "2026-10-06T00:00:01+00:00",
+          "title": null
+        }
+      },
+      "extension": 42,
+      "updated_at": "2026-10-06T00:00:02+00:00"
+    },
+    "trace": [
+      [
+        "read",
+        "replacement_history",
+        "7"
+      ],
+      [
+        "write",
+        "replacement_history",
+        "7",
+        {
+          "episodes": {
+            "1": {
+              "episode": 1,
+              "group_id": 3,
+              "group_name": "替换组",
+              "hash": null,
+              "rss_url": "https://feeds.example/group",
+              "submitted_at": "2026-10-06T00:00:01+00:00",
+              "title": null
+            }
+          },
+          "extension": 42,
+          "updated_at": "2026-10-06T00:00:02+00:00"
+        }
+      ]
+    ]
+  },
+  "new-record": {
+    "error": null,
+    "input_unchanged": true,
+    "other_namespace_unchanged": true,
+    "result": null,
+    "stored": {
+      "episodes": {
+        "1": {
+          "episode": 1,
+          "group_id": 3,
+          "group_name": "替换组",
+          "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "rss_url": "https://feeds.example/group",
+          "submitted_at": "2026-10-06T00:00:01+00:00",
+          "title": "E01"
+        }
+      },
+      "updated_at": "2026-10-06T00:00:02+00:00"
+    },
+    "trace": [
+      [
+        "read",
+        "replacement_history",
+        "7"
+      ],
+      [
+        "write",
+        "replacement_history",
+        "7",
+        {
+          "episodes": {
+            "1": {
+              "episode": 1,
+              "group_id": 3,
+              "group_name": "替换组",
+              "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "rss_url": "https://feeds.example/group",
+              "submitted_at": "2026-10-06T00:00:01+00:00",
+              "title": "E01"
+            }
+          },
+          "updated_at": "2026-10-06T00:00:02+00:00"
+        }
+      ]
+    ]
+  },
+  "no-rss-labels": {
+    "error": null,
+    "input_unchanged": true,
+    "other_namespace_unchanged": true,
+    "result": {
+      "current": {
+        "group_name": "当前组",
+        "mikan_id": null,
+        "rss_link": "https://other.example/feed",
+        "subgroup_id": null
+      },
+      "replacements": [
+        {
+          "episode": 2,
+          "group_id": 3,
+          "group_name": "替换组",
+          "hash": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+          "rss_url": "https://mikanani.me/RSS/Bangumi?bangumiId=77&subgroupid=3",
+          "submitted_at": "2026-01-01",
+          "title": "[替换组] 动画 E02"
+        }
+      ],
+      "updated_at": "yesterday"
+    },
+    "stored": {
+      "episodes": {
+        "2": {
+          "episode": 2,
+          "group_id": 3,
+          "group_name": "替换组",
+          "hash": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+          "rss_url": "https://mikanani.me/RSS/Bangumi?bangumiId=77&subgroupid=3",
+          "submitted_at": "2026-01-01",
+          "title": "[替换组] 动画 E02"
+        }
+      },
+      "extension": 42,
+      "updated_at": "yesterday"
+    },
+    "trace": [
+      [
+        "read",
+        "replacement_history",
+        "7"
+      ]
+    ]
+  },
+  "no-usable-source": {
+    "error": null,
+    "input_unchanged": true,
+    "other_namespace_unchanged": true,
+    "result": [],
+    "stored": {
+      "episodes": {
+        "2": {
+          "episode": 2,
+          "group_id": 3,
+          "group_name": "替换组",
+          "hash": "",
+          "rss_url": "https://mikanani.me/RSS/Bangumi?bangumiId=77&subgroupid=3",
+          "submitted_at": "2026-01-01",
+          "title": "",
+          "url": ""
+        }
+      }
+    },
+    "trace": [
+      [
+        "read",
+        "replacement_history",
+        "7"
+      ]
+    ]
+  },
+  "overwrite-same-episode": {
+    "error": null,
+    "input_unchanged": true,
+    "other_namespace_unchanged": true,
+    "result": null,
+    "stored": {
+      "episodes": {
+        "2": {
+          "episode": 2,
+          "group_id": 3,
+          "group_name": "替换组",
+          "hash": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "rss_url": "https://feeds.example/group",
+          "submitted_at": "2026-10-06T00:00:01+00:00",
+          "title": "new"
+        }
+      },
+      "extension": 42,
+      "updated_at": "2026-10-06T00:00:02+00:00"
+    },
+    "trace": [
+      [
+        "read",
+        "replacement_history",
+        "7"
+      ],
+      [
+        "write",
+        "replacement_history",
+        "7",
+        {
+          "episodes": {
+            "2": {
+              "episode": 2,
+              "group_id": 3,
+              "group_name": "替换组",
+              "hash": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+              "rss_url": "https://feeds.example/group",
+              "submitted_at": "2026-10-06T00:00:01+00:00",
+              "title": "new"
+            }
+          },
+          "extension": 42,
+          "updated_at": "2026-10-06T00:00:02+00:00"
+        }
+      ]
+    ]
+  },
+  "preserve-history-extension": {
+    "error": null,
+    "input_unchanged": true,
+    "other_namespace_unchanged": true,
+    "result": null,
+    "stored": {
+      "episodes": {
+        "1": {
+          "episode": 1,
+          "group_id": 3,
+          "group_name": "替换组",
+          "hash": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "rss_url": "https://feeds.example/group",
+          "submitted_at": "2026-10-06T00:00:01+00:00",
+          "title": "E01"
+        },
+        "2": {
+          "episode": 2,
+          "group_id": 3,
+          "group_name": "替换组",
+          "hash": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+          "rss_url": "https://mikanani.me/RSS/Bangumi?bangumiId=77&subgroupid=3",
+          "submitted_at": "2026-01-01",
+          "title": "[替换组] 动画 E02"
+        }
+      },
+      "extension": 42,
+      "updated_at": "2026-10-06T00:00:02+00:00"
+    },
+    "trace": [
+      [
+        "read",
+        "replacement_history",
+        "7"
+      ],
+      [
+        "write",
+        "replacement_history",
+        "7",
+        {
+          "episodes": {
+            "1": {
+              "episode": 1,
+              "group_id": 3,
+              "group_name": "替换组",
+              "hash": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+              "rss_url": "https://feeds.example/group",
+              "submitted_at": "2026-10-06T00:00:01+00:00",
+              "title": "E01"
+            },
+            "2": {
+              "episode": 2,
+              "group_id": 3,
+              "group_name": "替换组",
+              "hash": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "rss_url": "https://mikanani.me/RSS/Bangumi?bangumiId=77&subgroupid=3",
+              "submitted_at": "2026-01-01",
+              "title": "[替换组] 动画 E02"
+            }
+          },
+          "extension": 42,
+          "updated_at": "2026-10-06T00:00:02+00:00"
+        }
+      ]
+    ]
+  },
+  "read-bad-episodes": {
+    "error": null,
+    "input_unchanged": true,
+    "other_namespace_unchanged": true,
+    "result": {
+      "episodes": {},
+      "extension": 42
+    },
+    "stored": {
+      "episodes": [
+        "invalid"
+      ],
+      "extension": 42
+    },
+    "trace": [
+      [
+        "read",
+        "replacement_history",
+        "7"
+      ]
+    ]
+  },
+  "read-complete-history": {
+    "error": null,
+    "input_unchanged": true,
+    "other_namespace_unchanged": true,
+    "result": {
+      "episodes": {
+        "2": {
+          "episode": 2,
+          "group_id": 3,
+          "group_name": "替换组",
+          "hash": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+          "rss_url": "https://mikanani.me/RSS/Bangumi?bangumiId=77&subgroupid=3",
+          "submitted_at": "2026-01-01",
+          "title": "[替换组] 动画 E02"
+        }
+      },
+      "extension": 42,
+      "updated_at": "yesterday"
+    },
+    "stored": {
+      "episodes": {
+        "2": {
+          "episode": 2,
+          "group_id": 3,
+          "group_name": "替换组",
+          "hash": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+          "rss_url": "https://mikanani.me/RSS/Bangumi?bangumiId=77&subgroupid=3",
+          "submitted_at": "2026-01-01",
+          "title": "[替换组] 动画 E02"
+        }
+      },
+      "extension": 42,
+      "updated_at": "yesterday"
+    },
+    "trace": [
+      [
+        "read",
+        "replacement_history",
+        "7"
+      ]
+    ]
+  },
+  "read-empty": {
+    "error": null,
+    "input_unchanged": true,
+    "other_namespace_unchanged": true,
+    "result": {
+      "episodes": {}
+    },
+    "stored": null,
+    "trace": [
+      [
+        "read",
+        "replacement_history",
+        "7"
+      ]
+    ]
+  },
+  "read-list": {
+    "error": null,
+    "input_unchanged": true,
+    "other_namespace_unchanged": true,
+    "result": {
+      "episodes": {}
+    },
+    "stored": [],
+    "trace": [
+      [
+        "read",
+        "replacement_history",
+        "7"
+      ]
+    ]
+  },
+  "read-missing-episodes": {
+    "error": null,
+    "input_unchanged": true,
+    "other_namespace_unchanged": true,
+    "result": {
+      "episodes": {},
+      "extension": {
+        "keep": true
+      }
+    },
+    "stored": {
+      "extension": {
+        "keep": true
+      }
+    },
+    "trace": [
+      [
+        "read",
+        "replacement_history",
+        "7"
+      ]
+    ]
+  },
+  "read-mixed-entries": {
+    "error": null,
+    "input_unchanged": true,
+    "other_namespace_unchanged": true,
+    "result": {
+      "episodes": {
+        "10": {
+          "episode": 10,
+          "group_id": 3,
+          "group_name": "替换组",
+          "hash": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+          "rss_url": "https://mikanani.me/RSS/Bangumi?bangumiId=77&subgroupid=3",
+          "submitted_at": "2026-01-01",
+          "title": "[替换组] 动画 E02"
+        },
+        "2": null,
+        "3": {
+          "episode": null,
+          "group_id": 3,
+          "group_name": "替换组",
+          "hash": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+          "rss_url": "https://mikanani.me/RSS/Bangumi?bangumiId=77&subgroupid=3",
+          "submitted_at": "2026-01-01",
+          "title": "[替换组] 动画 E02"
+        },
+        "4": {
+          "episode": "4.5",
+          "group_id": 3,
+          "group_name": "替换组",
+          "hash": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+          "rss_url": "https://mikanani.me/RSS/Bangumi?bangumiId=77&subgroupid=3",
+          "submitted_at": "2026-01-01",
+          "title": "[替换组] 动画 E02"
+        },
+        "x": {
+          "episode": "bad",
+          "group_id": 3,
+          "group_name": "替换组",
+          "hash": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+          "rss_url": "https://mikanani.me/RSS/Bangumi?bangumiId=77&subgroupid=3",
+          "submitted_at": "2026-01-01",
+          "title": "[替换组] 动画 E02"
+        }
+      },
+      "updated_at": "old"
+    },
+    "stored": {
+      "episodes": {
+        "10": {
+          "episode": 10,
+          "group_id": 3,
+          "group_name": "替换组",
+          "hash": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+          "rss_url": "https://mikanani.me/RSS/Bangumi?bangumiId=77&subgroupid=3",
+          "submitted_at": "2026-01-01",
+          "title": "[替换组] 动画 E02"
+        },
+        "2": null,
+        "3": {
+          "episode": null,
+          "group_id": 3,
+          "group_name": "替换组",
+          "hash": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+          "rss_url": "https://mikanani.me/RSS/Bangumi?bangumiId=77&subgroupid=3",
+          "submitted_at": "2026-01-01",
+          "title": "[替换组] 动画 E02"
+        },
+        "4": {
+          "episode": "4.5",
+          "group_id": 3,
+          "group_name": "替换组",
+          "hash": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+          "rss_url": "https://mikanani.me/RSS/Bangumi?bangumiId=77&subgroupid=3",
+          "submitted_at": "2026-01-01",
+          "title": "[替换组] 动画 E02"
+        },
+        "x": {
+          "episode": "bad",
+          "group_id": 3,
+          "group_name": "替换组",
+          "hash": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+          "rss_url": "https://mikanani.me/RSS/Bangumi?bangumiId=77&subgroupid=3",
+          "submitted_at": "2026-01-01",
+          "title": "[替换组] 动画 E02"
+        }
+      },
+      "updated_at": "old"
+    },
+    "trace": [
+      [
+        "read",
+        "replacement_history",
+        "7"
+      ]
+    ]
+  },
+  "read-scalar": {
+    "error": null,
+    "input_unchanged": true,
+    "other_namespace_unchanged": true,
+    "result": {
+      "episodes": {}
+    },
+    "stored": "invalid",
+    "trace": [
+      [
+        "read",
+        "replacement_history",
+        "7"
+      ]
+    ]
+  },
+  "sources-bad-episodes": {
+    "error": null,
+    "input_unchanged": true,
+    "other_namespace_unchanged": true,
+    "result": [],
+    "stored": {
+      "episodes": [
+        "invalid"
+      ],
+      "extension": 42
+    },
+    "trace": [
+      [
+        "read",
+        "replacement_history",
+        "7"
+      ]
+    ]
+  },
+  "sources-complete-history": {
+    "error": null,
+    "input_unchanged": true,
+    "other_namespace_unchanged": true,
+    "result": [
+      {
+        "bangumi_id": 7,
+        "episode": 2,
+        "group_id": 3,
+        "group_name": "替换组",
+        "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "magnet": "magnet:?xt=urn:btih:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&dn=%5B%E6%9B%BF%E6%8D%A2%E7%BB%84%5D+%E5%8A%A8%E7%94%BB+E02&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce&tr=udp://tracker.dler.org:6969/announce",
+        "name": "[替换组] 动画 E02",
+        "rss_url": "https://mikanani.me/RSS/Bangumi?bangumiId=77&subgroupid=3",
+        "source_type": "replacement_history",
+        "submitted_at": "2026-01-01",
+        "url": ""
+      }
+    ],
+    "stored": {
+      "episodes": {
+        "2": {
+          "episode": 2,
+          "group_id": 3,
+          "group_name": "替换组",
+          "hash": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+          "rss_url": "https://mikanani.me/RSS/Bangumi?bangumiId=77&subgroupid=3",
+          "submitted_at": "2026-01-01",
+          "title": "[替换组] 动画 E02"
+        }
+      },
+      "extension": 42,
+      "updated_at": "yesterday"
+    },
+    "trace": [
+      [
+        "read",
+        "replacement_history",
+        "7"
+      ]
+    ]
+  },
+  "sources-empty": {
+    "error": null,
+    "input_unchanged": true,
+    "other_namespace_unchanged": true,
+    "result": [],
+    "stored": null,
+    "trace": [
+      [
+        "read",
+        "replacement_history",
+        "7"
+      ]
+    ]
+  },
+  "sources-list": {
+    "error": null,
+    "input_unchanged": true,
+    "other_namespace_unchanged": true,
+    "result": [],
+    "stored": [],
+    "trace": [
+      [
+        "read",
+        "replacement_history",
+        "7"
+      ]
+    ]
+  },
+  "sources-missing-episodes": {
+    "error": null,
+    "input_unchanged": true,
+    "other_namespace_unchanged": true,
+    "result": [],
+    "stored": {
+      "extension": {
+        "keep": true
+      }
+    },
+    "trace": [
+      [
+        "read",
+        "replacement_history",
+        "7"
+      ]
+    ]
+  },
+  "sources-mixed-entries": {
+    "error": null,
+    "input_unchanged": true,
+    "other_namespace_unchanged": true,
+    "result": [
+      {
+        "bangumi_id": 7,
+        "episode": 10,
+        "group_id": 3,
+        "group_name": "替换组",
+        "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "magnet": "magnet:?xt=urn:btih:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&dn=%5B%E6%9B%BF%E6%8D%A2%E7%BB%84%5D+%E5%8A%A8%E7%94%BB+E02&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce&tr=udp://tracker.dler.org:6969/announce",
+        "name": "[替换组] 动画 E02",
+        "rss_url": "https://mikanani.me/RSS/Bangumi?bangumiId=77&subgroupid=3",
+        "source_type": "replacement_history",
+        "submitted_at": "2026-01-01",
+        "url": ""
+      },
+      {
+        "bangumi_id": 7,
+        "episode": 3,
+        "group_id": 3,
+        "group_name": "替换组",
+        "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "magnet": "magnet:?xt=urn:btih:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&dn=%5B%E6%9B%BF%E6%8D%A2%E7%BB%84%5D+%E5%8A%A8%E7%94%BB+E02&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce&tr=udp://tracker.dler.org:6969/announce",
+        "name": "[替换组] 动画 E02",
+        "rss_url": "https://mikanani.me/RSS/Bangumi?bangumiId=77&subgroupid=3",
+        "source_type": "replacement_history",
+        "submitted_at": "2026-01-01",
+        "url": ""
+      },
+      {
+        "bangumi_id": 7,
+        "episode": 4,
+        "group_id": 3,
+        "group_name": "替换组",
+        "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "magnet": "magnet:?xt=urn:btih:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&dn=%5B%E6%9B%BF%E6%8D%A2%E7%BB%84%5D+%E5%8A%A8%E7%94%BB+E02&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce&tr=udp://tracker.dler.org:6969/announce",
+        "name": "[替换组] 动画 E02",
+        "rss_url": "https://mikanani.me/RSS/Bangumi?bangumiId=77&subgroupid=3",
+        "source_type": "replacement_history",
+        "submitted_at": "2026-01-01",
+        "url": ""
+      }
+    ],
+    "stored": {
+      "episodes": {
+        "10": {
+          "episode": 10,
+          "group_id": 3,
+          "group_name": "替换组",
+          "hash": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+          "rss_url": "https://mikanani.me/RSS/Bangumi?bangumiId=77&subgroupid=3",
+          "submitted_at": "2026-01-01",
+          "title": "[替换组] 动画 E02"
+        },
+        "2": null,
+        "3": {
+          "episode": null,
+          "group_id": 3,
+          "group_name": "替换组",
+          "hash": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+          "rss_url": "https://mikanani.me/RSS/Bangumi?bangumiId=77&subgroupid=3",
+          "submitted_at": "2026-01-01",
+          "title": "[替换组] 动画 E02"
+        },
+        "4": {
+          "episode": "4.5",
+          "group_id": 3,
+          "group_name": "替换组",
+          "hash": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+          "rss_url": "https://mikanani.me/RSS/Bangumi?bangumiId=77&subgroupid=3",
+          "submitted_at": "2026-01-01",
+          "title": "[替换组] 动画 E02"
+        },
+        "x": {
+          "episode": "bad",
+          "group_id": 3,
+          "group_name": "替换组",
+          "hash": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+          "rss_url": "https://mikanani.me/RSS/Bangumi?bangumiId=77&subgroupid=3",
+          "submitted_at": "2026-01-01",
+          "title": "[替换组] 动画 E02"
+        }
+      },
+      "updated_at": "old"
+    },
+    "trace": [
+      [
+        "read",
+        "replacement_history",
+        "7"
+      ]
+    ]
+  },
+  "sources-scalar": {
+    "error": null,
+    "input_unchanged": true,
+    "other_namespace_unchanged": true,
+    "result": [],
+    "stored": "invalid",
+    "trace": [
+      [
+        "read",
+        "replacement_history",
+        "7"
+      ]
+    ]
+  },
+  "url-only-source": {
+    "error": null,
+    "input_unchanged": true,
+    "other_namespace_unchanged": true,
+    "result": [
+      {
+        "bangumi_id": 7,
+        "episode": 2,
+        "group_id": 3,
+        "group_name": "替换组",
+        "hash": null,
+        "magnet": null,
+        "name": "[替换组] 动画 E02",
+        "rss_url": "https://mikanani.me/RSS/Bangumi?bangumiId=77&subgroupid=3",
+        "source_type": "replacement_history",
+        "submitted_at": "2026-01-01",
+        "url": "https://example/torrent"
+      }
+    ],
+    "stored": {
+      "episodes": {
+        "2": {
+          "episode": 2,
+          "group_id": 3,
+          "group_name": "替换组",
+          "hash": "",
+          "rss_url": "https://mikanani.me/RSS/Bangumi?bangumiId=77&subgroupid=3",
+          "submitted_at": "2026-01-01",
+          "title": "[替换组] 动画 E02",
+          "url": "https://example/torrent"
+        }
+      }
+    },
+    "trace": [
+      [
+        "read",
+        "replacement_history",
+        "7"
+      ]
+    ]
+  },
+  "zero-and-negative-retained": {
+    "error": null,
+    "input_unchanged": true,
+    "other_namespace_unchanged": true,
+    "result": null,
+    "stored": {
+      "episodes": {
+        "-1": {
+          "episode": -1,
+          "group_id": 3,
+          "group_name": "替换组",
+          "hash": null,
+          "rss_url": "https://feeds.example/group",
+          "submitted_at": "2026-10-06T00:00:02+00:00",
+          "title": null
+        },
+        "0": {
+          "episode": 0,
+          "group_id": 3,
+          "group_name": "替换组",
+          "hash": null,
+          "rss_url": "https://feeds.example/group",
+          "submitted_at": "2026-10-06T00:00:01+00:00",
+          "title": null
+        }
+      },
+      "updated_at": "2026-10-06T00:00:03+00:00"
+    },
+    "trace": [
+      [
+        "read",
+        "replacement_history",
+        "7"
+      ],
+      [
+        "write",
+        "replacement_history",
+        "7",
+        {
+          "episodes": {
+            "-1": {
+              "episode": -1,
+              "group_id": 3,
+              "group_name": "替换组",
+              "hash": null,
+              "rss_url": "https://feeds.example/group",
+              "submitted_at": "2026-10-06T00:00:02+00:00",
+              "title": null
+            },
+            "0": {
+              "episode": 0,
+              "group_id": 3,
+              "group_name": "替换组",
+              "hash": null,
+              "rss_url": "https://feeds.example/group",
+              "submitted_at": "2026-10-06T00:00:01+00:00",
+              "title": null
+            }
+          },
+          "updated_at": "2026-10-06T00:00:03+00:00"
+        }
+      ]
+    ]
+  }
+}

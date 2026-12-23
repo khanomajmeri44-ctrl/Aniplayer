@@ -1,0 +1,30 @@
+import { afterEach, expect, it, vi } from "vitest";
+import { abortable } from "./abortable";
+import { armPrepareDeadline, prepareTimeoutMessage } from "./prepareDeadline";
+afterEach(() => vi.useRealTimers());
+it("rejects at 90s even if the underlying intercepted request never settles", async () => {
+  vi.useFakeTimers();
+  const controller = new AbortController(), expired = vi.fn();
+  const deadline = armPrepareDeadline(controller, 90_000, expired);
+  const result = abortable(new Promise(() => {}), controller.signal);
+  const rejected = expect(result).rejects.toThrow(prepareTimeoutMessage());
+  await vi.advanceTimersByTimeAsync(90_000);
+  await rejected;
+  expect(expired).toHaveBeenCalledTimes(1);
+  expect(expired).toHaveBeenCalledWith(90_000);
+  deadline.check();
+  expect(expired).toHaveBeenCalledTimes(1);
+  deadline.dispose();
+});
+it("checks elapsed wall time on resume and does not abort a disposed attempt", () => {
+  vi.useFakeTimers(); vi.setSystemTime(0);
+  const controller = new AbortController();
+  const deadline = armPrepareDeadline(controller, 90_000, vi.fn());
+  vi.setSystemTime(100_000); deadline.check();
+  expect(controller.signal.aborted).toBe(true);
+  deadline.dispose();
+  const replacement = new AbortController();
+  const done = armPrepareDeadline(replacement, 90_000, vi.fn());
+  done.dispose(); vi.advanceTimersByTime(100_000); done.check();
+  expect(replacement.signal.aborted).toBe(false);
+});

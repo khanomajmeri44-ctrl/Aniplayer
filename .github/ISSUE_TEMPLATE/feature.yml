@@ -1,0 +1,31 @@
+name: 功能建议 · Feature request
+description: 告诉我们想在哪个场景解决什么问题
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: surface
+    attributes:
+      label: 使用位置
+      multiple: true
+      options:
+        - Web
+        - Android
+        - 服务端与 Worker
+        - 安装和运维
+        - 文档
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: 当前使用场景和困难
+      description: 请用虚构数据举例，避免泄露个人资料。
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: 期望怎样操作，怎样确认已经解决
+    validations:
+      required: true

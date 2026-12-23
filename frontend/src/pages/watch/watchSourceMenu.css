@@ -1,0 +1,8 @@
+.video-source-list.playback-source-files button b {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.video-source-list.playback-source-files button > svg {
+  flex-shrink: 0;
+}

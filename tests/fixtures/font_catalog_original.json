@@ -1,0 +1,1808 @@
+{
+  "bad-zip": {
+    "duplicates": null,
+    "error": "ValueError",
+    "files": {},
+    "message": "invalid font archive",
+    "settings": {
+      "subtitles": {
+        "font_family": "old",
+        "unknown": "keep"
+      }
+    },
+    "trace": []
+  },
+  "catalog-change": {
+    "value": [
+      "9f73619a323d877b",
+      "a82d9de102b7864b"
+    ]
+  },
+  "catalog-empty": {
+    "value": "e3b0c44298fc1c14"
+  },
+  "catalog-supported-only": {
+    "value": "9f73619a323d877b"
+  },
+  "duplicate-error": {
+    "duplicates": [
+      "font.ttf"
+    ],
+    "error": "FontConflictError",
+    "files": {
+      "static/fonts/font.ttf": "6f6c64"
+    },
+    "message": "font already exists",
+    "settings": {
+      "subtitles": {
+        "font_family": "old",
+        "unknown": "keep"
+      }
+    },
+    "trace": []
+  },
+  "duplicate-keep": {
+    "files": {
+      "static/fonts/font.ttf": "6f6c64"
+    },
+    "payload": {
+      "duplicates": [],
+      "font": null,
+      "fonts": [
+        {
+          "family": "font",
+          "format": "ttf",
+          "id": "$ID:static/fonts/font.ttf",
+          "mtime": 1000000000.0,
+          "name": "font.ttf",
+          "size": 3,
+          "source": "uploaded",
+          "url": "/static/fonts/font.ttf"
+        }
+      ],
+      "imported": 0,
+      "imported_names": [],
+      "ok": true,
+      "replaced": 0,
+      "replaced_names": [],
+      "skipped": 1,
+      "skipped_names": [
+        "font.ttf"
+      ]
+    },
+    "settings": {
+      "subtitles": {
+        "font_family": "old",
+        "unknown": "keep"
+      }
+    },
+    "trace": [
+      [
+        "get",
+        "system_fonts",
+        "subtitle-fonts",
+        86400
+      ],
+      [
+        "set",
+        "system_fonts",
+        "subtitle-fonts",
+        []
+      ]
+    ]
+  },
+  "duplicate-replace": {
+    "files": {
+      "static/fonts/font.ttf": "6e6577"
+    },
+    "payload": {
+      "duplicates": [],
+      "font": {
+        "family": "font",
+        "format": "ttf",
+        "id": "$ID:static/fonts/font.ttf",
+        "mtime": 1000000000.0,
+        "name": "font.ttf",
+        "size": 3,
+        "source": "uploaded",
+        "url": "/static/fonts/font.ttf"
+      },
+      "fonts": [
+        {
+          "family": "font",
+          "format": "ttf",
+          "id": "$ID:static/fonts/font.ttf",
+          "mtime": 1000000000.0,
+          "name": "font.ttf",
+          "size": 3,
+          "source": "uploaded",
+          "url": "/static/fonts/font.ttf"
+        }
+      ],
+      "imported": 0,
+      "imported_names": [],
+      "ok": true,
+      "replaced": 1,
+      "replaced_names": [
+        "font.ttf"
+      ],
+      "skipped": 0,
+      "skipped_names": []
+    },
+    "settings": {
+      "subtitles": {
+        "font_family": "font",
+        "unknown": "keep"
+      }
+    },
+    "trace": [
+      [
+        "save",
+        {
+          "subtitles": {
+            "font_family": "font",
+            "unknown": "keep"
+          }
+        }
+      ],
+      [
+        "get",
+        "system_fonts",
+        "subtitle-fonts",
+        86400
+      ],
+      [
+        "set",
+        "system_fonts",
+        "subtitle-fonts",
+        []
+      ]
+    ]
+  },
+  "empty-zip": {
+    "duplicates": null,
+    "error": "ValueError",
+    "files": {},
+    "message": "font archive contains no supported font files",
+    "settings": {
+      "subtitles": {
+        "font_family": "old",
+        "unknown": "keep"
+      }
+    },
+    "trace": []
+  },
+  "font-target": {
+    "value": "$ROOT/static/fonts/font.ttf"
+  },
+  "font-target-escape": {
+    "error": "ValueError",
+    "message": "invalid font target"
+  },
+  "invalid-conflict": {
+    "duplicates": null,
+    "error": "ValueError",
+    "files": {},
+    "message": "invalid font conflict policy",
+    "settings": {
+      "subtitles": {
+        "font_family": "old",
+        "unknown": "keep"
+      }
+    },
+    "trace": []
+  },
+  "resolve-system-invalid": {
+    "error": "ValueError",
+    "message": "invalid font id",
+    "trace": []
+  },
+  "resolve-system-symlink-escape": {
+    "error": "FileNotFoundError",
+    "message": "system font not found",
+    "trace": []
+  },
+  "resolve-system-unknown": {
+    "error": "FileNotFoundError",
+    "message": "system font not found",
+    "trace": []
+  },
+  "resolve-system-valid": {
+    "trace": [],
+    "value": "$ROOT/system/One_Font.ttf"
+  },
+  "safe_font_archive_name:../Demo.ttf": {
+    "error": "ValueError",
+    "message": "unsupported font archive format"
+  },
+  "safe_font_archive_name:.ttf": {
+    "error": "ValueError",
+    "message": "unsupported font archive format"
+  },
+  "safe_font_archive_name:Demo.ttf": {
+    "error": "ValueError",
+    "message": "unsupported font archive format"
+  },
+  "safe_font_archive_name:font with 中文.otf": {
+    "error": "ValueError",
+    "message": "unsupported font archive format"
+  },
+  "safe_font_archive_name:font.exe": {
+    "error": "ValueError",
+    "message": "unsupported font archive format"
+  },
+  "safe_font_archive_name:fonts.rar": {
+    "error": "ValueError",
+    "message": "unsupported font archive format"
+  },
+  "safe_font_archive_name:longlonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglong.woff2": {
+    "error": "ValueError",
+    "message": "unsupported font archive format"
+  },
+  "safe_font_archive_name:sub/fonts.zip": {
+    "value": "fonts.zip"
+  },
+  "safe_font_archive_name:unknown": {
+    "error": "ValueError",
+    "message": "unsupported font archive format"
+  },
+  "safe_font_upload_name:../Demo.ttf": {
+    "value": "Demo.ttf"
+  },
+  "safe_font_upload_name:.ttf": {
+    "error": "ValueError",
+    "message": "unsupported font format"
+  },
+  "safe_font_upload_name:Demo.ttf": {
+    "value": "Demo.ttf"
+  },
+  "safe_font_upload_name:font with 中文.otf": {
+    "value": "font.with.中文.otf"
+  },
+  "safe_font_upload_name:font.exe": {
+    "error": "ValueError",
+    "message": "unsupported font format"
+  },
+  "safe_font_upload_name:fonts.rar": {
+    "error": "ValueError",
+    "message": "unsupported font format"
+  },
+  "safe_font_upload_name:longlonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglong.woff2": {
+    "value": "longlonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglong.woff2"
+  },
+  "safe_font_upload_name:sub/fonts.zip": {
+    "error": "ValueError",
+    "message": "unsupported font format"
+  },
+  "safe_font_upload_name:unknown": {
+    "error": "ValueError",
+    "message": "unsupported font format"
+  },
+  "single": {
+    "files": {
+      "static/fonts/font.ttf": "666f6e74"
+    },
+    "payload": {
+      "duplicates": [],
+      "font": {
+        "family": "font",
+        "format": "ttf",
+        "id": "$ID:static/fonts/font.ttf",
+        "mtime": 1000000000.0,
+        "name": "font.ttf",
+        "size": 4,
+        "source": "uploaded",
+        "url": "/static/fonts/font.ttf"
+      },
+      "fonts": [
+        {
+          "family": "font",
+          "format": "ttf",
+          "id": "$ID:static/fonts/font.ttf",
+          "mtime": 1000000000.0,
+          "name": "font.ttf",
+          "size": 4,
+          "source": "uploaded",
+          "url": "/static/fonts/font.ttf"
+        }
+      ],
+      "imported": 1,
+      "imported_names": [
+        "font.ttf"
+      ],
+      "ok": true,
+      "replaced": 0,
+      "replaced_names": [],
+      "skipped": 0,
+      "skipped_names": []
+    },
+    "settings": {
+      "subtitles": {
+        "font_family": "font",
+        "unknown": "keep"
+      }
+    },
+    "trace": [
+      [
+        "save",
+        {
+          "subtitles": {
+            "font_family": "font",
+            "unknown": "keep"
+          }
+        }
+      ],
+      [
+        "get",
+        "system_fonts",
+        "subtitle-fonts",
+        86400
+      ],
+      [
+        "set",
+        "system_fonts",
+        "subtitle-fonts",
+        []
+      ]
+    ]
+  },
+  "single-empty": {
+    "duplicates": null,
+    "error": "ValueError",
+    "files": {},
+    "message": "font file is empty",
+    "settings": {
+      "subtitles": {
+        "font_family": "old",
+        "unknown": "keep"
+      }
+    },
+    "trace": []
+  },
+  "single-incomplete": {
+    "duplicates": null,
+    "error": "ValueError",
+    "files": {},
+    "message": "font upload interrupted",
+    "settings": {
+      "subtitles": {
+        "font_family": "old",
+        "unknown": "keep"
+      }
+    },
+    "trace": []
+  },
+  "single-spaces": {
+    "files": {
+      "static/fonts/font.with.空格.otf": "666f6e74"
+    },
+    "payload": {
+      "duplicates": [],
+      "font": {
+        "family": "font.with.空格",
+        "format": "otf",
+        "id": "$ID:static/fonts/font.with.空格.otf",
+        "mtime": 1000000000.0,
+        "name": "font.with.空格.otf",
+        "size": 4,
+        "source": "uploaded",
+        "url": "/static/fonts/font.with.%E7%A9%BA%E6%A0%BC.otf"
+      },
+      "fonts": [
+        {
+          "family": "font.with.空格",
+          "format": "otf",
+          "id": "$ID:static/fonts/font.with.空格.otf",
+          "mtime": 1000000000.0,
+          "name": "font.with.空格.otf",
+          "size": 4,
+          "source": "uploaded",
+          "url": "/static/fonts/font.with.%E7%A9%BA%E6%A0%BC.otf"
+        }
+      ],
+      "imported": 1,
+      "imported_names": [
+        "font.with.空格.otf"
+      ],
+      "ok": true,
+      "replaced": 0,
+      "replaced_names": [],
+      "skipped": 0,
+      "skipped_names": []
+    },
+    "settings": {
+      "subtitles": {
+        "font_family": "font.with.空格",
+        "unknown": "keep"
+      }
+    },
+    "trace": [
+      [
+        "save",
+        {
+          "subtitles": {
+            "font_family": "font.with.空格",
+            "unknown": "keep"
+          }
+        }
+      ],
+      [
+        "get",
+        "system_fonts",
+        "subtitle-fonts",
+        86400
+      ],
+      [
+        "set",
+        "system_fonts",
+        "subtitle-fonts",
+        []
+      ]
+    ]
+  },
+  "single-too-large": {
+    "duplicates": null,
+    "error": "ValueError",
+    "files": {},
+    "message": "font upload is too large",
+    "settings": {
+      "subtitles": {
+        "font_family": "old",
+        "unknown": "keep"
+      }
+    },
+    "trace": []
+  },
+  "system-cache-hit": {
+    "trace": [
+      [
+        "get",
+        "system_fonts",
+        "subtitle-fonts",
+        86400
+      ]
+    ],
+    "value": [
+      {
+        "family": "Old Family",
+        "id": "historical-id",
+        "unknown": "preserve"
+      }
+    ]
+  },
+  "system-list": {
+    "trace": [
+      [
+        "get",
+        "system_fonts",
+        "subtitle-fonts",
+        86400
+      ],
+      [
+        "set",
+        "system_fonts",
+        "subtitle-fonts",
+        [
+          {
+            "family": "One Font",
+            "format": "ttf",
+            "id": "$ID:system/One_Font.ttf",
+            "mtime": 1000000000.0,
+            "name": "One_Font.ttf",
+            "size": 3,
+            "source": "system",
+            "url": "/api/subtitle-fonts/system?id=$ID:system/One_Font.ttf"
+          },
+          {
+            "family": "Other",
+            "format": "otf",
+            "id": "$ID:system/Other.otf",
+            "mtime": 1000000000.0,
+            "name": "Other.otf",
+            "size": 5,
+            "source": "system",
+            "url": "/api/subtitle-fonts/system?id=$ID:system/Other.otf"
+          }
+        ]
+      ]
+    ],
+    "value": [
+      {
+        "family": "One Font",
+        "format": "ttf",
+        "id": "$ID:system/One_Font.ttf",
+        "mtime": 1000000000.0,
+        "name": "One_Font.ttf",
+        "size": 3,
+        "source": "system",
+        "url": "/api/subtitle-fonts/system?id=$ID:system/One_Font.ttf"
+      },
+      {
+        "family": "Other",
+        "format": "otf",
+        "id": "$ID:system/Other.otf",
+        "mtime": 1000000000.0,
+        "name": "Other.otf",
+        "size": 5,
+        "source": "system",
+        "url": "/api/subtitle-fonts/system?id=$ID:system/Other.otf"
+      }
+    ]
+  },
+  "unique-collision": {
+    "value": "$ROOT/static/fonts/font.3.ttf"
+  },
+  "unique-empty": {
+    "value": "$ROOT/static/fonts/font.ttf"
+  },
+  "unsupported": {
+    "duplicates": null,
+    "error": "ValueError",
+    "files": {},
+    "message": "unsupported font upload format",
+    "settings": {
+      "subtitles": {
+        "font_family": "old",
+        "unknown": "keep"
+      }
+    },
+    "trace": []
+  },
+  "uploaded-limit": {
+    "trace": [
+      [
+        "get",
+        "system_fonts",
+        "subtitle-fonts",
+        86400
+      ],
+      [
+        "set",
+        "system_fonts",
+        "subtitle-fonts",
+        [
+          {
+            "family": "One Font",
+            "format": "ttf",
+            "id": "$ID:system/One_Font.ttf",
+            "mtime": 1000000000.0,
+            "name": "One_Font.ttf",
+            "size": 3,
+            "source": "system",
+            "url": "/api/subtitle-fonts/system?id=$ID:system/One_Font.ttf"
+          },
+          {
+            "family": "Other",
+            "format": "otf",
+            "id": "$ID:system/Other.otf",
+            "mtime": 1000000000.0,
+            "name": "Other.otf",
+            "size": 5,
+            "source": "system",
+            "url": "/api/subtitle-fonts/system?id=$ID:system/Other.otf"
+          }
+        ]
+      ]
+    ],
+    "value": [
+      {
+        "family": "font-000",
+        "format": "ttf",
+        "id": "$ID:static/fonts/font-000.ttf",
+        "mtime": 1000000000.0,
+        "name": "font-000.ttf",
+        "size": 4,
+        "source": "uploaded",
+        "url": "/static/fonts/font-000.ttf"
+      },
+      {
+        "family": "font-001",
+        "format": "ttf",
+        "id": "$ID:static/fonts/font-001.ttf",
+        "mtime": 1000000000.0,
+        "name": "font-001.ttf",
+        "size": 4,
+        "source": "uploaded",
+        "url": "/static/fonts/font-001.ttf"
+      },
+      {
+        "family": "font-002",
+        "format": "ttf",
+        "id": "$ID:static/fonts/font-002.ttf",
+        "mtime": 1000000000.0,
+        "name": "font-002.ttf",
+        "size": 4,
+        "source": "uploaded",
+        "url": "/static/fonts/font-002.ttf"
+      },
+      {
+        "family": "font-003",
+        "format": "ttf",
+        "id": "$ID:static/fonts/font-003.ttf",
+        "mtime": 1000000000.0,
+        "name": "font-003.ttf",
+        "size": 4,
+        "source": "uploaded",
+        "url": "/static/fonts/font-003.ttf"
+      },
+      {
+        "family": "font-004",
+        "format": "ttf",
+        "id": "$ID:static/fonts/font-004.ttf",
+        "mtime": 1000000000.0,
+        "name": "font-004.ttf",
+        "size": 4,
+        "source": "uploaded",
+        "url": "/static/fonts/font-004.ttf"
+      },
+      {
+        "family": "font-005",
+        "format": "ttf",
+        "id": "$ID:static/fonts/font-005.ttf",
+        "mtime": 1000000000.0,
+        "name": "font-005.ttf",
+        "size": 4,
+        "source": "uploaded",
+        "url": "/static/fonts/font-005.ttf"
+      },
+      {
+        "family": "font-006",
+        "format": "ttf",
+        "id": "$ID:static/fonts/font-006.ttf",
+        "mtime": 1000000000.0,
+        "name": "font-006.ttf",
+        "size": 4,
+        "source": "uploaded",
+        "url": "/static/fonts/font-006.ttf"
+      },
+      {
+        "family": "font-007",
+        "format": "ttf",
+        "id": "$ID:static/fonts/font-007.ttf",
+        "mtime": 1000000000.0,
+        "name": "font-007.ttf",
+        "size": 4,
+        "source": "uploaded",
+        "url": "/static/fonts/font-007.ttf"
+      },
+      {
+        "family": "font-008",
+        "format": "ttf",
+        "id": "$ID:static/fonts/font-008.ttf",
+        "mtime": 1000000000.0,
+        "name": "font-008.ttf",
+        "size": 4,
+        "source": "uploaded",
+        "url": "/static/fonts/font-008.ttf"
+      },
+      {
+        "family": "font-009",
+        "format": "ttf",
+        "id": "$ID:static/fonts/font-009.ttf",
+        "mtime": 1000000000.0,
+        "name": "font-009.ttf",
+        "size": 4,
+        "source": "uploaded",
+        "url": "/static/fonts/font-009.ttf"
+      },
+      {
+        "family": "font-010",
+        "format": "ttf",
+        "id": "$ID:static/fonts/font-010.ttf",
+        "mtime": 1000000000.0,
+        "name": "font-010.ttf",
+        "size": 4,
+        "source": "uploaded",
+        "url": "/static/fonts/font-010.ttf"
+      },
+      {
+        "family": "font-011",
+        "format": "ttf",
+        "id": "$ID:static/fonts/font-011.ttf",
+        "mtime": 1000000000.0,
+        "name": "font-011.ttf",
+        "size": 4,
+        "source": "uploaded",
+        "url": "/static/fonts/font-011.ttf"
+      },
+      {
+        "family": "font-012",
+        "format": "ttf",
+        "id": "$ID:static/fonts/font-012.ttf",
+        "mtime": 1000000000.0,
+        "name": "font-012.ttf",
+        "size": 4,
+        "source": "uploaded",
+        "url": "/static/fonts/font-012.ttf"
+      },
+      {
+        "family": "font-013",
+        "format": "ttf",
+        "id": "$ID:static/fonts/font-013.ttf",
+        "mtime": 1000000000.0,
+        "name": "font-013.ttf",
+        "size": 4,
+        "source": "uploaded",
+        "url": "/static/fonts/font-013.ttf"
+      },
+      {
+        "family": "font-014",
+        "format": "ttf",
+        "id": "$ID:static/fonts/font-014.ttf",
+        "mtime": 1000000000.0,
+        "name": "font-014.ttf",
+        "size": 4,
+        "source": "uploaded",
+        "url": "/static/fonts/font-014.ttf"
+      },
+      {
+        "family": "font-015",
+        "format": "ttf",
+        "id": "$ID:static/fonts/font-015.ttf",
+        "mtime": 1000000000.0,
+        "name": "font-015.ttf",
+        "size": 4,
+        "source": "uploaded",
+        "url": "/static/fonts/font-015.ttf"
+      },
+      {
+        "family": "font-016",
+        "format": "ttf",
+        "id": "$ID:static/fonts/font-016.ttf",
+        "mtime": 1000000000.0,
+        "name": "font-016.ttf",
+        "size": 4,
+        "source": "uploaded",
+        "url": "/static/fonts/font-016.ttf"
+      },
+      {
+        "family": "font-017",
+        "format": "ttf",
+        "id": "$ID:static/fonts/font-017.ttf",
+        "mtime": 1000000000.0,
+        "name": "font-017.ttf",
+        "size": 4,
+        "source": "uploaded",
+        "url": "/static/fonts/font-017.ttf"
+      },
+      {
+        "family": "font-018",
+        "format": "ttf",
+        "id": "$ID:static/fonts/font-018.ttf",
+        "mtime": 1000000000.0,
+        "name": "font-018.ttf",
+        "size": 4,
+        "source": "uploaded",
+        "url": "/static/fonts/font-018.ttf"
+      },
+      {
+        "family": "font-019",
+        "format": "ttf",
+        "id": "$ID:static/fonts/font-019.ttf",
+        "mtime": 1000000000.0,
+        "name": "font-019.ttf",
+        "size": 4,
+        "source": "uploaded",
+        "url": "/static/fonts/font-019.ttf"
+      },
+      {
+        "family": "font-020",
+        "format": "ttf",
+        "id": "$ID:static/fonts/font-020.ttf",
+        "mtime": 1000000000.0,
+        "name": "font-020.ttf",
+        "size": 4,
+        "source": "uploaded",
+        "url": "/static/fonts/font-020.ttf"
+      },
+      {
+        "family": "font-021",
+        "format": "ttf",
+        "id": "$ID:static/fonts/font-021.ttf",
+        "mtime": 1000000000.0,
+        "name": "font-021.ttf",
+        "size": 4,
+        "source": "uploaded",
+        "url": "/static/fonts/font-021.ttf"
+      },
+      {
+        "family": "font-022",
+        "format": "ttf",
+        "id": "$ID:static/fonts/font-022.ttf",
+        "mtime": 1000000000.0,
+        "name": "font-022.ttf",
+        "size": 4,
+        "source": "uploaded",
+        "url": "/static/fonts/font-022.ttf"
+      },
+      {
+        "family": "font-023",
+        "format": "ttf",
+        "id": "$ID:static/fonts/font-023.ttf",
+        "mtime": 1000000000.0,
+        "name": "font-023.ttf",
+        "size": 4,
+        "source": "uploaded",
+        "url": "/static/fonts/font-023.ttf"
+      },
+      {
+        "family": "font-024",
+        "format": "ttf",
+        "id": "$ID:static/fonts/font-024.ttf",
+        "mtime": 1000000000.0,
+        "name": "font-024.ttf",
+        "size": 4,
+        "source": "uploaded",
+        "url": "/static/fonts/font-024.ttf"
+      },
+      {
+        "family": "font-025",
+        "format": "ttf",
+        "id": "$ID:static/fonts/font-025.ttf",
+        "mtime": 1000000000.0,
+        "name": "font-025.ttf",
+        "size": 4,
+        "source": "uploaded",
+        "url": "/static/fonts/font-025.ttf"
+      },
+      {
+        "family": "font-026",
+        "format": "ttf",
+        "id": "$ID:static/fonts/font-026.ttf",
+        "mtime": 1000000000.0,
+        "name": "font-026.ttf",
+        "size": 4,
+        "source": "uploaded",
+        "url": "/static/fonts/font-026.ttf"
+      },
+      {
+        "family": "font-027",
+        "format": "ttf",
+        "id": "$ID:static/fonts/font-027.ttf",
+        "mtime": 1000000000.0,
+        "name": "font-027.ttf",
+        "size": 4,
+        "source": "uploaded",
+        "url": "/static/fonts/font-027.ttf"
+      },
+      {
+        "family": "font-028",
+        "format": "ttf",
+        "id": "$ID:static/fonts/font-028.ttf",
+        "mtime": 1000000000.0,
+        "name": "font-028.ttf",
+        "size": 4,
+        "source": "uploaded",
+        "url": "/static/fonts/font-028.ttf"
+      },
+      {
+        "family": "font-029",
+        "format": "ttf",
+        "id": "$ID:static/fonts/font-029.ttf",
+        "mtime": 1000000000.0,
+        "name": "font-029.ttf",
+        "size": 4,
+        "source": "uploaded",
+        "url": "/static/fonts/font-029.ttf"
+      },
+      {
+        "family": "font-030",
+        "format": "ttf",
+        "id": "$ID:static/fonts/font-030.ttf",
+        "mtime": 1000000000.0,
+        "name": "font-030.ttf",
+        "size": 4,
+        "source": "uploaded",
+        "url": "/static/fonts/font-030.ttf"
+      },
+      {
+        "family": "font-031",
+        "format": "ttf",
+        "id": "$ID:static/fonts/font-031.ttf",
+        "mtime": 1000000000.0,
+        "name": "font-031.ttf",
+        "size": 4,
+        "source": "uploaded",
+        "url": "/static/fonts/font-031.ttf"
+      },
+      {
+        "family": "font-032",
+        "format": "ttf",
+        "id": "$ID:static/fonts/font-032.ttf",
+        "mtime": 1000000000.0,
+        "name": "font-032.ttf",
+        "size": 4,
+        "source": "uploaded",
+        "url": "/static/fonts/font-032.ttf"
+      },
+      {
+        "family": "font-033",
+        "format": "ttf",
+        "id": "$ID:static/fonts/font-033.ttf",
+        "mtime": 1000000000.0,
+        "name": "font-033.ttf",
+        "size": 4,
+        "source": "uploaded",
+        "url": "/static/fonts/font-033.ttf"
+      },
+      {
+        "family": "font-034",
+        "format": "ttf",
+        "id": "$ID:static/fonts/font-034.ttf",
+        "mtime": 1000000000.0,
+        "name": "font-034.ttf",
+        "size": 4,
+        "source": "uploaded",
+        "url": "/static/fonts/font-034.ttf"
+      },
+      {
+        "family": "font-035",
+        "format": "ttf",
+        "id": "$ID:static/fonts/font-035.ttf",
+        "mtime": 1000000000.0,
+        "name": "font-035.ttf",
+        "size": 4,
+        "source": "uploaded",
+        "url": "/static/fonts/font-035.ttf"
+      },
+      {
+        "family": "font-036",
+        "format": "ttf",
+        "id": "$ID:static/fonts/font-036.ttf",
+        "mtime": 1000000000.0,
+        "name": "font-036.ttf",
+        "size": 4,
+        "source": "uploaded",
+        "url": "/static/fonts/font-036.ttf"
+      },
+      {
+        "family": "font-037",
+        "format": "ttf",
+        "id": "$ID:static/fonts/font-037.ttf",
+        "mtime": 1000000000.0,
+        "name": "font-037.ttf",
+        "size": 4,
+        "source": "uploaded",
+        "url": "/static/fonts/font-037.ttf"
+      },
+      {
+        "family": "font-038",
+        "format": "ttf",
+        "id": "$ID:static/fonts/font-038.ttf",
+        "mtime": 1000000000.0,
+        "name": "font-038.ttf",
+        "size": 4,
+        "source": "uploaded",
+        "url": "/static/fonts/font-038.ttf"
+      },
+      {
+        "family": "font-039",
+        "format": "ttf",
+        "id": "$ID:static/fonts/font-039.ttf",
+        "mtime": 1000000000.0,
+        "name": "font-039.ttf",
+        "size": 4,
+        "source": "uploaded",
+        "url": "/static/fonts/font-039.ttf"
+      },
+      {
+        "family": "font-040",
+        "format": "ttf",
+        "id": "$ID:static/fonts/font-040.ttf",
+        "mtime": 1000000000.0,
+        "name": "font-040.ttf",
+        "size": 4,
+        "source": "uploaded",
+        "url": "/static/fonts/font-040.ttf"
+      },
+      {
+        "family": "font-041",
+        "format": "ttf",
+        "id": "$ID:static/fonts/font-041.ttf",
+        "mtime": 1000000000.0,
+        "name": "font-041.ttf",
+        "size": 4,
+        "source": "uploaded",
+        "url": "/static/fonts/font-041.ttf"
+      },
+      {
+        "family": "font-042",
+        "format": "ttf",
+        "id": "$ID:static/fonts/font-042.ttf",
+        "mtime": 1000000000.0,
+        "name": "font-042.ttf",
+        "size": 4,
+        "source": "uploaded",
+        "url": "/static/fonts/font-042.ttf"
+      },
+      {
+        "family": "font-043",
+        "format": "ttf",
+        "id": "$ID:static/fonts/font-043.ttf",
+        "mtime": 1000000000.0,
+        "name": "font-043.ttf",
+        "size": 4,
+        "source": "uploaded",
+        "url": "/static/fonts/font-043.ttf"
+      },
+      {
+        "family": "font-044",
+        "format": "ttf",
+        "id": "$ID:static/fonts/font-044.ttf",
+        "mtime": 1000000000.0,
+        "name": "font-044.ttf",
+        "size": 4,
+        "source": "uploaded",
+        "url": "/static/fonts/font-044.ttf"
+      },
+      {
+        "family": "font-045",
+        "format": "ttf",
+        "id": "$ID:static/fonts/font-045.ttf",
+        "mtime": 1000000000.0,
+        "name": "font-045.ttf",
+        "size": 4,
+        "source": "uploaded",
+        "url": "/static/fonts/font-045.ttf"
+      },
+      {
+        "family": "font-046",
+        "format": "ttf",
+        "id": "$ID:static/fonts/font-046.ttf",
+        "mtime": 1000000000.0,
+        "name": "font-046.ttf",
+        "size": 4,
+        "source": "uploaded",
+        "url": "/static/fonts/font-046.ttf"
+      },
+      {
+        "family": "font-047",
+        "format": "ttf",
+        "id": "$ID:static/fonts/font-047.ttf",
+        "mtime": 1000000000.0,
+        "name": "font-047.ttf",
+        "size": 4,
+        "source": "uploaded",
+        "url": "/static/fonts/font-047.ttf"
+      },
+      {
+        "family": "font-048",
+        "format": "ttf",
+        "id": "$ID:static/fonts/font-048.ttf",
+        "mtime": 1000000000.0,
+        "name": "font-048.ttf",
+        "size": 4,
+        "source": "uploaded",
+        "url": "/static/fonts/font-048.ttf"
+      },
+      {
+        "family": "font-049",
+        "format": "ttf",
+        "id": "$ID:static/fonts/font-049.ttf",
+        "mtime": 1000000000.0,
+        "name": "font-049.ttf",
+        "size": 4,
+        "source": "uploaded",
+        "url": "/static/fonts/font-049.ttf"
+      },
+      {
+        "family": "font-050",
+        "format": "ttf",
+        "id": "$ID:static/fonts/font-050.ttf",
+        "mtime": 1000000000.0,
+        "name": "font-050.ttf",
+        "size": 4,
+        "source": "uploaded",
+        "url": "/static/fonts/font-050.ttf"
+      },
+      {
+        "family": "font-051",
+        "format": "ttf",
+        "id": "$ID:static/fonts/font-051.ttf",
+        "mtime": 1000000000.0,
+        "name": "font-051.ttf",
+        "size": 4,
+        "source": "uploaded",
+        "url": "/static/fonts/font-051.ttf"
+      },
+      {
+        "family": "font-052",
+        "format": "ttf",
+        "id": "$ID:static/fonts/font-052.ttf",
+        "mtime": 1000000000.0,
+        "name": "font-052.ttf",
+        "size": 4,
+        "source": "uploaded",
+        "url": "/static/fonts/font-052.ttf"
+      },
+      {
+        "family": "font-053",
+        "format": "ttf",
+        "id": "$ID:static/fonts/font-053.ttf",
+        "mtime": 1000000000.0,
+        "name": "font-053.ttf",
+        "size": 4,
+        "source": "uploaded",
+        "url": "/static/fonts/font-053.ttf"
+      },
+      {
+        "family": "font-054",
+        "format": "ttf",
+        "id": "$ID:static/fonts/font-054.ttf",
+        "mtime": 1000000000.0,
+        "name": "font-054.ttf",
+        "size": 4,
+        "source": "uploaded",
+        "url": "/static/fonts/font-054.ttf"
+      },
+      {
+        "family": "font-055",
+        "format": "ttf",
+        "id": "$ID:static/fonts/font-055.ttf",
+        "mtime": 1000000000.0,
+        "name": "font-055.ttf",
+        "size": 4,
+        "source": "uploaded",
+        "url": "/static/fonts/font-055.ttf"
+      },
+      {
+        "family": "font-056",
+        "format": "ttf",
+        "id": "$ID:static/fonts/font-056.ttf",
+        "mtime": 1000000000.0,
+        "name": "font-056.ttf",
+        "size": 4,
+        "source": "uploaded",
+        "url": "/static/fonts/font-056.ttf"
+      },
+      {
+        "family": "font-057",
+        "format": "ttf",
+        "id": "$ID:static/fonts/font-057.ttf",
+        "mtime": 1000000000.0,
+        "name": "font-057.ttf",
+        "size": 4,
+        "source": "uploaded",
+        "url": "/static/fonts/font-057.ttf"
+      },
+      {
+        "family": "font-058",
+        "format": "ttf",
+        "id": "$ID:static/fonts/font-058.ttf",
+        "mtime": 1000000000.0,
+        "name": "font-058.ttf",
+        "size": 4,
+        "source": "uploaded",
+        "url": "/static/fonts/font-058.ttf"
+      },
+      {
+        "family": "font-059",
+        "format": "ttf",
+        "id": "$ID:static/fonts/font-059.ttf",
+        "mtime": 1000000000.0,
+        "name": "font-059.ttf",
+        "size": 4,
+        "source": "uploaded",
+        "url": "/static/fonts/font-059.ttf"
+      },
+      {
+        "family": "font-060",
+        "format": "ttf",
+        "id": "$ID:static/fonts/font-060.ttf",
+        "mtime": 1000000000.0,
+        "name": "font-060.ttf",
+        "size": 4,
+        "source": "uploaded",
+        "url": "/static/fonts/font-060.ttf"
+      },
+      {
+        "family": "font-061",
+        "format": "ttf",
+        "id": "$ID:static/fonts/font-061.ttf",
+        "mtime": 1000000000.0,
+        "name": "font-061.ttf",
+        "size": 4,
+        "source": "uploaded",
+        "url": "/static/fonts/font-061.ttf"
+      },
+      {
+        "family": "font-062",
+        "format": "ttf",
+        "id": "$ID:static/fonts/font-062.ttf",
+        "mtime": 1000000000.0,
+        "name": "font-062.ttf",
+        "size": 4,
+        "source": "uploaded",
+        "url": "/static/fonts/font-062.ttf"
+      },
+      {
+        "family": "font-063",
+        "format": "ttf",
+        "id": "$ID:static/fonts/font-063.ttf",
+        "mtime": 1000000000.0,
+        "name": "font-063.ttf",
+        "size": 4,
+        "source": "uploaded",
+        "url": "/static/fonts/font-063.ttf"
+      },
+      {
+        "family": "font-064",
+        "format": "ttf",
+        "id": "$ID:static/fonts/font-064.ttf",
+        "mtime": 1000000000.0,
+        "name": "font-064.ttf",
+        "size": 4,
+        "source": "uploaded",
+        "url": "/static/fonts/font-064.ttf"
+      },
+      {
+        "family": "font-065",
+        "format": "ttf",
+        "id": "$ID:static/fonts/font-065.ttf",
+        "mtime": 1000000000.0,
+        "name": "font-065.ttf",
+        "size": 4,
+        "source": "uploaded",
+        "url": "/static/fonts/font-065.ttf"
+      },
+      {
+        "family": "font-066",
+        "format": "ttf",
+        "id": "$ID:static/fonts/font-066.ttf",
+        "mtime": 1000000000.0,
+        "name": "font-066.ttf",
+        "size": 4,
+        "source": "uploaded",
+        "url": "/static/fonts/font-066.ttf"
+      },
+      {
+        "family": "font-067",
+        "format": "ttf",
+        "id": "$ID:static/fonts/font-067.ttf",
+        "mtime": 1000000000.0,
+        "name": "font-067.ttf",
+        "size": 4,
+        "source": "uploaded",
+        "url": "/static/fonts/font-067.ttf"
+      },
+      {
+        "family": "font-068",
+        "format": "ttf",
+        "id": "$ID:static/fonts/font-068.ttf",
+        "mtime": 1000000000.0,
+        "name": "font-068.ttf",
+        "size": 4,
+        "source": "uploaded",
+        "url": "/static/fonts/font-068.ttf"
+      },
+      {
+        "family": "font-069",
+        "format": "ttf",
+        "id": "$ID:static/fonts/font-069.ttf",
+        "mtime": 1000000000.0,
+        "name": "font-069.ttf",
+        "size": 4,
+        "source": "uploaded",
+        "url": "/static/fonts/font-069.ttf"
+      },
+      {
+        "family": "font-070",
+        "format": "ttf",
+        "id": "$ID:static/fonts/font-070.ttf",
+        "mtime": 1000000000.0,
+        "name": "font-070.ttf",
+        "size": 4,
+        "source": "uploaded",
+        "url": "/static/fonts/font-070.ttf"
+      },
+      {
+        "family": "font-071",
+        "format": "ttf",
+        "id": "$ID:static/fonts/font-071.ttf",
+        "mtime": 1000000000.0,
+        "name": "font-071.ttf",
+        "size": 4,
+        "source": "uploaded",
+        "url": "/static/fonts/font-071.ttf"
+      },
+      {
+        "family": "font-072",
+        "format": "ttf",
+        "id": "$ID:static/fonts/font-072.ttf",
+        "mtime": 1000000000.0,
+        "name": "font-072.ttf",
+        "size": 4,
+        "source": "uploaded",
+        "url": "/static/fonts/font-072.ttf"
+      },
+      {
+        "family": "font-073",
+        "format": "ttf",
+        "id": "$ID:static/fonts/font-073.ttf",
+        "mtime": 1000000000.0,
+        "name": "font-073.ttf",
+        "size": 4,
+        "source": "uploaded",
+        "url": "/static/fonts/font-073.ttf"
+      },
+      {
+        "family": "font-074",
+        "format": "ttf",
+        "id": "$ID:static/fonts/font-074.ttf",
+        "mtime": 1000000000.0,
+        "name": "font-074.ttf",
+        "size": 4,
+        "source": "uploaded",
+        "url": "/static/fonts/font-074.ttf"
+      },
+      {
+        "family": "font-075",
+        "format": "ttf",
+        "id": "$ID:static/fonts/font-075.ttf",
+        "mtime": 1000000000.0,
+        "name": "font-075.ttf",
+        "size": 4,
+        "source": "uploaded",
+        "url": "/static/fonts/font-075.ttf"
+      },
+      {
+        "family": "font-076",
+        "format": "ttf",
+        "id": "$ID:static/fonts/font-076.ttf",
+        "mtime": 1000000000.0,
+        "name": "font-076.ttf",
+        "size": 4,
+        "source": "uploaded",
+        "url": "/static/fonts/font-076.ttf"
+      },
+      {
+        "family": "font-077",
+        "format": "ttf",
+        "id": "$ID:static/fonts/font-077.ttf",
+        "mtime": 1000000000.0,
+        "name": "font-077.ttf",
+        "size": 4,
+        "source": "uploaded",
+        "url": "/static/fonts/font-077.ttf"
+      },
+      {
+        "family": "font-078",
+        "format": "ttf",
+        "id": "$ID:static/fonts/font-078.ttf",
+        "mtime": 1000000000.0,
+        "name": "font-078.ttf",
+        "size": 4,
+        "source": "uploaded",
+        "url": "/static/fonts/font-078.ttf"
+      },
+      {
+        "family": "font-079",
+        "format": "ttf",
+        "id": "$ID:static/fonts/font-079.ttf",
+        "mtime": 1000000000.0,
+        "name": "font-079.ttf",
+        "size": 4,
+        "source": "uploaded",
+        "url": "/static/fonts/font-079.ttf"
+      },
+      {
+        "family": "One Font",
+        "format": "ttf",
+        "id": "$ID:system/One_Font.ttf",
+        "mtime": 1000000000.0,
+        "name": "One_Font.ttf",
+        "size": 3,
+        "source": "system",
+        "url": "/api/subtitle-fonts/system?id=$ID:system/One_Font.ttf"
+      },
+      {
+        "family": "Other",
+        "format": "otf",
+        "id": "$ID:system/Other.otf",
+        "mtime": 1000000000.0,
+        "name": "Other.otf",
+        "size": 5,
+        "source": "system",
+        "url": "/api/subtitle-fonts/system?id=$ID:system/Other.otf"
+      }
+    ]
+  },
+  "uploaded-list": {
+    "trace": [
+      [
+        "get",
+        "system_fonts",
+        "subtitle-fonts",
+        86400
+      ],
+      [
+        "set",
+        "system_fonts",
+        "subtitle-fonts",
+        [
+          {
+            "family": "One Font",
+            "format": "ttf",
+            "id": "$ID:system/One_Font.ttf",
+            "mtime": 1000000000.0,
+            "name": "One_Font.ttf",
+            "size": 3,
+            "source": "system",
+            "url": "/api/subtitle-fonts/system?id=$ID:system/One_Font.ttf"
+          },
+          {
+            "family": "Other",
+            "format": "otf",
+            "id": "$ID:system/Other.otf",
+            "mtime": 1000000000.0,
+            "name": "Other.otf",
+            "size": 5,
+            "source": "system",
+            "url": "/api/subtitle-fonts/system?id=$ID:system/Other.otf"
+          }
+        ]
+      ]
+    ],
+    "value": [
+      {
+        "family": "uploaded",
+        "format": "ttf",
+        "id": "$ID:static/fonts/uploaded.ttf",
+        "mtime": 1000000000.0,
+        "name": "uploaded.ttf",
+        "size": 8,
+        "source": "uploaded",
+        "url": "/static/fonts/uploaded.ttf"
+      },
+      {
+        "family": "One Font",
+        "format": "ttf",
+        "id": "$ID:system/One_Font.ttf",
+        "mtime": 1000000000.0,
+        "name": "One_Font.ttf",
+        "size": 3,
+        "source": "system",
+        "url": "/api/subtitle-fonts/system?id=$ID:system/One_Font.ttf"
+      },
+      {
+        "family": "Other",
+        "format": "otf",
+        "id": "$ID:system/Other.otf",
+        "mtime": 1000000000.0,
+        "name": "Other.otf",
+        "size": 5,
+        "source": "system",
+        "url": "/api/subtitle-fonts/system?id=$ID:system/Other.otf"
+      }
+    ]
+  },
+  "zip-duplicate-error": {
+    "duplicates": [
+      "font.ttf"
+    ],
+    "error": "FontConflictError",
+    "files": {
+      "static/fonts/font.ttf": "6f6c64"
+    },
+    "message": "font already exists",
+    "settings": {
+      "subtitles": {
+        "font_family": "old",
+        "unknown": "keep"
+      }
+    },
+    "trace": []
+  },
+  "zip-duplicate-keep": {
+    "files": {
+      "static/fonts/font.ttf": "6f6c64",
+      "static/fonts/new.otf": "6e6577"
+    },
+    "payload": {
+      "duplicates": [],
+      "font": {
+        "family": "new",
+        "format": "otf",
+        "id": "$ID:static/fonts/new.otf",
+        "mtime": 1000000000.0,
+        "name": "new.otf",
+        "size": 3,
+        "source": "uploaded",
+        "url": "/static/fonts/new.otf"
+      },
+      "fonts": [
+        {
+          "family": "font",
+          "format": "ttf",
+          "id": "$ID:static/fonts/font.ttf",
+          "mtime": 1000000000.0,
+          "name": "font.ttf",
+          "size": 3,
+          "source": "uploaded",
+          "url": "/static/fonts/font.ttf"
+        },
+        {
+          "family": "new",
+          "format": "otf",
+          "id": "$ID:static/fonts/new.otf",
+          "mtime": 1000000000.0,
+          "name": "new.otf",
+          "size": 3,
+          "source": "uploaded",
+          "url": "/static/fonts/new.otf"
+        }
+      ],
+      "imported": 1,
+      "imported_names": [
+        "new.otf"
+      ],
+      "ok": true,
+      "replaced": 0,
+      "replaced_names": [],
+      "skipped": 1,
+      "skipped_names": [
+        "font.ttf"
+      ]
+    },
+    "settings": {
+      "subtitles": {
+        "font_family": "new",
+        "unknown": "keep"
+      }
+    },
+    "trace": [
+      [
+        "save",
+        {
+          "subtitles": {
+            "font_family": "new",
+            "unknown": "keep"
+          }
+        }
+      ],
+      [
+        "get",
+        "system_fonts",
+        "subtitle-fonts",
+        86400
+      ],
+      [
+        "set",
+        "system_fonts",
+        "subtitle-fonts",
+        []
+      ]
+    ]
+  },
+  "zip-duplicate-replace": {
+    "files": {
+      "static/fonts/font.ttf": "6e6577",
+      "static/fonts/new.otf": "6e6577"
+    },
+    "payload": {
+      "duplicates": [],
+      "font": {
+        "family": "new",
+        "format": "otf",
+        "id": "$ID:static/fonts/new.otf",
+        "mtime": 1000000000.0,
+        "name": "new.otf",
+        "size": 3,
+        "source": "uploaded",
+        "url": "/static/fonts/new.otf"
+      },
+      "fonts": [
+        {
+          "family": "font",
+          "format": "ttf",
+          "id": "$ID:static/fonts/font.ttf",
+          "mtime": 1000000000.0,
+          "name": "font.ttf",
+          "size": 3,
+          "source": "uploaded",
+          "url": "/static/fonts/font.ttf"
+        },
+        {
+          "family": "new",
+          "format": "otf",
+          "id": "$ID:static/fonts/new.otf",
+          "mtime": 1000000000.0,
+          "name": "new.otf",
+          "size": 3,
+          "source": "uploaded",
+          "url": "/static/fonts/new.otf"
+        }
+      ],
+      "imported": 1,
+      "imported_names": [
+        "new.otf"
+      ],
+      "ok": true,
+      "replaced": 1,
+      "replaced_names": [
+        "font.ttf"
+      ],
+      "skipped": 0,
+      "skipped_names": []
+    },
+    "settings": {
+      "subtitles": {
+        "font_family": "new",
+        "unknown": "keep"
+      }
+    },
+    "trace": [
+      [
+        "save",
+        {
+          "subtitles": {
+            "font_family": "new",
+            "unknown": "keep"
+          }
+        }
+      ],
+      [
+        "get",
+        "system_fonts",
+        "subtitle-fonts",
+        86400
+      ],
+      [
+        "set",
+        "system_fonts",
+        "subtitle-fonts",
+        []
+      ]
+    ]
+  },
+  "zip-nested": {
+    "files": {
+      "static/fonts/one.ttf": "6f6e65",
+      "static/fonts/two.otf": "74776f"
+    },
+    "payload": {
+      "duplicates": [],
+      "font": {
+        "family": "two",
+        "format": "otf",
+        "id": "$ID:static/fonts/two.otf",
+        "mtime": 1000000000.0,
+        "name": "two.otf",
+        "size": 3,
+        "source": "uploaded",
+        "url": "/static/fonts/two.otf"
+      },
+      "fonts": [
+        {
+          "family": "one",
+          "format": "ttf",
+          "id": "$ID:static/fonts/one.ttf",
+          "mtime": 1000000000.0,
+          "name": "one.ttf",
+          "size": 3,
+          "source": "uploaded",
+          "url": "/static/fonts/one.ttf"
+        },
+        {
+          "family": "two",
+          "format": "otf",
+          "id": "$ID:static/fonts/two.otf",
+          "mtime": 1000000000.0,
+          "name": "two.otf",
+          "size": 3,
+          "source": "uploaded",
+          "url": "/static/fonts/two.otf"
+        }
+      ],
+      "imported": 2,
+      "imported_names": [
+        "one.ttf",
+        "two.otf"
+      ],
+      "ok": true,
+      "replaced": 0,
+      "replaced_names": [],
+      "skipped": 0,
+      "skipped_names": []
+    },
+    "settings": {
+      "subtitles": {
+        "font_family": "two",
+        "unknown": "keep"
+      }
+    },
+    "trace": [
+      [
+        "save",
+        {
+          "subtitles": {
+            "font_family": "two",
+            "unknown": "keep"
+          }
+        }
+      ],
+      [
+        "get",
+        "system_fonts",
+        "subtitle-fonts",
+        86400
+      ],
+      [
+        "set",
+        "system_fonts",
+        "subtitle-fonts",
+        []
+      ]
+    ]
+  },
+  "zip-same-name": {
+    "files": {
+      "static/fonts/font.ttf": "6f6e65"
+    },
+    "payload": {
+      "duplicates": [],
+      "font": {
+        "family": "font",
+        "format": "ttf",
+        "id": "$ID:static/fonts/font.ttf",
+        "mtime": 1000000000.0,
+        "name": "font.ttf",
+        "size": 3,
+        "source": "uploaded",
+        "url": "/static/fonts/font.ttf"
+      },
+      "fonts": [
+        {
+          "family": "font",
+          "format": "ttf",
+          "id": "$ID:static/fonts/font.ttf",
+          "mtime": 1000000000.0,
+          "name": "font.ttf",
+          "size": 3,
+          "source": "uploaded",
+          "url": "/static/fonts/font.ttf"
+        }
+      ],
+      "imported": 1,
+      "imported_names": [
+        "font.ttf"
+      ],
+      "ok": true,
+      "replaced": 0,
+      "replaced_names": [],
+      "skipped": 1,
+      "skipped_names": [
+        "font.ttf"
+      ]
+    },
+    "settings": {
+      "subtitles": {
+        "font_family": "font",
+        "unknown": "keep"
+      }
+    },
+    "trace": [
+      [
+        "save",
+        {
+          "subtitles": {
+            "font_family": "font",
+            "unknown": "keep"
+          }
+        }
+      ],
+      [
+        "get",
+        "system_fonts",
+        "subtitle-fonts",
+        86400
+      ],
+      [
+        "set",
+        "system_fonts",
+        "subtitle-fonts",
+        []
+      ]
+    ]
+  }
+}

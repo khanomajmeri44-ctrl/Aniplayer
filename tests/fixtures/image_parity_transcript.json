@@ -1,0 +1,1350 @@
+{
+ "api_cache_empty_bin_refetches": {
+  "disk": {
+   "image-cache/mikan/99339b5daa08a0987da4cb915ec9925b6c73787c.bin": {
+    "sha256": "70b2548c00d338945a582c0e7c86f1f85baeabc27882f2f0ef8f5aadd052352f",
+    "size": 21
+   },
+   "image-cache/mikan/99339b5daa08a0987da4cb915ec9925b6c73787c.type": {
+    "sha256": "96485abcb6721ebe4bf572c89357ab84ced0a346ef7ab2296a94b5509d9b01bd",
+    "size": 9,
+    "text": "image/png"
+   }
+  },
+  "outcome": {
+   "refetched": {
+    "cache_control": "private, max-age=86400",
+    "content_len": 21,
+    "content_sha256": "70b2548c00d338945a582c0e7c86f1f85baeabc27882f2f0ef8f5aadd052352f",
+    "content_type": "image/png",
+    "detail": null,
+    "nosniff": "nosniff",
+    "stale": null,
+    "status": 200
+   }
+  },
+  "requests": [
+   {
+    "accepted_types": [
+     "image/png",
+     "image/jpeg",
+     "image/gif",
+     "image/webp",
+     "image/avif",
+     "image/x-icon"
+    ],
+    "max_bytes": 8388608,
+    "max_redirects": 5,
+    "proxy": null,
+    "url": "https://mikanani.me/images/feature.webp"
+   }
+  ]
+ },
+ "api_cache_hit_zero_network": {
+  "disk": {
+   "image-cache/mikan/99339b5daa08a0987da4cb915ec9925b6c73787c.bin": {
+    "sha256": "0843e22b4a555ba26a040d2835074c27b6daf2db846399cfd3ae98b120a008e7",
+    "size": 14
+   },
+   "image-cache/mikan/99339b5daa08a0987da4cb915ec9925b6c73787c.type": {
+    "sha256": "ec142c80d03465e2666a24aed8fb83380b00b7fab2ecc5d40942bd7a8f47f725",
+    "size": 10,
+    "text": "image/webp"
+   }
+  },
+  "outcome": {
+   "hit": {
+    "cache_control": "private, max-age=86400",
+    "content_len": 14,
+    "content_sha256": "0843e22b4a555ba26a040d2835074c27b6daf2db846399cfd3ae98b120a008e7",
+    "content_type": "image/webp",
+    "detail": null,
+    "nosniff": "nosniff",
+    "stale": null,
+    "status": 200
+   }
+  },
+  "requests": []
+ },
+ "api_cache_missing_type_sidecar": {
+  "disk": {
+   "image-cache/mikan/99339b5daa08a0987da4cb915ec9925b6c73787c.bin": {
+    "sha256": "70b2548c00d338945a582c0e7c86f1f85baeabc27882f2f0ef8f5aadd052352f",
+    "size": 21
+   },
+   "image-cache/mikan/99339b5daa08a0987da4cb915ec9925b6c73787c.type": {
+    "sha256": "96485abcb6721ebe4bf572c89357ab84ced0a346ef7ab2296a94b5509d9b01bd",
+    "size": 9,
+    "text": "image/png"
+   }
+  },
+  "outcome": {
+   "refetched": {
+    "cache_control": "private, max-age=86400",
+    "content_len": 21,
+    "content_sha256": "70b2548c00d338945a582c0e7c86f1f85baeabc27882f2f0ef8f5aadd052352f",
+    "content_type": "image/png",
+    "detail": null,
+    "nosniff": "nosniff",
+    "stale": null,
+    "status": 200
+   }
+  },
+  "requests": [
+   {
+    "accepted_types": [
+     "image/png",
+     "image/jpeg",
+     "image/gif",
+     "image/webp",
+     "image/avif",
+     "image/x-icon"
+    ],
+    "max_bytes": 8388608,
+    "max_redirects": 5,
+    "proxy": null,
+    "url": "https://mikanani.me/images/feature.webp"
+   }
+  ]
+ },
+ "api_corrupt_type_sidecar_served": {
+  "disk": {
+   "image-cache/mikan/99339b5daa08a0987da4cb915ec9925b6c73787c.bin": {
+    "sha256": "258b37ce9efcf98f92d332ad35233e1fc169029a1e7de54e28ce5524619496b3",
+    "size": 20
+   },
+   "image-cache/mikan/99339b5daa08a0987da4cb915ec9925b6c73787c.type": {
+    "sha256": "9742fac484ebdc514a5266b38fbcd307828ba28368a43cde20e02d5ea0110b3f",
+    "size": 14,
+    "text": "garbage type\r\n"
+   }
+  },
+  "outcome": {
+   "served": {
+    "cache_control": "private, max-age=86400",
+    "content_len": 20,
+    "content_sha256": "258b37ce9efcf98f92d332ad35233e1fc169029a1e7de54e28ce5524619496b3",
+    "content_type": "garbage type",
+    "detail": null,
+    "nosniff": "nosniff",
+    "stale": null,
+    "status": 200
+   }
+  },
+  "requests": []
+ },
+ "api_fetch_failure_502": {
+  "disk": {},
+  "outcome": {
+   "failed": {
+    "cache_control": "no-store",
+    "content_len": 49,
+    "content_sha256": "3222ef6952a10572032bf257522ef9e968b0383dbfe8d66e30754f3d310f392e",
+    "content_type": "application/json",
+    "detail": "图片获取失败或地址不允许",
+    "nosniff": "nosniff",
+    "stale": null,
+    "status": 502
+   }
+  },
+  "requests": [
+   {
+    "accepted_types": [
+     "image/png",
+     "image/jpeg",
+     "image/gif",
+     "image/webp",
+     "image/avif",
+     "image/x-icon"
+    ],
+    "max_bytes": 8388608,
+    "max_redirects": 5,
+    "proxy": null,
+    "url": "https://mikanani.me/images/feature.webp"
+   },
+   {
+    "accepted_types": [
+     "image/png",
+     "image/jpeg",
+     "image/gif",
+     "image/webp",
+     "image/avif",
+     "image/x-icon"
+    ],
+    "max_bytes": 8388608,
+    "max_redirects": 5,
+    "proxy": null,
+    "url": "https://mikanani.me/images/feature.webp"
+   }
+  ]
+ },
+ "api_fetch_rejections": {
+  "disk": {},
+  "outcome": {
+   "http_404": {
+    "cache_control": "no-store",
+    "content_len": 49,
+    "content_sha256": "3222ef6952a10572032bf257522ef9e968b0383dbfe8d66e30754f3d310f392e",
+    "content_type": "application/json",
+    "detail": "图片获取失败或地址不允许",
+    "nosniff": "nosniff",
+    "stale": null,
+    "status": 502
+   },
+   "http_404_calls": [
+    {
+     "accepted_types": [
+      "image/png",
+      "image/jpeg",
+      "image/gif",
+      "image/webp",
+      "image/avif",
+      "image/x-icon"
+     ],
+     "max_bytes": 8388608,
+     "max_redirects": 5,
+     "proxy": null,
+     "url": "https://mikanani.me/images/feature.webp"
+    },
+    {
+     "accepted_types": [
+      "image/png",
+      "image/jpeg",
+      "image/gif",
+      "image/webp",
+      "image/avif",
+      "image/x-icon"
+     ],
+     "max_bytes": 8388608,
+     "max_redirects": 5,
+     "proxy": null,
+     "url": "https://mikanani.me/images/feature.webp"
+    }
+   ],
+   "non_image": {
+    "cache_control": "no-store",
+    "content_len": 49,
+    "content_sha256": "3222ef6952a10572032bf257522ef9e968b0383dbfe8d66e30754f3d310f392e",
+    "content_type": "application/json",
+    "detail": "图片获取失败或地址不允许",
+    "nosniff": "nosniff",
+    "stale": null,
+    "status": 502
+   },
+   "non_image_calls": [
+    {
+     "accepted_types": [
+      "image/png",
+      "image/jpeg",
+      "image/gif",
+      "image/webp",
+      "image/avif",
+      "image/x-icon"
+     ],
+     "max_bytes": 8388608,
+     "max_redirects": 5,
+     "proxy": null,
+     "url": "https://mikanani.me/images/feature.webp"
+    },
+    {
+     "accepted_types": [
+      "image/png",
+      "image/jpeg",
+      "image/gif",
+      "image/webp",
+      "image/avif",
+      "image/x-icon"
+     ],
+     "max_bytes": 8388608,
+     "max_redirects": 5,
+     "proxy": null,
+     "url": "https://mikanani.me/images/feature.webp"
+    }
+   ],
+   "oversize": {
+    "cache_control": "no-store",
+    "content_len": 49,
+    "content_sha256": "3222ef6952a10572032bf257522ef9e968b0383dbfe8d66e30754f3d310f392e",
+    "content_type": "application/json",
+    "detail": "图片获取失败或地址不允许",
+    "nosniff": "nosniff",
+    "stale": null,
+    "status": 502
+   },
+   "oversize_calls": [
+    {
+     "accepted_types": [
+      "image/png",
+      "image/jpeg",
+      "image/gif",
+      "image/webp",
+      "image/avif",
+      "image/x-icon"
+     ],
+     "max_bytes": 8388608,
+     "max_redirects": 5,
+     "proxy": null,
+     "url": "https://mikanani.me/images/feature.webp"
+    },
+    {
+     "accepted_types": [
+      "image/png",
+      "image/jpeg",
+      "image/gif",
+      "image/webp",
+      "image/avif",
+      "image/x-icon"
+     ],
+     "max_bytes": 8388608,
+     "max_redirects": 5,
+     "proxy": null,
+     "url": "https://mikanani.me/images/feature.webp"
+    }
+   ]
+  },
+  "requests": []
+ },
+ "api_fetch_success_writes_cache": {
+  "disk": {
+   "image-cache/mikan/99339b5daa08a0987da4cb915ec9925b6c73787c.bin": {
+    "sha256": "70b2548c00d338945a582c0e7c86f1f85baeabc27882f2f0ef8f5aadd052352f",
+    "size": 21
+   },
+   "image-cache/mikan/99339b5daa08a0987da4cb915ec9925b6c73787c.type": {
+    "sha256": "96485abcb6721ebe4bf572c89357ab84ced0a346ef7ab2296a94b5509d9b01bd",
+    "size": 9,
+    "text": "image/png"
+   }
+  },
+  "outcome": {
+   "first": {
+    "cache_control": "private, max-age=86400",
+    "content_len": 21,
+    "content_sha256": "70b2548c00d338945a582c0e7c86f1f85baeabc27882f2f0ef8f5aadd052352f",
+    "content_type": "image/png",
+    "detail": null,
+    "nosniff": "nosniff",
+    "stale": null,
+    "status": 200
+   },
+   "second": {
+    "cache_control": "private, max-age=86400",
+    "content_len": 21,
+    "content_sha256": "70b2548c00d338945a582c0e7c86f1f85baeabc27882f2f0ef8f5aadd052352f",
+    "content_type": "image/png",
+    "detail": null,
+    "nosniff": "nosniff",
+    "stale": null,
+    "status": 200
+   }
+  },
+  "requests": [
+   {
+    "accepted_types": [
+     "image/png",
+     "image/jpeg",
+     "image/gif",
+     "image/webp",
+     "image/avif",
+     "image/x-icon"
+    ],
+    "max_bytes": 8388608,
+    "max_redirects": 5,
+    "proxy": null,
+    "url": "https://mikanani.me/images/feature.webp"
+   }
+  ]
+ },
+ "api_invalid_params": {
+  "disk": {},
+  "outcome": {
+   "bad_purpose": {
+    "cache_control": "no-store",
+    "content_len": 31,
+    "content_sha256": "b98650b4217cff56c7b543f49f1e27e5529bb982d4b6e1f5e56d950585b5f49f",
+    "content_type": "application/json",
+    "detail": "图片来源无效",
+    "nosniff": "nosniff",
+    "stale": null,
+    "status": 422
+   },
+   "long_url": {
+    "cache_control": "no-store",
+    "content_len": 31,
+    "content_sha256": "b98650b4217cff56c7b543f49f1e27e5529bb982d4b6e1f5e56d950585b5f49f",
+    "content_type": "application/json",
+    "detail": "图片来源无效",
+    "nosniff": "nosniff",
+    "stale": null,
+    "status": 422
+   }
+  },
+  "requests": []
+ },
+ "api_proxy_first_direct_fallback": {
+  "disk": {
+   "image-cache/mikan/99339b5daa08a0987da4cb915ec9925b6c73787c.bin": {
+    "sha256": "1827ec334373fec816e2d1131fca9f0eb046b8efb9b401fe276e929e1592d5a1",
+    "size": 20
+   },
+   "image-cache/mikan/99339b5daa08a0987da4cb915ec9925b6c73787c.type": {
+    "sha256": "fd824fcedd245e55871c74cb48ebbad02dab9bc4b9370433b609d6022ece7a73",
+    "size": 10,
+    "text": "image/jpeg"
+   }
+  },
+  "outcome": {
+   "fallback": {
+    "cache_control": "private, max-age=86400",
+    "content_len": 20,
+    "content_sha256": "1827ec334373fec816e2d1131fca9f0eb046b8efb9b401fe276e929e1592d5a1",
+    "content_type": "image/jpeg",
+    "detail": null,
+    "nosniff": "nosniff",
+    "stale": null,
+    "status": 200
+   }
+  },
+  "requests": [
+   {
+    "accepted_types": [
+     "image/png",
+     "image/jpeg",
+     "image/gif",
+     "image/webp",
+     "image/avif",
+     "image/x-icon"
+    ],
+    "max_bytes": 8388608,
+    "max_redirects": 5,
+    "proxy": "http://proxy.internal:7897",
+    "url": "https://mikanani.me/images/feature.webp"
+   },
+   {
+    "accepted_types": [
+     "image/png",
+     "image/jpeg",
+     "image/gif",
+     "image/webp",
+     "image/avif",
+     "image/x-icon"
+    ],
+    "max_bytes": 8388608,
+    "max_redirects": 5,
+    "proxy": null,
+    "url": "https://mikanani.me/images/feature.webp"
+   }
+  ]
+ },
+ "api_proxy_success_skips_direct": {
+  "disk": {
+   "image-cache/mikan/99339b5daa08a0987da4cb915ec9925b6c73787c.bin": {
+    "sha256": "70b2548c00d338945a582c0e7c86f1f85baeabc27882f2f0ef8f5aadd052352f",
+    "size": 21
+   },
+   "image-cache/mikan/99339b5daa08a0987da4cb915ec9925b6c73787c.type": {
+    "sha256": "96485abcb6721ebe4bf572c89357ab84ced0a346ef7ab2296a94b5509d9b01bd",
+    "size": 9,
+    "text": "image/png"
+   }
+  },
+  "outcome": {
+   "proxied": {
+    "cache_control": "private, max-age=86400",
+    "content_len": 21,
+    "content_sha256": "70b2548c00d338945a582c0e7c86f1f85baeabc27882f2f0ef8f5aadd052352f",
+    "content_type": "image/png",
+    "detail": null,
+    "nosniff": "nosniff",
+    "stale": null,
+    "status": 200
+   }
+  },
+  "requests": [
+   {
+    "accepted_types": [
+     "image/png",
+     "image/jpeg",
+     "image/gif",
+     "image/webp",
+     "image/avif",
+     "image/x-icon"
+    ],
+    "max_bytes": 8388608,
+    "max_redirects": 5,
+    "proxy": "http://proxy.internal:7897",
+    "url": "https://mikanani.me/images/feature.webp"
+   }
+  ]
+ },
+ "api_purpose_path_isolation": {
+  "disk": {
+   "image-cache/bangumi/17c56de0b47bcb9e296b8c5fd0fa9f7ddaedc8c6.bin": {
+    "sha256": "70b2548c00d338945a582c0e7c86f1f85baeabc27882f2f0ef8f5aadd052352f",
+    "size": 21
+   },
+   "image-cache/bangumi/17c56de0b47bcb9e296b8c5fd0fa9f7ddaedc8c6.type": {
+    "sha256": "96485abcb6721ebe4bf572c89357ab84ced0a346ef7ab2296a94b5509d9b01bd",
+    "size": 9,
+    "text": "image/png"
+   },
+   "image-cache/mikan/99339b5daa08a0987da4cb915ec9925b6c73787c.bin": {
+    "sha256": "70b2548c00d338945a582c0e7c86f1f85baeabc27882f2f0ef8f5aadd052352f",
+    "size": 21
+   },
+   "image-cache/mikan/99339b5daa08a0987da4cb915ec9925b6c73787c.type": {
+    "sha256": "96485abcb6721ebe4bf572c89357ab84ced0a346ef7ab2296a94b5509d9b01bd",
+    "size": 9,
+    "text": "image/png"
+   }
+  },
+  "outcome": {
+   "bangumi": {
+    "cache_control": "private, max-age=86400",
+    "content_len": 21,
+    "content_sha256": "70b2548c00d338945a582c0e7c86f1f85baeabc27882f2f0ef8f5aadd052352f",
+    "content_type": "image/png",
+    "detail": null,
+    "nosniff": "nosniff",
+    "stale": null,
+    "status": 200
+   },
+   "mikan": {
+    "cache_control": "private, max-age=86400",
+    "content_len": 21,
+    "content_sha256": "70b2548c00d338945a582c0e7c86f1f85baeabc27882f2f0ef8f5aadd052352f",
+    "content_type": "image/png",
+    "detail": null,
+    "nosniff": "nosniff",
+    "stale": null,
+    "status": 200
+   }
+  },
+  "requests": [
+   {
+    "accepted_types": [
+     "image/png",
+     "image/jpeg",
+     "image/gif",
+     "image/webp",
+     "image/avif",
+     "image/x-icon"
+    ],
+    "max_bytes": 8388608,
+    "max_redirects": 5,
+    "proxy": null,
+    "url": "https://mikanani.me/images/feature.webp"
+   },
+   {
+    "accepted_types": [
+     "image/png",
+     "image/jpeg",
+     "image/gif",
+     "image/webp",
+     "image/avif",
+     "image/x-icon"
+    ],
+    "max_bytes": 8388608,
+    "max_redirects": 5,
+    "proxy": null,
+    "url": "https://lain.bgm.tv/pic/cover/large/isolated.jpg"
+   }
+  ]
+ },
+ "api_requires_auth_on_cache_hit": {
+  "disk": {
+   "image-cache/mikan/99339b5daa08a0987da4cb915ec9925b6c73787c.bin": {
+    "sha256": "d5282a1dba08a7a43cba5f6e722495b77b14e0996e027ea25ac36dc035618ac5",
+    "size": 11
+   },
+   "image-cache/mikan/99339b5daa08a0987da4cb915ec9925b6c73787c.type": {
+    "sha256": "96485abcb6721ebe4bf572c89357ab84ced0a346ef7ab2296a94b5509d9b01bd",
+    "size": 9,
+    "text": "image/png"
+   }
+  },
+  "outcome": {
+   "anon": {
+    "cache_control": "no-store",
+    "content_len": 36,
+    "content_sha256": "ab8fc6cf92b3c2ec0e49303b46c9c71d50f00f2139868b728f95363d1d5f054c",
+    "content_type": "application/json",
+    "detail": "authentication required",
+    "nosniff": "nosniff",
+    "stale": null,
+    "status": 401
+   }
+  },
+  "requests": []
+ },
+ "api_stale_served_after_fetch_failure": {
+  "disk": {
+   "image-cache/mikan/99339b5daa08a0987da4cb915ec9925b6c73787c.bin": {
+    "sha256": "9168c57d9923b28b36e6b4d6a022123b7a264a34768ad8bb4f22700b5f413d99",
+    "size": 20
+   },
+   "image-cache/mikan/99339b5daa08a0987da4cb915ec9925b6c73787c.type": {
+    "sha256": "8ecc7c8ae8b88a309d7939b10a48a59e28aa03dd89f60e66b98cfe7caa0560db",
+    "size": 9,
+    "text": "image/gif"
+   }
+  },
+  "outcome": {
+   "stale": {
+    "cache_control": "private, max-age=86400",
+    "content_len": 20,
+    "content_sha256": "9168c57d9923b28b36e6b4d6a022123b7a264a34768ad8bb4f22700b5f413d99",
+    "content_type": "image/gif",
+    "detail": null,
+    "nosniff": "nosniff",
+    "stale": "stale",
+    "status": 200
+   }
+  },
+  "requests": [
+   {
+    "accepted_types": [
+     "image/png",
+     "image/jpeg",
+     "image/gif",
+     "image/webp",
+     "image/avif",
+     "image/x-icon"
+    ],
+    "max_bytes": 8388608,
+    "max_redirects": 5,
+    "proxy": null,
+    "url": "https://mikanani.me/images/feature.webp"
+   },
+   {
+    "accepted_types": [
+     "image/png",
+     "image/jpeg",
+     "image/gif",
+     "image/webp",
+     "image/avif",
+     "image/x-icon"
+    ],
+    "max_bytes": 8388608,
+    "max_redirects": 5,
+    "proxy": null,
+    "url": "https://mikanani.me/images/feature.webp"
+   }
+  ]
+ },
+ "bgm_allowlist_rejections": {
+  "clients": [
+   {
+    "follow_redirects": false,
+    "max_response_bytes": 26214400,
+    "purpose": "metadata",
+    "timeout": 30
+   }
+  ],
+  "outcome": {
+   "0": {
+    "cache_control": "no-store",
+    "content_len": 42,
+    "content_sha256": "3d7a1d69b0daf1765b60c647494aa39c62fe98b5464b13b47fff3bca99e32f17",
+    "content_type": "application/json",
+    "detail": "仅支持 bgm.tv 图片地址",
+    "nosniff": "nosniff",
+    "stale": null,
+    "status": 400
+   },
+   "1": {
+    "cache_control": "no-store",
+    "content_len": 42,
+    "content_sha256": "3d7a1d69b0daf1765b60c647494aa39c62fe98b5464b13b47fff3bca99e32f17",
+    "content_type": "application/json",
+    "detail": "仅支持 bgm.tv 图片地址",
+    "nosniff": "nosniff",
+    "stale": null,
+    "status": 400
+   },
+   "2": {
+    "cache_control": "no-store",
+    "content_len": 42,
+    "content_sha256": "3d7a1d69b0daf1765b60c647494aa39c62fe98b5464b13b47fff3bca99e32f17",
+    "content_type": "application/json",
+    "detail": "仅支持 bgm.tv 图片地址",
+    "nosniff": "nosniff",
+    "stale": null,
+    "status": 400
+   },
+   "3": {
+    "cache_control": "no-store",
+    "content_len": 42,
+    "content_sha256": "3d7a1d69b0daf1765b60c647494aa39c62fe98b5464b13b47fff3bca99e32f17",
+    "content_type": "application/json",
+    "detail": "仅支持 bgm.tv 图片地址",
+    "nosniff": "nosniff",
+    "stale": null,
+    "status": 400
+   },
+   "4": {
+    "cache_control": "no-store",
+    "content_len": 42,
+    "content_sha256": "3d7a1d69b0daf1765b60c647494aa39c62fe98b5464b13b47fff3bca99e32f17",
+    "content_type": "application/json",
+    "detail": "仅支持 bgm.tv 图片地址",
+    "nosniff": "nosniff",
+    "stale": null,
+    "status": 400
+   },
+   "5": {
+    "cache_control": "no-store",
+    "content_len": 42,
+    "content_sha256": "3d7a1d69b0daf1765b60c647494aa39c62fe98b5464b13b47fff3bca99e32f17",
+    "content_type": "application/json",
+    "detail": "仅支持 bgm.tv 图片地址",
+    "nosniff": "nosniff",
+    "stale": null,
+    "status": 400
+   }
+  },
+  "requests": []
+ },
+ "bgm_long_url_rejected": {
+  "clients": [
+   {
+    "follow_redirects": false,
+    "max_response_bytes": 26214400,
+    "purpose": "metadata",
+    "timeout": 30
+   }
+  ],
+  "outcome": {
+   "too_long": {
+    "cache_control": "no-store",
+    "content_len": 31,
+    "content_sha256": "9b0298033f95d517b5f29981d3c8a3acb71cd6fb7757cb46cf5dfa3d1079d458",
+    "content_type": "application/json",
+    "detail": "图片地址过长",
+    "nosniff": "nosniff",
+    "stale": null,
+    "status": 400
+   },
+   "url_len": 517
+  },
+  "requests": []
+ },
+ "bgm_non_200_maps_502": {
+  "clients": [
+   {
+    "follow_redirects": false,
+    "max_response_bytes": 26214400,
+    "purpose": "metadata",
+    "timeout": 30
+   },
+   {
+    "follow_redirects": false,
+    "max_response_bytes": 8388608,
+    "purpose": "bangumi",
+    "timeout": 10.0
+   }
+  ],
+  "outcome": {
+   "upstream_503": {
+    "cache_control": "no-store",
+    "content_len": 41,
+    "content_sha256": "026528fbb011733d5b46a078e8df35a7b5b71f7fa63db0bb17b92c19e84f3202",
+    "content_type": "application/json",
+    "detail": "bgm.tv 图片返回 HTTP 503",
+    "nosniff": "nosniff",
+    "stale": null,
+    "status": 502
+   }
+  },
+  "requests": [
+   {
+    "headers": {
+     "Referer": "https://bgm.tv/",
+     "User-Agent": "AniPlayer/server (https://aniplayer.example)"
+    },
+    "url": "https://bgm.tv/img/smiles/tv/15.gif"
+   }
+  ]
+ },
+ "bgm_non_image_maps_502": {
+  "clients": [
+   {
+    "follow_redirects": false,
+    "max_response_bytes": 26214400,
+    "purpose": "metadata",
+    "timeout": 30
+   },
+   {
+    "follow_redirects": false,
+    "max_response_bytes": 8388608,
+    "purpose": "bangumi",
+    "timeout": 10.0
+   }
+  ],
+  "outcome": {
+   "html": {
+    "cache_control": "no-store",
+    "content_len": 47,
+    "content_sha256": "7a91353e727074dd9b269bd89ccf3e00c308f401d988d25fbecfa2e056028270",
+    "content_type": "application/json",
+    "detail": "bgm.tv 返回的不是可用图片",
+    "nosniff": "nosniff",
+    "stale": null,
+    "status": 502
+   }
+  },
+  "requests": [
+   {
+    "headers": {
+     "Referer": "https://bgm.tv/",
+     "User-Agent": "AniPlayer/server (https://aniplayer.example)"
+    },
+    "url": "https://bgm.tv/img/smiles/tv/15.gif"
+   }
+  ]
+ },
+ "bgm_oversize_maps_502": {
+  "clients": [
+   {
+    "follow_redirects": false,
+    "max_response_bytes": 26214400,
+    "purpose": "metadata",
+    "timeout": 30
+   },
+   {
+    "follow_redirects": false,
+    "max_response_bytes": 8388608,
+    "purpose": "bangumi",
+    "timeout": 10.0
+   }
+  ],
+  "outcome": {
+   "oversize": {
+    "cache_control": "no-store",
+    "content_len": 47,
+    "content_sha256": "7a91353e727074dd9b269bd89ccf3e00c308f401d988d25fbecfa2e056028270",
+    "content_type": "application/json",
+    "detail": "bgm.tv 返回的不是可用图片",
+    "nosniff": "nosniff",
+    "stale": null,
+    "status": 502
+   }
+  },
+  "requests": [
+   {
+    "headers": {
+     "Referer": "https://bgm.tv/",
+     "User-Agent": "AniPlayer/server (https://aniplayer.example)"
+    },
+    "url": "https://bgm.tv/img/smiles/tv/15.gif"
+   }
+  ]
+ },
+ "bgm_requires_auth": {
+  "clients": [
+   {
+    "follow_redirects": false,
+    "max_response_bytes": 26214400,
+    "purpose": "metadata",
+    "timeout": 30
+   }
+  ],
+  "outcome": {
+   "anon": {
+    "cache_control": "no-store",
+    "content_len": 36,
+    "content_sha256": "ab8fc6cf92b3c2ec0e49303b46c9c71d50f00f2139868b728f95363d1d5f054c",
+    "content_type": "application/json",
+    "detail": "authentication required",
+    "nosniff": "nosniff",
+    "stale": null,
+    "status": 401
+   }
+  },
+  "requests": []
+ },
+ "bgm_success_headers": {
+  "clients": [
+   {
+    "follow_redirects": false,
+    "max_response_bytes": 26214400,
+    "purpose": "metadata",
+    "timeout": 30
+   },
+   {
+    "follow_redirects": false,
+    "max_response_bytes": 8388608,
+    "purpose": "bangumi",
+    "timeout": 10.0
+   },
+   {
+    "follow_redirects": false,
+    "max_response_bytes": 8388608,
+    "purpose": "bangumi",
+    "timeout": 10.0
+   }
+  ],
+  "outcome": {
+   "bgm_tv": {
+    "cache_control": "public, max-age=2592000, immutable",
+    "content_len": 9,
+    "content_sha256": "c40172c4944fc5d61b0c940a9426de18f8fa5df3cea6b9cbfe093f89d473f569",
+    "content_type": "image/gif",
+    "detail": null,
+    "nosniff": "nosniff",
+    "stale": null,
+    "status": 200
+   },
+   "lain": {
+    "cache_control": "public, max-age=2592000, immutable",
+    "content_len": 9,
+    "content_sha256": "c40172c4944fc5d61b0c940a9426de18f8fa5df3cea6b9cbfe093f89d473f569",
+    "content_type": "image/gif",
+    "detail": null,
+    "nosniff": "nosniff",
+    "stale": null,
+    "status": 200
+   }
+  },
+  "requests": [
+   {
+    "headers": {
+     "Referer": "https://bgm.tv/",
+     "User-Agent": "AniPlayer/server (https://aniplayer.example)"
+    },
+    "url": "https://bgm.tv/img/smiles/tv/15.gif"
+   },
+   {
+    "headers": {
+     "Referer": "https://bgm.tv/",
+     "User-Agent": "AniPlayer/server (https://aniplayer.example)"
+    },
+    "url": "https://lain.bgm.tv/pic/user/l/a.jpg"
+   }
+  ]
+ },
+ "mikan_cache_hit": {
+  "disk": {
+   "mikan-cover/94e5327a1a84930250f08bbe020ebf5751551c0b.webp": {
+    "sha256": "3fe5871d7b74f2dfb4feb5e83f0a543f9ebce7aedda8b19a06bf4bf52750b720",
+    "size": 22
+   }
+  },
+  "outcome": {
+   "card": {
+    "cover": "/static/mikan-cover/94e5327a1a84930250f08bbe020ebf5751551c0b.webp",
+    "cover_cached": true,
+    "cover_remote": "https://mikanani.me/images/cover/trusted.webp",
+    "id": 7
+   },
+   "detail": {
+    "cover": "/static/mikan-cover/94e5327a1a84930250f08bbe020ebf5751551c0b.webp",
+    "cover_cached": true,
+    "cover_remote": "https://mikanani.me/images/cover/trusted.webp",
+    "id": 7
+   },
+   "prefetch": true,
+   "url": "/static/mikan-cover/94e5327a1a84930250f08bbe020ebf5751551c0b.webp",
+   "url_fetch_missing": "/static/mikan-cover/94e5327a1a84930250f08bbe020ebf5751551c0b.webp"
+  },
+  "requests": [],
+  "sleeps": []
+ },
+ "mikan_empty_cache_file_miss": {
+  "disk": {
+   "mikan-cover/94e5327a1a84930250f08bbe020ebf5751551c0b.webp": {
+    "sha256": "597d33ddb289507f82cada6e1931b0d028eaf7be3e1757051d3677fd4eec067a",
+    "size": 15
+   }
+  },
+  "outcome": {
+   "prefetch": true,
+   "url": "/static/mikan-cover/94e5327a1a84930250f08bbe020ebf5751551c0b.webp"
+  },
+  "requests": [
+   {
+    "headers": {
+     "Accept": "image/avif,image/webp,image/png,image/jpeg,image/*,*/*;q=0.8",
+     "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)"
+    },
+    "purpose": "mikan",
+    "timeout": 12,
+    "url": "https://mikanani.me/images/cover/trusted.webp"
+   }
+  ],
+  "sleeps": []
+ },
+ "mikan_extension_rules": {
+  "disk": {},
+  "outcome": {
+   "paths": {
+    "format_jpeg": "mikan-cover/fe75ad34f1d3696e0ed04295aac77cd404ec25f1.jpg",
+    "format_jpg": "mikan-cover/fd14e1cc4455351e03c1e9473a709dac3f74dd20.jpg",
+    "format_png": "mikan-cover/9e4a56c50b5cdaac78963b6c2ffddd85f41ece84.png",
+    "format_unknown": "mikan-cover/8ce86a59ac55290ad580b383b5f4efabf0ce79f8.webp",
+    "format_webp": "mikan-cover/71ac4daceead70431b4e2a9e3cc0a53342fd2908.webp",
+    "gif_extension": "mikan-cover/53e3ee260fc63d62cb7acf4925fcd8ab442bd9a4.webp",
+    "no_extension": "mikan-cover/640149fe6074af8534d7bf86f3eaaa341d84b82f.webp",
+    "plain_jpeg": "mikan-cover/e49f00b62d0beee8358eb18b2d66b64ab8fcb461.jpeg",
+    "plain_jpg": "mikan-cover/d20b862bc128f1a51ece42b47842d9295c589b6d.jpg",
+    "plain_png": "mikan-cover/7bdbe479fcb4d92e0a14b7ec44095d28a618e1b0.png",
+    "plain_webp": "mikan-cover/b4c2e4ea59c570a34497cc871821661e40ad0ed7.webp",
+    "upper_host": "mikan-cover/d14a6fda935f494df4e7da239bbb3951c9af06c4.webp"
+   }
+  },
+  "requests": [],
+  "sleeps": []
+ },
+ "mikan_fetch_404_final": {
+  "disk": {},
+  "outcome": {
+   "prefetch": false
+  },
+  "requests": [
+   {
+    "headers": {
+     "Accept": "image/avif,image/webp,image/png,image/jpeg,image/*,*/*;q=0.8",
+     "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)"
+    },
+    "purpose": "mikan",
+    "timeout": 12,
+    "url": "https://mikanani.me/images/cover/trusted.webp"
+   },
+   {
+    "headers": {
+     "Accept": "image/avif,image/webp,image/png,image/jpeg,image/*,*/*;q=0.8",
+     "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)"
+    },
+    "purpose": "mikan",
+    "timeout": 12,
+    "url": "https://mikanani.me/images/cover/trusted.webp"
+   },
+   {
+    "headers": {
+     "Accept": "image/avif,image/webp,image/png,image/jpeg,image/*,*/*;q=0.8",
+     "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)"
+    },
+    "purpose": "mikan",
+    "timeout": 12,
+    "url": "https://mikanani.me/images/cover/trusted.webp"
+   }
+  ],
+  "sleeps": [
+   1.2,
+   0.4,
+   0.0,
+   2.4
+  ]
+ },
+ "mikan_fetch_429_final": {
+  "disk": {},
+  "outcome": {
+   "prefetch": false
+  },
+  "requests": [
+   {
+    "headers": {
+     "Accept": "image/avif,image/webp,image/png,image/jpeg,image/*,*/*;q=0.8",
+     "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)"
+    },
+    "purpose": "mikan",
+    "timeout": 12,
+    "url": "https://mikanani.me/images/cover/trusted.webp"
+   },
+   {
+    "headers": {
+     "Accept": "image/avif,image/webp,image/png,image/jpeg,image/*,*/*;q=0.8",
+     "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)"
+    },
+    "purpose": "mikan",
+    "timeout": 12,
+    "url": "https://mikanani.me/images/cover/trusted.webp"
+   },
+   {
+    "headers": {
+     "Accept": "image/avif,image/webp,image/png,image/jpeg,image/*,*/*;q=0.8",
+     "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)"
+    },
+    "purpose": "mikan",
+    "timeout": 12,
+    "url": "https://mikanani.me/images/cover/trusted.webp"
+   }
+  ],
+  "sleeps": [
+   1.2,
+   0.4,
+   0.0,
+   2.4
+  ]
+ },
+ "mikan_fetch_500_then_success": {
+  "disk": {
+   "mikan-cover/94e5327a1a84930250f08bbe020ebf5751551c0b.webp": {
+    "sha256": "e479b334aff62e459c5d0f620f7de2c56fee994b2cb965d9bf4aeee06ae99961",
+    "size": 11
+   }
+  },
+  "outcome": {
+   "prefetch": true
+  },
+  "requests": [
+   {
+    "headers": {
+     "Accept": "image/avif,image/webp,image/png,image/jpeg,image/*,*/*;q=0.8",
+     "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)"
+    },
+    "purpose": "mikan",
+    "timeout": 12,
+    "url": "https://mikanani.me/images/cover/trusted.webp"
+   },
+   {
+    "headers": {
+     "Accept": "image/avif,image/webp,image/png,image/jpeg,image/*,*/*;q=0.8",
+     "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)"
+    },
+    "purpose": "mikan",
+    "timeout": 12,
+    "url": "https://mikanani.me/images/cover/trusted.webp"
+   }
+  ],
+  "sleeps": [
+   1.2,
+   0.4,
+   0.0
+  ]
+ },
+ "mikan_fetch_declared_oversize": {
+  "disk": {},
+  "outcome": {
+   "prefetch": false
+  },
+  "requests": [
+   {
+    "headers": {
+     "Accept": "image/avif,image/webp,image/png,image/jpeg,image/*,*/*;q=0.8",
+     "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)"
+    },
+    "purpose": "mikan",
+    "timeout": 12,
+    "url": "https://mikanani.me/images/cover/trusted.webp"
+   }
+  ],
+  "sleeps": []
+ },
+ "mikan_fetch_interrupted_propagates": {
+  "disk": {},
+  "outcome": {
+   "prefetch": "InterruptedError"
+  },
+  "requests": [
+   {
+    "headers": {
+     "Accept": "image/avif,image/webp,image/png,image/jpeg,image/*,*/*;q=0.8",
+     "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)"
+    },
+    "purpose": "mikan",
+    "timeout": 12,
+    "url": "https://mikanani.me/images/cover/trusted.webp"
+   }
+  ],
+  "sleeps": []
+ },
+ "mikan_fetch_missing_via_cached_url": {
+  "disk": {
+   "mikan-cover/94e5327a1a84930250f08bbe020ebf5751551c0b.webp": {
+    "sha256": "dd00311651bdaa0c140b312501ed669ee1d6c645d1b21c8eb991303beb8f9399",
+    "size": 15
+   }
+  },
+  "outcome": {
+   "with_fetch": "/static/mikan-cover/94e5327a1a84930250f08bbe020ebf5751551c0b.webp",
+   "without_fetch": "https://mikanani.me/images/cover/trusted.webp"
+  },
+  "requests": [
+   {
+    "headers": {
+     "Accept": "image/avif,image/webp,image/png,image/jpeg,image/*,*/*;q=0.8",
+     "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)"
+    },
+    "purpose": "mikan",
+    "timeout": 12,
+    "url": "https://mikanani.me/images/cover/trusted.webp"
+   }
+  ],
+  "sleeps": []
+ },
+ "mikan_fetch_non_image": {
+  "disk": {},
+  "outcome": {
+   "prefetch": false
+  },
+  "requests": [
+   {
+    "headers": {
+     "Accept": "image/avif,image/webp,image/png,image/jpeg,image/*,*/*;q=0.8",
+     "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)"
+    },
+    "purpose": "mikan",
+    "timeout": 12,
+    "url": "https://mikanani.me/images/cover/trusted.webp"
+   }
+  ],
+  "sleeps": []
+ },
+ "mikan_fetch_stream_oversize": {
+  "disk": {},
+  "outcome": {
+   "prefetch": false
+  },
+  "requests": [
+   {
+    "headers": {
+     "Accept": "image/avif,image/webp,image/png,image/jpeg,image/*,*/*;q=0.8",
+     "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)"
+    },
+    "purpose": "mikan",
+    "timeout": 12,
+    "url": "https://mikanani.me/images/cover/trusted.webp"
+   }
+  ],
+  "sleeps": []
+ },
+ "mikan_fetch_success": {
+  "disk": {
+   "mikan-cover/94e5327a1a84930250f08bbe020ebf5751551c0b.webp": {
+    "sha256": "041d44dcb6ff5e8478c0c7150bd2f709b45711210b382e5d41f1172a8b19fb73",
+    "size": 22
+   }
+  },
+  "outcome": {
+   "prefetch": true,
+   "prefetch_again": true,
+   "url": "/static/mikan-cover/94e5327a1a84930250f08bbe020ebf5751551c0b.webp"
+  },
+  "requests": [
+   {
+    "headers": {
+     "Accept": "image/avif,image/webp,image/png,image/jpeg,image/*,*/*;q=0.8",
+     "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)"
+    },
+    "purpose": "mikan",
+    "timeout": 12,
+    "url": "https://mikanani.me/images/cover/trusted.webp"
+   }
+  ],
+  "sleeps": []
+ },
+ "mikan_fetch_timeout_final": {
+  "disk": {},
+  "outcome": {
+   "prefetch": false
+  },
+  "requests": [
+   {
+    "headers": {
+     "Accept": "image/avif,image/webp,image/png,image/jpeg,image/*,*/*;q=0.8",
+     "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)"
+    },
+    "purpose": "mikan",
+    "timeout": 12,
+    "url": "https://mikanani.me/images/cover/trusted.webp"
+   },
+   {
+    "headers": {
+     "Accept": "image/avif,image/webp,image/png,image/jpeg,image/*,*/*;q=0.8",
+     "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)"
+    },
+    "purpose": "mikan",
+    "timeout": 12,
+    "url": "https://mikanani.me/images/cover/trusted.webp"
+   },
+   {
+    "headers": {
+     "Accept": "image/avif,image/webp,image/png,image/jpeg,image/*,*/*;q=0.8",
+     "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)"
+    },
+    "purpose": "mikan",
+    "timeout": 12,
+    "url": "https://mikanani.me/images/cover/trusted.webp"
+   }
+  ],
+  "sleeps": [
+   1.2,
+   0.4,
+   0.0,
+   2.4
+  ]
+ },
+ "mikan_local_urls_idempotent": {
+  "disk": {},
+  "outcome": {
+   "api": "/api/v1/media/image?purpose=mikan&url=https%3A%2F%2Fa.example%2Fa.jpg",
+   "card": {
+    "cover": "/static/mikan-cover/a.jpg",
+    "cover_cached": true,
+    "cover_remote": "/static/mikan-cover/a.jpg",
+    "id": 1
+   },
+   "card_fetch_missing": {
+    "cover": "/api/v1/media/image?purpose=mikan&url=https%3A%2F%2Fa.example%2Fa.jpg",
+    "cover_cached": false,
+    "cover_remote": "/api/v1/media/image?purpose=mikan&url=https%3A%2F%2Fa.example%2Fa.jpg",
+    "id": 2
+   },
+   "static": "/static/mikan-cover/a.jpg"
+  },
+  "requests": [],
+  "sleeps": []
+ },
+ "mikan_no_image": {
+  "disk": {},
+  "outcome": {
+   "prefetch_empty": false,
+   "prefetch_none": false,
+   "url_empty": null,
+   "url_none": null,
+   "url_none_fetch": null
+  },
+  "requests": [],
+  "sleeps": []
+ },
+ "mikan_proxy_projection": {
+  "disk": {
+   "mikan-cover/94e5327a1a84930250f08bbe020ebf5751551c0b.webp": {
+    "sha256": "01ddd8754c656949c6407ab91a9092422a3a2951fb562c8e5ec9d1589acb78d5",
+    "size": 27
+   }
+  },
+  "outcome": {
+   "prefetch_still_direct": true,
+   "projected": "/api/v1/media/image?purpose=mikan&url=https%3A%2F%2Funrelated-mirror.example%2Fimage.jpg",
+   "projected_trusted": "/api/v1/media/image?purpose=mikan&url=https%3A%2F%2Fmikanani.me%2Fimages%2Fcover%2Ftrusted.webp"
+  },
+  "requests": [
+   {
+    "headers": {
+     "Accept": "image/avif,image/webp,image/png,image/jpeg,image/*,*/*;q=0.8",
+     "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)"
+    },
+    "purpose": "mikan",
+    "timeout": 12,
+    "url": "https://mikanani.me/images/cover/trusted.webp"
+   }
+  ],
+  "sleeps": []
+ },
+ "mikan_untrusted_source": {
+  "disk": {},
+  "outcome": {
+   "errors": {
+    "foreign_host": "只缓存可信图片域名",
+    "http_scheme": "只缓存可信图片域名",
+    "subdomain": "只缓存可信图片域名"
+   },
+   "prefetch_untrusted": false,
+   "url_untrusted_fetch": "https://evil.example/images/cover.jpg"
+  },
+  "requests": [],
+  "sleeps": []
+ }
+}

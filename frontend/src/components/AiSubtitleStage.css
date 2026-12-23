@@ -1,0 +1,115 @@
+.ani-ai-sub-stage {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  user-select: none;
+  z-index: 4;
+}
+
+.ani-ai-sub-dialogue-anchor {
+  position: absolute;
+  transform: translate(-50%, -100%);
+  max-width: 92%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25em;
+}
+
+.ani-ai-sub-dialogue-anchor.is-multi {
+  flex-direction: row;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 0.9em;
+  width: 92%;
+}
+
+.ani-ai-sub-dialogue-box {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.12em;
+  padding: 0.16em 0.48em;
+  border-radius: 0.32em;
+  text-align: center;
+  white-space: pre-wrap;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+  max-width: 100%;
+}
+
+.ani-ai-sub-dialogue-box.is-italic .ani-ai-sub-line-zh,
+.ani-ai-sub-dialogue-box.is-italic .ani-ai-sub-line-src {
+  display: inline-block;
+  font-style: italic;
+  transform: skewX(-11deg);
+}
+
+.ani-ai-sub-line-zh {
+  display: block;
+}
+
+.ani-ai-sub-line-src {
+  display: block;
+  font-size: 0.76em;
+  opacity: 0.92;
+}
+
+.ani-ai-sub-song {
+  position: absolute;
+  display: inline-flex;
+  padding: 0.14em 0.44em;
+  border-radius: 0.3em;
+  white-space: pre-wrap;
+  max-width: 88%;
+}
+
+.ani-ai-sub-song.is-horizontal {
+  flex-direction: column;
+  align-items: center;
+  gap: 0.14em;
+}
+
+.ani-ai-sub-song.is-vertical {
+  flex-direction: row;
+  align-items: center;
+  gap: 0.35em;
+  max-height: 82%;
+  max-width: none;
+}
+
+.ani-ai-sub-song.is-vertical.is-right-vertical {
+  flex-direction: row-reverse;
+}
+
+.ani-ai-sub-song.is-vertical .ani-ai-sub-song-src,
+.ani-ai-sub-song.is-vertical .ani-ai-sub-song-zh {
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  white-space: nowrap;
+}
+
+.ani-ai-sub-song.is-vertical.is-left-vertical .ani-ai-sub-song-src,
+.ani-ai-sub-song.is-vertical.is-left-vertical .ani-ai-sub-song-zh {
+  writing-mode: vertical-lr;
+}
+
+.ani-ai-sub-song-src {
+  font-size: 0.84em;
+  opacity: 0.9;
+}
+
+.ani-ai-sub-song.is-horizontal .ani-ai-sub-song-src.is-italic,
+.ani-ai-sub-song.is-horizontal .ani-ai-sub-song-zh.is-italic {
+  display: inline-block;
+  font-style: italic;
+  transform: skewX(-11deg);
+}
+
+.ani-ai-sub-song.is-vertical .ani-ai-sub-song-src.is-italic,
+.ani-ai-sub-song.is-vertical .ani-ai-sub-song-zh.is-italic {
+  display: inline-block;
+  font-style: italic;
+  transform: skewY(10deg);
+}

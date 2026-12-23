@@ -1,0 +1,1306 @@
+{
+ "calendar_list_passthrough": {
+  "outcome": {
+   "cache": [
+    [
+     "bgm_calendar",
+     "home",
+     [
+      {
+       "weekday": {
+        "cn": "星期一"
+       }
+      }
+     ]
+    ]
+   ],
+   "result": [
+    {
+     "weekday": {
+      "cn": "星期一"
+     }
+    }
+   ]
+  },
+  "requests": [
+   {
+    "body": null,
+    "headers": {
+     "Accept": "application/json",
+     "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)"
+    },
+    "method": "GET",
+    "path": "/calendar",
+    "timeout": 12.0
+   }
+  ]
+ },
+ "calendar_normalizes_non_list": {
+  "outcome": {
+   "cache": [
+    [
+     "bgm_calendar",
+     "home",
+     []
+    ]
+   ],
+   "result": [
+    [],
+    []
+   ]
+  },
+  "requests": [
+   {
+    "body": null,
+    "headers": {
+     "Accept": "application/json",
+     "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)"
+    },
+    "method": "GET",
+    "path": "/calendar",
+    "timeout": 12.0
+   }
+  ]
+ },
+ "characters_normalizes_non_list": {
+  "outcome": {
+   "cache": [
+    [
+     "bangumi_characters",
+     "19",
+     []
+    ]
+   ],
+   "result": [
+    [],
+    []
+   ]
+  },
+  "requests": [
+   {
+    "body": null,
+    "headers": {
+     "Accept": "application/json",
+     "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)"
+    },
+    "method": "GET",
+    "path": "/v0/subjects/19/characters",
+    "timeout": 12.0
+   }
+  ]
+ },
+ "episodes_fetch_disabled": {
+  "outcome": {
+   "cache": [
+    [
+     "episodes",
+     "31",
+     [
+      {
+       "ep": 1,
+       "stale": true
+      }
+     ]
+    ]
+   ],
+   "result": {
+    "empty": [],
+    "stale": [
+     {
+      "ep": 1,
+      "stale": true
+     }
+    ]
+   }
+  },
+  "requests": []
+ },
+ "episodes_list_response_without_total": {
+  "outcome": {
+   "cache": [
+    [
+     "episodes",
+     "23",
+     [
+      {
+       "id": 1
+      },
+      {
+       "id": 2
+      }
+     ]
+    ]
+   ],
+   "result": [
+    {
+     "id": 1
+    },
+    {
+     "id": 2
+    }
+   ]
+  },
+  "requests": [
+   {
+    "body": null,
+    "headers": {
+     "Accept": "application/json",
+     "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)"
+    },
+    "method": "GET",
+    "path": "/v0/episodes?subject_id=23&type=0&limit=100&offset=0",
+    "timeout": 12.0
+   }
+  ]
+ },
+ "episodes_pagination": {
+  "outcome": {
+   "cache": [
+    [
+     "episodes",
+     "19",
+     [
+      {
+       "id": 0
+      },
+      {
+       "id": 1
+      },
+      {
+       "id": 2
+      },
+      {
+       "id": 3
+      },
+      {
+       "id": 4
+      }
+     ]
+    ]
+   ],
+   "result": {
+    "cached": [
+     {
+      "id": 0
+     },
+     {
+      "id": 1
+     },
+     {
+      "id": 2
+     },
+     {
+      "id": 3
+     },
+     {
+      "id": 4
+     }
+    ],
+    "first": [
+     {
+      "id": 0
+     },
+     {
+      "id": 1
+     },
+     {
+      "id": 2
+     },
+     {
+      "id": 3
+     },
+     {
+      "id": 4
+     }
+    ]
+   }
+  },
+  "requests": [
+   {
+    "body": null,
+    "headers": {
+     "Accept": "application/json",
+     "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)"
+    },
+    "method": "GET",
+    "path": "/v0/episodes?subject_id=19&type=0&limit=100&offset=0",
+    "timeout": 12.0
+   },
+   {
+    "body": null,
+    "headers": {
+     "Accept": "application/json",
+     "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)"
+    },
+    "method": "GET",
+    "path": "/v0/episodes?subject_id=19&type=0&limit=100&offset=100",
+    "timeout": 12.0
+   }
+  ]
+ },
+ "episodes_swr_gated_by_flag": {
+  "outcome": {
+   "cache": [
+    [
+     "episodes",
+     "19",
+     [
+      {
+       "ep": 1
+      },
+      {
+       "ep": 2
+      }
+     ]
+    ]
+   ],
+   "result": [
+    {
+     "ep": 1
+    }
+   ]
+  },
+  "requests": [
+   {
+    "body": null,
+    "headers": {
+     "Accept": "application/json",
+     "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)"
+    },
+    "method": "GET",
+    "path": "/v0/episodes?subject_id=19&type=0&limit=100&offset=0",
+    "timeout": 12.0
+   }
+  ]
+ },
+ "parse_failure_is_not_retryable": {
+  "outcome": {
+   "cache": [],
+   "result": {
+    "__error__": "JSONDecodeError",
+    "code": null
+   }
+  },
+  "requests": [
+   {
+    "body": {
+     "filter": {
+      "type": [
+       2
+      ]
+     },
+     "keyword": "broken",
+     "sort": "match"
+    },
+    "headers": {
+     "Accept": "application/json",
+     "Content-type": "application/json",
+     "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)"
+    },
+    "method": "POST",
+    "path": "/v0/search/subjects",
+    "timeout": 12.0
+   }
+  ]
+ },
+ "person_flow": {
+  "outcome": {
+   "cache": [
+    [
+     "bangumi_person",
+     "8",
+     {
+      "id": 8,
+      "name": "人物"
+     }
+    ]
+   ],
+   "result": [
+    {
+     "id": 8,
+     "name": "人物"
+    },
+    {
+     "id": 8,
+     "name": "人物"
+    }
+   ]
+  },
+  "requests": [
+   {
+    "body": null,
+    "headers": {
+     "Accept": "application/json",
+     "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)"
+    },
+    "method": "GET",
+    "path": "/v0/persons/8",
+    "timeout": 12.0
+   }
+  ]
+ },
+ "person_non_dict_returns_none_uncached": {
+  "outcome": {
+   "cache": [],
+   "result": null
+  },
+  "requests": [
+   {
+    "body": null,
+    "headers": {
+     "Accept": "application/json",
+     "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)"
+    },
+    "method": "GET",
+    "path": "/v0/persons/8",
+    "timeout": 12.0
+   }
+  ]
+ },
+ "person_subjects_and_characters": {
+  "outcome": {
+   "cache": [
+    [
+     "bangumi_person_characters",
+     "8",
+     [
+      {
+       "characters": [],
+       "id": 2
+      }
+     ]
+    ],
+    [
+     "bangumi_person_subjects",
+     "8",
+     [
+      {
+       "id": 1,
+       "subject": {
+        "id": 10
+       }
+      }
+     ]
+    ]
+   ],
+   "result": {
+    "cached_works": [
+     {
+      "id": 1,
+      "subject": {
+       "id": 10
+      }
+     }
+    ],
+    "roles": [
+     {
+      "characters": [],
+      "id": 2
+     }
+    ],
+    "works": [
+     {
+      "id": 1,
+      "subject": {
+       "id": 10
+      }
+     }
+    ]
+   }
+  },
+  "requests": [
+   {
+    "body": null,
+    "headers": {
+     "Accept": "application/json",
+     "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)"
+    },
+    "method": "GET",
+    "path": "/v0/persons/8/subjects",
+    "timeout": 12.0
+   },
+   {
+    "body": null,
+    "headers": {
+     "Accept": "application/json",
+     "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)"
+    },
+    "method": "GET",
+    "path": "/v0/persons/8/characters",
+    "timeout": 12.0
+   }
+  ]
+ },
+ "related_subjects_stale_fallback": {
+  "outcome": {
+   "cache": [
+    [
+     "related_subjects",
+     "19",
+     [
+      {
+       "id": 1,
+       "stale": true
+      }
+     ]
+    ]
+   ],
+   "result": [
+    {
+     "id": 1,
+     "stale": true
+    }
+   ]
+  },
+  "requests": [
+   {
+    "body": null,
+    "headers": {
+     "Accept": "application/json",
+     "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)"
+    },
+    "method": "GET",
+    "path": "/v0/subjects/19/subjects",
+    "timeout": 12.0
+   },
+   {
+    "body": null,
+    "headers": {
+     "Accept": "application/json",
+     "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)"
+    },
+    "method": "GET",
+    "path": "/v0/subjects/19/subjects",
+    "timeout": 12.0
+   },
+   {
+    "body": null,
+    "headers": {
+     "Accept": "application/json",
+     "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)"
+    },
+    "method": "GET",
+    "path": "/v0/subjects/19/subjects",
+    "timeout": 12.0
+   }
+  ]
+ },
+ "retry_succeeds_third_attempt": {
+  "outcome": {
+   "cache": [
+    [
+     "search",
+     "flaky",
+     {
+      "data": [
+       {
+        "attempt": 3,
+        "id": 7
+       }
+      ]
+     }
+    ]
+   ],
+   "result": {
+    "data": [
+     {
+      "attempt": 3,
+      "id": 7
+     }
+    ]
+   }
+  },
+  "requests": [
+   {
+    "body": {
+     "filter": {
+      "type": [
+       2
+      ]
+     },
+     "keyword": "flaky",
+     "sort": "match"
+    },
+    "headers": {
+     "Accept": "application/json",
+     "Content-type": "application/json",
+     "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)"
+    },
+    "method": "POST",
+    "path": "/v0/search/subjects",
+    "timeout": 12.0
+   },
+   {
+    "body": {
+     "filter": {
+      "type": [
+       2
+      ]
+     },
+     "keyword": "flaky",
+     "sort": "match"
+    },
+    "headers": {
+     "Accept": "application/json",
+     "Content-type": "application/json",
+     "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)"
+    },
+    "method": "POST",
+    "path": "/v0/search/subjects",
+    "timeout": 12.0
+   },
+   {
+    "body": {
+     "filter": {
+      "type": [
+       2
+      ]
+     },
+     "keyword": "flaky",
+     "sort": "match"
+    },
+    "headers": {
+     "Accept": "application/json",
+     "Content-type": "application/json",
+     "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)"
+    },
+    "method": "POST",
+    "path": "/v0/search/subjects",
+    "timeout": 12.0
+   }
+  ]
+ },
+ "search_persons_stale_fallback": {
+  "outcome": {
+   "cache": [
+    [
+     "person_search",
+     "aya",
+     {
+      "data": [
+       {
+        "id": 5,
+        "stale": true
+       }
+      ]
+     }
+    ]
+   ],
+   "result": {
+    "data": [
+     {
+      "id": 5,
+      "stale": true
+     }
+    ]
+   }
+  },
+  "requests": [
+   {
+    "body": {
+     "keyword": "aya"
+    },
+    "headers": {
+     "Accept": "application/json",
+     "Content-type": "application/json",
+     "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)"
+    },
+    "method": "POST",
+    "path": "/v0/search/persons",
+    "timeout": 12.0
+   },
+   {
+    "body": {
+     "keyword": "aya"
+    },
+    "headers": {
+     "Accept": "application/json",
+     "Content-type": "application/json",
+     "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)"
+    },
+    "method": "POST",
+    "path": "/v0/search/persons",
+    "timeout": 12.0
+   },
+   {
+    "body": {
+     "keyword": "aya"
+    },
+    "headers": {
+     "Accept": "application/json",
+     "Content-type": "application/json",
+     "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)"
+    },
+    "method": "POST",
+    "path": "/v0/search/persons",
+    "timeout": 12.0
+   }
+  ]
+ },
+ "search_subject_404_immediate": {
+  "outcome": {
+   "cache": [],
+   "result": {
+    "__error__": "HTTPError",
+    "code": 404
+   }
+  },
+  "requests": [
+   {
+    "body": {
+     "filter": {
+      "type": [
+       2
+      ]
+     },
+     "keyword": "missing",
+     "sort": "match"
+    },
+    "headers": {
+     "Accept": "application/json",
+     "Content-type": "application/json",
+     "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)"
+    },
+    "method": "POST",
+    "path": "/v0/search/subjects",
+    "timeout": 12.0
+   }
+  ]
+ },
+ "search_subject_429_retries": {
+  "outcome": {
+   "cache": [],
+   "result": {
+    "__error__": "HTTPError",
+    "code": 429
+   }
+  },
+  "requests": [
+   {
+    "body": {
+     "filter": {
+      "type": [
+       2
+      ]
+     },
+     "keyword": "limited",
+     "sort": "match"
+    },
+    "headers": {
+     "Accept": "application/json",
+     "Content-type": "application/json",
+     "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)"
+    },
+    "method": "POST",
+    "path": "/v0/search/subjects",
+    "timeout": 12.0
+   },
+   {
+    "body": {
+     "filter": {
+      "type": [
+       2
+      ]
+     },
+     "keyword": "limited",
+     "sort": "match"
+    },
+    "headers": {
+     "Accept": "application/json",
+     "Content-type": "application/json",
+     "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)"
+    },
+    "method": "POST",
+    "path": "/v0/search/subjects",
+    "timeout": 12.0
+   },
+   {
+    "body": {
+     "filter": {
+      "type": [
+       2
+      ]
+     },
+     "keyword": "limited",
+     "sort": "match"
+    },
+    "headers": {
+     "Accept": "application/json",
+     "Content-type": "application/json",
+     "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)"
+    },
+    "method": "POST",
+    "path": "/v0/search/subjects",
+    "timeout": 12.0
+   }
+  ]
+ },
+ "search_subject_error_serves_stale": {
+  "outcome": {
+   "cache": [
+    [
+     "search",
+     "old",
+     {
+      "data": [
+       {
+        "id": 0,
+        "stale": true
+       }
+      ]
+     }
+    ]
+   ],
+   "result": {
+    "data": [
+     {
+      "id": 0,
+      "stale": true
+     }
+    ]
+   }
+  },
+  "requests": [
+   {
+    "body": {
+     "filter": {
+      "type": [
+       2
+      ]
+     },
+     "keyword": "old",
+     "sort": "match"
+    },
+    "headers": {
+     "Accept": "application/json",
+     "Content-type": "application/json",
+     "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)"
+    },
+    "method": "POST",
+    "path": "/v0/search/subjects",
+    "timeout": 12.0
+   },
+   {
+    "body": {
+     "filter": {
+      "type": [
+       2
+      ]
+     },
+     "keyword": "old",
+     "sort": "match"
+    },
+    "headers": {
+     "Accept": "application/json",
+     "Content-type": "application/json",
+     "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)"
+    },
+    "method": "POST",
+    "path": "/v0/search/subjects",
+    "timeout": 12.0
+   },
+   {
+    "body": {
+     "filter": {
+      "type": [
+       2
+      ]
+     },
+     "keyword": "old",
+     "sort": "match"
+    },
+    "headers": {
+     "Accept": "application/json",
+     "Content-type": "application/json",
+     "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)"
+    },
+    "method": "POST",
+    "path": "/v0/search/subjects",
+    "timeout": 12.0
+   }
+  ]
+ },
+ "search_subject_flow": {
+  "outcome": {
+   "cache": [
+    [
+     "search",
+     "test",
+     {
+      "data": [
+       {
+        "id": 2
+       }
+      ]
+     }
+    ]
+   ],
+   "result": {
+    "cached": {
+     "data": [
+      {
+       "id": 1
+      }
+     ]
+    },
+    "empty": null,
+    "first": {
+     "data": [
+      {
+       "id": 1
+      }
+     ]
+    },
+    "forced": {
+     "data": [
+      {
+       "id": 2
+      }
+     ]
+    }
+   }
+  },
+  "requests": [
+   {
+    "body": {
+     "filter": {
+      "type": [
+       2
+      ]
+     },
+     "keyword": "test",
+     "sort": "match"
+    },
+    "headers": {
+     "Accept": "application/json",
+     "Content-type": "application/json",
+     "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)"
+    },
+    "method": "POST",
+    "path": "/v0/search/subjects",
+    "timeout": 12.0
+   },
+   {
+    "body": {
+     "filter": {
+      "type": [
+       2
+      ]
+     },
+     "keyword": "test",
+     "sort": "match"
+    },
+    "headers": {
+     "Accept": "application/json",
+     "Content-type": "application/json",
+     "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)"
+    },
+    "method": "POST",
+    "path": "/v0/search/subjects",
+    "timeout": 12.0
+   }
+  ]
+ },
+ "search_subject_retryable_exhausted_no_cache": {
+  "outcome": {
+   "cache": [],
+   "result": {
+    "__error__": "URLError",
+    "code": null
+   }
+  },
+  "requests": [
+   {
+    "body": {
+     "filter": {
+      "type": [
+       2
+      ]
+     },
+     "keyword": "gone",
+     "sort": "match"
+    },
+    "headers": {
+     "Accept": "application/json",
+     "Content-type": "application/json",
+     "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)"
+    },
+    "method": "POST",
+    "path": "/v0/search/subjects",
+    "timeout": 12.0
+   },
+   {
+    "body": {
+     "filter": {
+      "type": [
+       2
+      ]
+     },
+     "keyword": "gone",
+     "sort": "match"
+    },
+    "headers": {
+     "Accept": "application/json",
+     "Content-type": "application/json",
+     "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)"
+    },
+    "method": "POST",
+    "path": "/v0/search/subjects",
+    "timeout": 12.0
+   },
+   {
+    "body": {
+     "filter": {
+      "type": [
+       2
+      ]
+     },
+     "keyword": "gone",
+     "sort": "match"
+    },
+    "headers": {
+     "Accept": "application/json",
+     "Content-type": "application/json",
+     "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)"
+    },
+    "method": "POST",
+    "path": "/v0/search/subjects",
+    "timeout": 12.0
+   }
+  ]
+ },
+ "subject_fresh_cached_force": {
+  "outcome": {
+   "cache": [
+    [
+     "subjects",
+     "19",
+     {
+      "id": 19,
+      "name": "second"
+     }
+    ]
+   ],
+   "result": [
+    {
+     "id": 19,
+     "name": "first"
+    },
+    {
+     "id": 19,
+     "name": "first"
+    },
+    {
+     "id": 19,
+     "name": "second"
+    }
+   ]
+  },
+  "requests": [
+   {
+    "body": null,
+    "headers": {
+     "Accept": "application/json",
+     "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)"
+    },
+    "method": "GET",
+    "path": "/v0/subjects/19",
+    "timeout": 12.0
+   },
+   {
+    "body": null,
+    "headers": {
+     "Accept": "application/json",
+     "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)"
+    },
+    "method": "GET",
+    "path": "/v0/subjects/19",
+    "timeout": 12.0
+   }
+  ]
+ },
+ "subject_no_cache_error_raises": {
+  "outcome": {
+   "cache": [],
+   "result": {
+    "__error__": "HTTPError",
+    "code": 503
+   }
+  },
+  "requests": [
+   {
+    "body": null,
+    "headers": {
+     "Accept": "application/json",
+     "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)"
+    },
+    "method": "GET",
+    "path": "/v0/subjects/404",
+    "timeout": 12.0
+   },
+   {
+    "body": null,
+    "headers": {
+     "Accept": "application/json",
+     "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)"
+    },
+    "method": "GET",
+    "path": "/v0/subjects/404",
+    "timeout": 12.0
+   },
+   {
+    "body": null,
+    "headers": {
+     "Accept": "application/json",
+     "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)"
+    },
+    "method": "GET",
+    "path": "/v0/subjects/404",
+    "timeout": 12.0
+   }
+  ]
+ },
+ "subject_persons_flow": {
+  "outcome": {
+   "cache": [
+    [
+     "bangumi_subject_persons",
+     "19",
+     [
+      {
+       "id": 3,
+       "name": "监督"
+      }
+     ]
+    ]
+   ],
+   "result": [
+    [
+     {
+      "id": 3,
+      "name": "监督"
+     }
+    ],
+    [
+     {
+      "id": 3,
+      "name": "监督"
+     }
+    ]
+   ]
+  },
+  "requests": [
+   {
+    "body": null,
+    "headers": {
+     "Accept": "application/json",
+     "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)"
+    },
+    "method": "GET",
+    "path": "/v0/subjects/19/persons",
+    "timeout": 12.0
+   }
+  ]
+ },
+ "subject_swr_failure_backoff": {
+  "outcome": {
+   "cache": [
+    [
+     "subjects",
+     "21",
+     {
+      "id": 21,
+      "name": "old"
+     }
+    ]
+   ],
+   "result": {
+    "first": {
+     "id": 21,
+     "name": "old"
+    },
+    "second": {
+     "id": 21,
+     "name": "old"
+    }
+   }
+  },
+  "requests": [
+   {
+    "body": null,
+    "headers": {
+     "Accept": "application/json",
+     "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)"
+    },
+    "method": "GET",
+    "path": "/v0/subjects/21",
+    "timeout": 12.0
+   },
+   {
+    "body": null,
+    "headers": {
+     "Accept": "application/json",
+     "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)"
+    },
+    "method": "GET",
+    "path": "/v0/subjects/21",
+    "timeout": 12.0
+   },
+   {
+    "body": null,
+    "headers": {
+     "Accept": "application/json",
+     "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)"
+    },
+    "method": "GET",
+    "path": "/v0/subjects/21",
+    "timeout": 12.0
+   }
+  ]
+ },
+ "subject_swr_serves_stale_then_refreshes": {
+  "outcome": {
+   "cache": [
+    [
+     "subjects",
+     "19",
+     {
+      "id": 19,
+      "name": "new"
+     }
+    ]
+   ],
+   "result": {
+    "elapsed_fast": true,
+    "immediate": {
+     "id": 19,
+     "name": "old"
+    }
+   }
+  },
+  "requests": [
+   {
+    "body": null,
+    "headers": {
+     "Accept": "application/json",
+     "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)"
+    },
+    "method": "GET",
+    "path": "/v0/subjects/19",
+    "timeout": 12.0
+   }
+  ]
+ },
+ "tag_search_filters_year_window": {
+  "outcome": {
+   "cache": [
+    [
+     "search_by_tag",
+     "{\"from\": 2020, \"keyword\": \"日常\", \"tags\": [\"日常\", \"搞笑\", \"治愈\"], \"to\": 2023}",
+     {
+      "data": [
+       {
+        "date": "2021-04-01",
+        "id": 1
+       },
+       {
+        "date": "2023-12-31",
+        "id": 3
+       }
+      ]
+     }
+    ]
+   ],
+   "result": {
+    "first": {
+     "data": [
+      {
+       "date": "2021-04-01",
+       "id": 1
+      },
+      {
+       "date": "2023-12-31",
+       "id": 3
+      }
+     ]
+    },
+    "no_tags": null
+   }
+  },
+  "requests": [
+   {
+    "body": {
+     "filter": {
+      "tag": [
+       "日常",
+       "搞笑",
+       "治愈"
+      ],
+      "type": [
+       2
+      ]
+     },
+     "keyword": "日常",
+     "limit": 50
+    },
+    "headers": {
+     "Accept": "application/json",
+     "Content-type": "application/json",
+     "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)"
+    },
+    "method": "POST",
+    "path": "/v0/search/subjects",
+    "timeout": 12.0
+   }
+  ]
+ },
+ "tag_search_without_keyword": {
+  "outcome": {
+   "cache": [
+    [
+     "search_by_tag",
+     "{\"from\": null, \"keyword\": \"\", \"tags\": [\"科幻\"], \"to\": null}",
+     {
+      "data": [
+       {
+        "date": "2022-06-01",
+        "id": 9
+       }
+      ]
+     }
+    ]
+   ],
+   "result": {
+    "data": [
+     {
+      "date": "2022-06-01",
+      "id": 9
+     }
+    ]
+   }
+  },
+  "requests": [
+   {
+    "body": {
+     "filter": {
+      "tag": [
+       "科幻"
+      ],
+      "type": [
+       2
+      ]
+     },
+     "limit": 50
+    },
+    "headers": {
+     "Accept": "application/json",
+     "Content-type": "application/json",
+     "User-agent": "AniPlayer/0.1 (AutoBangumi status dashboard)"
+    },
+    "method": "POST",
+    "path": "/v0/search/subjects",
+    "timeout": 12.0
+   }
+  ]
+ }
+}

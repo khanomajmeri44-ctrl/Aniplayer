@@ -1,0 +1,2381 @@
+{
+  "conflict-canceled": {
+    "return": null
+  },
+  "conflict-canceling": {
+    "exception": "ValueError",
+    "message": "该剧集文件正在安全落盘或由 qB 校验，请等待当前上传任务完成后再试"
+  },
+  "conflict-failed": {
+    "return": null
+  },
+  "conflict-queued": {
+    "exception": "ValueError",
+    "message": "该剧集文件正在安全落盘或由 qB 校验，请等待当前上传任务完成后再试"
+  },
+  "conflict-running": {
+    "exception": "ValueError",
+    "message": "该剧集文件正在安全落盘或由 qB 校验，请等待当前上传任务完成后再试"
+  },
+  "conflict-succeeded": {
+    "return": null
+  },
+  "conflict-waiting_input": {
+    "return": null
+  },
+  "upload_for_episode_file-busy": {
+    "cache": {
+      "extension": {
+        "keep": true
+      }
+    },
+    "exception": "ValueError",
+    "files": {},
+    "message": "target busy",
+    "trace": [
+      [
+        "ensure",
+        [
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      ]
+    ]
+  },
+  "upload_for_episode_file-content-directory": {
+    "cache": {
+      "$ROOT/Show/01.mkv": {
+        "filename": "01.mkv",
+        "path": "$ROOT/Show/01.mkv",
+        "size": 10,
+        "torrent_hash": "",
+        "updated_at": "2026-10-06T00:00:00+00:00",
+        "validation": {
+          "method": "fixture"
+        }
+      },
+      "extension": {
+        "keep": true
+      }
+    },
+    "files": {
+      "Show/01.mkv": "30313233343536373839"
+    },
+    "return": {
+      "_qb_finalize": {
+        "expected_tasks": {},
+        "reannounce": false,
+        "save_path": "",
+        "torrent_hashes": []
+      },
+      "bangumi_id": 7,
+      "episode": 1,
+      "message": "本地文件已安全落盘；该集没有可用种子来源，因此未自动创建 qB 做种任务。",
+      "ok": true,
+      "qb_warnings": [],
+      "seeded": false,
+      "size": 10,
+      "target": "$ROOT/Show/01.mkv"
+    },
+    "trace": [
+      [
+        "ensure",
+        [
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      ]
+    ]
+  },
+  "upload_for_episode_file-empty": {
+    "cache": {
+      "extension": {
+        "keep": true
+      }
+    },
+    "exception": "ValueError",
+    "files": {},
+    "message": "上传文件为空",
+    "trace": []
+  },
+  "upload_for_episode_file-existing": {
+    "cache": {
+      "$ROOT/Show/existing.mkv": {
+        "filename": "01.mkv",
+        "path": "$ROOT/Show/existing.mkv",
+        "size": 10,
+        "torrent_hash": "",
+        "updated_at": "2026-10-06T00:00:00+00:00",
+        "validation": {
+          "method": "fixture"
+        }
+      },
+      "extension": {
+        "keep": true
+      }
+    },
+    "files": {
+      "Show/01.mkv": "6f6c642d6f726967696e616c",
+      "Show/existing.mkv": "30313233343536373839"
+    },
+    "return": {
+      "_qb_finalize": {
+        "expected_tasks": {},
+        "reannounce": false,
+        "save_path": "",
+        "torrent_hashes": []
+      },
+      "bangumi_id": 7,
+      "episode": 1,
+      "message": "本地文件已安全落盘；该集没有可用种子来源，因此未自动创建 qB 做种任务。",
+      "ok": true,
+      "qb_warnings": [],
+      "seeded": false,
+      "size": 10,
+      "target": "$ROOT/Show/existing.mkv"
+    },
+    "trace": [
+      [
+        "ensure",
+        [
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      ],
+      [
+        "torrents"
+      ]
+    ]
+  },
+  "upload_for_episode_file-keep": {
+    "cache": {
+      "$ROOT/Show/01.uploaded.mkv": {
+        "filename": "01.mkv",
+        "path": "$ROOT/Show/01.uploaded.mkv",
+        "size": 10,
+        "torrent_hash": "",
+        "updated_at": "2026-10-06T00:00:00+00:00",
+        "validation": {
+          "method": "fixture"
+        }
+      },
+      "extension": {
+        "keep": true
+      }
+    },
+    "files": {
+      "Show/01.mkv": "6f6c642d6f726967696e616c",
+      "Show/01.uploaded.mkv": "30313233343536373839",
+      "Show/existing.mkv": "6f6c642d6f726967696e616c"
+    },
+    "return": {
+      "_qb_finalize": {
+        "expected_tasks": {},
+        "reannounce": false,
+        "save_path": "",
+        "torrent_hashes": []
+      },
+      "bangumi_id": 7,
+      "episode": 1,
+      "message": "本地文件已安全落盘；该集没有可用种子来源，因此未自动创建 qB 做种任务。",
+      "ok": true,
+      "qb_warnings": [],
+      "seeded": false,
+      "size": 10,
+      "target": "$ROOT/Show/01.uploaded.mkv"
+    },
+    "trace": [
+      [
+        "ensure",
+        [
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      ]
+    ]
+  },
+  "upload_for_episode_file-limit": {
+    "cache": {
+      "extension": {
+        "keep": true
+      }
+    },
+    "exception": "ValueError",
+    "files": {},
+    "message": "上传文件超过限制: 95 MB",
+    "trace": []
+  },
+  "upload_for_episode_file-metadl": {
+    "cache": {
+      "$ROOT/Show/01.mkv": {
+        "filename": "01.mkv",
+        "path": "$ROOT/Show/01.mkv",
+        "size": 10,
+        "torrent_hash": "",
+        "updated_at": "2026-10-06T00:00:00+00:00",
+        "validation": {
+          "method": "fixture"
+        }
+      },
+      "extension": {
+        "keep": true
+      }
+    },
+    "files": {
+      "Show/01.mkv": "30313233343536373839"
+    },
+    "return": {
+      "_qb_finalize": {
+        "expected_tasks": {},
+        "reannounce": false,
+        "save_path": "",
+        "torrent_hashes": []
+      },
+      "bangumi_id": 7,
+      "episode": 1,
+      "message": "本地文件已安全落盘；该集没有可用种子来源，因此未自动创建 qB 做种任务。",
+      "ok": true,
+      "qb_warnings": [],
+      "seeded": false,
+      "size": 10,
+      "target": "$ROOT/Show/01.mkv"
+    },
+    "trace": [
+      [
+        "ensure",
+        [
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      ]
+    ]
+  },
+  "upload_for_episode_file-missing-item": {
+    "cache": {
+      "extension": {
+        "keep": true
+      }
+    },
+    "exception": "ValueError",
+    "files": {},
+    "message": "状态缓存中找不到该番剧",
+    "trace": []
+  },
+  "upload_for_episode_file-missing-qb": {
+    "cache": {
+      "$ROOT/Show/01.mkv": {
+        "filename": "01.mkv",
+        "path": "$ROOT/Show/01.mkv",
+        "size": 10,
+        "torrent_hash": "",
+        "updated_at": "2026-10-06T00:00:00+00:00",
+        "validation": {
+          "method": "fixture"
+        }
+      },
+      "extension": {
+        "keep": true
+      }
+    },
+    "files": {
+      "Show/01.mkv": "30313233343536373839"
+    },
+    "return": {
+      "_qb_finalize": {
+        "expected_tasks": {},
+        "reannounce": false,
+        "save_path": "",
+        "torrent_hashes": []
+      },
+      "bangumi_id": 7,
+      "episode": 1,
+      "message": "本地文件已安全落盘；该集没有可用种子来源，因此未自动创建 qB 做种任务。",
+      "ok": true,
+      "qb_warnings": [],
+      "seeded": false,
+      "size": 10,
+      "target": "$ROOT/Show/01.mkv"
+    },
+    "trace": [
+      [
+        "ensure",
+        [
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      ]
+    ]
+  },
+  "upload_for_episode_file-new": {
+    "cache": {
+      "$ROOT/Show/01.mkv": {
+        "filename": "01.mkv",
+        "path": "$ROOT/Show/01.mkv",
+        "size": 10,
+        "torrent_hash": "",
+        "updated_at": "2026-10-06T00:00:00+00:00",
+        "validation": {
+          "method": "fixture"
+        }
+      },
+      "extension": {
+        "keep": true
+      }
+    },
+    "files": {
+      "Show/01.mkv": "30313233343536373839"
+    },
+    "return": {
+      "_qb_finalize": {
+        "expected_tasks": {},
+        "reannounce": false,
+        "save_path": "",
+        "torrent_hashes": []
+      },
+      "bangumi_id": 7,
+      "episode": 1,
+      "message": "本地文件已安全落盘；该集没有可用种子来源，因此未自动创建 qB 做种任务。",
+      "ok": true,
+      "qb_warnings": [],
+      "seeded": false,
+      "size": 10,
+      "target": "$ROOT/Show/01.mkv"
+    },
+    "trace": [
+      [
+        "ensure",
+        [
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      ]
+    ]
+  },
+  "upload_for_episode_file-qb-error": {
+    "cache": {
+      "$ROOT/Show/01.mkv": {
+        "filename": "01.mkv",
+        "path": "$ROOT/Show/01.mkv",
+        "size": 10,
+        "torrent_hash": "",
+        "updated_at": "2026-10-06T00:00:00+00:00",
+        "validation": {
+          "method": "fixture"
+        }
+      },
+      "extension": {
+        "keep": true
+      }
+    },
+    "files": {
+      "Show/01.mkv": "30313233343536373839"
+    },
+    "return": {
+      "_qb_finalize": {
+        "expected_tasks": {},
+        "reannounce": false,
+        "save_path": "",
+        "torrent_hashes": []
+      },
+      "bangumi_id": 7,
+      "episode": 1,
+      "message": "本地文件已安全落盘；该集没有可用种子来源，因此未自动创建 qB 做种任务。",
+      "ok": true,
+      "qb_warnings": [],
+      "seeded": false,
+      "size": 10,
+      "target": "$ROOT/Show/01.mkv"
+    },
+    "trace": [
+      [
+        "ensure",
+        [
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      ]
+    ]
+  },
+  "upload_for_episode_file-reject": {
+    "cache": {
+      "$ROOT/Show/existing.mkv": {
+        "filename": "01.mkv",
+        "path": "$ROOT/Show/existing.mkv",
+        "size": 10,
+        "torrent_hash": "",
+        "updated_at": "2026-10-06T00:00:00+00:00",
+        "validation": {
+          "method": "fixture"
+        }
+      },
+      "extension": {
+        "keep": true
+      }
+    },
+    "files": {
+      "Show/01.mkv": "6f6c642d6f726967696e616c",
+      "Show/existing.mkv": "30313233343536373839"
+    },
+    "return": {
+      "_qb_finalize": {
+        "expected_tasks": {},
+        "reannounce": false,
+        "save_path": "",
+        "torrent_hashes": []
+      },
+      "bangumi_id": 7,
+      "episode": 1,
+      "message": "本地文件已安全落盘；该集没有可用种子来源，因此未自动创建 qB 做种任务。",
+      "ok": true,
+      "qb_warnings": [],
+      "seeded": false,
+      "size": 10,
+      "target": "$ROOT/Show/existing.mkv"
+    },
+    "trace": [
+      [
+        "ensure",
+        [
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      ],
+      [
+        "torrents"
+      ]
+    ]
+  },
+  "upload_for_episode_file-rss-error": {
+    "cache": {
+      "$ROOT/Show/01.mkv": {
+        "filename": "01.mkv",
+        "path": "$ROOT/Show/01.mkv",
+        "size": 10,
+        "torrent_hash": "",
+        "updated_at": "2026-10-06T00:00:00+00:00",
+        "validation": {
+          "method": "fixture"
+        }
+      },
+      "extension": {
+        "keep": true
+      }
+    },
+    "files": {
+      "Show/01.mkv": "30313233343536373839"
+    },
+    "return": {
+      "_qb_finalize": {
+        "expected_tasks": {},
+        "reannounce": false,
+        "save_path": "",
+        "torrent_hashes": []
+      },
+      "bangumi_id": 7,
+      "episode": 1,
+      "message": "本地文件已安全落盘；该集没有可用种子来源，因此未自动创建 qB 做种任务。",
+      "ok": true,
+      "qb_warnings": [],
+      "seeded": false,
+      "size": 10,
+      "target": "$ROOT/Show/01.mkv"
+    },
+    "trace": [
+      [
+        "ensure",
+        [
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      ]
+    ]
+  },
+  "upload_for_episode_file-save-outside": {
+    "cache": {
+      "extension": {
+        "keep": true
+      }
+    },
+    "exception": "ValueError",
+    "files": {},
+    "message": "目标路径不在下载目录内",
+    "trace": []
+  },
+  "upload_for_episode_file-short": {
+    "cache": {
+      "extension": {
+        "keep": true
+      }
+    },
+    "exception": "OSError",
+    "files": {},
+    "message": "upload interrupted: 3/10",
+    "trace": [
+      [
+        "ensure",
+        [
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      ]
+    ]
+  },
+  "upload_for_episode_file-size-confirm": {
+    "cache": {
+      "extension": {
+        "keep": true
+      }
+    },
+    "exception": "OSError",
+    "files": {},
+    "message": "upload interrupted: 3/10000000",
+    "trace": [
+      [
+        "ensure",
+        [
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      ]
+    ]
+  },
+  "upload_for_episode_file-size-reject": {
+    "cache": {
+      "extension": {
+        "keep": true
+      }
+    },
+    "exception": "OSError",
+    "files": {},
+    "message": "upload interrupted: 10/10000000",
+    "trace": [
+      [
+        "ensure",
+        [
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      ]
+    ]
+  },
+  "upload_for_episode_file-suffix": {
+    "cache": {
+      "extension": {
+        "keep": true
+      }
+    },
+    "exception": "ValueError",
+    "files": {},
+    "message": "批量本地换源只允许上传常见视频文件",
+    "trace": []
+  },
+  "upload_for_episode_file-torrent-bad": {
+    "cache": {
+      "$ROOT/Show/01.mkv": {
+        "filename": "01.mkv",
+        "path": "$ROOT/Show/01.mkv",
+        "size": 10,
+        "torrent_hash": "",
+        "updated_at": "2026-10-06T00:00:00+00:00",
+        "validation": {
+          "method": "fixture"
+        }
+      },
+      "extension": {
+        "keep": true
+      }
+    },
+    "files": {
+      "Show/01.mkv": "30313233343536373839"
+    },
+    "return": {
+      "_qb_finalize": {
+        "expected_tasks": {},
+        "reannounce": false,
+        "save_path": "",
+        "torrent_hashes": []
+      },
+      "bangumi_id": 7,
+      "episode": 1,
+      "message": "本地文件已安全落盘；该集没有可用种子来源，因此未自动创建 qB 做种任务。",
+      "ok": true,
+      "qb_warnings": [],
+      "seeded": false,
+      "size": 10,
+      "target": "$ROOT/Show/01.mkv"
+    },
+    "trace": [
+      [
+        "ensure",
+        [
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      ]
+    ]
+  },
+  "upload_for_episode_file-torrent-escape": {
+    "cache": {
+      "$ROOT/Show/01.mkv": {
+        "filename": "01.mkv",
+        "path": "$ROOT/Show/01.mkv",
+        "size": 10,
+        "torrent_hash": "",
+        "updated_at": "2026-10-06T00:00:00+00:00",
+        "validation": {
+          "method": "fixture"
+        }
+      },
+      "extension": {
+        "keep": true
+      }
+    },
+    "files": {
+      "Show/01.mkv": "30313233343536373839"
+    },
+    "return": {
+      "_qb_finalize": {
+        "expected_tasks": {},
+        "reannounce": false,
+        "save_path": "",
+        "torrent_hashes": []
+      },
+      "bangumi_id": 7,
+      "episode": 1,
+      "message": "本地文件已安全落盘；该集没有可用种子来源，因此未自动创建 qB 做种任务。",
+      "ok": true,
+      "qb_warnings": [],
+      "seeded": false,
+      "size": 10,
+      "target": "$ROOT/Show/01.mkv"
+    },
+    "trace": [
+      [
+        "ensure",
+        [
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      ]
+    ]
+  },
+  "upload_for_source-busy": {
+    "cache": {
+      "extension": {
+        "keep": true
+      }
+    },
+    "exception": "ValueError",
+    "files": {},
+    "message": "target busy",
+    "trace": [
+      [
+        "source_context",
+        {
+          "bangumi_id": 7,
+          "episode": 1
+        }
+      ],
+      [
+        "rss",
+        "https://fixture.invalid/37e194c2ca096868622dd1bc55a7ff20230aa52e.torrent",
+        {
+          "purpose": "mikan"
+        }
+      ],
+      [
+        "ensure",
+        [
+          "37e194c2ca096868622dd1bc55a7ff20230aa52e"
+        ]
+      ]
+    ]
+  },
+  "upload_for_source-content-directory": {
+    "cache": {
+      "$ROOT/Show/01.mkv": {
+        "filename": "01.mkv",
+        "path": "$ROOT/Show/01.mkv",
+        "size": 10,
+        "torrent_hash": "37e194c2ca096868622dd1bc55a7ff20230aa52e",
+        "updated_at": "2026-10-06T00:00:00+00:00",
+        "validation": {
+          "method": "fixture"
+        }
+      },
+      "extension": {
+        "keep": true
+      }
+    },
+    "files": {
+      "Show/01.mkv": "30313233343536373839"
+    },
+    "return": {
+      "_qb_finalize": {
+        "expected_tasks": {
+          "37e194c2ca096868622dd1bc55a7ff20230aa52e": {
+            "added_on": 101,
+            "content_path": "/downloads/Show",
+            "media": {
+              "identity": "<file-identity>",
+              "path": "$ROOT/Show/01.mkv"
+            },
+            "save_path": "/downloads/Show"
+          }
+        },
+        "reannounce": true,
+        "save_path": "/downloads/Show",
+        "torrent_hashes": [
+          "37e194c2ca096868622dd1bc55a7ff20230aa52e"
+        ]
+      },
+      "hash": "37e194c2ca096868622dd1bc55a7ff20230aa52e",
+      "kept_copy": false,
+      "message": "文件已按种子元数据安全落盘，qB 校验与恢复做种已转入后台任务",
+      "metadata_repaired": false,
+      "ok": true,
+      "qb_warnings": [],
+      "save_path": "/downloads/Show",
+      "size": 10,
+      "source_type": "rss",
+      "target": "$ROOT/Show/01.mkv",
+      "title": "Show 01"
+    },
+    "trace": [
+      [
+        "source_context",
+        {
+          "bangumi_id": 7,
+          "episode": 1
+        }
+      ],
+      [
+        "rss",
+        "https://fixture.invalid/37e194c2ca096868622dd1bc55a7ff20230aa52e.torrent",
+        {
+          "purpose": "mikan"
+        }
+      ],
+      [
+        "ensure",
+        [
+          "37e194c2ca096868622dd1bc55a7ff20230aa52e"
+        ]
+      ],
+      [
+        "torrents"
+      ],
+      [
+        "torrents"
+      ],
+      [
+        "torrents"
+      ]
+    ]
+  },
+  "upload_for_source-empty": {
+    "cache": {
+      "extension": {
+        "keep": true
+      }
+    },
+    "exception": "ValueError",
+    "files": {},
+    "message": "上传文件为空",
+    "trace": []
+  },
+  "upload_for_source-existing": {
+    "cache": {
+      "$ROOT/Show/01.mkv": {
+        "filename": "01.mkv",
+        "path": "$ROOT/Show/01.mkv",
+        "size": 10,
+        "torrent_hash": "37e194c2ca096868622dd1bc55a7ff20230aa52e",
+        "updated_at": "2026-10-06T00:00:00+00:00",
+        "validation": {
+          "method": "fixture"
+        }
+      },
+      "extension": {
+        "keep": true
+      }
+    },
+    "files": {
+      "Show/01.mkv": "30313233343536373839",
+      "Show/existing.mkv": "6f6c642d6f726967696e616c"
+    },
+    "return": {
+      "_qb_finalize": {
+        "expected_tasks": {
+          "37e194c2ca096868622dd1bc55a7ff20230aa52e": {
+            "added_on": 101,
+            "content_path": "$ROOT/Show/01.mkv",
+            "media": {
+              "identity": "<file-identity>",
+              "path": "$ROOT/Show/01.mkv"
+            },
+            "save_path": "/downloads/Show"
+          }
+        },
+        "reannounce": true,
+        "save_path": "/downloads/Show",
+        "torrent_hashes": [
+          "37e194c2ca096868622dd1bc55a7ff20230aa52e"
+        ]
+      },
+      "hash": "37e194c2ca096868622dd1bc55a7ff20230aa52e",
+      "kept_copy": false,
+      "message": "文件已按种子元数据安全落盘，qB 校验与恢复做种已转入后台任务",
+      "metadata_repaired": false,
+      "ok": true,
+      "qb_warnings": [],
+      "save_path": "/downloads/Show",
+      "size": 10,
+      "source_type": "rss",
+      "target": "$ROOT/Show/01.mkv",
+      "title": "Show 01"
+    },
+    "trace": [
+      [
+        "source_context",
+        {
+          "bangumi_id": 7,
+          "episode": 1
+        }
+      ],
+      [
+        "rss",
+        "https://fixture.invalid/37e194c2ca096868622dd1bc55a7ff20230aa52e.torrent",
+        {
+          "purpose": "mikan"
+        }
+      ],
+      [
+        "ensure",
+        [
+          "37e194c2ca096868622dd1bc55a7ff20230aa52e"
+        ]
+      ],
+      [
+        "torrents"
+      ],
+      [
+        "torrents"
+      ],
+      [
+        "torrents"
+      ]
+    ]
+  },
+  "upload_for_source-keep": {
+    "cache": {
+      "$ROOT/Show/01.uploaded.mkv": {
+        "filename": "01.mkv",
+        "path": "$ROOT/Show/01.uploaded.mkv",
+        "size": 10,
+        "torrent_hash": "37e194c2ca096868622dd1bc55a7ff20230aa52e",
+        "updated_at": "2026-10-06T00:00:00+00:00",
+        "validation": {
+          "method": "fixture"
+        }
+      },
+      "extension": {
+        "keep": true
+      }
+    },
+    "files": {
+      "Show/01.mkv": "6f6c642d6f726967696e616c",
+      "Show/01.uploaded.mkv": "30313233343536373839",
+      "Show/existing.mkv": "6f6c642d6f726967696e616c"
+    },
+    "return": {
+      "_qb_finalize": {
+        "expected_tasks": {},
+        "reannounce": true,
+        "save_path": "/downloads/Show",
+        "torrent_hashes": []
+      },
+      "hash": "37e194c2ca096868622dd1bc55a7ff20230aa52e",
+      "kept_copy": true,
+      "message": "上传完成，已保留为副本；qB 原任务不会因此校验为 100%",
+      "metadata_repaired": false,
+      "ok": true,
+      "qb_warnings": [],
+      "save_path": "/downloads/Show",
+      "size": 10,
+      "source_type": "rss",
+      "target": "$ROOT/Show/01.uploaded.mkv",
+      "title": "Show 01"
+    },
+    "trace": [
+      [
+        "source_context",
+        {
+          "bangumi_id": 7,
+          "episode": 1
+        }
+      ],
+      [
+        "rss",
+        "https://fixture.invalid/37e194c2ca096868622dd1bc55a7ff20230aa52e.torrent",
+        {
+          "purpose": "mikan"
+        }
+      ],
+      [
+        "ensure",
+        [
+          "37e194c2ca096868622dd1bc55a7ff20230aa52e"
+        ]
+      ]
+    ]
+  },
+  "upload_for_source-limit": {
+    "cache": {
+      "extension": {
+        "keep": true
+      }
+    },
+    "exception": "ValueError",
+    "files": {},
+    "message": "上传文件超过限制: 95 MB",
+    "trace": []
+  },
+  "upload_for_source-metadl": {
+    "cache": {
+      "$ROOT/Show/01.mkv": {
+        "filename": "01.mkv",
+        "path": "$ROOT/Show/01.mkv",
+        "size": 10,
+        "torrent_hash": "37e194c2ca096868622dd1bc55a7ff20230aa52e",
+        "updated_at": "2026-10-06T00:00:00+00:00",
+        "validation": {
+          "method": "fixture"
+        }
+      },
+      "extension": {
+        "keep": true
+      }
+    },
+    "files": {
+      "Show/01.mkv": "30313233343536373839"
+    },
+    "return": {
+      "_qb_finalize": {
+        "expected_tasks": {
+          "37e194c2ca096868622dd1bc55a7ff20230aa52e": {
+            "added_on": 101,
+            "content_path": "$ROOT/Show/01.mkv",
+            "media": {
+              "identity": "<file-identity>",
+              "path": "$ROOT/Show/01.mkv"
+            },
+            "save_path": "/downloads/Show"
+          }
+        },
+        "reannounce": true,
+        "save_path": "/downloads/Show",
+        "torrent_hashes": [
+          "37e194c2ca096868622dd1bc55a7ff20230aa52e"
+        ]
+      },
+      "hash": "37e194c2ca096868622dd1bc55a7ff20230aa52e",
+      "kept_copy": false,
+      "message": "文件已按种子元数据安全落盘，qB 校验与恢复做种已转入后台任务",
+      "metadata_repaired": true,
+      "ok": true,
+      "qb_warnings": [],
+      "save_path": "/downloads/Show",
+      "size": 10,
+      "source_type": "rss",
+      "target": "$ROOT/Show/01.mkv",
+      "title": "Show 01"
+    },
+    "trace": [
+      [
+        "source_context",
+        {
+          "bangumi_id": 7,
+          "episode": 1
+        }
+      ],
+      [
+        "rss",
+        "https://fixture.invalid/37e194c2ca096868622dd1bc55a7ff20230aa52e.torrent",
+        {
+          "purpose": "mikan"
+        }
+      ],
+      [
+        "ensure",
+        [
+          "37e194c2ca096868622dd1bc55a7ff20230aa52e"
+        ]
+      ],
+      [
+        "torrents"
+      ],
+      [
+        "torrents"
+      ],
+      [
+        "pause",
+        "37e194c2ca096868622dd1bc55a7ff20230aa52e"
+      ],
+      [
+        "torrents"
+      ],
+      [
+        "torrents"
+      ],
+      [
+        "add_torrent",
+        "64343a696e666f64363a6c656e67746869313065343a6e616d65363a30312e6d6b766565",
+        "37e194c2ca096868622dd1bc55a7ff20230aa52e.torrent",
+        "/downloads/Show"
+      ]
+    ]
+  },
+  "upload_for_source-missing-item": {
+    "cache": {
+      "$ROOT/Show/01.mkv": {
+        "filename": "01.mkv",
+        "path": "$ROOT/Show/01.mkv",
+        "size": 10,
+        "torrent_hash": "37e194c2ca096868622dd1bc55a7ff20230aa52e",
+        "updated_at": "2026-10-06T00:00:00+00:00",
+        "validation": {
+          "method": "fixture"
+        }
+      },
+      "extension": {
+        "keep": true
+      }
+    },
+    "files": {
+      "Show/01.mkv": "30313233343536373839"
+    },
+    "return": {
+      "_qb_finalize": {
+        "expected_tasks": {
+          "37e194c2ca096868622dd1bc55a7ff20230aa52e": {
+            "added_on": 101,
+            "content_path": "$ROOT/Show/01.mkv",
+            "media": {
+              "identity": "<file-identity>",
+              "path": "$ROOT/Show/01.mkv"
+            },
+            "save_path": "/downloads/Show"
+          }
+        },
+        "reannounce": true,
+        "save_path": "/downloads/Show",
+        "torrent_hashes": [
+          "37e194c2ca096868622dd1bc55a7ff20230aa52e"
+        ]
+      },
+      "hash": "37e194c2ca096868622dd1bc55a7ff20230aa52e",
+      "kept_copy": false,
+      "message": "文件已按种子元数据安全落盘，qB 校验与恢复做种已转入后台任务",
+      "metadata_repaired": false,
+      "ok": true,
+      "qb_warnings": [],
+      "save_path": "/downloads/Show",
+      "size": 10,
+      "source_type": "rss",
+      "target": "$ROOT/Show/01.mkv",
+      "title": "Show 01"
+    },
+    "trace": [
+      [
+        "source_context",
+        {
+          "bangumi_id": 7,
+          "episode": 1
+        }
+      ],
+      [
+        "rss",
+        "https://fixture.invalid/37e194c2ca096868622dd1bc55a7ff20230aa52e.torrent",
+        {
+          "purpose": "mikan"
+        }
+      ],
+      [
+        "ensure",
+        [
+          "37e194c2ca096868622dd1bc55a7ff20230aa52e"
+        ]
+      ],
+      [
+        "torrents"
+      ],
+      [
+        "torrents"
+      ],
+      [
+        "torrents"
+      ]
+    ]
+  },
+  "upload_for_source-missing-qb": {
+    "cache": {
+      "$ROOT/Show/01.mkv": {
+        "filename": "01.mkv",
+        "path": "$ROOT/Show/01.mkv",
+        "size": 10,
+        "torrent_hash": "37e194c2ca096868622dd1bc55a7ff20230aa52e",
+        "updated_at": "2026-10-06T00:00:00+00:00",
+        "validation": {
+          "method": "fixture"
+        }
+      },
+      "extension": {
+        "keep": true
+      }
+    },
+    "files": {
+      "Show/01.mkv": "30313233343536373839"
+    },
+    "return": {
+      "_qb_finalize": {
+        "expected_tasks": {},
+        "reannounce": true,
+        "save_path": "/downloads/Show",
+        "torrent_hashes": [
+          "37e194c2ca096868622dd1bc55a7ff20230aa52e"
+        ]
+      },
+      "hash": "37e194c2ca096868622dd1bc55a7ff20230aa52e",
+      "kept_copy": false,
+      "message": "文件已按种子元数据安全落盘，qB 校验与恢复做种已转入后台任务",
+      "metadata_repaired": false,
+      "ok": true,
+      "qb_warnings": [],
+      "save_path": "/downloads/Show",
+      "size": 10,
+      "source_type": "rss",
+      "target": "$ROOT/Show/01.mkv",
+      "title": "Show 01"
+    },
+    "trace": [
+      [
+        "source_context",
+        {
+          "bangumi_id": 7,
+          "episode": 1
+        }
+      ],
+      [
+        "rss",
+        "https://fixture.invalid/37e194c2ca096868622dd1bc55a7ff20230aa52e.torrent",
+        {
+          "purpose": "mikan"
+        }
+      ],
+      [
+        "ensure",
+        [
+          "37e194c2ca096868622dd1bc55a7ff20230aa52e"
+        ]
+      ],
+      [
+        "torrents"
+      ],
+      [
+        "add_torrent",
+        "64343a696e666f64363a6c656e67746869313065343a6e616d65363a30312e6d6b766565",
+        "37e194c2ca096868622dd1bc55a7ff20230aa52e.torrent",
+        "/downloads/Show"
+      ],
+      [
+        "torrents"
+      ]
+    ]
+  },
+  "upload_for_source-new": {
+    "cache": {
+      "$ROOT/Show/01.mkv": {
+        "filename": "01.mkv",
+        "path": "$ROOT/Show/01.mkv",
+        "size": 10,
+        "torrent_hash": "37e194c2ca096868622dd1bc55a7ff20230aa52e",
+        "updated_at": "2026-10-06T00:00:00+00:00",
+        "validation": {
+          "method": "fixture"
+        }
+      },
+      "extension": {
+        "keep": true
+      }
+    },
+    "files": {
+      "Show/01.mkv": "30313233343536373839"
+    },
+    "return": {
+      "_qb_finalize": {
+        "expected_tasks": {
+          "37e194c2ca096868622dd1bc55a7ff20230aa52e": {
+            "added_on": 101,
+            "content_path": "$ROOT/Show/01.mkv",
+            "media": {
+              "identity": "<file-identity>",
+              "path": "$ROOT/Show/01.mkv"
+            },
+            "save_path": "/downloads/Show"
+          }
+        },
+        "reannounce": true,
+        "save_path": "/downloads/Show",
+        "torrent_hashes": [
+          "37e194c2ca096868622dd1bc55a7ff20230aa52e"
+        ]
+      },
+      "hash": "37e194c2ca096868622dd1bc55a7ff20230aa52e",
+      "kept_copy": false,
+      "message": "文件已按种子元数据安全落盘，qB 校验与恢复做种已转入后台任务",
+      "metadata_repaired": false,
+      "ok": true,
+      "qb_warnings": [],
+      "save_path": "/downloads/Show",
+      "size": 10,
+      "source_type": "rss",
+      "target": "$ROOT/Show/01.mkv",
+      "title": "Show 01"
+    },
+    "trace": [
+      [
+        "source_context",
+        {
+          "bangumi_id": 7,
+          "episode": 1
+        }
+      ],
+      [
+        "rss",
+        "https://fixture.invalid/37e194c2ca096868622dd1bc55a7ff20230aa52e.torrent",
+        {
+          "purpose": "mikan"
+        }
+      ],
+      [
+        "ensure",
+        [
+          "37e194c2ca096868622dd1bc55a7ff20230aa52e"
+        ]
+      ],
+      [
+        "torrents"
+      ],
+      [
+        "torrents"
+      ],
+      [
+        "torrents"
+      ]
+    ]
+  },
+  "upload_for_source-qb-error": {
+    "cache": {
+      "extension": {
+        "keep": true
+      }
+    },
+    "exception": "OSError",
+    "files": {},
+    "message": "qB unavailable",
+    "trace": [
+      [
+        "source_context",
+        {
+          "bangumi_id": 7,
+          "episode": 1
+        }
+      ],
+      [
+        "rss",
+        "https://fixture.invalid/37e194c2ca096868622dd1bc55a7ff20230aa52e.torrent",
+        {
+          "purpose": "mikan"
+        }
+      ],
+      [
+        "ensure",
+        [
+          "37e194c2ca096868622dd1bc55a7ff20230aa52e"
+        ]
+      ],
+      [
+        "torrents"
+      ]
+    ]
+  },
+  "upload_for_source-reject": {
+    "cache": {
+      "extension": {
+        "keep": true
+      }
+    },
+    "exception": "ValueError",
+    "files": {
+      "Show/01.mkv": "6f6c642d6f726967696e616c",
+      "Show/existing.mkv": "6f6c642d6f726967696e616c"
+    },
+    "message": "目标文件已存在",
+    "trace": [
+      [
+        "source_context",
+        {
+          "bangumi_id": 7,
+          "episode": 1
+        }
+      ],
+      [
+        "rss",
+        "https://fixture.invalid/37e194c2ca096868622dd1bc55a7ff20230aa52e.torrent",
+        {
+          "purpose": "mikan"
+        }
+      ]
+    ]
+  },
+  "upload_for_source-rss-error": {
+    "cache": {
+      "extension": {
+        "keep": true
+      }
+    },
+    "exception": "OSError",
+    "files": {},
+    "message": "RSS unavailable",
+    "trace": [
+      [
+        "source_context",
+        {
+          "bangumi_id": 7,
+          "episode": 1
+        }
+      ],
+      [
+        "rss",
+        "https://fixture.invalid/37e194c2ca096868622dd1bc55a7ff20230aa52e.torrent",
+        {
+          "purpose": "mikan"
+        }
+      ]
+    ]
+  },
+  "upload_for_source-save-outside": {
+    "cache": {
+      "extension": {
+        "keep": true
+      }
+    },
+    "exception": "ValueError",
+    "files": {},
+    "message": "目标路径不在下载目录内",
+    "trace": [
+      [
+        "source_context",
+        {
+          "bangumi_id": 7,
+          "episode": 1
+        }
+      ],
+      [
+        "rss",
+        "https://fixture.invalid/37e194c2ca096868622dd1bc55a7ff20230aa52e.torrent",
+        {
+          "purpose": "mikan"
+        }
+      ]
+    ]
+  },
+  "upload_for_source-short": {
+    "cache": {
+      "extension": {
+        "keep": true
+      }
+    },
+    "exception": "OSError",
+    "files": {},
+    "message": "upload interrupted: 3/10",
+    "trace": [
+      [
+        "source_context",
+        {
+          "bangumi_id": 7,
+          "episode": 1
+        }
+      ],
+      [
+        "rss",
+        "https://fixture.invalid/37e194c2ca096868622dd1bc55a7ff20230aa52e.torrent",
+        {
+          "purpose": "mikan"
+        }
+      ],
+      [
+        "ensure",
+        [
+          "37e194c2ca096868622dd1bc55a7ff20230aa52e"
+        ]
+      ],
+      [
+        "torrents"
+      ]
+    ]
+  },
+  "upload_for_source-size-confirm": {
+    "cache": {
+      "extension": {
+        "keep": true
+      }
+    },
+    "exception": "OSError",
+    "files": {},
+    "message": "upload interrupted: 3/10000000",
+    "trace": [
+      [
+        "source_context",
+        {
+          "bangumi_id": 7,
+          "episode": 1
+        }
+      ],
+      [
+        "rss",
+        "https://fixture.invalid/37e194c2ca096868622dd1bc55a7ff20230aa52e.torrent",
+        {
+          "purpose": "mikan"
+        }
+      ],
+      [
+        "ensure",
+        [
+          "37e194c2ca096868622dd1bc55a7ff20230aa52e"
+        ]
+      ],
+      [
+        "torrents"
+      ]
+    ]
+  },
+  "upload_for_source-size-reject": {
+    "cache": {
+      "extension": {
+        "keep": true
+      }
+    },
+    "exception": "UploadSizeMismatchError",
+    "files": {},
+    "message": "上传文件大小与目标种子文件大小差异较大",
+    "trace": [
+      [
+        "source_context",
+        {
+          "bangumi_id": 7,
+          "episode": 1
+        }
+      ],
+      [
+        "rss",
+        "https://fixture.invalid/37e194c2ca096868622dd1bc55a7ff20230aa52e.torrent",
+        {
+          "purpose": "mikan"
+        }
+      ]
+    ]
+  },
+  "upload_for_source-suffix": {
+    "cache": {
+      "extension": {
+        "keep": true
+      }
+    },
+    "exception": "ValueError",
+    "files": {},
+    "message": "只允许上传常见视频或字幕文件",
+    "trace": []
+  },
+  "upload_for_source-torrent-bad": {
+    "cache": {
+      "extension": {
+        "keep": true
+      }
+    },
+    "exception": "ValueError",
+    "files": {},
+    "message": "torrent 元数据格式无效",
+    "trace": [
+      [
+        "source_context",
+        {
+          "bangumi_id": 7,
+          "episode": 1
+        }
+      ],
+      [
+        "rss",
+        "https://fixture.invalid/37e194c2ca096868622dd1bc55a7ff20230aa52e.torrent",
+        {
+          "purpose": "mikan"
+        }
+      ]
+    ]
+  },
+  "upload_for_source-torrent-escape": {
+    "cache": {
+      "extension": {
+        "keep": true
+      }
+    },
+    "exception": "ValueError",
+    "files": {},
+    "message": "torrent 包含无效文件路径",
+    "trace": [
+      [
+        "source_context",
+        {
+          "bangumi_id": 7,
+          "episode": 1
+        }
+      ],
+      [
+        "rss",
+        "https://fixture.invalid/37e194c2ca096868622dd1bc55a7ff20230aa52e.torrent",
+        {
+          "purpose": "mikan"
+        }
+      ]
+    ]
+  },
+  "upload_for_torrent-busy": {
+    "cache": {
+      "extension": {
+        "keep": true
+      }
+    },
+    "exception": "ValueError",
+    "files": {},
+    "message": "target busy",
+    "trace": [
+      [
+        "ensure",
+        [
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      ]
+    ]
+  },
+  "upload_for_torrent-content-directory": {
+    "cache": {
+      "$ROOT/Show/01.mkv": {
+        "filename": "01.mkv",
+        "path": "$ROOT/Show/01.mkv",
+        "size": 10,
+        "torrent_hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "updated_at": "2026-10-06T00:00:00+00:00",
+        "validation": {
+          "method": "fixture"
+        }
+      },
+      "extension": {
+        "keep": true
+      }
+    },
+    "files": {
+      "Show/01.mkv": "30313233343536373839"
+    },
+    "return": {
+      "_qb_finalize": {
+        "expected_tasks": {
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa": {
+            "added_on": 101,
+            "content_path": "/downloads/Show",
+            "media": {
+              "identity": "<file-identity>",
+              "path": "$ROOT/Show/01.mkv"
+            },
+            "save_path": "/downloads/Show"
+          }
+        },
+        "reannounce": false,
+        "save_path": "",
+        "torrent_hashes": [
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      },
+      "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "kept_copy": false,
+      "message": "文件已安全落盘，qB 校验已转入后台任务",
+      "ok": true,
+      "qb_warnings": [],
+      "size": 10,
+      "target": "$ROOT/Show/01.mkv",
+      "torrent": "Show 01"
+    },
+    "trace": [
+      [
+        "ensure",
+        [
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      ],
+      [
+        "torrents"
+      ],
+      [
+        "torrents"
+      ],
+      [
+        "torrents"
+      ]
+    ]
+  },
+  "upload_for_torrent-empty": {
+    "cache": {
+      "extension": {
+        "keep": true
+      }
+    },
+    "exception": "ValueError",
+    "files": {},
+    "message": "上传文件为空",
+    "trace": [
+      [
+        "ensure",
+        [
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      ]
+    ]
+  },
+  "upload_for_torrent-existing": {
+    "cache": {
+      "$ROOT/Show/01.mkv": {
+        "filename": "01.mkv",
+        "path": "$ROOT/Show/01.mkv",
+        "size": 10,
+        "torrent_hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "updated_at": "2026-10-06T00:00:00+00:00",
+        "validation": {
+          "method": "fixture"
+        }
+      },
+      "extension": {
+        "keep": true
+      }
+    },
+    "files": {
+      "Show/01.mkv": "30313233343536373839",
+      "Show/existing.mkv": "6f6c642d6f726967696e616c"
+    },
+    "return": {
+      "_qb_finalize": {
+        "expected_tasks": {
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa": {
+            "added_on": 101,
+            "content_path": "$ROOT/Show/01.mkv",
+            "media": {
+              "identity": "<file-identity>",
+              "path": "$ROOT/Show/01.mkv"
+            },
+            "save_path": "/downloads/Show"
+          }
+        },
+        "reannounce": false,
+        "save_path": "",
+        "torrent_hashes": [
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      },
+      "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "kept_copy": false,
+      "message": "文件已安全落盘，qB 校验已转入后台任务",
+      "ok": true,
+      "qb_warnings": [],
+      "size": 10,
+      "target": "$ROOT/Show/01.mkv",
+      "torrent": "Show 01"
+    },
+    "trace": [
+      [
+        "ensure",
+        [
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      ],
+      [
+        "torrents"
+      ],
+      [
+        "torrents"
+      ],
+      [
+        "torrents"
+      ]
+    ]
+  },
+  "upload_for_torrent-keep": {
+    "cache": {
+      "$ROOT/Show/01.uploaded.mkv": {
+        "filename": "01.mkv",
+        "path": "$ROOT/Show/01.uploaded.mkv",
+        "size": 10,
+        "torrent_hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "updated_at": "2026-10-06T00:00:00+00:00",
+        "validation": {
+          "method": "fixture"
+        }
+      },
+      "extension": {
+        "keep": true
+      }
+    },
+    "files": {
+      "Show/01.mkv": "6f6c642d6f726967696e616c",
+      "Show/01.uploaded.mkv": "30313233343536373839",
+      "Show/existing.mkv": "6f6c642d6f726967696e616c"
+    },
+    "return": {
+      "_qb_finalize": {
+        "expected_tasks": {},
+        "reannounce": false,
+        "save_path": "",
+        "torrent_hashes": []
+      },
+      "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "kept_copy": true,
+      "message": "上传完成，已保留为副本；qB 原任务不会因此校验为 100%",
+      "ok": true,
+      "qb_warnings": [],
+      "size": 10,
+      "target": "$ROOT/Show/01.uploaded.mkv",
+      "torrent": "Show 01"
+    },
+    "trace": [
+      [
+        "ensure",
+        [
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      ],
+      [
+        "torrents"
+      ]
+    ]
+  },
+  "upload_for_torrent-limit": {
+    "cache": {
+      "extension": {
+        "keep": true
+      }
+    },
+    "exception": "ValueError",
+    "files": {},
+    "message": "上传文件超过限制: 95 MB",
+    "trace": [
+      [
+        "ensure",
+        [
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      ]
+    ]
+  },
+  "upload_for_torrent-metadl": {
+    "cache": {
+      "$ROOT/Show/01.mkv": {
+        "filename": "01.mkv",
+        "path": "$ROOT/Show/01.mkv",
+        "size": 10,
+        "torrent_hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "updated_at": "2026-10-06T00:00:00+00:00",
+        "validation": {
+          "method": "fixture"
+        }
+      },
+      "extension": {
+        "keep": true
+      }
+    },
+    "files": {
+      "Show/01.mkv": "30313233343536373839"
+    },
+    "return": {
+      "_qb_finalize": {
+        "expected_tasks": {
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa": {
+            "added_on": 101,
+            "content_path": "$ROOT/Show/01.mkv",
+            "media": {
+              "identity": "<file-identity>",
+              "path": "$ROOT/Show/01.mkv"
+            },
+            "save_path": "/downloads/Show"
+          }
+        },
+        "reannounce": false,
+        "save_path": "",
+        "torrent_hashes": [
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      },
+      "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "kept_copy": false,
+      "message": "文件已安全落盘，qB 校验已转入后台任务",
+      "ok": true,
+      "qb_warnings": [],
+      "size": 10,
+      "target": "$ROOT/Show/01.mkv",
+      "torrent": "Show 01"
+    },
+    "trace": [
+      [
+        "ensure",
+        [
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      ],
+      [
+        "torrents"
+      ],
+      [
+        "torrents"
+      ],
+      [
+        "pause",
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      ],
+      [
+        "torrents"
+      ],
+      [
+        "torrents"
+      ]
+    ]
+  },
+  "upload_for_torrent-missing-item": {
+    "cache": {
+      "$ROOT/Show/01.mkv": {
+        "filename": "01.mkv",
+        "path": "$ROOT/Show/01.mkv",
+        "size": 10,
+        "torrent_hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "updated_at": "2026-10-06T00:00:00+00:00",
+        "validation": {
+          "method": "fixture"
+        }
+      },
+      "extension": {
+        "keep": true
+      }
+    },
+    "files": {
+      "Show/01.mkv": "30313233343536373839"
+    },
+    "return": {
+      "_qb_finalize": {
+        "expected_tasks": {
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa": {
+            "added_on": 101,
+            "content_path": "$ROOT/Show/01.mkv",
+            "media": {
+              "identity": "<file-identity>",
+              "path": "$ROOT/Show/01.mkv"
+            },
+            "save_path": "/downloads/Show"
+          }
+        },
+        "reannounce": false,
+        "save_path": "",
+        "torrent_hashes": [
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      },
+      "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "kept_copy": false,
+      "message": "文件已安全落盘，qB 校验已转入后台任务",
+      "ok": true,
+      "qb_warnings": [],
+      "size": 10,
+      "target": "$ROOT/Show/01.mkv",
+      "torrent": "Show 01"
+    },
+    "trace": [
+      [
+        "ensure",
+        [
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      ],
+      [
+        "torrents"
+      ],
+      [
+        "torrents"
+      ],
+      [
+        "torrents"
+      ]
+    ]
+  },
+  "upload_for_torrent-missing-qb": {
+    "cache": {
+      "extension": {
+        "keep": true
+      }
+    },
+    "exception": "ValueError",
+    "files": {},
+    "message": "qB 中找不到对应任务",
+    "trace": [
+      [
+        "ensure",
+        [
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      ],
+      [
+        "torrents"
+      ]
+    ]
+  },
+  "upload_for_torrent-new": {
+    "cache": {
+      "$ROOT/Show/01.mkv": {
+        "filename": "01.mkv",
+        "path": "$ROOT/Show/01.mkv",
+        "size": 10,
+        "torrent_hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "updated_at": "2026-10-06T00:00:00+00:00",
+        "validation": {
+          "method": "fixture"
+        }
+      },
+      "extension": {
+        "keep": true
+      }
+    },
+    "files": {
+      "Show/01.mkv": "30313233343536373839"
+    },
+    "return": {
+      "_qb_finalize": {
+        "expected_tasks": {
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa": {
+            "added_on": 101,
+            "content_path": "$ROOT/Show/01.mkv",
+            "media": {
+              "identity": "<file-identity>",
+              "path": "$ROOT/Show/01.mkv"
+            },
+            "save_path": "/downloads/Show"
+          }
+        },
+        "reannounce": false,
+        "save_path": "",
+        "torrent_hashes": [
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      },
+      "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "kept_copy": false,
+      "message": "文件已安全落盘，qB 校验已转入后台任务",
+      "ok": true,
+      "qb_warnings": [],
+      "size": 10,
+      "target": "$ROOT/Show/01.mkv",
+      "torrent": "Show 01"
+    },
+    "trace": [
+      [
+        "ensure",
+        [
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      ],
+      [
+        "torrents"
+      ],
+      [
+        "torrents"
+      ],
+      [
+        "torrents"
+      ]
+    ]
+  },
+  "upload_for_torrent-qb-error": {
+    "cache": {
+      "extension": {
+        "keep": true
+      }
+    },
+    "exception": "OSError",
+    "files": {},
+    "message": "qB unavailable",
+    "trace": [
+      [
+        "ensure",
+        [
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      ],
+      [
+        "torrents"
+      ]
+    ]
+  },
+  "upload_for_torrent-reject": {
+    "cache": {
+      "extension": {
+        "keep": true
+      }
+    },
+    "exception": "ValueError",
+    "files": {
+      "Show/01.mkv": "6f6c642d6f726967696e616c",
+      "Show/existing.mkv": "6f6c642d6f726967696e616c"
+    },
+    "message": "目标文件已存在",
+    "trace": [
+      [
+        "ensure",
+        [
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      ],
+      [
+        "torrents"
+      ]
+    ]
+  },
+  "upload_for_torrent-rss-error": {
+    "cache": {
+      "$ROOT/Show/01.mkv": {
+        "filename": "01.mkv",
+        "path": "$ROOT/Show/01.mkv",
+        "size": 10,
+        "torrent_hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "updated_at": "2026-10-06T00:00:00+00:00",
+        "validation": {
+          "method": "fixture"
+        }
+      },
+      "extension": {
+        "keep": true
+      }
+    },
+    "files": {
+      "Show/01.mkv": "30313233343536373839"
+    },
+    "return": {
+      "_qb_finalize": {
+        "expected_tasks": {
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa": {
+            "added_on": 101,
+            "content_path": "$ROOT/Show/01.mkv",
+            "media": {
+              "identity": "<file-identity>",
+              "path": "$ROOT/Show/01.mkv"
+            },
+            "save_path": "/downloads/Show"
+          }
+        },
+        "reannounce": false,
+        "save_path": "",
+        "torrent_hashes": [
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      },
+      "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "kept_copy": false,
+      "message": "文件已安全落盘，qB 校验已转入后台任务",
+      "ok": true,
+      "qb_warnings": [],
+      "size": 10,
+      "target": "$ROOT/Show/01.mkv",
+      "torrent": "Show 01"
+    },
+    "trace": [
+      [
+        "ensure",
+        [
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      ],
+      [
+        "torrents"
+      ],
+      [
+        "torrents"
+      ],
+      [
+        "torrents"
+      ]
+    ]
+  },
+  "upload_for_torrent-save-outside": {
+    "cache": {
+      "$ROOT/Show/01.mkv": {
+        "filename": "01.mkv",
+        "path": "$ROOT/Show/01.mkv",
+        "size": 10,
+        "torrent_hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "updated_at": "2026-10-06T00:00:00+00:00",
+        "validation": {
+          "method": "fixture"
+        }
+      },
+      "extension": {
+        "keep": true
+      }
+    },
+    "files": {
+      "Show/01.mkv": "30313233343536373839"
+    },
+    "return": {
+      "_qb_finalize": {
+        "expected_tasks": {
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa": {
+            "added_on": 101,
+            "content_path": "$ROOT/Show/01.mkv",
+            "media": {
+              "identity": "<file-identity>",
+              "path": "$ROOT/Show/01.mkv"
+            },
+            "save_path": "/downloads/Show"
+          }
+        },
+        "reannounce": false,
+        "save_path": "",
+        "torrent_hashes": [
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      },
+      "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "kept_copy": false,
+      "message": "文件已安全落盘，qB 校验已转入后台任务",
+      "ok": true,
+      "qb_warnings": [],
+      "size": 10,
+      "target": "$ROOT/Show/01.mkv",
+      "torrent": "Show 01"
+    },
+    "trace": [
+      [
+        "ensure",
+        [
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      ],
+      [
+        "torrents"
+      ],
+      [
+        "torrents"
+      ],
+      [
+        "torrents"
+      ]
+    ]
+  },
+  "upload_for_torrent-short": {
+    "cache": {
+      "extension": {
+        "keep": true
+      }
+    },
+    "exception": "OSError",
+    "files": {},
+    "message": "upload interrupted: 3/10",
+    "trace": [
+      [
+        "ensure",
+        [
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      ],
+      [
+        "torrents"
+      ]
+    ]
+  },
+  "upload_for_torrent-size-confirm": {
+    "cache": {
+      "extension": {
+        "keep": true
+      }
+    },
+    "exception": "OSError",
+    "files": {},
+    "message": "upload interrupted: 3/10000000",
+    "trace": [
+      [
+        "ensure",
+        [
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      ],
+      [
+        "torrents"
+      ]
+    ]
+  },
+  "upload_for_torrent-size-reject": {
+    "cache": {
+      "extension": {
+        "keep": true
+      }
+    },
+    "exception": "UploadSizeMismatchError",
+    "files": {},
+    "message": "上传文件大小与目标种子文件大小差异较大",
+    "trace": [
+      [
+        "ensure",
+        [
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      ],
+      [
+        "torrents"
+      ]
+    ]
+  },
+  "upload_for_torrent-suffix": {
+    "cache": {
+      "extension": {
+        "keep": true
+      }
+    },
+    "exception": "ValueError",
+    "files": {},
+    "message": "只允许上传常见视频或字幕文件",
+    "trace": [
+      [
+        "ensure",
+        [
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      ]
+    ]
+  },
+  "upload_for_torrent-torrent-bad": {
+    "cache": {
+      "$ROOT/Show/01.mkv": {
+        "filename": "01.mkv",
+        "path": "$ROOT/Show/01.mkv",
+        "size": 10,
+        "torrent_hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "updated_at": "2026-10-06T00:00:00+00:00",
+        "validation": {
+          "method": "fixture"
+        }
+      },
+      "extension": {
+        "keep": true
+      }
+    },
+    "files": {
+      "Show/01.mkv": "30313233343536373839"
+    },
+    "return": {
+      "_qb_finalize": {
+        "expected_tasks": {
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa": {
+            "added_on": 101,
+            "content_path": "$ROOT/Show/01.mkv",
+            "media": {
+              "identity": "<file-identity>",
+              "path": "$ROOT/Show/01.mkv"
+            },
+            "save_path": "/downloads/Show"
+          }
+        },
+        "reannounce": false,
+        "save_path": "",
+        "torrent_hashes": [
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      },
+      "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "kept_copy": false,
+      "message": "文件已安全落盘，qB 校验已转入后台任务",
+      "ok": true,
+      "qb_warnings": [],
+      "size": 10,
+      "target": "$ROOT/Show/01.mkv",
+      "torrent": "Show 01"
+    },
+    "trace": [
+      [
+        "ensure",
+        [
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      ],
+      [
+        "torrents"
+      ],
+      [
+        "torrents"
+      ],
+      [
+        "torrents"
+      ]
+    ]
+  },
+  "upload_for_torrent-torrent-escape": {
+    "cache": {
+      "$ROOT/Show/01.mkv": {
+        "filename": "01.mkv",
+        "path": "$ROOT/Show/01.mkv",
+        "size": 10,
+        "torrent_hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "updated_at": "2026-10-06T00:00:00+00:00",
+        "validation": {
+          "method": "fixture"
+        }
+      },
+      "extension": {
+        "keep": true
+      }
+    },
+    "files": {
+      "Show/01.mkv": "30313233343536373839"
+    },
+    "return": {
+      "_qb_finalize": {
+        "expected_tasks": {
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa": {
+            "added_on": 101,
+            "content_path": "$ROOT/Show/01.mkv",
+            "media": {
+              "identity": "<file-identity>",
+              "path": "$ROOT/Show/01.mkv"
+            },
+            "save_path": "/downloads/Show"
+          }
+        },
+        "reannounce": false,
+        "save_path": "",
+        "torrent_hashes": [
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      },
+      "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "kept_copy": false,
+      "message": "文件已安全落盘，qB 校验已转入后台任务",
+      "ok": true,
+      "qb_warnings": [],
+      "size": 10,
+      "target": "$ROOT/Show/01.mkv",
+      "torrent": "Show 01"
+    },
+    "trace": [
+      [
+        "ensure",
+        [
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      ],
+      [
+        "torrents"
+      ],
+      [
+        "torrents"
+      ],
+      [
+        "torrents"
+      ]
+    ]
+  }
+}

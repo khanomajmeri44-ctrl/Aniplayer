@@ -1,0 +1,157 @@
+/* 播放进度条 OP / ED / 剧中曲 区间标注层：已播段清晰高亮，未播段柔和暗显，不常驻遮挡标签 */
+.seek-track-wrap {
+  position: relative;
+  width: 100%;
+  height: 18px;
+  display: flex;
+  align-items: center;
+}
+
+.seek-track-wrap input[type="range"] {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 16px;
+  margin: 0;
+}
+
+.seek-song-markers {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  pointer-events: none;
+}
+
+/* 基础层即未播放状态：低饱和半透明暗色，不抢画面、不刺眼 */
+.seek-song-bar {
+  position: absolute;
+  top: 50%;
+  height: 4px;
+  border-radius: 999px;
+  overflow: hidden;
+  transform: translateY(-50%);
+  transition: height 0.16s ease, background-color 0.16s ease, opacity 0.16s ease, box-shadow 0.16s ease;
+}
+
+.seek-song-bar.op {
+  background: rgba(88, 172, 245, 0.30);
+}
+
+.seek-song-bar.ed {
+  background: rgba(204, 126, 198, 0.30);
+}
+
+.seek-song-bar.lyric {
+  background: rgba(74, 206, 168, 0.30);
+}
+
+/* 悬停未播段时轻微提亮，方便精准拖选 */
+.seek-song-bar.is-hovered {
+  height: 6px;
+}
+
+.seek-song-bar.is-hovered.op {
+  background: rgba(88, 172, 245, 0.56);
+}
+
+.seek-song-bar.is-hovered.ed {
+  background: rgba(204, 126, 198, 0.56);
+}
+
+.seek-song-bar.is-hovered.lyric {
+  background: rgba(74, 206, 168, 0.56);
+}
+
+/* 正在播放该区间时略微加粗 */
+.seek-song-bar.is-active {
+  height: 5.5px;
+}
+
+/* 已播放部分（随播放头平滑点亮）：保持与液态玻璃徽章一致的清透高亮色 */
+.seek-song-bar-played {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  display: block;
+  border-radius: 999px;
+}
+
+.seek-song-bar-played.op {
+  background: linear-gradient(90deg, rgba(64, 168, 255, 0.92), rgba(124, 206, 255, 0.96));
+  box-shadow: 0 0 6px rgba(64, 168, 255, 0.45);
+}
+
+.seek-song-bar-played.ed {
+  background: linear-gradient(90deg, rgba(212, 118, 198, 0.92), rgba(238, 160, 226, 0.96));
+  box-shadow: 0 0 6px rgba(212, 118, 198, 0.45);
+}
+
+.seek-song-bar-played.lyric {
+  background: linear-gradient(90deg, rgba(58, 214, 168, 0.92), rgba(114, 238, 206, 0.96));
+  box-shadow: 0 0 6px rgba(58, 214, 168, 0.45);
+}
+
+/* 悬停液态玻璃预览条：仅在鼠标悬停进度条时显示时间点 + OP/ED/剧中曲 + 曲名 */
+.seek-hover-tooltip {
+  position: absolute;
+  z-index: 6;
+  left: 0;
+  bottom: calc(100% + 8px);
+  box-sizing: border-box;
+  max-width: min(320px, 100%);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 9px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.46);
+  color: #ffffff;
+  background: linear-gradient(135deg, rgba(22, 34, 54, 0.8), rgba(18, 28, 44, 0.64));
+  -webkit-backdrop-filter: blur(12px) saturate(190%);
+  backdrop-filter: blur(12px) saturate(190%);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.42),
+    0 8px 24px rgba(4, 12, 28, 0.36);
+  font-size: 11px;
+  line-height: 1.3;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+.seek-hover-kind {
+  flex: 0 0 auto;
+  padding: 1px 6px;
+  border-radius: 999px;
+  font-size: 10px;
+  font-weight: 800;
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.38);
+}
+
+.seek-hover-kind.op {
+  background: linear-gradient(135deg, rgba(64, 168, 255, 0.82), rgba(32, 114, 214, 0.62));
+}
+
+.seek-hover-kind.ed {
+  background: linear-gradient(135deg, rgba(212, 118, 198, 0.82), rgba(132, 62, 152, 0.62));
+}
+
+.seek-hover-kind.lyric {
+  background: linear-gradient(135deg, rgba(58, 214, 168, 0.82), rgba(28, 138, 118, 0.62));
+}
+
+.seek-hover-song {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.96);
+}
+
+.seek-hover-time {
+  flex: 0 0 auto;
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.86);
+}

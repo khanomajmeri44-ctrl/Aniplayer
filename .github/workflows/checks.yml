@@ -1,0 +1,115 @@
+name: Checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      full_backend:
+        type: boolean
+        description: Run the complete isolated backend suite on the hosted runner
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: checks-${{ github.event_name }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  backend:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 50
+    env:
+      PYTHONPATH: backend:.
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: "3.12"
+      - name: Install development dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends ffmpeg fonts-noto-cjk
+          python -m pip install -e '.[proxy,ocr,dev]'
+      - name: Python checks
+        run: |
+          ruff check backend tests deploy/docker tools/run_remote_backend_tests.py test_ab_bangumi_monitor.py legacy_test_runtime.py legacy_playback_cases.py legacy_video_quota_cases.py
+          PYTHONPATH=backend mypy backend
+          python tools/check_job_domain_boundaries.py
+          python tools/check_legacy_boundaries.py
+          python tools/check_i18n.py --all
+      - run: python -m unittest -v test_ab_bangumi_monitor.py
+      - name: Installer and Compose configuration
+        run: |
+          docker compose version
+          python -m unittest discover -s deploy/docker/tests -v
+          sh install.sh --help
+          sh Install.command --help
+      - name: Deployment regressions
+        if: ${{ !inputs.full_backend }}
+        run: |
+          for spec in test_optional_downloader test_seeded_media test_qb_provider test_subtitle_font_images test_app_release_notes; do
+            python tools/run_pytest_shards.py --pattern "$spec.py"
+          done
+      - name: All backend modules in isolated processes
+        if: ${{ inputs.full_backend && !cancelled() }}
+        run: |
+          if ! python tools/run_pytest_shards.py; then
+            grep -h '^FAILED ' .codex-test-results/*.log | cut -d' ' -f2 | head -100 || true
+            exit 1
+          fi
+
+  web:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: "24"
+          package-manager-cache: false
+      - run: npm ci --no-audit --no-fund
+      - run: npm run typecheck
+      - run: npm run lint
+      - run: npm test
+      - run: npm run build
+
+  android:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@b6effb05e454b25005698d916606bdc6ffcbf961 # v5
+        with:
+          java-version: "17"
+          distribution: temurin
+      - name: Test and build without signing credentials
+        working-directory: android
+        run: |
+          if [[ ! -r "$ANDROID_HOME/platforms/android-37.0/android.jar" ]]; then
+            "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" 'platforms;android-37.0'
+          fi
+          ./gradlew --no-daemon --max-workers=2 :shared:jvmTest :androidApp:testDebugUnitTest :androidApp:lintDebug :androidApp:assembleRelease
+
+  windows:
+    runs-on: windows-2025
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Check Windows launcher without modifying Docker
+        shell: cmd
+        run: call Install.cmd --help

@@ -1,0 +1,459 @@
+[
+  {
+    "case": "playlist-absent",
+    "value": {
+      "finished": false,
+      "ready": false,
+      "transcoded_seconds": 0.0,
+      "variant_frontiers": {},
+      "variants": []
+    }
+  },
+  {
+    "case": "playlist-short",
+    "value": {
+      "finished": false,
+      "ready": false,
+      "transcoded_seconds": 0.0,
+      "variant_frontiers": {},
+      "variants": []
+    }
+  },
+  {
+    "case": "playlist-empty",
+    "value": {
+      "finished": false,
+      "ready": false,
+      "transcoded_seconds": 0.0,
+      "variant_frontiers": {},
+      "variants": []
+    }
+  },
+  {
+    "case": "playlist-missing",
+    "value": {
+      "finished": false,
+      "ready": false,
+      "transcoded_seconds": 0.0,
+      "variant_frontiers": {},
+      "variants": []
+    }
+  },
+  {
+    "case": "playlist-partial",
+    "value": {
+      "finished": false,
+      "ready": false,
+      "transcoded_seconds": 0.0,
+      "variant_frontiers": {},
+      "variants": []
+    }
+  },
+  {
+    "case": "playlist-live",
+    "value": {
+      "finished": false,
+      "ready": true,
+      "transcoded_seconds": 7.125,
+      "variant_frontiers": {},
+      "variants": []
+    }
+  },
+  {
+    "case": "playlist-done",
+    "value": {
+      "finished": true,
+      "ready": true,
+      "transcoded_seconds": 7.125,
+      "variant_frontiers": {},
+      "variants": []
+    }
+  },
+  {
+    "case": "playlist-badheader",
+    "value": {
+      "finished": false,
+      "ready": false,
+      "transcoded_seconds": 0.0,
+      "variant_frontiers": {},
+      "variants": []
+    }
+  },
+  {
+    "case": "playlist-master-live",
+    "value": {
+      "finished": false,
+      "ready": true,
+      "transcoded_seconds": 5.125,
+      "variant_frontiers": {
+        "high.m3u8": 7.125,
+        "low.m3u8": 5.125
+      },
+      "variants": [
+        "high.m3u8",
+        "low.m3u8"
+      ]
+    }
+  },
+  {
+    "case": "playlist-master-done",
+    "value": {
+      "finished": true,
+      "ready": true,
+      "transcoded_seconds": 7.125,
+      "variant_frontiers": {
+        "high.m3u8": 7.125,
+        "low.m3u8": 7.125
+      },
+      "variants": [
+        "high.m3u8",
+        "low.m3u8"
+      ]
+    }
+  },
+  {
+    "case": "playlist-master-mixed",
+    "value": {
+      "finished": false,
+      "ready": true,
+      "transcoded_seconds": 7.125,
+      "variant_frontiers": {
+        "high.m3u8": 7.125,
+        "low.m3u8": 7.125
+      },
+      "variants": [
+        "high.m3u8",
+        "low.m3u8"
+      ]
+    }
+  },
+  {
+    "case": "playlist-master-missing",
+    "value": {
+      "finished": false,
+      "ready": false,
+      "transcoded_seconds": 0.0,
+      "variant_frontiers": {
+        "high.m3u8": 7.125
+      },
+      "variants": [
+        "high.m3u8",
+        "low.m3u8"
+      ]
+    }
+  },
+  {
+    "case": "playlist-master-empty",
+    "value": {
+      "finished": false,
+      "ready": false,
+      "transcoded_seconds": 0.0,
+      "variant_frontiers": {},
+      "variants": []
+    }
+  },
+  {
+    "case": "status-idle",
+    "value": {
+      "active_count": 0,
+      "key": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "ok": true,
+      "playlist_url": "/api/transcode/hls/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/index.m3u8",
+      "ready": false,
+      "status": "idle",
+      "transcoded_seconds": 0.0,
+      "transcoded_until": 0.0
+    }
+  },
+  {
+    "case": "status-badjson",
+    "value": {
+      "active_count": 0,
+      "key": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "ok": true,
+      "playlist_url": "/api/transcode/hls/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/index.m3u8",
+      "ready": false,
+      "status": "unknown",
+      "transcoded_seconds": 0.0,
+      "transcoded_until": 0.0
+    }
+  },
+  {
+    "case": "status-array",
+    "value": {
+      "active_count": 0,
+      "key": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "ok": true,
+      "playlist_url": "/api/transcode/hls/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/index.m3u8",
+      "ready": false,
+      "status": "idle",
+      "transcoded_seconds": 0.0,
+      "transcoded_until": 0.0
+    }
+  },
+  {
+    "case": "status-dead-running",
+    "value": {
+      "active_count": 0,
+      "error": "转码进程已停止，缓存未完成",
+      "extra": "retained",
+      "key": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "log_tail": "controlled log\n",
+      "ok": true,
+      "playlist_url": "/api/transcode/hls/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/index.m3u8",
+      "ready": false,
+      "source": {
+        "duration": 1440,
+        "start_time": 120
+      },
+      "status": "failed",
+      "transcoded_seconds": 7.125,
+      "transcoded_until": 127.125
+    }
+  },
+  {
+    "case": "status-live-running",
+    "value": {
+      "active_count": 1,
+      "extra": "retained",
+      "key": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "ok": true,
+      "playlist_url": "/api/transcode/hls/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/index.m3u8",
+      "ready": true,
+      "source": {
+        "duration": 1440,
+        "start_time": 120
+      },
+      "status": "running",
+      "transcoded_seconds": 7.125,
+      "transcoded_until": 127.125
+    }
+  },
+  {
+    "case": "status-dead-complete",
+    "value": {
+      "active_count": 0,
+      "extra": "retained",
+      "key": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "ok": true,
+      "playlist_url": "/api/transcode/hls/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/index.m3u8",
+      "ready": true,
+      "source": {
+        "duration": 1440,
+        "start_time": 120
+      },
+      "status": "ready",
+      "transcoded_seconds": 7.125,
+      "transcoded_until": 127.125
+    }
+  },
+  {
+    "case": "status-ready-missing",
+    "value": {
+      "active_count": 0,
+      "extra": "retained",
+      "key": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "ok": true,
+      "playlist_url": "/api/transcode/hls/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/index.m3u8",
+      "ready": false,
+      "source": {
+        "duration": 1440,
+        "start_time": 120
+      },
+      "status": "ready",
+      "transcoded_seconds": 0.0,
+      "transcoded_until": 120.0
+    }
+  },
+  {
+    "case": "status-ready-complete",
+    "value": {
+      "active_count": 0,
+      "extra": "retained",
+      "key": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "ok": true,
+      "playlist_url": "/api/transcode/hls/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/index.m3u8",
+      "ready": true,
+      "source": {
+        "duration": 1440,
+        "start_time": 120
+      },
+      "status": "ready",
+      "transcoded_seconds": 7.125,
+      "transcoded_until": 127.125
+    }
+  },
+  {
+    "case": "status-failed-complete",
+    "value": {
+      "active_count": 0,
+      "error": "controlled failure",
+      "extra": "retained",
+      "key": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "log_tail": "controlled log\n",
+      "ok": true,
+      "playlist_url": "/api/transcode/hls/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/index.m3u8",
+      "ready": false,
+      "source": {
+        "duration": 1440,
+        "start_time": 120
+      },
+      "status": "failed",
+      "transcoded_seconds": 7.125,
+      "transcoded_until": 127.125
+    }
+  },
+  {
+    "case": "status-stopped-complete",
+    "value": {
+      "active_count": 0,
+      "extra": "retained",
+      "key": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "ok": true,
+      "playlist_url": "/api/transcode/hls/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/index.m3u8",
+      "ready": false,
+      "source": {
+        "duration": 1440,
+        "start_time": 120
+      },
+      "status": "stopped",
+      "stop_reason": "closed",
+      "transcoded_seconds": 7.125,
+      "transcoded_until": 127.125
+    }
+  },
+  {
+    "case": "status-ready-error",
+    "value": {
+      "active_count": 0,
+      "error": "bad",
+      "extra": "retained",
+      "key": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "log_tail": "controlled log\n",
+      "ok": true,
+      "playlist_url": "/api/transcode/hls/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/index.m3u8",
+      "ready": false,
+      "source": {
+        "duration": 1440,
+        "start_time": 120
+      },
+      "status": "failed",
+      "transcoded_seconds": 7.125,
+      "transcoded_until": 127.125
+    }
+  },
+  {
+    "case": "status-ready-error-stopped",
+    "value": {
+      "active_count": 0,
+      "extra": "retained",
+      "key": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "ok": true,
+      "playlist_url": "/api/transcode/hls/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/index.m3u8",
+      "ready": false,
+      "source": {
+        "duration": 1440,
+        "start_time": 120
+      },
+      "status": "stopped",
+      "stop_reason": "closed",
+      "transcoded_seconds": 7.125,
+      "transcoded_until": 127.125
+    }
+  },
+  {
+    "case": "paths-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "value": [
+      "ROOT/cache/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "ROOT/cache/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/index.m3u8",
+      "ROOT/cache/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/status.json",
+      "ROOT/cache/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/ffmpeg.log"
+    ]
+  },
+  {
+    "case": "paths-../bad",
+    "error": {
+      "message": "转码 key 无效",
+      "type": "ValueError"
+    }
+  },
+  {
+    "case": "paths-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "error": {
+      "message": "转码 key 无效",
+      "type": "ValueError"
+    }
+  },
+  {
+    "case": "paths-gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg",
+    "error": {
+      "message": "转码 key 无效",
+      "type": "ValueError"
+    }
+  },
+  {
+    "case": "paths-",
+    "error": {
+      "message": "转码 key 无效",
+      "type": "ValueError"
+    }
+  },
+  {
+    "case": "paths-outside-alias",
+    "error": {
+      "message": "转码目录无效",
+      "type": "ValueError"
+    }
+  },
+  {
+    "case": "cover-finished",
+    "value": {
+      "key": "KEY-120",
+      "ready": true,
+      "status": "ready",
+      "transcoded_until": 1440
+    }
+  },
+  {
+    "case": "cover-catchup",
+    "value": {
+      "key": "KEY-120",
+      "ready": false,
+      "status": "running",
+      "transcoded_until": 120
+    }
+  },
+  {
+    "case": "cover-farbehind",
+    "value": null
+  },
+  {
+    "case": "cover-stopped",
+    "value": null
+  },
+  {
+    "case": "cover-failed",
+    "value": null
+  },
+  {
+    "case": "cover-queued",
+    "value": null
+  },
+  {
+    "case": "cover-future",
+    "value": null
+  },
+  {
+    "case": "cover-missing-duration",
+    "value": {
+      "key": "KEY-120",
+      "ready": true,
+      "status": "ready",
+      "transcoded_until": 130
+    }
+  },
+  {
+    "case": "cover-missing-frontier",
+    "value": null
+  }
+]

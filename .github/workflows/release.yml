@@ -1,0 +1,104 @@
+name: Build release images
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: Numeric version for the existing draft (1.2.3)
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release-images
+  cancel-in-progress: false
+
+env:
+  VERSION: ${{ inputs.version }}
+
+jobs:
+  images:
+    name: Linux ${{ matrix.arch }}
+    runs-on: ${{ matrix.runner }}
+    if: github.ref == 'refs/heads/main'
+    timeout-minutes: 50
+    permissions:
+      contents: write
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - arch: amd64
+            runner: ubuntu-24.04
+          - arch: arm64
+            runner: ubuntu-24.04-arm
+    env:
+      ARCH: ${{ matrix.arch }}
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Check version, architecture and draft
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          [[ "$VERSION" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          [[ "$(docker version --format '{{.Server.Arch}}')" == "$ARCH" ]]
+          gh release view "v$VERSION" --json isDraft,targetCommitish | jq -e --arg sha "$GITHUB_SHA" '.isDraft and .targetCommitish == $sha'
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: "3.12"
+      - name: Build and verify the native image
+        run: |
+          set -euo pipefail
+          python -m pip install 'PyYAML>=6,<7'
+          python -m unittest discover -s deploy/docker/tests
+          export ANIPLAYER_IMAGE="aniplayer-selfhost:$VERSION"
+          docker compose -f deploy/docker/docker-compose.yml build web
+          mkdir -p "$RUNNER_TEMP/assets"
+          docker image save "$ANIPLAYER_IMAGE" | gzip -1 > "$RUNNER_TEMP/assets/AniPlayer-linux-$ARCH.tar.gz"
+          python deploy/docker/release.py record --version "$VERSION" --out "$RUNNER_TEMP/assets" --arch "$ARCH"
+          python deploy/docker/release.py package --version "$VERSION" --out "$RUNNER_TEMP/assets" --repository "$GITHUB_REPOSITORY" --arch "$ARCH"
+      - name: Install from the archive and verify upgrade and recovery
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/assets"
+          unzip -q AniPlayer-Installer.zip
+          mv "AniPlayer-linux-$ARCH.tar.gz" AniPlayer/
+          docker image rm "aniplayer-selfhost:$VERSION"
+          python "$GITHUB_WORKSPACE/deploy/docker/smoke.py" --root "$PWD/AniPlayer" --offline
+      - name: Attach the verified image and record to the draft
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh release view "v$VERSION" --json isDraft,targetCommitish | jq -e --arg sha "$GITHUB_SHA" '.isDraft and .targetCommitish == $sha'
+          gh release upload "v$VERSION" "$RUNNER_TEMP/assets/AniPlayer/AniPlayer-linux-$ARCH.tar.gz" "$RUNNER_TEMP/assets/image-$ARCH.json" --clobber
+
+  bundle:
+    name: Package installer
+    needs: images
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: "3.12"
+      - run: python -m pip install 'PyYAML>=6,<7'
+      - name: Build a two-platform installer only for this draft
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh release view "v$VERSION" --json isDraft,targetCommitish | jq -e --arg sha "$GITHUB_SHA" '.isDraft and .targetCommitish == $sha'
+          gh release download "v$VERSION" --pattern 'image-*.json' --dir "$RUNNER_TEMP/assets"
+          python deploy/docker/release.py package --version "$VERSION" --out "$RUNNER_TEMP/assets" --repository "$GITHUB_REPOSITORY"
+          gh release upload "v$VERSION" "$RUNNER_TEMP/assets/AniPlayer-Installer.zip" --clobber

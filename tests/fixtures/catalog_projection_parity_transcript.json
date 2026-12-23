@@ -1,0 +1,4730 @@
+[
+  {
+    "args_after": [
+      [
+        {
+          "airdate": "2026-07-05",
+          "ep": 1,
+          "name": "past",
+          "sort": 1,
+          "type": 0
+        },
+        {
+          "airdate": "2026-07-06",
+          "ep": 2,
+          "name": "today",
+          "sort": 2,
+          "type": 0
+        },
+        {
+          "airdate": "2026-07-07",
+          "ep": 3,
+          "name": "future",
+          "sort": 3,
+          "type": 0
+        },
+        {
+          "airdate": "bad",
+          "ep": 4,
+          "name": "undated",
+          "sort": 4,
+          "type": 0
+        }
+      ]
+    ],
+    "kwargs_after": {},
+    "name": "airdate-full-day-grace",
+    "result": [
+      [
+        1.0
+      ],
+      [
+        2.0,
+        3.0
+      ],
+      [
+        4.0
+      ],
+      {
+        "1.0": {
+          "airdate": "2026-07-05",
+          "ep": 1,
+          "name": "past",
+          "sort": 1,
+          "type": 0
+        },
+        "2.0": {
+          "airdate": "2026-07-06",
+          "ep": 2,
+          "name": "today",
+          "sort": 2,
+          "type": 0
+        },
+        "3.0": {
+          "airdate": "2026-07-07",
+          "ep": 3,
+          "name": "future",
+          "sort": 3,
+          "type": 0
+        },
+        "4.0": {
+          "airdate": "bad",
+          "ep": 4,
+          "name": "undated",
+          "sort": 4,
+          "type": 0
+        }
+      }
+    ]
+  },
+  {
+    "args_after": [
+      [
+        {
+          "airdate": "2026-07-05",
+          "sort": 12.5
+        },
+        {
+          "airdate": "2026-07-05",
+          "sort": 0
+        },
+        {
+          "sort": "bad"
+        },
+        {
+          "airdate": null,
+          "ep": 1
+        }
+      ]
+    ],
+    "kwargs_after": {},
+    "name": "airdate-decimal-and-invalid-number",
+    "result": [
+      [
+        12.5
+      ],
+      [],
+      [
+        1.0
+      ],
+      {
+        "1.0": {
+          "airdate": null,
+          "ep": 1
+        },
+        "12.5": {
+          "airdate": "2026-07-05",
+          "sort": 12.5
+        }
+      }
+    ]
+  },
+  {
+    "args_after": [
+      {
+        "eps": 12,
+        "total_episodes": 13
+      },
+      [
+        {
+          "airdate": "2026-07-05",
+          "ep": 1,
+          "name": "past",
+          "sort": 1,
+          "type": 0
+        },
+        {
+          "airdate": "2026-07-06",
+          "ep": 2,
+          "name": "today",
+          "sort": 2,
+          "type": 0
+        },
+        {
+          "airdate": "2026-07-07",
+          "ep": 3,
+          "name": "future",
+          "sort": 3,
+          "type": 0
+        },
+        {
+          "airdate": "bad",
+          "ep": 4,
+          "name": "undated",
+          "sort": 4,
+          "type": 0
+        }
+      ],
+      [
+        {
+          "airdate": "2026-07-05",
+          "ep": 1,
+          "name": "past",
+          "sort": 1,
+          "type": 0
+        }
+      ]
+    ],
+    "kwargs_after": {},
+    "name": "declared-main-full-count",
+    "result": 12
+  },
+  {
+    "args_after": [
+      {
+        "eps": 0,
+        "total_episodes": 12
+      },
+      [
+        {
+          "airdate": "2026-07-05",
+          "ep": 1,
+          "name": "past",
+          "sort": 1,
+          "type": 0
+        },
+        {
+          "airdate": "2026-07-06",
+          "ep": 2,
+          "name": "today",
+          "sort": 2,
+          "type": 0
+        },
+        {
+          "airdate": "2026-07-07",
+          "ep": 3,
+          "name": "future",
+          "sort": 3,
+          "type": 0
+        },
+        {
+          "airdate": "bad",
+          "ep": 4,
+          "name": "undated",
+          "sort": 4,
+          "type": 0
+        }
+      ],
+      [
+        {
+          "airdate": "2026-07-05",
+          "ep": 1,
+          "name": "past",
+          "sort": 1,
+          "type": 0
+        }
+      ]
+    ],
+    "kwargs_after": {},
+    "name": "declared-total-fallback",
+    "result": 12
+  },
+  {
+    "args_after": [
+      {},
+      [
+        {
+          "airdate": "2026-07-05",
+          "ep": 1,
+          "name": "past",
+          "sort": 1,
+          "type": 0
+        },
+        {
+          "airdate": "2026-07-06",
+          "ep": 2,
+          "name": "today",
+          "sort": 2,
+          "type": 0
+        },
+        {
+          "airdate": "2026-07-07",
+          "ep": 3,
+          "name": "future",
+          "sort": 3,
+          "type": 0
+        },
+        {
+          "airdate": "bad",
+          "ep": 4,
+          "name": "undated",
+          "sort": 4,
+          "type": 0
+        }
+      ],
+      [
+        {
+          "airdate": "2026-07-05",
+          "ep": 1,
+          "name": "past",
+          "sort": 1,
+          "type": 0
+        }
+      ]
+    ],
+    "kwargs_after": {},
+    "name": "listed-fallback",
+    "result": 4
+  },
+  {
+    "args_after": [
+      {},
+      [],
+      [
+        {
+          "airdate": "2026-07-05",
+          "ep": 1,
+          "name": "past",
+          "sort": 1,
+          "type": 0
+        }
+      ]
+    ],
+    "kwargs_after": {},
+    "name": "aired-fallback",
+    "result": 1
+  },
+  {
+    "args_after": [
+      {
+        "eps": -1,
+        "total_episodes": "bad"
+      },
+      [],
+      []
+    ],
+    "kwargs_after": {},
+    "name": "invalid-negative-declarations",
+    "result": 0
+  },
+  {
+    "args_after": [
+      null,
+      [
+        {
+          "airdate": "2026-07-05",
+          "ep": 1,
+          "name": "past",
+          "sort": 1,
+          "type": 0
+        },
+        {
+          "airdate": "2026-07-06",
+          "ep": 2,
+          "name": "today",
+          "sort": 2,
+          "type": 0
+        },
+        {
+          "airdate": "2026-07-07",
+          "ep": 3,
+          "name": "future",
+          "sort": 3,
+          "type": 0
+        },
+        {
+          "airdate": "bad",
+          "ep": 4,
+          "name": "undated",
+          "sort": 4,
+          "type": 0
+        }
+      ],
+      []
+    ],
+    "kwargs_after": {},
+    "name": "not-dict-subject",
+    "result": 4
+  },
+  {
+    "args_after": [],
+    "kwargs_after": {
+      "expected_count": 4,
+      "local": {
+        "files": []
+      },
+      "main_episodes": [
+        {
+          "airdate": "2026-07-05",
+          "ep": 1,
+          "name": "past",
+          "sort": 1,
+          "type": 0
+        },
+        {
+          "airdate": "2026-07-06",
+          "ep": 2,
+          "name": "today",
+          "sort": 2,
+          "type": 0
+        },
+        {
+          "airdate": "2026-07-07",
+          "ep": 3,
+          "name": "future",
+          "sort": 3,
+          "type": 0
+        },
+        {
+          "airdate": "bad",
+          "ep": 4,
+          "name": "undated",
+          "sort": 4,
+          "type": 0
+        }
+      ],
+      "qb_related": [],
+      "related_torrents": [],
+      "rss_sources": []
+    },
+    "name": "missing-upcoming-undated",
+    "result": [
+      [
+        {
+          "ab_rows": 0,
+          "can_retry_download": false,
+          "completed_files": 0,
+          "display_episode": 1.0,
+          "episode": 1.0,
+          "local_files": 0,
+          "official_airdate": "2026-07-05",
+          "official_episode": 1.0,
+          "playable": false,
+          "primary_qb_hash": null,
+          "progress": {
+            "completed_size": 0,
+            "download_speed": 0,
+            "eta_seconds": null,
+            "label": "下载进度: 0.0% · 0 B/s",
+            "percent": 0.0,
+            "ratio": 0.0,
+            "total_size": 0
+          },
+          "qb_tasks": [],
+          "resource_available": false,
+          "retry_source_hash": null,
+          "retry_source_type": null,
+          "retry_source_url": null,
+          "retry_torrent_id": null,
+          "retry_unavailable_reason": "AB 数据库和当前 RSS 中都没有这一集的种子来源",
+          "retry_unavailable_reason_code": "no_source",
+          "rss_collection_sources": 0,
+          "rss_sources": 0,
+          "status": "missing",
+          "status_code": "missing",
+          "status_text": "缺失",
+          "tooltip": "第 1.0 集\n状态: 缺失\n官方放送日: 2026-07-05 · past\n本地目录和 qB 均未发现这一集\nAB 数据库和当前 RSS 中都没有这一集的种子来源",
+          "tooltip_lines": [
+            {
+              "key": "catalog.tooltip.officialAirdateNamed",
+              "params": {
+                "date": "2026-07-05",
+                "name": "past"
+              }
+            },
+            {
+              "key": "catalog.tooltip.notFoundAnywhere",
+              "params": {}
+            },
+            {
+              "key": "catalog.tooltip.retryReason.no_source",
+              "params": {}
+            }
+          ],
+          "torrent_links": [],
+          "upload_expected_size": null,
+          "upload_target_hint": null,
+          "video_files": []
+        },
+        {
+          "ab_rows": 0,
+          "can_retry_download": false,
+          "completed_files": 0,
+          "display_episode": 2.0,
+          "episode": 2.0,
+          "local_files": 0,
+          "official_airdate": "2026-07-06",
+          "official_episode": 2.0,
+          "playable": false,
+          "primary_qb_hash": null,
+          "progress": {
+            "completed_size": 0,
+            "download_speed": 0,
+            "eta_seconds": null,
+            "label": "下载进度: 0.0% · 0 B/s",
+            "percent": 0.0,
+            "ratio": 0.0,
+            "total_size": 0
+          },
+          "qb_tasks": [],
+          "resource_available": false,
+          "retry_source_hash": null,
+          "retry_source_type": null,
+          "retry_source_url": null,
+          "retry_torrent_id": null,
+          "retry_unavailable_reason": null,
+          "retry_unavailable_reason_code": null,
+          "rss_collection_sources": 0,
+          "rss_sources": 0,
+          "status": "upcoming",
+          "status_code": "not_aired",
+          "status_text": "未放送",
+          "tooltip": "第 2.0 集\n状态: 未放送\n官方放送日: 2026-07-06 · today\n本地目录和 qB 均未发现这一集",
+          "tooltip_lines": [
+            {
+              "key": "catalog.tooltip.officialAirdateNamed",
+              "params": {
+                "date": "2026-07-06",
+                "name": "today"
+              }
+            },
+            {
+              "key": "catalog.tooltip.notFoundAnywhere",
+              "params": {}
+            }
+          ],
+          "torrent_links": [],
+          "upload_expected_size": null,
+          "upload_target_hint": null,
+          "video_files": []
+        },
+        {
+          "ab_rows": 0,
+          "can_retry_download": false,
+          "completed_files": 0,
+          "display_episode": 3.0,
+          "episode": 3.0,
+          "local_files": 0,
+          "official_airdate": "2026-07-07",
+          "official_episode": 3.0,
+          "playable": false,
+          "primary_qb_hash": null,
+          "progress": {
+            "completed_size": 0,
+            "download_speed": 0,
+            "eta_seconds": null,
+            "label": "下载进度: 0.0% · 0 B/s",
+            "percent": 0.0,
+            "ratio": 0.0,
+            "total_size": 0
+          },
+          "qb_tasks": [],
+          "resource_available": false,
+          "retry_source_hash": null,
+          "retry_source_type": null,
+          "retry_source_url": null,
+          "retry_torrent_id": null,
+          "retry_unavailable_reason": null,
+          "retry_unavailable_reason_code": null,
+          "rss_collection_sources": 0,
+          "rss_sources": 0,
+          "status": "upcoming",
+          "status_code": "not_aired",
+          "status_text": "未放送",
+          "tooltip": "第 3.0 集\n状态: 未放送\n官方放送日: 2026-07-07 · future\n本地目录和 qB 均未发现这一集",
+          "tooltip_lines": [
+            {
+              "key": "catalog.tooltip.officialAirdateNamed",
+              "params": {
+                "date": "2026-07-07",
+                "name": "future"
+              }
+            },
+            {
+              "key": "catalog.tooltip.notFoundAnywhere",
+              "params": {}
+            }
+          ],
+          "torrent_links": [],
+          "upload_expected_size": null,
+          "upload_target_hint": null,
+          "video_files": []
+        },
+        {
+          "ab_rows": 0,
+          "can_retry_download": false,
+          "completed_files": 0,
+          "display_episode": 4.0,
+          "episode": 4.0,
+          "local_files": 0,
+          "official_airdate": "bad",
+          "official_episode": 4.0,
+          "playable": false,
+          "primary_qb_hash": null,
+          "progress": {
+            "completed_size": 0,
+            "download_speed": 0,
+            "eta_seconds": null,
+            "label": "下载进度: 0.0% · 0 B/s",
+            "percent": 0.0,
+            "ratio": 0.0,
+            "total_size": 0
+          },
+          "qb_tasks": [],
+          "resource_available": false,
+          "retry_source_hash": null,
+          "retry_source_type": null,
+          "retry_source_url": null,
+          "retry_torrent_id": null,
+          "retry_unavailable_reason": null,
+          "retry_unavailable_reason_code": null,
+          "rss_collection_sources": 0,
+          "rss_sources": 0,
+          "status": "upcoming",
+          "status_code": "unconfirmed_air",
+          "status_text": "未确认放送",
+          "tooltip": "第 4.0 集\n状态: 未确认放送\n官方放送日: bad · undated\n本地目录和 qB 均未发现这一集",
+          "tooltip_lines": [
+            {
+              "key": "catalog.tooltip.officialAirdateNamed",
+              "params": {
+                "date": "bad",
+                "name": "undated"
+              }
+            },
+            {
+              "key": "catalog.tooltip.notFoundAnywhere",
+              "params": {}
+            }
+          ],
+          "torrent_links": [],
+          "upload_expected_size": null,
+          "upload_target_hint": null,
+          "video_files": []
+        }
+      ],
+      {
+        "display_mode": "season",
+        "episode_aliases": {},
+        "global": false,
+        "known_max": null,
+        "known_min": null,
+        "mode": "official",
+        "official_episode_count": 4.0,
+        "season": null,
+        "season_episode_count": 4,
+        "tracked_count": 0
+      }
+    ]
+  },
+  {
+    "args_after": [],
+    "kwargs_after": {
+      "expected_count": 0,
+      "local": {
+        "files": []
+      },
+      "main_episodes": [],
+      "qb_related": [],
+      "related_torrents": [],
+      "rss_sources": []
+    },
+    "name": "empty-no-official",
+    "result": [
+      [],
+      {
+        "display_mode": "unresolved",
+        "episode_aliases": {},
+        "global": false,
+        "known_max": null,
+        "known_min": null,
+        "mode": "official",
+        "official_episode_count": 0,
+        "season": null,
+        "season_episode_count": 0,
+        "tracked_count": 0
+      }
+    ]
+  },
+  {
+    "args_after": [],
+    "kwargs_after": {
+      "expected_count": 4,
+      "local": {
+        "files": []
+      },
+      "main_episodes": [
+        {
+          "airdate": "2026-07-05",
+          "ep": 1,
+          "name": "past",
+          "sort": 1,
+          "type": 0
+        },
+        {
+          "airdate": "2026-07-06",
+          "ep": 2,
+          "name": "today",
+          "sort": 2,
+          "type": 0
+        },
+        {
+          "airdate": "2026-07-07",
+          "ep": 3,
+          "name": "future",
+          "sort": 3,
+          "type": 0
+        },
+        {
+          "airdate": "bad",
+          "ep": 4,
+          "name": "undated",
+          "sort": 4,
+          "type": 0
+        }
+      ],
+      "qb_related": [],
+      "related_torrents": [],
+      "rss_collection_sources": [
+        {
+          "episode_end": 4,
+          "episode_start": 1,
+          "name": "Show 01-04",
+          "source_type": "rss",
+          "url": "https://example.invalid/batch.torrent"
+        }
+      ],
+      "rss_sources": []
+    },
+    "name": "collection-range",
+    "result": [
+      [
+        {
+          "ab_rows": 0,
+          "can_retry_download": false,
+          "completed_files": 0,
+          "display_episode": 1.0,
+          "episode": 1.0,
+          "local_files": 0,
+          "official_airdate": "2026-07-05",
+          "official_episode": 1.0,
+          "playable": false,
+          "primary_qb_hash": null,
+          "progress": {
+            "completed_size": 0,
+            "download_speed": 0,
+            "eta_seconds": null,
+            "label": "下载进度: 0.0% · 0 B/s",
+            "percent": 0.0,
+            "ratio": 0.0,
+            "total_size": 0
+          },
+          "qb_tasks": [],
+          "resource_available": false,
+          "retry_source_hash": null,
+          "retry_source_type": null,
+          "retry_source_url": null,
+          "retry_torrent_id": null,
+          "retry_unavailable_reason": "当前 RSS 有覆盖这一集的合集，但为避免误下整季，合集不会绑定到单集重下按钮",
+          "retry_unavailable_reason_code": "collection_covered",
+          "rss_collection_sources": 1,
+          "rss_sources": 0,
+          "status": "missing",
+          "status_code": "missing",
+          "status_text": "缺失",
+          "tooltip": "第 1.0 集\n状态: 缺失\n官方放送日: 2026-07-05 · past\n本地目录和 qB 均未发现这一集\n当前 RSS 有覆盖这一集的合集，但为避免误下整季，合集不会绑定到单集重下按钮",
+          "tooltip_lines": [
+            {
+              "key": "catalog.tooltip.officialAirdateNamed",
+              "params": {
+                "date": "2026-07-05",
+                "name": "past"
+              }
+            },
+            {
+              "key": "catalog.tooltip.notFoundAnywhere",
+              "params": {}
+            },
+            {
+              "key": "catalog.tooltip.retryReason.collection_covered",
+              "params": {}
+            }
+          ],
+          "torrent_links": [],
+          "upload_expected_size": null,
+          "upload_target_hint": null,
+          "video_files": []
+        },
+        {
+          "ab_rows": 0,
+          "can_retry_download": false,
+          "completed_files": 0,
+          "display_episode": 2.0,
+          "episode": 2.0,
+          "local_files": 0,
+          "official_airdate": "2026-07-06",
+          "official_episode": 2.0,
+          "playable": false,
+          "primary_qb_hash": null,
+          "progress": {
+            "completed_size": 0,
+            "download_speed": 0,
+            "eta_seconds": null,
+            "label": "下载进度: 0.0% · 0 B/s",
+            "percent": 0.0,
+            "ratio": 0.0,
+            "total_size": 0
+          },
+          "qb_tasks": [],
+          "resource_available": false,
+          "retry_source_hash": null,
+          "retry_source_type": null,
+          "retry_source_url": null,
+          "retry_torrent_id": null,
+          "retry_unavailable_reason": null,
+          "retry_unavailable_reason_code": null,
+          "rss_collection_sources": 1,
+          "rss_sources": 0,
+          "status": "upcoming",
+          "status_code": "not_aired",
+          "status_text": "未放送",
+          "tooltip": "第 2.0 集\n状态: 未放送\n官方放送日: 2026-07-06 · today\n本地目录和 qB 均未发现这一集",
+          "tooltip_lines": [
+            {
+              "key": "catalog.tooltip.officialAirdateNamed",
+              "params": {
+                "date": "2026-07-06",
+                "name": "today"
+              }
+            },
+            {
+              "key": "catalog.tooltip.notFoundAnywhere",
+              "params": {}
+            }
+          ],
+          "torrent_links": [],
+          "upload_expected_size": null,
+          "upload_target_hint": null,
+          "video_files": []
+        },
+        {
+          "ab_rows": 0,
+          "can_retry_download": false,
+          "completed_files": 0,
+          "display_episode": 3.0,
+          "episode": 3.0,
+          "local_files": 0,
+          "official_airdate": "2026-07-07",
+          "official_episode": 3.0,
+          "playable": false,
+          "primary_qb_hash": null,
+          "progress": {
+            "completed_size": 0,
+            "download_speed": 0,
+            "eta_seconds": null,
+            "label": "下载进度: 0.0% · 0 B/s",
+            "percent": 0.0,
+            "ratio": 0.0,
+            "total_size": 0
+          },
+          "qb_tasks": [],
+          "resource_available": false,
+          "retry_source_hash": null,
+          "retry_source_type": null,
+          "retry_source_url": null,
+          "retry_torrent_id": null,
+          "retry_unavailable_reason": null,
+          "retry_unavailable_reason_code": null,
+          "rss_collection_sources": 1,
+          "rss_sources": 0,
+          "status": "upcoming",
+          "status_code": "not_aired",
+          "status_text": "未放送",
+          "tooltip": "第 3.0 集\n状态: 未放送\n官方放送日: 2026-07-07 · future\n本地目录和 qB 均未发现这一集",
+          "tooltip_lines": [
+            {
+              "key": "catalog.tooltip.officialAirdateNamed",
+              "params": {
+                "date": "2026-07-07",
+                "name": "future"
+              }
+            },
+            {
+              "key": "catalog.tooltip.notFoundAnywhere",
+              "params": {}
+            }
+          ],
+          "torrent_links": [],
+          "upload_expected_size": null,
+          "upload_target_hint": null,
+          "video_files": []
+        },
+        {
+          "ab_rows": 0,
+          "can_retry_download": false,
+          "completed_files": 0,
+          "display_episode": 4.0,
+          "episode": 4.0,
+          "local_files": 0,
+          "official_airdate": "bad",
+          "official_episode": 4.0,
+          "playable": false,
+          "primary_qb_hash": null,
+          "progress": {
+            "completed_size": 0,
+            "download_speed": 0,
+            "eta_seconds": null,
+            "label": "下载进度: 0.0% · 0 B/s",
+            "percent": 0.0,
+            "ratio": 0.0,
+            "total_size": 0
+          },
+          "qb_tasks": [],
+          "resource_available": false,
+          "retry_source_hash": null,
+          "retry_source_type": null,
+          "retry_source_url": null,
+          "retry_torrent_id": null,
+          "retry_unavailable_reason": null,
+          "retry_unavailable_reason_code": null,
+          "rss_collection_sources": 1,
+          "rss_sources": 0,
+          "status": "upcoming",
+          "status_code": "unconfirmed_air",
+          "status_text": "未确认放送",
+          "tooltip": "第 4.0 集\n状态: 未确认放送\n官方放送日: bad · undated\n本地目录和 qB 均未发现这一集",
+          "tooltip_lines": [
+            {
+              "key": "catalog.tooltip.officialAirdateNamed",
+              "params": {
+                "date": "bad",
+                "name": "undated"
+              }
+            },
+            {
+              "key": "catalog.tooltip.notFoundAnywhere",
+              "params": {}
+            }
+          ],
+          "torrent_links": [],
+          "upload_expected_size": null,
+          "upload_target_hint": null,
+          "video_files": []
+        }
+      ],
+      {
+        "display_mode": "season",
+        "episode_aliases": {},
+        "global": false,
+        "known_max": 4,
+        "known_min": 1,
+        "mode": "official",
+        "official_episode_count": 4.0,
+        "season": null,
+        "season_episode_count": 4,
+        "tracked_count": 4
+      }
+    ]
+  },
+  {
+    "args_after": [],
+    "kwargs_after": {
+      "expected_count": 4,
+      "local": {
+        "files": []
+      },
+      "main_episodes": [
+        {
+          "airdate": "2026-07-05",
+          "ep": 1,
+          "name": "past",
+          "sort": 1,
+          "type": 0
+        },
+        {
+          "airdate": "2026-07-06",
+          "ep": 2,
+          "name": "today",
+          "sort": 2,
+          "type": 0
+        },
+        {
+          "airdate": "2026-07-07",
+          "ep": 3,
+          "name": "future",
+          "sort": 3,
+          "type": 0
+        },
+        {
+          "airdate": "bad",
+          "ep": 4,
+          "name": "undated",
+          "sort": 4,
+          "type": 0
+        }
+      ],
+      "qb_related": [],
+      "related_torrents": [],
+      "rss_collection_sources": [
+        {
+          "episode_end": 202,
+          "episode_start": 1
+        }
+      ],
+      "rss_sources": []
+    },
+    "name": "invalid-collection-range",
+    "result": [
+      [
+        {
+          "ab_rows": 0,
+          "can_retry_download": false,
+          "completed_files": 0,
+          "display_episode": 1.0,
+          "episode": 1.0,
+          "local_files": 0,
+          "official_airdate": "2026-07-05",
+          "official_episode": 1.0,
+          "playable": false,
+          "primary_qb_hash": null,
+          "progress": {
+            "completed_size": 0,
+            "download_speed": 0,
+            "eta_seconds": null,
+            "label": "下载进度: 0.0% · 0 B/s",
+            "percent": 0.0,
+            "ratio": 0.0,
+            "total_size": 0
+          },
+          "qb_tasks": [],
+          "resource_available": false,
+          "retry_source_hash": null,
+          "retry_source_type": null,
+          "retry_source_url": null,
+          "retry_torrent_id": null,
+          "retry_unavailable_reason": "AB 数据库和当前 RSS 中都没有这一集的种子来源",
+          "retry_unavailable_reason_code": "no_source",
+          "rss_collection_sources": 0,
+          "rss_sources": 0,
+          "status": "missing",
+          "status_code": "missing",
+          "status_text": "缺失",
+          "tooltip": "第 1.0 集\n状态: 缺失\n官方放送日: 2026-07-05 · past\n本地目录和 qB 均未发现这一集\nAB 数据库和当前 RSS 中都没有这一集的种子来源",
+          "tooltip_lines": [
+            {
+              "key": "catalog.tooltip.officialAirdateNamed",
+              "params": {
+                "date": "2026-07-05",
+                "name": "past"
+              }
+            },
+            {
+              "key": "catalog.tooltip.notFoundAnywhere",
+              "params": {}
+            },
+            {
+              "key": "catalog.tooltip.retryReason.no_source",
+              "params": {}
+            }
+          ],
+          "torrent_links": [],
+          "upload_expected_size": null,
+          "upload_target_hint": null,
+          "video_files": []
+        },
+        {
+          "ab_rows": 0,
+          "can_retry_download": false,
+          "completed_files": 0,
+          "display_episode": 2.0,
+          "episode": 2.0,
+          "local_files": 0,
+          "official_airdate": "2026-07-06",
+          "official_episode": 2.0,
+          "playable": false,
+          "primary_qb_hash": null,
+          "progress": {
+            "completed_size": 0,
+            "download_speed": 0,
+            "eta_seconds": null,
+            "label": "下载进度: 0.0% · 0 B/s",
+            "percent": 0.0,
+            "ratio": 0.0,
+            "total_size": 0
+          },
+          "qb_tasks": [],
+          "resource_available": false,
+          "retry_source_hash": null,
+          "retry_source_type": null,
+          "retry_source_url": null,
+          "retry_torrent_id": null,
+          "retry_unavailable_reason": null,
+          "retry_unavailable_reason_code": null,
+          "rss_collection_sources": 0,
+          "rss_sources": 0,
+          "status": "upcoming",
+          "status_code": "not_aired",
+          "status_text": "未放送",
+          "tooltip": "第 2.0 集\n状态: 未放送\n官方放送日: 2026-07-06 · today\n本地目录和 qB 均未发现这一集",
+          "tooltip_lines": [
+            {
+              "key": "catalog.tooltip.officialAirdateNamed",
+              "params": {
+                "date": "2026-07-06",
+                "name": "today"
+              }
+            },
+            {
+              "key": "catalog.tooltip.notFoundAnywhere",
+              "params": {}
+            }
+          ],
+          "torrent_links": [],
+          "upload_expected_size": null,
+          "upload_target_hint": null,
+          "video_files": []
+        },
+        {
+          "ab_rows": 0,
+          "can_retry_download": false,
+          "completed_files": 0,
+          "display_episode": 3.0,
+          "episode": 3.0,
+          "local_files": 0,
+          "official_airdate": "2026-07-07",
+          "official_episode": 3.0,
+          "playable": false,
+          "primary_qb_hash": null,
+          "progress": {
+            "completed_size": 0,
+            "download_speed": 0,
+            "eta_seconds": null,
+            "label": "下载进度: 0.0% · 0 B/s",
+            "percent": 0.0,
+            "ratio": 0.0,
+            "total_size": 0
+          },
+          "qb_tasks": [],
+          "resource_available": false,
+          "retry_source_hash": null,
+          "retry_source_type": null,
+          "retry_source_url": null,
+          "retry_torrent_id": null,
+          "retry_unavailable_reason": null,
+          "retry_unavailable_reason_code": null,
+          "rss_collection_sources": 0,
+          "rss_sources": 0,
+          "status": "upcoming",
+          "status_code": "not_aired",
+          "status_text": "未放送",
+          "tooltip": "第 3.0 集\n状态: 未放送\n官方放送日: 2026-07-07 · future\n本地目录和 qB 均未发现这一集",
+          "tooltip_lines": [
+            {
+              "key": "catalog.tooltip.officialAirdateNamed",
+              "params": {
+                "date": "2026-07-07",
+                "name": "future"
+              }
+            },
+            {
+              "key": "catalog.tooltip.notFoundAnywhere",
+              "params": {}
+            }
+          ],
+          "torrent_links": [],
+          "upload_expected_size": null,
+          "upload_target_hint": null,
+          "video_files": []
+        },
+        {
+          "ab_rows": 0,
+          "can_retry_download": false,
+          "completed_files": 0,
+          "display_episode": 4.0,
+          "episode": 4.0,
+          "local_files": 0,
+          "official_airdate": "bad",
+          "official_episode": 4.0,
+          "playable": false,
+          "primary_qb_hash": null,
+          "progress": {
+            "completed_size": 0,
+            "download_speed": 0,
+            "eta_seconds": null,
+            "label": "下载进度: 0.0% · 0 B/s",
+            "percent": 0.0,
+            "ratio": 0.0,
+            "total_size": 0
+          },
+          "qb_tasks": [],
+          "resource_available": false,
+          "retry_source_hash": null,
+          "retry_source_type": null,
+          "retry_source_url": null,
+          "retry_torrent_id": null,
+          "retry_unavailable_reason": null,
+          "retry_unavailable_reason_code": null,
+          "rss_collection_sources": 0,
+          "rss_sources": 0,
+          "status": "upcoming",
+          "status_code": "unconfirmed_air",
+          "status_text": "未确认放送",
+          "tooltip": "第 4.0 集\n状态: 未确认放送\n官方放送日: bad · undated\n本地目录和 qB 均未发现这一集",
+          "tooltip_lines": [
+            {
+              "key": "catalog.tooltip.officialAirdateNamed",
+              "params": {
+                "date": "bad",
+                "name": "undated"
+              }
+            },
+            {
+              "key": "catalog.tooltip.notFoundAnywhere",
+              "params": {}
+            }
+          ],
+          "torrent_links": [],
+          "upload_expected_size": null,
+          "upload_target_hint": null,
+          "video_files": []
+        }
+      ],
+      {
+        "display_mode": "season",
+        "episode_aliases": {},
+        "global": false,
+        "known_max": null,
+        "known_min": null,
+        "mode": "official",
+        "official_episode_count": 4.0,
+        "season": null,
+        "season_episode_count": 4,
+        "tracked_count": 0
+      }
+    ]
+  },
+  {
+    "args_after": [],
+    "kwargs_after": {
+      "expected_count": 4,
+      "local": {
+        "files": []
+      },
+      "main_episodes": [
+        {
+          "airdate": "2026-07-05",
+          "ep": 1,
+          "name": "past",
+          "sort": 1,
+          "type": 0
+        },
+        {
+          "airdate": "2026-07-06",
+          "ep": 2,
+          "name": "today",
+          "sort": 2,
+          "type": 0
+        },
+        {
+          "airdate": "2026-07-07",
+          "ep": 3,
+          "name": "future",
+          "sort": 3,
+          "type": 0
+        },
+        {
+          "airdate": "bad",
+          "ep": 4,
+          "name": "undated",
+          "sort": 4,
+          "type": 0
+        }
+      ],
+      "qb_related": [],
+      "related_torrents": [],
+      "rss_sources": [
+        {
+          "episode": 2,
+          "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "name": "Show - 02",
+          "source_type": "rss",
+          "url": "https://example.invalid/2.torrent"
+        }
+      ]
+    },
+    "name": "early-rss-retains-grace",
+    "result": [
+      [
+        {
+          "ab_rows": 0,
+          "can_retry_download": false,
+          "completed_files": 0,
+          "display_episode": 1.0,
+          "episode": 1.0,
+          "local_files": 0,
+          "official_airdate": "2026-07-05",
+          "official_episode": 1.0,
+          "playable": false,
+          "primary_qb_hash": null,
+          "progress": {
+            "completed_size": 0,
+            "download_speed": 0,
+            "eta_seconds": null,
+            "label": "下载进度: 0.0% · 0 B/s",
+            "percent": 0.0,
+            "ratio": 0.0,
+            "total_size": 0
+          },
+          "qb_tasks": [],
+          "resource_available": false,
+          "retry_source_hash": null,
+          "retry_source_type": null,
+          "retry_source_url": null,
+          "retry_torrent_id": null,
+          "retry_unavailable_reason": "AB 数据库和当前 RSS 中都没有这一集的种子来源",
+          "retry_unavailable_reason_code": "no_source",
+          "rss_collection_sources": 0,
+          "rss_sources": 0,
+          "status": "missing",
+          "status_code": "missing",
+          "status_text": "缺失",
+          "tooltip": "第 1.0 集\n状态: 缺失\n官方放送日: 2026-07-05 · past\n本地目录和 qB 均未发现这一集\nAB 数据库和当前 RSS 中都没有这一集的种子来源",
+          "tooltip_lines": [
+            {
+              "key": "catalog.tooltip.officialAirdateNamed",
+              "params": {
+                "date": "2026-07-05",
+                "name": "past"
+              }
+            },
+            {
+              "key": "catalog.tooltip.notFoundAnywhere",
+              "params": {}
+            },
+            {
+              "key": "catalog.tooltip.retryReason.no_source",
+              "params": {}
+            }
+          ],
+          "torrent_links": [],
+          "upload_expected_size": null,
+          "upload_target_hint": null,
+          "video_files": []
+        },
+        {
+          "ab_rows": 0,
+          "can_retry_download": false,
+          "completed_files": 0,
+          "display_episode": 2.0,
+          "episode": 2.0,
+          "local_files": 0,
+          "official_airdate": "2026-07-06",
+          "official_episode": 2.0,
+          "playable": false,
+          "primary_qb_hash": null,
+          "progress": {
+            "completed_size": 0,
+            "download_speed": 0,
+            "eta_seconds": null,
+            "label": "下载进度: 0.0% · 0 B/s",
+            "percent": 0.0,
+            "ratio": 0.0,
+            "total_size": 0
+          },
+          "qb_tasks": [],
+          "resource_available": true,
+          "retry_source_hash": null,
+          "retry_source_type": null,
+          "retry_source_url": null,
+          "retry_torrent_id": null,
+          "retry_unavailable_reason": null,
+          "retry_unavailable_reason_code": null,
+          "rss_collection_sources": 0,
+          "rss_sources": 1,
+          "status": "upcoming",
+          "status_code": "not_aired",
+          "status_text": "未放送",
+          "tooltip": "第 2.0 集\n状态: 未放送\n官方放送日: 2026-07-06 · today\n本地目录和 qB 均未发现这一集",
+          "tooltip_lines": [
+            {
+              "key": "catalog.tooltip.officialAirdateNamed",
+              "params": {
+                "date": "2026-07-06",
+                "name": "today"
+              }
+            },
+            {
+              "key": "catalog.tooltip.notFoundAnywhere",
+              "params": {}
+            }
+          ],
+          "torrent_links": [
+            {
+              "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "id": null,
+              "magnet": "magnet:?xt=urn:btih:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&dn=Show+-+02&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce&tr=udp://tracker.dler.org:6969/announce",
+              "name": "Show - 02",
+              "source_type": "rss",
+              "torrent_id": null,
+              "url": "https://example.invalid/2.torrent"
+            }
+          ],
+          "upload_expected_size": null,
+          "upload_target_hint": null,
+          "video_files": []
+        },
+        {
+          "ab_rows": 0,
+          "can_retry_download": false,
+          "completed_files": 0,
+          "display_episode": 3.0,
+          "episode": 3.0,
+          "local_files": 0,
+          "official_airdate": "2026-07-07",
+          "official_episode": 3.0,
+          "playable": false,
+          "primary_qb_hash": null,
+          "progress": {
+            "completed_size": 0,
+            "download_speed": 0,
+            "eta_seconds": null,
+            "label": "下载进度: 0.0% · 0 B/s",
+            "percent": 0.0,
+            "ratio": 0.0,
+            "total_size": 0
+          },
+          "qb_tasks": [],
+          "resource_available": false,
+          "retry_source_hash": null,
+          "retry_source_type": null,
+          "retry_source_url": null,
+          "retry_torrent_id": null,
+          "retry_unavailable_reason": null,
+          "retry_unavailable_reason_code": null,
+          "rss_collection_sources": 0,
+          "rss_sources": 0,
+          "status": "upcoming",
+          "status_code": "not_aired",
+          "status_text": "未放送",
+          "tooltip": "第 3.0 集\n状态: 未放送\n官方放送日: 2026-07-07 · future\n本地目录和 qB 均未发现这一集",
+          "tooltip_lines": [
+            {
+              "key": "catalog.tooltip.officialAirdateNamed",
+              "params": {
+                "date": "2026-07-07",
+                "name": "future"
+              }
+            },
+            {
+              "key": "catalog.tooltip.notFoundAnywhere",
+              "params": {}
+            }
+          ],
+          "torrent_links": [],
+          "upload_expected_size": null,
+          "upload_target_hint": null,
+          "video_files": []
+        },
+        {
+          "ab_rows": 0,
+          "can_retry_download": false,
+          "completed_files": 0,
+          "display_episode": 4.0,
+          "episode": 4.0,
+          "local_files": 0,
+          "official_airdate": "bad",
+          "official_episode": 4.0,
+          "playable": false,
+          "primary_qb_hash": null,
+          "progress": {
+            "completed_size": 0,
+            "download_speed": 0,
+            "eta_seconds": null,
+            "label": "下载进度: 0.0% · 0 B/s",
+            "percent": 0.0,
+            "ratio": 0.0,
+            "total_size": 0
+          },
+          "qb_tasks": [],
+          "resource_available": false,
+          "retry_source_hash": null,
+          "retry_source_type": null,
+          "retry_source_url": null,
+          "retry_torrent_id": null,
+          "retry_unavailable_reason": null,
+          "retry_unavailable_reason_code": null,
+          "rss_collection_sources": 0,
+          "rss_sources": 0,
+          "status": "upcoming",
+          "status_code": "unconfirmed_air",
+          "status_text": "未确认放送",
+          "tooltip": "第 4.0 集\n状态: 未确认放送\n官方放送日: bad · undated\n本地目录和 qB 均未发现这一集",
+          "tooltip_lines": [
+            {
+              "key": "catalog.tooltip.officialAirdateNamed",
+              "params": {
+                "date": "bad",
+                "name": "undated"
+              }
+            },
+            {
+              "key": "catalog.tooltip.notFoundAnywhere",
+              "params": {}
+            }
+          ],
+          "torrent_links": [],
+          "upload_expected_size": null,
+          "upload_target_hint": null,
+          "video_files": []
+        }
+      ],
+      {
+        "display_mode": "season",
+        "episode_aliases": {},
+        "global": false,
+        "known_max": 2.0,
+        "known_min": 2.0,
+        "mode": "official",
+        "official_episode_count": 4.0,
+        "season": null,
+        "season_episode_count": 4,
+        "tracked_count": 1
+      }
+    ]
+  },
+  {
+    "args_after": [],
+    "kwargs_after": {
+      "expected_count": 4,
+      "local": {
+        "files": [
+          {
+            "completed": true,
+            "episode": 1,
+            "kind": "video",
+            "name": "Show S01E01.mkv",
+            "size": 300000000
+          }
+        ]
+      },
+      "main_episodes": [
+        {
+          "airdate": "2026-07-05",
+          "ep": 1,
+          "name": "past",
+          "sort": 1,
+          "type": 0
+        },
+        {
+          "airdate": "2026-07-06",
+          "ep": 2,
+          "name": "today",
+          "sort": 2,
+          "type": 0
+        },
+        {
+          "airdate": "2026-07-07",
+          "ep": 3,
+          "name": "future",
+          "sort": 3,
+          "type": 0
+        },
+        {
+          "airdate": "bad",
+          "ep": 4,
+          "name": "undated",
+          "sort": 4,
+          "type": 0
+        }
+      ],
+      "qb_related": [
+        {
+          "completed": 150000000,
+          "dlspeed": 1000,
+          "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "name": "Show S01E01.mkv",
+          "progress": 0.5,
+          "size": 300000000,
+          "state": "downloading"
+        }
+      ],
+      "related_torrents": [],
+      "rss_sources": []
+    },
+    "name": "completed-local-vs-stale-qb",
+    "result": [
+      [
+        {
+          "ab_rows": 0,
+          "can_retry_download": false,
+          "completed_files": 1,
+          "display_episode": 1.0,
+          "episode": 1.0,
+          "local_files": 1,
+          "official_airdate": "2026-07-05",
+          "official_episode": 1.0,
+          "playable": true,
+          "primary_qb_hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "progress": {
+            "completed_size": 300000000,
+            "download_speed": 0,
+            "eta_seconds": null,
+            "label": "下载进度: 100.0% · 286 MB / 286 MB · 0 B/s",
+            "percent": 100.0,
+            "ratio": 1.0,
+            "total_size": 300000000
+          },
+          "qb_tasks": [
+            {
+              "added_on": null,
+              "availability": null,
+              "completed": 150000000,
+              "content_path": null,
+              "dlspeed": 1000,
+              "file_index": null,
+              "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "name": "Show S01E01.mkv",
+              "num_leechs": null,
+              "num_seeds": null,
+              "parent_name": null,
+              "priority": null,
+              "progress": 0.5,
+              "save_path": null,
+              "size": 300000000,
+              "state": "downloading"
+            }
+          ],
+          "resource_available": false,
+          "retry_source_hash": null,
+          "retry_source_type": null,
+          "retry_source_url": null,
+          "retry_torrent_id": null,
+          "retry_unavailable_reason": null,
+          "retry_unavailable_reason_code": null,
+          "rss_collection_sources": 0,
+          "rss_sources": 0,
+          "status": "complete",
+          "status_code": "downloaded",
+          "status_text": "已下载",
+          "tooltip": "第 1.0 集\n状态: 已下载\n官方放送日: 2026-07-05 · past\n落盘: None (286.1 MB)\nqB: downloading 50.0% 1000 B/s Seeds 0 Peers 0 - Show S01E01.mkv",
+          "tooltip_lines": [
+            {
+              "key": "catalog.tooltip.officialAirdateNamed",
+              "params": {
+                "date": "2026-07-05",
+                "name": "past"
+              }
+            },
+            {
+              "key": "catalog.tooltip.landed",
+              "params": {
+                "path": "",
+                "size": "286.1"
+              }
+            },
+            {
+              "key": "catalog.tooltip.qbTask",
+              "params": {
+                "name": "Show S01E01.mkv",
+                "peers": 0,
+                "progress": "50.0",
+                "seeds": 0,
+                "speed": "1000 B/s",
+                "state": "downloading"
+              }
+            }
+          ],
+          "torrent_links": [],
+          "upload_expected_size": 300000000,
+          "upload_target_hint": null,
+          "video_files": [
+            {
+              "index": 0,
+              "manual_upload": false,
+              "name": "Show S01E01.mkv",
+              "relative": "",
+              "size": 300000000
+            }
+          ]
+        },
+        {
+          "ab_rows": 0,
+          "can_retry_download": false,
+          "completed_files": 0,
+          "display_episode": 2.0,
+          "episode": 2.0,
+          "local_files": 0,
+          "official_airdate": "2026-07-06",
+          "official_episode": 2.0,
+          "playable": false,
+          "primary_qb_hash": null,
+          "progress": {
+            "completed_size": 0,
+            "download_speed": 0,
+            "eta_seconds": null,
+            "label": "下载进度: 0.0% · 0 B/s",
+            "percent": 0.0,
+            "ratio": 0.0,
+            "total_size": 0
+          },
+          "qb_tasks": [],
+          "resource_available": false,
+          "retry_source_hash": null,
+          "retry_source_type": null,
+          "retry_source_url": null,
+          "retry_torrent_id": null,
+          "retry_unavailable_reason": null,
+          "retry_unavailable_reason_code": null,
+          "rss_collection_sources": 0,
+          "rss_sources": 0,
+          "status": "upcoming",
+          "status_code": "not_aired",
+          "status_text": "未放送",
+          "tooltip": "第 2.0 集\n状态: 未放送\n官方放送日: 2026-07-06 · today\n本地目录和 qB 均未发现这一集",
+          "tooltip_lines": [
+            {
+              "key": "catalog.tooltip.officialAirdateNamed",
+              "params": {
+                "date": "2026-07-06",
+                "name": "today"
+              }
+            },
+            {
+              "key": "catalog.tooltip.notFoundAnywhere",
+              "params": {}
+            }
+          ],
+          "torrent_links": [],
+          "upload_expected_size": null,
+          "upload_target_hint": null,
+          "video_files": []
+        },
+        {
+          "ab_rows": 0,
+          "can_retry_download": false,
+          "completed_files": 0,
+          "display_episode": 3.0,
+          "episode": 3.0,
+          "local_files": 0,
+          "official_airdate": "2026-07-07",
+          "official_episode": 3.0,
+          "playable": false,
+          "primary_qb_hash": null,
+          "progress": {
+            "completed_size": 0,
+            "download_speed": 0,
+            "eta_seconds": null,
+            "label": "下载进度: 0.0% · 0 B/s",
+            "percent": 0.0,
+            "ratio": 0.0,
+            "total_size": 0
+          },
+          "qb_tasks": [],
+          "resource_available": false,
+          "retry_source_hash": null,
+          "retry_source_type": null,
+          "retry_source_url": null,
+          "retry_torrent_id": null,
+          "retry_unavailable_reason": null,
+          "retry_unavailable_reason_code": null,
+          "rss_collection_sources": 0,
+          "rss_sources": 0,
+          "status": "upcoming",
+          "status_code": "not_aired",
+          "status_text": "未放送",
+          "tooltip": "第 3.0 集\n状态: 未放送\n官方放送日: 2026-07-07 · future\n本地目录和 qB 均未发现这一集",
+          "tooltip_lines": [
+            {
+              "key": "catalog.tooltip.officialAirdateNamed",
+              "params": {
+                "date": "2026-07-07",
+                "name": "future"
+              }
+            },
+            {
+              "key": "catalog.tooltip.notFoundAnywhere",
+              "params": {}
+            }
+          ],
+          "torrent_links": [],
+          "upload_expected_size": null,
+          "upload_target_hint": null,
+          "video_files": []
+        },
+        {
+          "ab_rows": 0,
+          "can_retry_download": false,
+          "completed_files": 0,
+          "display_episode": 4.0,
+          "episode": 4.0,
+          "local_files": 0,
+          "official_airdate": "bad",
+          "official_episode": 4.0,
+          "playable": false,
+          "primary_qb_hash": null,
+          "progress": {
+            "completed_size": 0,
+            "download_speed": 0,
+            "eta_seconds": null,
+            "label": "下载进度: 0.0% · 0 B/s",
+            "percent": 0.0,
+            "ratio": 0.0,
+            "total_size": 0
+          },
+          "qb_tasks": [],
+          "resource_available": false,
+          "retry_source_hash": null,
+          "retry_source_type": null,
+          "retry_source_url": null,
+          "retry_torrent_id": null,
+          "retry_unavailable_reason": null,
+          "retry_unavailable_reason_code": null,
+          "rss_collection_sources": 0,
+          "rss_sources": 0,
+          "status": "upcoming",
+          "status_code": "unconfirmed_air",
+          "status_text": "未确认放送",
+          "tooltip": "第 4.0 集\n状态: 未确认放送\n官方放送日: bad · undated\n本地目录和 qB 均未发现这一集",
+          "tooltip_lines": [
+            {
+              "key": "catalog.tooltip.officialAirdateNamed",
+              "params": {
+                "date": "bad",
+                "name": "undated"
+              }
+            },
+            {
+              "key": "catalog.tooltip.notFoundAnywhere",
+              "params": {}
+            }
+          ],
+          "torrent_links": [],
+          "upload_expected_size": null,
+          "upload_target_hint": null,
+          "video_files": []
+        }
+      ],
+      {
+        "display_mode": "season",
+        "episode_aliases": {},
+        "global": false,
+        "known_max": 1.0,
+        "known_min": 1.0,
+        "mode": "official",
+        "official_episode_count": 4.0,
+        "season": null,
+        "season_episode_count": 4,
+        "tracked_count": 1
+      }
+    ]
+  },
+  {
+    "args_after": [],
+    "kwargs_after": {
+      "expected_count": 4,
+      "local": {
+        "files": [
+          {
+            "completed": false,
+            "episode": 1,
+            "kind": "video",
+            "name": "Show S01E01.mkv",
+            "size": 300000000
+          }
+        ]
+      },
+      "main_episodes": [
+        {
+          "airdate": "2026-07-05",
+          "ep": 1,
+          "name": "past",
+          "sort": 1,
+          "type": 0
+        },
+        {
+          "airdate": "2026-07-06",
+          "ep": 2,
+          "name": "today",
+          "sort": 2,
+          "type": 0
+        },
+        {
+          "airdate": "2026-07-07",
+          "ep": 3,
+          "name": "future",
+          "sort": 3,
+          "type": 0
+        },
+        {
+          "airdate": "bad",
+          "ep": 4,
+          "name": "undated",
+          "sort": 4,
+          "type": 0
+        }
+      ],
+      "qb_related": [],
+      "related_torrents": [],
+      "rss_sources": []
+    },
+    "name": "partial-local-download",
+    "result": [
+      [
+        {
+          "ab_rows": 0,
+          "can_retry_download": false,
+          "completed_files": 0,
+          "display_episode": 1.0,
+          "episode": 1.0,
+          "local_files": 1,
+          "official_airdate": "2026-07-05",
+          "official_episode": 1.0,
+          "playable": false,
+          "primary_qb_hash": null,
+          "progress": {
+            "completed_size": 0,
+            "download_speed": 0,
+            "eta_seconds": null,
+            "label": "下载进度: 0.0% · 0 B/s",
+            "percent": 0.0,
+            "ratio": 0.0,
+            "total_size": 0
+          },
+          "qb_tasks": [],
+          "resource_available": false,
+          "retry_source_hash": null,
+          "retry_source_type": null,
+          "retry_source_url": null,
+          "retry_torrent_id": null,
+          "retry_unavailable_reason": "AB 数据库和当前 RSS 中都没有这一集的种子来源",
+          "retry_unavailable_reason_code": "no_source",
+          "rss_collection_sources": 0,
+          "rss_sources": 0,
+          "status": "missing",
+          "status_code": "missing",
+          "status_text": "缺失",
+          "tooltip": "第 1.0 集\n状态: 缺失\n官方放送日: 2026-07-05 · past\nAB 数据库和当前 RSS 中都没有这一集的种子来源",
+          "tooltip_lines": [
+            {
+              "key": "catalog.tooltip.officialAirdateNamed",
+              "params": {
+                "date": "2026-07-05",
+                "name": "past"
+              }
+            },
+            {
+              "key": "catalog.tooltip.retryReason.no_source",
+              "params": {}
+            }
+          ],
+          "torrent_links": [],
+          "upload_expected_size": null,
+          "upload_target_hint": null,
+          "video_files": []
+        },
+        {
+          "ab_rows": 0,
+          "can_retry_download": false,
+          "completed_files": 0,
+          "display_episode": 2.0,
+          "episode": 2.0,
+          "local_files": 0,
+          "official_airdate": "2026-07-06",
+          "official_episode": 2.0,
+          "playable": false,
+          "primary_qb_hash": null,
+          "progress": {
+            "completed_size": 0,
+            "download_speed": 0,
+            "eta_seconds": null,
+            "label": "下载进度: 0.0% · 0 B/s",
+            "percent": 0.0,
+            "ratio": 0.0,
+            "total_size": 0
+          },
+          "qb_tasks": [],
+          "resource_available": false,
+          "retry_source_hash": null,
+          "retry_source_type": null,
+          "retry_source_url": null,
+          "retry_torrent_id": null,
+          "retry_unavailable_reason": null,
+          "retry_unavailable_reason_code": null,
+          "rss_collection_sources": 0,
+          "rss_sources": 0,
+          "status": "upcoming",
+          "status_code": "not_aired",
+          "status_text": "未放送",
+          "tooltip": "第 2.0 集\n状态: 未放送\n官方放送日: 2026-07-06 · today\n本地目录和 qB 均未发现这一集",
+          "tooltip_lines": [
+            {
+              "key": "catalog.tooltip.officialAirdateNamed",
+              "params": {
+                "date": "2026-07-06",
+                "name": "today"
+              }
+            },
+            {
+              "key": "catalog.tooltip.notFoundAnywhere",
+              "params": {}
+            }
+          ],
+          "torrent_links": [],
+          "upload_expected_size": null,
+          "upload_target_hint": null,
+          "video_files": []
+        },
+        {
+          "ab_rows": 0,
+          "can_retry_download": false,
+          "completed_files": 0,
+          "display_episode": 3.0,
+          "episode": 3.0,
+          "local_files": 0,
+          "official_airdate": "2026-07-07",
+          "official_episode": 3.0,
+          "playable": false,
+          "primary_qb_hash": null,
+          "progress": {
+            "completed_size": 0,
+            "download_speed": 0,
+            "eta_seconds": null,
+            "label": "下载进度: 0.0% · 0 B/s",
+            "percent": 0.0,
+            "ratio": 0.0,
+            "total_size": 0
+          },
+          "qb_tasks": [],
+          "resource_available": false,
+          "retry_source_hash": null,
+          "retry_source_type": null,
+          "retry_source_url": null,
+          "retry_torrent_id": null,
+          "retry_unavailable_reason": null,
+          "retry_unavailable_reason_code": null,
+          "rss_collection_sources": 0,
+          "rss_sources": 0,
+          "status": "upcoming",
+          "status_code": "not_aired",
+          "status_text": "未放送",
+          "tooltip": "第 3.0 集\n状态: 未放送\n官方放送日: 2026-07-07 · future\n本地目录和 qB 均未发现这一集",
+          "tooltip_lines": [
+            {
+              "key": "catalog.tooltip.officialAirdateNamed",
+              "params": {
+                "date": "2026-07-07",
+                "name": "future"
+              }
+            },
+            {
+              "key": "catalog.tooltip.notFoundAnywhere",
+              "params": {}
+            }
+          ],
+          "torrent_links": [],
+          "upload_expected_size": null,
+          "upload_target_hint": null,
+          "video_files": []
+        },
+        {
+          "ab_rows": 0,
+          "can_retry_download": false,
+          "completed_files": 0,
+          "display_episode": 4.0,
+          "episode": 4.0,
+          "local_files": 0,
+          "official_airdate": "bad",
+          "official_episode": 4.0,
+          "playable": false,
+          "primary_qb_hash": null,
+          "progress": {
+            "completed_size": 0,
+            "download_speed": 0,
+            "eta_seconds": null,
+            "label": "下载进度: 0.0% · 0 B/s",
+            "percent": 0.0,
+            "ratio": 0.0,
+            "total_size": 0
+          },
+          "qb_tasks": [],
+          "resource_available": false,
+          "retry_source_hash": null,
+          "retry_source_type": null,
+          "retry_source_url": null,
+          "retry_torrent_id": null,
+          "retry_unavailable_reason": null,
+          "retry_unavailable_reason_code": null,
+          "rss_collection_sources": 0,
+          "rss_sources": 0,
+          "status": "upcoming",
+          "status_code": "unconfirmed_air",
+          "status_text": "未确认放送",
+          "tooltip": "第 4.0 集\n状态: 未确认放送\n官方放送日: bad · undated\n本地目录和 qB 均未发现这一集",
+          "tooltip_lines": [
+            {
+              "key": "catalog.tooltip.officialAirdateNamed",
+              "params": {
+                "date": "bad",
+                "name": "undated"
+              }
+            },
+            {
+              "key": "catalog.tooltip.notFoundAnywhere",
+              "params": {}
+            }
+          ],
+          "torrent_links": [],
+          "upload_expected_size": null,
+          "upload_target_hint": null,
+          "video_files": []
+        }
+      ],
+      {
+        "display_mode": "season",
+        "episode_aliases": {},
+        "global": false,
+        "known_max": 1.0,
+        "known_min": 1.0,
+        "mode": "official",
+        "official_episode_count": 4.0,
+        "season": null,
+        "season_episode_count": 4,
+        "tracked_count": 1
+      }
+    ]
+  },
+  {
+    "args_after": [],
+    "kwargs_after": {
+      "expected_count": 4,
+      "local": {
+        "files": [
+          {
+            "completed": true,
+            "episode": 1,
+            "episode_kind": "sp",
+            "kind": "video",
+            "name": "Show SP01.mkv",
+            "size": 10
+          },
+          {
+            "completed": true,
+            "episode": 12.5,
+            "kind": "video",
+            "name": "Show - 12.5.mkv",
+            "size": 10
+          }
+        ]
+      },
+      "main_episodes": [
+        {
+          "airdate": "2026-07-05",
+          "ep": 1,
+          "name": "past",
+          "sort": 1,
+          "type": 0
+        },
+        {
+          "airdate": "2026-07-06",
+          "ep": 2,
+          "name": "today",
+          "sort": 2,
+          "type": 0
+        },
+        {
+          "airdate": "2026-07-07",
+          "ep": 3,
+          "name": "future",
+          "sort": 3,
+          "type": 0
+        },
+        {
+          "airdate": "bad",
+          "ep": 4,
+          "name": "undated",
+          "sort": 4,
+          "type": 0
+        }
+      ],
+      "qb_related": [],
+      "related_torrents": [],
+      "rss_sources": []
+    },
+    "name": "decimal-special-not-tv",
+    "result": [
+      [
+        {
+          "ab_rows": 0,
+          "can_retry_download": false,
+          "completed_files": 1,
+          "display_episode": 12.5,
+          "episode": 12.5,
+          "local_files": 1,
+          "official_airdate": null,
+          "official_episode": null,
+          "playable": true,
+          "primary_qb_hash": null,
+          "progress": {
+            "completed_size": 10,
+            "download_speed": 0,
+            "eta_seconds": null,
+            "label": "下载进度: 100.0% · 10 B / 10 B · 0 B/s",
+            "percent": 100.0,
+            "ratio": 1.0,
+            "total_size": 10
+          },
+          "qb_tasks": [],
+          "resource_available": false,
+          "retry_source_hash": null,
+          "retry_source_type": null,
+          "retry_source_url": null,
+          "retry_torrent_id": null,
+          "retry_unavailable_reason": null,
+          "retry_unavailable_reason_code": null,
+          "rss_collection_sources": 0,
+          "rss_sources": 0,
+          "status": "complete",
+          "status_code": "downloaded",
+          "status_text": "已下载",
+          "tooltip": "第 12.5 集\n状态: 已下载\n全局集数模式: 当前 RSS/文件使用跨季度连续编号，未按 Bangumi.tv 单季集数误报\n落盘: None (0.0 MB)",
+          "tooltip_lines": [
+            {
+              "key": "catalog.tooltip.globalNumbering",
+              "params": {}
+            },
+            {
+              "key": "catalog.tooltip.landed",
+              "params": {
+                "path": "",
+                "size": "0.0"
+              }
+            }
+          ],
+          "torrent_links": [],
+          "upload_expected_size": null,
+          "upload_target_hint": null,
+          "video_files": [
+            {
+              "index": 0,
+              "manual_upload": false,
+              "name": "Show - 12.5.mkv",
+              "relative": "",
+              "size": 10
+            }
+          ]
+        }
+      ],
+      {
+        "display_mode": "season",
+        "episode_aliases": {},
+        "global": true,
+        "known_max": 12.5,
+        "known_min": 12.5,
+        "mode": "global",
+        "official_episode_count": 4.0,
+        "season": null,
+        "season_episode_count": 4,
+        "tracked_count": 1
+      }
+    ]
+  },
+  {
+    "args_after": [],
+    "kwargs_after": {
+      "expected_count": 12,
+      "local": {
+        "files": []
+      },
+      "main_episodes": [
+        {
+          "airdate": "2026-01-01",
+          "ep": 25,
+          "sort": 25,
+          "type": 0
+        },
+        {
+          "airdate": "2026-01-01",
+          "ep": 26,
+          "sort": 26,
+          "type": 0
+        },
+        {
+          "airdate": "2026-01-01",
+          "ep": 27,
+          "sort": 27,
+          "type": 0
+        },
+        {
+          "airdate": "2026-01-01",
+          "ep": 28,
+          "sort": 28,
+          "type": 0
+        },
+        {
+          "airdate": "2026-01-01",
+          "ep": 29,
+          "sort": 29,
+          "type": 0
+        },
+        {
+          "airdate": "2026-01-01",
+          "ep": 30,
+          "sort": 30,
+          "type": 0
+        },
+        {
+          "airdate": "2026-01-01",
+          "ep": 31,
+          "sort": 31,
+          "type": 0
+        },
+        {
+          "airdate": "2026-01-01",
+          "ep": 32,
+          "sort": 32,
+          "type": 0
+        },
+        {
+          "airdate": "2026-01-01",
+          "ep": 33,
+          "sort": 33,
+          "type": 0
+        },
+        {
+          "airdate": "2026-01-01",
+          "ep": 34,
+          "sort": 34,
+          "type": 0
+        },
+        {
+          "airdate": "2026-01-01",
+          "ep": 35,
+          "sort": 35,
+          "type": 0
+        },
+        {
+          "airdate": "2026-01-01",
+          "ep": 36,
+          "sort": 36,
+          "type": 0
+        }
+      ],
+      "qb_related": [
+        {
+          "hash": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "name": "Show - 28.mkv",
+          "progress": 0,
+          "size": 1000000000,
+          "state": "queuedDL"
+        }
+      ],
+      "related_torrents": [],
+      "rss_sources": []
+    },
+    "name": "absolute-numbering-25-to-36",
+    "result": [
+      [
+        {
+          "ab_rows": 0,
+          "can_retry_download": false,
+          "completed_files": 0,
+          "display_episode": 1.0,
+          "episode": 25.0,
+          "local_files": 0,
+          "official_airdate": "2026-01-01",
+          "official_episode": 25.0,
+          "playable": false,
+          "primary_qb_hash": null,
+          "progress": {
+            "completed_size": 0,
+            "download_speed": 0,
+            "eta_seconds": null,
+            "label": "下载进度: 0.0% · 0 B/s",
+            "percent": 0.0,
+            "ratio": 0.0,
+            "total_size": 0
+          },
+          "qb_tasks": [],
+          "resource_available": false,
+          "retry_source_hash": null,
+          "retry_source_type": null,
+          "retry_source_url": null,
+          "retry_torrent_id": null,
+          "retry_unavailable_reason": "AB 数据库和当前 RSS 中都没有这一集的种子来源",
+          "retry_unavailable_reason_code": "no_source",
+          "rss_collection_sources": 0,
+          "rss_sources": 0,
+          "status": "missing",
+          "status_code": "missing",
+          "status_text": "缺失",
+          "tooltip": "第 1.0 集\n状态: 缺失\n资源总集号: 25.0\n官方放送日: 2026-01-01\n本地目录和 qB 均未发现这一集\nAB 数据库和当前 RSS 中都没有这一集的种子来源",
+          "tooltip_lines": [
+            {
+              "key": "catalog.tooltip.resourceTotalEpisode",
+              "params": {
+                "number": 25.0
+              }
+            },
+            {
+              "key": "catalog.tooltip.officialAirdate",
+              "params": {
+                "date": "2026-01-01"
+              }
+            },
+            {
+              "key": "catalog.tooltip.notFoundAnywhere",
+              "params": {}
+            },
+            {
+              "key": "catalog.tooltip.retryReason.no_source",
+              "params": {}
+            }
+          ],
+          "torrent_links": [],
+          "upload_expected_size": null,
+          "upload_target_hint": null,
+          "video_files": []
+        },
+        {
+          "ab_rows": 0,
+          "can_retry_download": false,
+          "completed_files": 0,
+          "display_episode": 2.0,
+          "episode": 26.0,
+          "local_files": 0,
+          "official_airdate": "2026-01-01",
+          "official_episode": 26.0,
+          "playable": false,
+          "primary_qb_hash": null,
+          "progress": {
+            "completed_size": 0,
+            "download_speed": 0,
+            "eta_seconds": null,
+            "label": "下载进度: 0.0% · 0 B/s",
+            "percent": 0.0,
+            "ratio": 0.0,
+            "total_size": 0
+          },
+          "qb_tasks": [],
+          "resource_available": false,
+          "retry_source_hash": null,
+          "retry_source_type": null,
+          "retry_source_url": null,
+          "retry_torrent_id": null,
+          "retry_unavailable_reason": "AB 数据库和当前 RSS 中都没有这一集的种子来源",
+          "retry_unavailable_reason_code": "no_source",
+          "rss_collection_sources": 0,
+          "rss_sources": 0,
+          "status": "missing",
+          "status_code": "missing",
+          "status_text": "缺失",
+          "tooltip": "第 2.0 集\n状态: 缺失\n资源总集号: 26.0\n官方放送日: 2026-01-01\n本地目录和 qB 均未发现这一集\nAB 数据库和当前 RSS 中都没有这一集的种子来源",
+          "tooltip_lines": [
+            {
+              "key": "catalog.tooltip.resourceTotalEpisode",
+              "params": {
+                "number": 26.0
+              }
+            },
+            {
+              "key": "catalog.tooltip.officialAirdate",
+              "params": {
+                "date": "2026-01-01"
+              }
+            },
+            {
+              "key": "catalog.tooltip.notFoundAnywhere",
+              "params": {}
+            },
+            {
+              "key": "catalog.tooltip.retryReason.no_source",
+              "params": {}
+            }
+          ],
+          "torrent_links": [],
+          "upload_expected_size": null,
+          "upload_target_hint": null,
+          "video_files": []
+        },
+        {
+          "ab_rows": 0,
+          "can_retry_download": false,
+          "completed_files": 0,
+          "display_episode": 3.0,
+          "episode": 27.0,
+          "local_files": 0,
+          "official_airdate": "2026-01-01",
+          "official_episode": 27.0,
+          "playable": false,
+          "primary_qb_hash": null,
+          "progress": {
+            "completed_size": 0,
+            "download_speed": 0,
+            "eta_seconds": null,
+            "label": "下载进度: 0.0% · 0 B/s",
+            "percent": 0.0,
+            "ratio": 0.0,
+            "total_size": 0
+          },
+          "qb_tasks": [],
+          "resource_available": false,
+          "retry_source_hash": null,
+          "retry_source_type": null,
+          "retry_source_url": null,
+          "retry_torrent_id": null,
+          "retry_unavailable_reason": "AB 数据库和当前 RSS 中都没有这一集的种子来源",
+          "retry_unavailable_reason_code": "no_source",
+          "rss_collection_sources": 0,
+          "rss_sources": 0,
+          "status": "missing",
+          "status_code": "missing",
+          "status_text": "缺失",
+          "tooltip": "第 3.0 集\n状态: 缺失\n资源总集号: 27.0\n官方放送日: 2026-01-01\n本地目录和 qB 均未发现这一集\nAB 数据库和当前 RSS 中都没有这一集的种子来源",
+          "tooltip_lines": [
+            {
+              "key": "catalog.tooltip.resourceTotalEpisode",
+              "params": {
+                "number": 27.0
+              }
+            },
+            {
+              "key": "catalog.tooltip.officialAirdate",
+              "params": {
+                "date": "2026-01-01"
+              }
+            },
+            {
+              "key": "catalog.tooltip.notFoundAnywhere",
+              "params": {}
+            },
+            {
+              "key": "catalog.tooltip.retryReason.no_source",
+              "params": {}
+            }
+          ],
+          "torrent_links": [],
+          "upload_expected_size": null,
+          "upload_target_hint": null,
+          "video_files": []
+        },
+        {
+          "ab_rows": 0,
+          "can_retry_download": false,
+          "completed_files": 0,
+          "display_episode": 4.0,
+          "episode": 28.0,
+          "local_files": 0,
+          "official_airdate": "2026-01-01",
+          "official_episode": 28.0,
+          "playable": false,
+          "primary_qb_hash": null,
+          "progress": {
+            "completed_size": 0,
+            "download_speed": 0,
+            "eta_seconds": null,
+            "label": "下载进度: 0.0% · 0 B/s",
+            "percent": 0.0,
+            "ratio": 0.0,
+            "total_size": 0
+          },
+          "qb_tasks": [],
+          "resource_available": false,
+          "retry_source_hash": null,
+          "retry_source_type": null,
+          "retry_source_url": null,
+          "retry_torrent_id": null,
+          "retry_unavailable_reason": "AB 数据库和当前 RSS 中都没有这一集的种子来源",
+          "retry_unavailable_reason_code": "no_source",
+          "rss_collection_sources": 0,
+          "rss_sources": 0,
+          "status": "missing",
+          "status_code": "missing",
+          "status_text": "缺失",
+          "tooltip": "第 4.0 集\n状态: 缺失\n资源总集号: 28.0\n官方放送日: 2026-01-01\n本地目录和 qB 均未发现这一集\nAB 数据库和当前 RSS 中都没有这一集的种子来源",
+          "tooltip_lines": [
+            {
+              "key": "catalog.tooltip.resourceTotalEpisode",
+              "params": {
+                "number": 28.0
+              }
+            },
+            {
+              "key": "catalog.tooltip.officialAirdate",
+              "params": {
+                "date": "2026-01-01"
+              }
+            },
+            {
+              "key": "catalog.tooltip.notFoundAnywhere",
+              "params": {}
+            },
+            {
+              "key": "catalog.tooltip.retryReason.no_source",
+              "params": {}
+            }
+          ],
+          "torrent_links": [],
+          "upload_expected_size": null,
+          "upload_target_hint": null,
+          "video_files": []
+        },
+        {
+          "ab_rows": 0,
+          "can_retry_download": false,
+          "completed_files": 0,
+          "display_episode": 5.0,
+          "episode": 29.0,
+          "local_files": 0,
+          "official_airdate": "2026-01-01",
+          "official_episode": 29.0,
+          "playable": false,
+          "primary_qb_hash": null,
+          "progress": {
+            "completed_size": 0,
+            "download_speed": 0,
+            "eta_seconds": null,
+            "label": "下载进度: 0.0% · 0 B/s",
+            "percent": 0.0,
+            "ratio": 0.0,
+            "total_size": 0
+          },
+          "qb_tasks": [],
+          "resource_available": false,
+          "retry_source_hash": null,
+          "retry_source_type": null,
+          "retry_source_url": null,
+          "retry_torrent_id": null,
+          "retry_unavailable_reason": "AB 数据库和当前 RSS 中都没有这一集的种子来源",
+          "retry_unavailable_reason_code": "no_source",
+          "rss_collection_sources": 0,
+          "rss_sources": 0,
+          "status": "missing",
+          "status_code": "missing",
+          "status_text": "缺失",
+          "tooltip": "第 5.0 集\n状态: 缺失\n资源总集号: 29.0\n官方放送日: 2026-01-01\n本地目录和 qB 均未发现这一集\nAB 数据库和当前 RSS 中都没有这一集的种子来源",
+          "tooltip_lines": [
+            {
+              "key": "catalog.tooltip.resourceTotalEpisode",
+              "params": {
+                "number": 29.0
+              }
+            },
+            {
+              "key": "catalog.tooltip.officialAirdate",
+              "params": {
+                "date": "2026-01-01"
+              }
+            },
+            {
+              "key": "catalog.tooltip.notFoundAnywhere",
+              "params": {}
+            },
+            {
+              "key": "catalog.tooltip.retryReason.no_source",
+              "params": {}
+            }
+          ],
+          "torrent_links": [],
+          "upload_expected_size": null,
+          "upload_target_hint": null,
+          "video_files": []
+        },
+        {
+          "ab_rows": 0,
+          "can_retry_download": false,
+          "completed_files": 0,
+          "display_episode": 6.0,
+          "episode": 30.0,
+          "local_files": 0,
+          "official_airdate": "2026-01-01",
+          "official_episode": 30.0,
+          "playable": false,
+          "primary_qb_hash": null,
+          "progress": {
+            "completed_size": 0,
+            "download_speed": 0,
+            "eta_seconds": null,
+            "label": "下载进度: 0.0% · 0 B/s",
+            "percent": 0.0,
+            "ratio": 0.0,
+            "total_size": 0
+          },
+          "qb_tasks": [],
+          "resource_available": false,
+          "retry_source_hash": null,
+          "retry_source_type": null,
+          "retry_source_url": null,
+          "retry_torrent_id": null,
+          "retry_unavailable_reason": "AB 数据库和当前 RSS 中都没有这一集的种子来源",
+          "retry_unavailable_reason_code": "no_source",
+          "rss_collection_sources": 0,
+          "rss_sources": 0,
+          "status": "missing",
+          "status_code": "missing",
+          "status_text": "缺失",
+          "tooltip": "第 6.0 集\n状态: 缺失\n资源总集号: 30.0\n官方放送日: 2026-01-01\n本地目录和 qB 均未发现这一集\nAB 数据库和当前 RSS 中都没有这一集的种子来源",
+          "tooltip_lines": [
+            {
+              "key": "catalog.tooltip.resourceTotalEpisode",
+              "params": {
+                "number": 30.0
+              }
+            },
+            {
+              "key": "catalog.tooltip.officialAirdate",
+              "params": {
+                "date": "2026-01-01"
+              }
+            },
+            {
+              "key": "catalog.tooltip.notFoundAnywhere",
+              "params": {}
+            },
+            {
+              "key": "catalog.tooltip.retryReason.no_source",
+              "params": {}
+            }
+          ],
+          "torrent_links": [],
+          "upload_expected_size": null,
+          "upload_target_hint": null,
+          "video_files": []
+        },
+        {
+          "ab_rows": 0,
+          "can_retry_download": false,
+          "completed_files": 0,
+          "display_episode": 7.0,
+          "episode": 31.0,
+          "local_files": 0,
+          "official_airdate": "2026-01-01",
+          "official_episode": 31.0,
+          "playable": false,
+          "primary_qb_hash": null,
+          "progress": {
+            "completed_size": 0,
+            "download_speed": 0,
+            "eta_seconds": null,
+            "label": "下载进度: 0.0% · 0 B/s",
+            "percent": 0.0,
+            "ratio": 0.0,
+            "total_size": 0
+          },
+          "qb_tasks": [],
+          "resource_available": false,
+          "retry_source_hash": null,
+          "retry_source_type": null,
+          "retry_source_url": null,
+          "retry_torrent_id": null,
+          "retry_unavailable_reason": "AB 数据库和当前 RSS 中都没有这一集的种子来源",
+          "retry_unavailable_reason_code": "no_source",
+          "rss_collection_sources": 0,
+          "rss_sources": 0,
+          "status": "missing",
+          "status_code": "missing",
+          "status_text": "缺失",
+          "tooltip": "第 7.0 集\n状态: 缺失\n资源总集号: 31.0\n官方放送日: 2026-01-01\n本地目录和 qB 均未发现这一集\nAB 数据库和当前 RSS 中都没有这一集的种子来源",
+          "tooltip_lines": [
+            {
+              "key": "catalog.tooltip.resourceTotalEpisode",
+              "params": {
+                "number": 31.0
+              }
+            },
+            {
+              "key": "catalog.tooltip.officialAirdate",
+              "params": {
+                "date": "2026-01-01"
+              }
+            },
+            {
+              "key": "catalog.tooltip.notFoundAnywhere",
+              "params": {}
+            },
+            {
+              "key": "catalog.tooltip.retryReason.no_source",
+              "params": {}
+            }
+          ],
+          "torrent_links": [],
+          "upload_expected_size": null,
+          "upload_target_hint": null,
+          "video_files": []
+        },
+        {
+          "ab_rows": 0,
+          "can_retry_download": false,
+          "completed_files": 0,
+          "display_episode": 8.0,
+          "episode": 32.0,
+          "local_files": 0,
+          "official_airdate": "2026-01-01",
+          "official_episode": 32.0,
+          "playable": false,
+          "primary_qb_hash": null,
+          "progress": {
+            "completed_size": 0,
+            "download_speed": 0,
+            "eta_seconds": null,
+            "label": "下载进度: 0.0% · 0 B/s",
+            "percent": 0.0,
+            "ratio": 0.0,
+            "total_size": 0
+          },
+          "qb_tasks": [],
+          "resource_available": false,
+          "retry_source_hash": null,
+          "retry_source_type": null,
+          "retry_source_url": null,
+          "retry_torrent_id": null,
+          "retry_unavailable_reason": "AB 数据库和当前 RSS 中都没有这一集的种子来源",
+          "retry_unavailable_reason_code": "no_source",
+          "rss_collection_sources": 0,
+          "rss_sources": 0,
+          "status": "missing",
+          "status_code": "missing",
+          "status_text": "缺失",
+          "tooltip": "第 8.0 集\n状态: 缺失\n资源总集号: 32.0\n官方放送日: 2026-01-01\n本地目录和 qB 均未发现这一集\nAB 数据库和当前 RSS 中都没有这一集的种子来源",
+          "tooltip_lines": [
+            {
+              "key": "catalog.tooltip.resourceTotalEpisode",
+              "params": {
+                "number": 32.0
+              }
+            },
+            {
+              "key": "catalog.tooltip.officialAirdate",
+              "params": {
+                "date": "2026-01-01"
+              }
+            },
+            {
+              "key": "catalog.tooltip.notFoundAnywhere",
+              "params": {}
+            },
+            {
+              "key": "catalog.tooltip.retryReason.no_source",
+              "params": {}
+            }
+          ],
+          "torrent_links": [],
+          "upload_expected_size": null,
+          "upload_target_hint": null,
+          "video_files": []
+        },
+        {
+          "ab_rows": 0,
+          "can_retry_download": false,
+          "completed_files": 0,
+          "display_episode": 9.0,
+          "episode": 33.0,
+          "local_files": 0,
+          "official_airdate": "2026-01-01",
+          "official_episode": 33.0,
+          "playable": false,
+          "primary_qb_hash": null,
+          "progress": {
+            "completed_size": 0,
+            "download_speed": 0,
+            "eta_seconds": null,
+            "label": "下载进度: 0.0% · 0 B/s",
+            "percent": 0.0,
+            "ratio": 0.0,
+            "total_size": 0
+          },
+          "qb_tasks": [],
+          "resource_available": false,
+          "retry_source_hash": null,
+          "retry_source_type": null,
+          "retry_source_url": null,
+          "retry_torrent_id": null,
+          "retry_unavailable_reason": "AB 数据库和当前 RSS 中都没有这一集的种子来源",
+          "retry_unavailable_reason_code": "no_source",
+          "rss_collection_sources": 0,
+          "rss_sources": 0,
+          "status": "missing",
+          "status_code": "missing",
+          "status_text": "缺失",
+          "tooltip": "第 9.0 集\n状态: 缺失\n资源总集号: 33.0\n官方放送日: 2026-01-01\n本地目录和 qB 均未发现这一集\nAB 数据库和当前 RSS 中都没有这一集的种子来源",
+          "tooltip_lines": [
+            {
+              "key": "catalog.tooltip.resourceTotalEpisode",
+              "params": {
+                "number": 33.0
+              }
+            },
+            {
+              "key": "catalog.tooltip.officialAirdate",
+              "params": {
+                "date": "2026-01-01"
+              }
+            },
+            {
+              "key": "catalog.tooltip.notFoundAnywhere",
+              "params": {}
+            },
+            {
+              "key": "catalog.tooltip.retryReason.no_source",
+              "params": {}
+            }
+          ],
+          "torrent_links": [],
+          "upload_expected_size": null,
+          "upload_target_hint": null,
+          "video_files": []
+        },
+        {
+          "ab_rows": 0,
+          "can_retry_download": false,
+          "completed_files": 0,
+          "display_episode": 10.0,
+          "episode": 34.0,
+          "local_files": 0,
+          "official_airdate": "2026-01-01",
+          "official_episode": 34.0,
+          "playable": false,
+          "primary_qb_hash": null,
+          "progress": {
+            "completed_size": 0,
+            "download_speed": 0,
+            "eta_seconds": null,
+            "label": "下载进度: 0.0% · 0 B/s",
+            "percent": 0.0,
+            "ratio": 0.0,
+            "total_size": 0
+          },
+          "qb_tasks": [],
+          "resource_available": false,
+          "retry_source_hash": null,
+          "retry_source_type": null,
+          "retry_source_url": null,
+          "retry_torrent_id": null,
+          "retry_unavailable_reason": "AB 数据库和当前 RSS 中都没有这一集的种子来源",
+          "retry_unavailable_reason_code": "no_source",
+          "rss_collection_sources": 0,
+          "rss_sources": 0,
+          "status": "missing",
+          "status_code": "missing",
+          "status_text": "缺失",
+          "tooltip": "第 10.0 集\n状态: 缺失\n资源总集号: 34.0\n官方放送日: 2026-01-01\n本地目录和 qB 均未发现这一集\nAB 数据库和当前 RSS 中都没有这一集的种子来源",
+          "tooltip_lines": [
+            {
+              "key": "catalog.tooltip.resourceTotalEpisode",
+              "params": {
+                "number": 34.0
+              }
+            },
+            {
+              "key": "catalog.tooltip.officialAirdate",
+              "params": {
+                "date": "2026-01-01"
+              }
+            },
+            {
+              "key": "catalog.tooltip.notFoundAnywhere",
+              "params": {}
+            },
+            {
+              "key": "catalog.tooltip.retryReason.no_source",
+              "params": {}
+            }
+          ],
+          "torrent_links": [],
+          "upload_expected_size": null,
+          "upload_target_hint": null,
+          "video_files": []
+        },
+        {
+          "ab_rows": 0,
+          "can_retry_download": false,
+          "completed_files": 0,
+          "display_episode": 11.0,
+          "episode": 35.0,
+          "local_files": 0,
+          "official_airdate": "2026-01-01",
+          "official_episode": 35.0,
+          "playable": false,
+          "primary_qb_hash": null,
+          "progress": {
+            "completed_size": 0,
+            "download_speed": 0,
+            "eta_seconds": null,
+            "label": "下载进度: 0.0% · 0 B/s",
+            "percent": 0.0,
+            "ratio": 0.0,
+            "total_size": 0
+          },
+          "qb_tasks": [],
+          "resource_available": false,
+          "retry_source_hash": null,
+          "retry_source_type": null,
+          "retry_source_url": null,
+          "retry_torrent_id": null,
+          "retry_unavailable_reason": "AB 数据库和当前 RSS 中都没有这一集的种子来源",
+          "retry_unavailable_reason_code": "no_source",
+          "rss_collection_sources": 0,
+          "rss_sources": 0,
+          "status": "missing",
+          "status_code": "missing",
+          "status_text": "缺失",
+          "tooltip": "第 11.0 集\n状态: 缺失\n资源总集号: 35.0\n官方放送日: 2026-01-01\n本地目录和 qB 均未发现这一集\nAB 数据库和当前 RSS 中都没有这一集的种子来源",
+          "tooltip_lines": [
+            {
+              "key": "catalog.tooltip.resourceTotalEpisode",
+              "params": {
+                "number": 35.0
+              }
+            },
+            {
+              "key": "catalog.tooltip.officialAirdate",
+              "params": {
+                "date": "2026-01-01"
+              }
+            },
+            {
+              "key": "catalog.tooltip.notFoundAnywhere",
+              "params": {}
+            },
+            {
+              "key": "catalog.tooltip.retryReason.no_source",
+              "params": {}
+            }
+          ],
+          "torrent_links": [],
+          "upload_expected_size": null,
+          "upload_target_hint": null,
+          "video_files": []
+        },
+        {
+          "ab_rows": 0,
+          "can_retry_download": false,
+          "completed_files": 0,
+          "display_episode": 12.0,
+          "episode": 36.0,
+          "local_files": 0,
+          "official_airdate": "2026-01-01",
+          "official_episode": 36.0,
+          "playable": false,
+          "primary_qb_hash": null,
+          "progress": {
+            "completed_size": 0,
+            "download_speed": 0,
+            "eta_seconds": null,
+            "label": "下载进度: 0.0% · 0 B/s",
+            "percent": 0.0,
+            "ratio": 0.0,
+            "total_size": 0
+          },
+          "qb_tasks": [],
+          "resource_available": false,
+          "retry_source_hash": null,
+          "retry_source_type": null,
+          "retry_source_url": null,
+          "retry_torrent_id": null,
+          "retry_unavailable_reason": "AB 数据库和当前 RSS 中都没有这一集的种子来源",
+          "retry_unavailable_reason_code": "no_source",
+          "rss_collection_sources": 0,
+          "rss_sources": 0,
+          "status": "missing",
+          "status_code": "missing",
+          "status_text": "缺失",
+          "tooltip": "第 12.0 集\n状态: 缺失\n资源总集号: 36.0\n官方放送日: 2026-01-01\n本地目录和 qB 均未发现这一集\nAB 数据库和当前 RSS 中都没有这一集的种子来源",
+          "tooltip_lines": [
+            {
+              "key": "catalog.tooltip.resourceTotalEpisode",
+              "params": {
+                "number": 36.0
+              }
+            },
+            {
+              "key": "catalog.tooltip.officialAirdate",
+              "params": {
+                "date": "2026-01-01"
+              }
+            },
+            {
+              "key": "catalog.tooltip.notFoundAnywhere",
+              "params": {}
+            },
+            {
+              "key": "catalog.tooltip.retryReason.no_source",
+              "params": {}
+            }
+          ],
+          "torrent_links": [],
+          "upload_expected_size": null,
+          "upload_target_hint": null,
+          "video_files": []
+        }
+      ],
+      {
+        "display_mode": "season",
+        "episode_aliases": {
+          "1": 25.0,
+          "10": 34.0,
+          "11": 35.0,
+          "12": 36.0,
+          "2": 26.0,
+          "3": 27.0,
+          "4": 28.0,
+          "5": 29.0,
+          "6": 30.0,
+          "7": 31.0,
+          "8": 32.0,
+          "9": 33.0
+        },
+        "global": false,
+        "known_max": null,
+        "known_min": null,
+        "mode": "official",
+        "official_episode_count": 36.0,
+        "season": null,
+        "season_episode_count": 12,
+        "tracked_count": 0
+      }
+    ]
+  },
+  {
+    "args_after": [],
+    "kwargs_after": {
+      "expected_count": 4,
+      "local": {
+        "files": [
+          {
+            "completed": true,
+            "episode": 1,
+            "kind": "video",
+            "name": "Show S02E01.mkv",
+            "size": 300000000
+          }
+        ]
+      },
+      "main_episodes": [
+        {
+          "airdate": "2026-07-05",
+          "ep": 1,
+          "name": "past",
+          "sort": 1,
+          "type": 0
+        },
+        {
+          "airdate": "2026-07-06",
+          "ep": 2,
+          "name": "today",
+          "sort": 2,
+          "type": 0
+        },
+        {
+          "airdate": "2026-07-07",
+          "ep": 3,
+          "name": "future",
+          "sort": 3,
+          "type": 0
+        },
+        {
+          "airdate": "bad",
+          "ep": 4,
+          "name": "undated",
+          "sort": 4,
+          "type": 0
+        }
+      ],
+      "qb_related": [],
+      "related_torrents": [],
+      "rss_sources": [],
+      "season": 1
+    },
+    "name": "season-mismatch",
+    "result": [
+      [
+        {
+          "ab_rows": 0,
+          "can_retry_download": false,
+          "completed_files": 1,
+          "display_episode": 1.0,
+          "episode": 1.0,
+          "local_files": 1,
+          "official_airdate": "2026-07-05",
+          "official_episode": 1.0,
+          "playable": true,
+          "primary_qb_hash": null,
+          "progress": {
+            "completed_size": 300000000,
+            "download_speed": 0,
+            "eta_seconds": null,
+            "label": "下载进度: 100.0% · 286 MB / 286 MB · 0 B/s",
+            "percent": 100.0,
+            "ratio": 1.0,
+            "total_size": 300000000
+          },
+          "qb_tasks": [],
+          "resource_available": false,
+          "retry_source_hash": null,
+          "retry_source_type": null,
+          "retry_source_url": null,
+          "retry_torrent_id": null,
+          "retry_unavailable_reason": null,
+          "retry_unavailable_reason_code": null,
+          "rss_collection_sources": 0,
+          "rss_sources": 0,
+          "status": "complete",
+          "status_code": "downloaded",
+          "status_text": "已下载",
+          "tooltip": "第 1.0 集\n状态: 已下载\n官方放送日: 2026-07-05 · past\n落盘: None (286.1 MB)",
+          "tooltip_lines": [
+            {
+              "key": "catalog.tooltip.officialAirdateNamed",
+              "params": {
+                "date": "2026-07-05",
+                "name": "past"
+              }
+            },
+            {
+              "key": "catalog.tooltip.landed",
+              "params": {
+                "path": "",
+                "size": "286.1"
+              }
+            }
+          ],
+          "torrent_links": [],
+          "upload_expected_size": null,
+          "upload_target_hint": null,
+          "video_files": [
+            {
+              "index": 0,
+              "manual_upload": false,
+              "name": "Show S02E01.mkv",
+              "relative": "",
+              "size": 300000000
+            }
+          ]
+        },
+        {
+          "ab_rows": 0,
+          "can_retry_download": false,
+          "completed_files": 0,
+          "display_episode": 2.0,
+          "episode": 2.0,
+          "local_files": 0,
+          "official_airdate": "2026-07-06",
+          "official_episode": 2.0,
+          "playable": false,
+          "primary_qb_hash": null,
+          "progress": {
+            "completed_size": 0,
+            "download_speed": 0,
+            "eta_seconds": null,
+            "label": "下载进度: 0.0% · 0 B/s",
+            "percent": 0.0,
+            "ratio": 0.0,
+            "total_size": 0
+          },
+          "qb_tasks": [],
+          "resource_available": false,
+          "retry_source_hash": null,
+          "retry_source_type": null,
+          "retry_source_url": null,
+          "retry_torrent_id": null,
+          "retry_unavailable_reason": null,
+          "retry_unavailable_reason_code": null,
+          "rss_collection_sources": 0,
+          "rss_sources": 0,
+          "status": "upcoming",
+          "status_code": "not_aired",
+          "status_text": "未放送",
+          "tooltip": "第 2.0 集\n状态: 未放送\n官方放送日: 2026-07-06 · today\n本地目录和 qB 均未发现这一集",
+          "tooltip_lines": [
+            {
+              "key": "catalog.tooltip.officialAirdateNamed",
+              "params": {
+                "date": "2026-07-06",
+                "name": "today"
+              }
+            },
+            {
+              "key": "catalog.tooltip.notFoundAnywhere",
+              "params": {}
+            }
+          ],
+          "torrent_links": [],
+          "upload_expected_size": null,
+          "upload_target_hint": null,
+          "video_files": []
+        },
+        {
+          "ab_rows": 0,
+          "can_retry_download": false,
+          "completed_files": 0,
+          "display_episode": 3.0,
+          "episode": 3.0,
+          "local_files": 0,
+          "official_airdate": "2026-07-07",
+          "official_episode": 3.0,
+          "playable": false,
+          "primary_qb_hash": null,
+          "progress": {
+            "completed_size": 0,
+            "download_speed": 0,
+            "eta_seconds": null,
+            "label": "下载进度: 0.0% · 0 B/s",
+            "percent": 0.0,
+            "ratio": 0.0,
+            "total_size": 0
+          },
+          "qb_tasks": [],
+          "resource_available": false,
+          "retry_source_hash": null,
+          "retry_source_type": null,
+          "retry_source_url": null,
+          "retry_torrent_id": null,
+          "retry_unavailable_reason": null,
+          "retry_unavailable_reason_code": null,
+          "rss_collection_sources": 0,
+          "rss_sources": 0,
+          "status": "upcoming",
+          "status_code": "not_aired",
+          "status_text": "未放送",
+          "tooltip": "第 3.0 集\n状态: 未放送\n官方放送日: 2026-07-07 · future\n本地目录和 qB 均未发现这一集",
+          "tooltip_lines": [
+            {
+              "key": "catalog.tooltip.officialAirdateNamed",
+              "params": {
+                "date": "2026-07-07",
+                "name": "future"
+              }
+            },
+            {
+              "key": "catalog.tooltip.notFoundAnywhere",
+              "params": {}
+            }
+          ],
+          "torrent_links": [],
+          "upload_expected_size": null,
+          "upload_target_hint": null,
+          "video_files": []
+        },
+        {
+          "ab_rows": 0,
+          "can_retry_download": false,
+          "completed_files": 0,
+          "display_episode": 4.0,
+          "episode": 4.0,
+          "local_files": 0,
+          "official_airdate": "bad",
+          "official_episode": 4.0,
+          "playable": false,
+          "primary_qb_hash": null,
+          "progress": {
+            "completed_size": 0,
+            "download_speed": 0,
+            "eta_seconds": null,
+            "label": "下载进度: 0.0% · 0 B/s",
+            "percent": 0.0,
+            "ratio": 0.0,
+            "total_size": 0
+          },
+          "qb_tasks": [],
+          "resource_available": false,
+          "retry_source_hash": null,
+          "retry_source_type": null,
+          "retry_source_url": null,
+          "retry_torrent_id": null,
+          "retry_unavailable_reason": null,
+          "retry_unavailable_reason_code": null,
+          "rss_collection_sources": 0,
+          "rss_sources": 0,
+          "status": "upcoming",
+          "status_code": "unconfirmed_air",
+          "status_text": "未确认放送",
+          "tooltip": "第 4.0 集\n状态: 未确认放送\n官方放送日: bad · undated\n本地目录和 qB 均未发现这一集",
+          "tooltip_lines": [
+            {
+              "key": "catalog.tooltip.officialAirdateNamed",
+              "params": {
+                "date": "bad",
+                "name": "undated"
+              }
+            },
+            {
+              "key": "catalog.tooltip.notFoundAnywhere",
+              "params": {}
+            }
+          ],
+          "torrent_links": [],
+          "upload_expected_size": null,
+          "upload_target_hint": null,
+          "video_files": []
+        }
+      ],
+      {
+        "display_mode": "season",
+        "episode_aliases": {},
+        "global": false,
+        "known_max": null,
+        "known_min": null,
+        "mode": "official",
+        "official_episode_count": 4.0,
+        "season": 1,
+        "season_episode_count": 4,
+        "tracked_count": 0
+      }
+    ]
+  },
+  {
+    "args_after": [
+      {
+        "1": [
+          {
+            "episode": 1,
+            "extra": {
+              "kept": true
+            },
+            "kind": "video"
+          }
+        ]
+      },
+      [],
+      {
+        "1": 25
+      }
+    ],
+    "kwargs_after": {},
+    "name": "explicit-local-alias",
+    "result": {
+      "25": [
+        {
+          "episode": 25,
+          "episode_alias": 1,
+          "episode_alias_rule": "season-local-to-official",
+          "extra": {
+            "kept": true
+          },
+          "kind": "video"
+        }
+      ]
+    }
+  },
+  {
+    "args_after": [
+      {
+        "1": [
+          {
+            "episode": 1,
+            "kind": "video"
+          }
+        ]
+      },
+      [],
+      {}
+    ],
+    "kwargs_after": {},
+    "name": "no-local-alias",
+    "result": {
+      "1": [
+        {
+          "episode": 1,
+          "kind": "video"
+        }
+      ]
+    }
+  },
+  {
+    "args_after": [
+      [
+        {
+          "hash": "ABC",
+          "state": "downloading"
+        },
+        {
+          "hash": "DEF",
+          "state": "downloading"
+        },
+        {
+          "state": "downloading"
+        }
+      ],
+      [
+        {
+          "completed_files": 1,
+          "qb_tasks": [
+            {
+              "hash": "abc"
+            }
+          ]
+        }
+      ]
+    ],
+    "kwargs_after": {},
+    "name": "completed-local-hash-protection",
+    "result": [
+      {
+        "hash": "DEF",
+        "state": "downloading"
+      },
+      {
+        "state": "downloading"
+      }
+    ]
+  },
+  {
+    "args_after": [
+      [
+        {
+          "hash": "ABC"
+        }
+      ],
+      [
+        {
+          "completed_files": 0,
+          "qb_tasks": [
+            {
+              "hash": "abc"
+            }
+          ]
+        }
+      ]
+    ],
+    "kwargs_after": {},
+    "name": "incomplete-local-does-not-satisfy",
+    "result": [
+      {
+        "hash": "ABC"
+      }
+    ]
+  },
+  {
+    "args_after": [
+      []
+    ],
+    "kwargs_after": {},
+    "name": "state-counts-none",
+    "result": {}
+  },
+  {
+    "args_after": [
+      [
+        {
+          "state": "uploading"
+        },
+        {
+          "state": "uploading"
+        },
+        {
+          "status": "failed"
+        },
+        {
+          "unknown": 1
+        }
+      ]
+    ],
+    "kwargs_after": {},
+    "name": "state-counts-finished",
+    "result": {
+      "failed": 1,
+      "unknown": 1,
+      "uploading": 2
+    }
+  },
+  {
+    "args_after": [
+      []
+    ],
+    "kwargs_after": {},
+    "name": "progress-text-empty",
+    "result": "下载进度: qB 中未匹配到任务"
+  },
+  {
+    "args_after": [
+      [
+        {
+          "completed": 150000000,
+          "dlspeed": 1000,
+          "size": 300000000
+        }
+      ]
+    ],
+    "kwargs_after": {},
+    "name": "progress-text-download",
+    "result": "下载进度: 50.0% · 143 MB / 286 MB · 1000 B/s · 预计剩余 41 小时 40 分钟"
+  },
+  {
+    "args_after": [
+      [
+        {
+          "completed": 0,
+          "dlspeed": 0,
+          "size": 0
+        }
+      ]
+    ],
+    "kwargs_after": {},
+    "name": "progress-text-unknown-size",
+    "result": "下载进度: 0.0% · 0 B/s"
+  },
+  {
+    "args_after": [
+      [
+        {
+          "size": 300000000
+        },
+        {
+          "size": 400000000
+        }
+      ]
+    ],
+    "kwargs_after": {},
+    "name": "completed-progress",
+    "result": {
+      "completed_size": 700000000,
+      "download_speed": 0,
+      "eta_seconds": null,
+      "label": "下载进度: 100.0% · 668 MB / 668 MB · 0 B/s",
+      "percent": 100.0,
+      "ratio": 1.0,
+      "total_size": 700000000
+    }
+  },
+  {
+    "args_after": [
+      {
+        "1": [
+          {
+            "kind": "video",
+            "size": 300000000
+          }
+        ]
+      },
+      {
+        "25": [
+          {
+            "size": 300000000
+          }
+        ]
+      },
+      12
+    ],
+    "kwargs_after": {},
+    "name": "size-alias-unique",
+    "result": {
+      "1": 25
+    }
+  },
+  {
+    "args_after": [
+      {
+        "1": [
+          {
+            "kind": "video",
+            "size": 300000000
+          }
+        ]
+      },
+      {
+        "25": [
+          {
+            "size": 300000000
+          }
+        ],
+        "26": [
+          {
+            "size": 300000000
+          }
+        ]
+      },
+      12
+    ],
+    "kwargs_after": {},
+    "name": "size-alias-ambiguous",
+    "result": {}
+  },
+  {
+    "args_after": [
+      null
+    ],
+    "kwargs_after": {},
+    "name": "integer-fallback-None",
+    "result": null
+  },
+  {
+    "args_after": [
+      ""
+    ],
+    "kwargs_after": {},
+    "name": "integer-fallback-",
+    "result": null
+  },
+  {
+    "args_after": [
+      "10.5"
+    ],
+    "kwargs_after": {},
+    "name": "integer-fallback-10.5",
+    "result": 10
+  },
+  {
+    "args_after": [
+      "bad"
+    ],
+    "kwargs_after": {},
+    "name": "integer-fallback-bad",
+    "result": null
+  },
+  {
+    "args_after": [
+      -1
+    ],
+    "kwargs_after": {},
+    "name": "integer-fallback--1",
+    "result": -1
+  },
+  {
+    "args_after": [
+      "inf"
+    ],
+    "error": "OverflowError",
+    "kwargs_after": {},
+    "message": "cannot convert float infinity to integer",
+    "name": "integer-fallback-inf"
+  },
+  {
+    "args_after": [
+      {
+        "downloaded": 1,
+        "id": 1,
+        "name": "Show - 01",
+        "qb_hash": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+        "url": "https://example.invalid/notahash.torrent"
+      }
+    ],
+    "kwargs_after": {},
+    "name": "torrent-source-hash-override",
+    "result": {
+      "episode": 1,
+      "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "id": 1,
+      "magnet": "magnet:?xt=urn:btih:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&dn=Show+-+01&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce&tr=udp://tracker.dler.org:6969/announce",
+      "name": "Show - 01",
+      "source_type": "subscription",
+      "torrent_id": 1,
+      "url": "https://example.invalid/notahash.torrent"
+    }
+  },
+  {
+    "args_after": [
+      {
+        "downloaded": 1,
+        "id": 1,
+        "name": "Show - 01",
+        "qb_hash": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+        "url": "https://example.invalid/notahash.torrent"
+      },
+      {
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa": {
+          "extension": "kept",
+          "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "state": "uploading"
+        }
+      }
+    ],
+    "kwargs_after": {},
+    "name": "compact-torrent-hash-override",
+    "result": {
+      "downloaded": true,
+      "episode": 1,
+      "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "id": 1,
+      "magnet": "magnet:?xt=urn:btih:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&dn=Show+-+01&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce&tr=udp://tracker.dler.org:6969/announce",
+      "name": "Show - 01",
+      "qb": {
+        "added_on": null,
+        "availability": null,
+        "completed": null,
+        "content_path": null,
+        "dlspeed": null,
+        "file_index": null,
+        "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "name": null,
+        "num_leechs": null,
+        "num_seeds": null,
+        "parent_name": null,
+        "priority": null,
+        "progress": null,
+        "save_path": null,
+        "size": null,
+        "state": "uploading"
+      },
+      "qb_hash": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "url": "https://example.invalid/notahash.torrent"
+    }
+  },
+  {
+    "args_after": [
+      {
+        "id": 2,
+        "name": "Show - 02",
+        "url": "https://example.invalid/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb.torrent"
+      }
+    ],
+    "kwargs_after": {},
+    "name": "torrent-source-url-hash",
+    "result": {
+      "episode": 2,
+      "hash": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "id": 2,
+      "magnet": "magnet:?xt=urn:btih:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb&dn=Show+-+02&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce&tr=udp://tracker.dler.org:6969/announce",
+      "name": "Show - 02",
+      "source_type": "subscription",
+      "torrent_id": 2,
+      "url": "https://example.invalid/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb.torrent"
+    }
+  },
+  {
+    "args_after": [
+      {
+        "id": 2,
+        "name": "Show - 02",
+        "url": "https://example.invalid/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb.torrent"
+      },
+      {
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa": {
+          "extension": "kept",
+          "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "state": "uploading"
+        }
+      }
+    ],
+    "kwargs_after": {},
+    "name": "compact-torrent-url-hash",
+    "result": {
+      "downloaded": false,
+      "episode": 2,
+      "hash": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "id": 2,
+      "magnet": "magnet:?xt=urn:btih:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb&dn=Show+-+02&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce&tr=udp://tracker.dler.org:6969/announce",
+      "name": "Show - 02",
+      "qb": null,
+      "qb_hash": null,
+      "url": "https://example.invalid/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb.torrent"
+    }
+  },
+  {
+    "args_after": [
+      {}
+    ],
+    "kwargs_after": {},
+    "name": "torrent-source-no-source",
+    "result": null
+  },
+  {
+    "args_after": [
+      {},
+      {
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa": {
+          "extension": "kept",
+          "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "state": "uploading"
+        }
+      }
+    ],
+    "kwargs_after": {},
+    "name": "compact-torrent-no-source",
+    "result": {
+      "downloaded": false,
+      "episode": null,
+      "hash": null,
+      "id": null,
+      "magnet": null,
+      "name": null,
+      "qb": null,
+      "qb_hash": null,
+      "url": null
+    }
+  },
+  {
+    "args_after": [
+      {
+        "qb_hash": "bad",
+        "url": ""
+      }
+    ],
+    "kwargs_after": {},
+    "name": "torrent-source-invalid-hash",
+    "result": null
+  },
+  {
+    "args_after": [
+      {
+        "qb_hash": "bad",
+        "url": ""
+      },
+      {
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa": {
+          "extension": "kept",
+          "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "state": "uploading"
+        }
+      }
+    ],
+    "kwargs_after": {},
+    "name": "compact-torrent-invalid-hash",
+    "result": {
+      "downloaded": false,
+      "episode": null,
+      "hash": null,
+      "id": null,
+      "magnet": null,
+      "name": null,
+      "qb": null,
+      "qb_hash": "bad",
+      "url": ""
+    }
+  },
+  {
+    "args_after": [
+      [
+        {
+          "airdate": "2026-07-05",
+          "ep": 1,
+          "sort": 1
+        },
+        {
+          "airdate": "2026-07-05",
+          "ep": 10.5,
+          "sort": 10.5
+        }
+      ],
+      {
+        "files": []
+      },
+      [],
+      [],
+      []
+    ],
+    "kwargs_after": {},
+    "name": "special-empty",
+    "result": [
+      {
+        "ab_rows": 0,
+        "can_retry_download": false,
+        "completed_files": 0,
+        "display_episode": 1.0,
+        "episode": 1.0,
+        "episode_key": "sp:1",
+        "episode_kind": "sp",
+        "local_files": 0,
+        "official_airdate": "2026-07-05",
+        "official_episode": 1.0,
+        "playable": false,
+        "primary_qb_hash": null,
+        "progress": {
+          "completed_size": 0,
+          "download_speed": 0,
+          "eta_seconds": null,
+          "label": "下载进度: 0.0% · 0 B/s",
+          "percent": 0.0,
+          "ratio": 0.0,
+          "total_size": 0
+        },
+        "qb_tasks": [],
+        "resource_available": false,
+        "retry_source_hash": null,
+        "retry_source_type": null,
+        "retry_source_url": null,
+        "retry_torrent_id": null,
+        "retry_unavailable_reason": "AB 数据库和当前 RSS 中都没有这一集的种子来源",
+        "retry_unavailable_reason_code": "no_source",
+        "rss_collection_sources": 0,
+        "rss_sources": 0,
+        "status": "missing",
+        "status_code": "missing",
+        "status_text": "缺失",
+        "tooltip": "第 1.0 集\n状态: 缺失\n官方放送日: 2026-07-05\n本地目录和 qB 均未发现这一集\nAB 数据库和当前 RSS 中都没有这一集的种子来源",
+        "tooltip_lines": [
+          {
+            "key": "catalog.tooltip.officialAirdate",
+            "params": {
+              "date": "2026-07-05"
+            }
+          },
+          {
+            "key": "catalog.tooltip.notFoundAnywhere",
+            "params": {}
+          },
+          {
+            "key": "catalog.tooltip.retryReason.no_source",
+            "params": {}
+          }
+        ],
+        "torrent_links": [],
+        "upload_expected_size": null,
+        "upload_target_hint": null,
+        "video_files": []
+      },
+      {
+        "ab_rows": 0,
+        "can_retry_download": false,
+        "completed_files": 0,
+        "display_episode": 10.5,
+        "episode": 10.5,
+        "episode_key": "sp:10.5",
+        "episode_kind": "sp",
+        "local_files": 0,
+        "official_airdate": "2026-07-05",
+        "official_episode": 10.5,
+        "playable": false,
+        "primary_qb_hash": null,
+        "progress": {
+          "completed_size": 0,
+          "download_speed": 0,
+          "eta_seconds": null,
+          "label": "下载进度: 0.0% · 0 B/s",
+          "percent": 0.0,
+          "ratio": 0.0,
+          "total_size": 0
+        },
+        "qb_tasks": [],
+        "resource_available": false,
+        "retry_source_hash": null,
+        "retry_source_type": null,
+        "retry_source_url": null,
+        "retry_torrent_id": null,
+        "retry_unavailable_reason": "AB 数据库和当前 RSS 中都没有这一集的种子来源",
+        "retry_unavailable_reason_code": "no_source",
+        "rss_collection_sources": 0,
+        "rss_sources": 0,
+        "status": "missing",
+        "status_code": "missing",
+        "status_text": "缺失",
+        "tooltip": "第 10.5 集\n状态: 缺失\n官方放送日: 2026-07-05\n本地目录和 qB 均未发现这一集\nAB 数据库和当前 RSS 中都没有这一集的种子来源",
+        "tooltip_lines": [
+          {
+            "key": "catalog.tooltip.officialAirdate",
+            "params": {
+              "date": "2026-07-05"
+            }
+          },
+          {
+            "key": "catalog.tooltip.notFoundAnywhere",
+            "params": {}
+          },
+          {
+            "key": "catalog.tooltip.retryReason.no_source",
+            "params": {}
+          }
+        ],
+        "torrent_links": [],
+        "upload_expected_size": null,
+        "upload_target_hint": null,
+        "video_files": []
+      }
+    ]
+  },
+  {
+    "args_after": [
+      [
+        {
+          "airdate": "2026-07-05",
+          "ep": 1,
+          "sort": 1
+        },
+        {
+          "airdate": "2026-07-05",
+          "ep": 10.5,
+          "sort": 10.5
+        }
+      ],
+      {
+        "files": [
+          {
+            "completed": true,
+            "episode": 1,
+            "episode_kind": "sp",
+            "kind": "video",
+            "name": "Show SP01.mkv",
+            "size": 300000000
+          }
+        ]
+      },
+      [],
+      [],
+      []
+    ],
+    "kwargs_after": {},
+    "name": "special-completed-sp",
+    "result": [
+      {
+        "ab_rows": 0,
+        "can_retry_download": false,
+        "completed_files": 1,
+        "display_episode": 1.0,
+        "episode": 1.0,
+        "episode_key": "sp:1",
+        "episode_kind": "sp",
+        "local_files": 1,
+        "official_airdate": "2026-07-05",
+        "official_episode": 1.0,
+        "playable": true,
+        "primary_qb_hash": null,
+        "progress": {
+          "completed_size": 300000000,
+          "download_speed": 0,
+          "eta_seconds": null,
+          "label": "下载进度: 100.0% · 286 MB / 286 MB · 0 B/s",
+          "percent": 100.0,
+          "ratio": 1.0,
+          "total_size": 300000000
+        },
+        "qb_tasks": [],
+        "resource_available": false,
+        "retry_source_hash": null,
+        "retry_source_type": null,
+        "retry_source_url": null,
+        "retry_torrent_id": null,
+        "retry_unavailable_reason": null,
+        "retry_unavailable_reason_code": null,
+        "rss_collection_sources": 0,
+        "rss_sources": 0,
+        "status": "complete",
+        "status_code": "downloaded",
+        "status_text": "已下载",
+        "tooltip": "第 1.0 集\n状态: 已下载\n官方放送日: 2026-07-05\n落盘: None (286.1 MB)",
+        "tooltip_lines": [
+          {
+            "key": "catalog.tooltip.officialAirdate",
+            "params": {
+              "date": "2026-07-05"
+            }
+          },
+          {
+            "key": "catalog.tooltip.landed",
+            "params": {
+              "path": "",
+              "size": "286.1"
+            }
+          }
+        ],
+        "torrent_links": [],
+        "upload_expected_size": null,
+        "upload_target_hint": null,
+        "video_files": [
+          {
+            "index": 0,
+            "manual_upload": false,
+            "name": "E001 Show SP01.mkv",
+            "relative": "",
+            "size": 300000000
+          }
+        ]
+      },
+      {
+        "ab_rows": 0,
+        "can_retry_download": false,
+        "completed_files": 0,
+        "display_episode": 10.5,
+        "episode": 10.5,
+        "episode_key": "sp:10.5",
+        "episode_kind": "sp",
+        "local_files": 0,
+        "official_airdate": "2026-07-05",
+        "official_episode": 10.5,
+        "playable": false,
+        "primary_qb_hash": null,
+        "progress": {
+          "completed_size": 0,
+          "download_speed": 0,
+          "eta_seconds": null,
+          "label": "下载进度: 0.0% · 0 B/s",
+          "percent": 0.0,
+          "ratio": 0.0,
+          "total_size": 0
+        },
+        "qb_tasks": [],
+        "resource_available": false,
+        "retry_source_hash": null,
+        "retry_source_type": null,
+        "retry_source_url": null,
+        "retry_torrent_id": null,
+        "retry_unavailable_reason": "AB 数据库和当前 RSS 中都没有这一集的种子来源",
+        "retry_unavailable_reason_code": "no_source",
+        "rss_collection_sources": 0,
+        "rss_sources": 0,
+        "status": "missing",
+        "status_code": "missing",
+        "status_text": "缺失",
+        "tooltip": "第 10.5 集\n状态: 缺失\n官方放送日: 2026-07-05\n本地目录和 qB 均未发现这一集\nAB 数据库和当前 RSS 中都没有这一集的种子来源",
+        "tooltip_lines": [
+          {
+            "key": "catalog.tooltip.officialAirdate",
+            "params": {
+              "date": "2026-07-05"
+            }
+          },
+          {
+            "key": "catalog.tooltip.notFoundAnywhere",
+            "params": {}
+          },
+          {
+            "key": "catalog.tooltip.retryReason.no_source",
+            "params": {}
+          }
+        ],
+        "torrent_links": [],
+        "upload_expected_size": null,
+        "upload_target_hint": null,
+        "video_files": []
+      }
+    ]
+  },
+  {
+    "args_after": [
+      [
+        {
+          "airdate": "2026-07-05",
+          "ep": 1,
+          "sort": 1
+        },
+        {
+          "airdate": "2026-07-05",
+          "ep": 10.5,
+          "sort": 10.5
+        }
+      ],
+      {
+        "files": [
+          {
+            "completed": true,
+            "episode": 10.5,
+            "episode_kind": "sp",
+            "kind": "video",
+            "name": "Show SP10.5.mkv",
+            "size": 300000000
+          }
+        ]
+      },
+      [],
+      [],
+      []
+    ],
+    "kwargs_after": {},
+    "name": "special-fractional-sp",
+    "result": [
+      {
+        "ab_rows": 0,
+        "can_retry_download": false,
+        "completed_files": 0,
+        "display_episode": 1.0,
+        "episode": 1.0,
+        "episode_key": "sp:1",
+        "episode_kind": "sp",
+        "local_files": 0,
+        "official_airdate": "2026-07-05",
+        "official_episode": 1.0,
+        "playable": false,
+        "primary_qb_hash": null,
+        "progress": {
+          "completed_size": 0,
+          "download_speed": 0,
+          "eta_seconds": null,
+          "label": "下载进度: 0.0% · 0 B/s",
+          "percent": 0.0,
+          "ratio": 0.0,
+          "total_size": 0
+        },
+        "qb_tasks": [],
+        "resource_available": false,
+        "retry_source_hash": null,
+        "retry_source_type": null,
+        "retry_source_url": null,
+        "retry_torrent_id": null,
+        "retry_unavailable_reason": "AB 数据库和当前 RSS 中都没有这一集的种子来源",
+        "retry_unavailable_reason_code": "no_source",
+        "rss_collection_sources": 0,
+        "rss_sources": 0,
+        "status": "missing",
+        "status_code": "missing",
+        "status_text": "缺失",
+        "tooltip": "第 1.0 集\n状态: 缺失\n官方放送日: 2026-07-05\n本地目录和 qB 均未发现这一集\nAB 数据库和当前 RSS 中都没有这一集的种子来源",
+        "tooltip_lines": [
+          {
+            "key": "catalog.tooltip.officialAirdate",
+            "params": {
+              "date": "2026-07-05"
+            }
+          },
+          {
+            "key": "catalog.tooltip.notFoundAnywhere",
+            "params": {}
+          },
+          {
+            "key": "catalog.tooltip.retryReason.no_source",
+            "params": {}
+          }
+        ],
+        "torrent_links": [],
+        "upload_expected_size": null,
+        "upload_target_hint": null,
+        "video_files": []
+      },
+      {
+        "ab_rows": 0,
+        "can_retry_download": false,
+        "completed_files": 1,
+        "display_episode": 10.5,
+        "episode": 10.5,
+        "episode_key": "sp:10.5",
+        "episode_kind": "sp",
+        "local_files": 1,
+        "official_airdate": "2026-07-05",
+        "official_episode": 10.5,
+        "playable": true,
+        "primary_qb_hash": null,
+        "progress": {
+          "completed_size": 300000000,
+          "download_speed": 0,
+          "eta_seconds": null,
+          "label": "下载进度: 100.0% · 286 MB / 286 MB · 0 B/s",
+          "percent": 100.0,
+          "ratio": 1.0,
+          "total_size": 300000000
+        },
+        "qb_tasks": [],
+        "resource_available": false,
+        "retry_source_hash": null,
+        "retry_source_type": null,
+        "retry_source_url": null,
+        "retry_torrent_id": null,
+        "retry_unavailable_reason": null,
+        "retry_unavailable_reason_code": null,
+        "rss_collection_sources": 0,
+        "rss_sources": 0,
+        "status": "complete",
+        "status_code": "downloaded",
+        "status_text": "已下载",
+        "tooltip": "第 10.5 集\n状态: 已下载\n官方放送日: 2026-07-05\n落盘: None (286.1 MB)",
+        "tooltip_lines": [
+          {
+            "key": "catalog.tooltip.officialAirdate",
+            "params": {
+              "date": "2026-07-05"
+            }
+          },
+          {
+            "key": "catalog.tooltip.landed",
+            "params": {
+              "path": "",
+              "size": "286.1"
+            }
+          }
+        ],
+        "torrent_links": [],
+        "upload_expected_size": null,
+        "upload_target_hint": null,
+        "video_files": [
+          {
+            "index": 0,
+            "manual_upload": false,
+            "name": "E10.5 Show SP10.5.mkv",
+            "relative": "",
+            "size": 300000000
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "args_after": [
+      "某作品 第四季 丧失篇",
+      1,
+      "/media/Some Show/Season 2"
+    ],
+    "kwargs_after": {},
+    "name": "installment-某作品 第四季 丧失篇",
+    "result": {
+      "installment_arc": "丧失篇",
+      "installment_kind": "tv",
+      "installment_label": "第 4 季 丧失篇",
+      "season": 4,
+      "series_key": "series-b7b2396d26bf922dbd7a",
+      "series_title": "某作品"
+    }
+  },
+  {
+    "args_after": [
+      "某作品 Season 2 Part 2",
+      1,
+      "/media/Some Show/Season 2"
+    ],
+    "kwargs_after": {},
+    "name": "installment-某作品 Season 2 Part 2",
+    "result": {
+      "installment_arc": "Part 2",
+      "installment_kind": "tv",
+      "installment_label": "第 2 季 Part 2",
+      "season": 2,
+      "series_key": "series-b7b2396d26bf922dbd7a",
+      "series_title": "某作品"
+    }
+  },
+  {
+    "args_after": [
+      "某作品 第二季 第二章",
+      1,
+      "/media/Some Show/Season 2"
+    ],
+    "kwargs_after": {},
+    "name": "installment-某作品 第二季 第二章",
+    "result": {
+      "installment_arc": "第二章",
+      "installment_kind": "tv",
+      "installment_label": "第 2 季 第二章",
+      "season": 2,
+      "series_key": "series-b7b2396d26bf922dbd7a",
+      "series_title": "某作品"
+    }
+  },
+  {
+    "args_after": [
+      "某作品 第二章",
+      1,
+      "/media/Some Show/Season 2"
+    ],
+    "kwargs_after": {},
+    "name": "installment-某作品 第二章",
+    "result": {
+      "installment_arc": "",
+      "installment_kind": "tv",
+      "installment_label": "第 1 季",
+      "season": 1,
+      "series_key": "series-b7b2396d26bf922dbd7a",
+      "series_title": "某作品 第二章"
+    }
+  },
+  {
+    "args_after": [
+      "某作品 劇場版",
+      1,
+      "/media/Some Show/Season 2"
+    ],
+    "kwargs_after": {},
+    "name": "installment-某作品 劇場版",
+    "result": {
+      "installment_arc": "",
+      "installment_kind": "movie",
+      "installment_label": "剧场版",
+      "season": 1,
+      "series_key": "series-b7b2396d26bf922dbd7a",
+      "series_title": "某作品"
+    }
+  },
+  {
+    "args_after": [
+      "某作品 OVA",
+      1,
+      "/media/Some Show/Season 2"
+    ],
+    "kwargs_after": {},
+    "name": "installment-某作品 OVA",
+    "result": {
+      "installment_arc": "",
+      "installment_kind": "ova",
+      "installment_label": "OVA",
+      "season": 1,
+      "series_key": "series-b7b2396d26bf922dbd7a",
+      "series_title": "某作品"
+    }
+  },
+  {
+    "args_after": [
+      "某作品 总集篇",
+      1,
+      "/media/Some Show/Season 2"
+    ],
+    "kwargs_after": {},
+    "name": "installment-某作品 总集篇",
+    "result": {
+      "installment_arc": "",
+      "installment_kind": "recap",
+      "installment_label": "总集篇",
+      "season": 1,
+      "series_key": "series-b7b2396d26bf922dbd7a",
+      "series_title": "某作品"
+    }
+  },
+  {
+    "args_after": [
+      "某作品 新编集",
+      1,
+      "/media/Some Show/Season 2"
+    ],
+    "kwargs_after": {},
+    "name": "installment-某作品 新编集",
+    "result": {
+      "installment_arc": "",
+      "installment_kind": "reedit",
+      "installment_label": "新编集",
+      "season": 1,
+      "series_key": "series-b7b2396d26bf922dbd7a",
+      "series_title": "某作品"
+    }
+  },
+  {
+    "args_after": [
+      "Nisekoi",
+      1,
+      "/media/Some Show/Season 2"
+    ],
+    "kwargs_after": {},
+    "name": "installment-Nisekoi",
+    "result": {
+      "installment_arc": "",
+      "installment_kind": "tv",
+      "installment_label": "第 1 季",
+      "season": 1,
+      "series_key": "series-b7b2396d26bf922dbd7a",
+      "series_title": "Nisekoi"
+    }
+  },
+  {
+    "args_after": [
+      "Nisekoi:",
+      1,
+      "/media/Some Show/Season 2"
+    ],
+    "kwargs_after": {},
+    "name": "installment-Nisekoi:",
+    "result": {
+      "installment_arc": "",
+      "installment_kind": "tv",
+      "installment_label": "第 1 季",
+      "season": 1,
+      "series_key": "series-b7b2396d26bf922dbd7a",
+      "series_title": "Nisekoi"
+    }
+  },
+  {
+    "args_after": [
+      [
+        {
+          "id": 1,
+          "installment_arc": "丧失篇",
+          "installment_kind": "tv",
+          "installment_label": "第 2 季 丧失篇",
+          "season": 2,
+          "series_entries": [
+            {
+              "arc": "丧失篇",
+              "expected_count": 12,
+              "id": 1,
+              "kind": "tv",
+              "label": "第 2 季 丧失篇",
+              "landed_count": 3,
+              "season": 2,
+              "title": "某作品 第二季 丧失篇"
+            },
+            {
+              "arc": "夺还篇",
+              "expected_count": 12,
+              "id": 2,
+              "kind": "tv",
+              "label": "第 2 季 夺还篇",
+              "landed_count": 2,
+              "season": 2,
+              "title": "某作品 第二季 夺还篇"
+            },
+            {
+              "arc": "",
+              "expected_count": 1,
+              "id": 3,
+              "kind": "ova",
+              "label": "OVA",
+              "landed_count": 1,
+              "season": 1,
+              "title": "某作品 OVA"
+            }
+          ],
+          "series_entry_count": 3,
+          "series_key": "series-9688f863be52d5abe7d4",
+          "series_title": "某作品",
+          "summary": {
+            "expected_count": 12,
+            "landed_count": 3
+          },
+          "title": "某作品 第二季 丧失篇"
+        },
+        {
+          "id": 2,
+          "installment_arc": "夺还篇",
+          "installment_kind": "tv",
+          "installment_label": "第 2 季 夺还篇",
+          "season": 2,
+          "series_entries": [
+            {
+              "arc": "丧失篇",
+              "expected_count": 12,
+              "id": 1,
+              "kind": "tv",
+              "label": "第 2 季 丧失篇",
+              "landed_count": 3,
+              "season": 2,
+              "title": "某作品 第二季 丧失篇"
+            },
+            {
+              "arc": "夺还篇",
+              "expected_count": 12,
+              "id": 2,
+              "kind": "tv",
+              "label": "第 2 季 夺还篇",
+              "landed_count": 2,
+              "season": 2,
+              "title": "某作品 第二季 夺还篇"
+            },
+            {
+              "arc": "",
+              "expected_count": 1,
+              "id": 3,
+              "kind": "ova",
+              "label": "OVA",
+              "landed_count": 1,
+              "season": 1,
+              "title": "某作品 OVA"
+            }
+          ],
+          "series_entry_count": 3,
+          "series_key": "series-9688f863be52d5abe7d4",
+          "series_title": "某作品",
+          "summary": {
+            "expected_count": 12,
+            "landed_count": 2
+          },
+          "title": "某作品 第二季 夺还篇"
+        },
+        {
+          "id": 3,
+          "installment_arc": "",
+          "installment_kind": "ova",
+          "installment_label": "OVA",
+          "season": 1,
+          "series_entries": [
+            {
+              "arc": "丧失篇",
+              "expected_count": 12,
+              "id": 1,
+              "kind": "tv",
+              "label": "第 2 季 丧失篇",
+              "landed_count": 3,
+              "season": 2,
+              "title": "某作品 第二季 丧失篇"
+            },
+            {
+              "arc": "夺还篇",
+              "expected_count": 12,
+              "id": 2,
+              "kind": "tv",
+              "label": "第 2 季 夺还篇",
+              "landed_count": 2,
+              "season": 2,
+              "title": "某作品 第二季 夺还篇"
+            },
+            {
+              "arc": "",
+              "expected_count": 1,
+              "id": 3,
+              "kind": "ova",
+              "label": "OVA",
+              "landed_count": 1,
+              "season": 1,
+              "title": "某作品 OVA"
+            }
+          ],
+          "series_entry_count": 3,
+          "series_key": "series-9688f863be52d5abe7d4",
+          "series_title": "某作品",
+          "summary": {
+            "expected_count": 1,
+            "landed_count": 1
+          },
+          "title": "某作品 OVA"
+        }
+      ]
+    ],
+    "kwargs_after": {},
+    "name": "series-split-cour-and-ova",
+    "result": null
+  },
+  {
+    "args_after": [
+      [
+        {
+          "bangumi_tv": {
+            "subject": {
+              "id": 74628
+            }
+          },
+          "id": 1,
+          "installment_arc": "",
+          "installment_kind": "tv",
+          "installment_label": "第 1 季",
+          "season": 1,
+          "series_entries": [
+            {
+              "arc": "",
+              "expected_count": 0,
+              "id": 1,
+              "kind": "tv",
+              "label": "第 1 季",
+              "landed_count": 0,
+              "season": 1,
+              "title": "Nisekoi"
+            },
+            {
+              "arc": "",
+              "expected_count": 0,
+              "id": 2,
+              "kind": "tv",
+              "label": "第 2 季",
+              "landed_count": 0,
+              "season": 2,
+              "title": "Nisekoi:"
+            }
+          ],
+          "series_entry_count": 2,
+          "series_key": "series-bgm-74628",
+          "series_title": "伪恋",
+          "title": "Nisekoi"
+        },
+        {
+          "bangumi_tv": {
+            "subject": {
+              "id": 114758
+            }
+          },
+          "id": 2,
+          "installment_arc": "",
+          "installment_kind": "tv",
+          "installment_label": "第 2 季",
+          "season": 2,
+          "series_entries": [
+            {
+              "arc": "",
+              "expected_count": 0,
+              "id": 1,
+              "kind": "tv",
+              "label": "第 1 季",
+              "landed_count": 0,
+              "season": 1,
+              "title": "Nisekoi"
+            },
+            {
+              "arc": "",
+              "expected_count": 0,
+              "id": 2,
+              "kind": "tv",
+              "label": "第 2 季",
+              "landed_count": 0,
+              "season": 2,
+              "title": "Nisekoi:"
+            }
+          ],
+          "series_entry_count": 2,
+          "series_key": "series-bgm-74628",
+          "series_title": "伪恋",
+          "title": "Nisekoi:"
+        }
+      ]
+    ],
+    "kwargs_after": {},
+    "name": "provider-known-sequel",
+    "result": null
+  }
+]

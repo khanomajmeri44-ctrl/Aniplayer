@@ -1,0 +1,2447 @@
+{
+  "cases": [
+    {
+      "follow": [],
+      "initial": {
+        "other": {
+          "created_at": "2026-10-07T10:00:00",
+          "id": "other",
+          "owner_id": "other",
+          "owner_name": "Owner",
+          "payload": {
+            "keep": "extension"
+          },
+          "percent": 4,
+          "status": "queued",
+          "title": "fixture",
+          "type": "subscribe",
+          "unknown_extension": {
+            "retained": true
+          },
+          "updated_at": "2026-10-07T10:00:00"
+        },
+        "own": {
+          "created_at": "2026-10-07T10:00:00",
+          "id": "own",
+          "owner_id": "owner",
+          "owner_name": "Owner",
+          "payload": {
+            "keep": "extension"
+          },
+          "percent": 4,
+          "status": "queued",
+          "title": "fixture",
+          "type": "subscribe",
+          "unknown_extension": {
+            "retained": true
+          },
+          "updated_at": "2026-10-07T10:00:00"
+        },
+        "system": {
+          "created_at": "2026-10-07T10:00:00",
+          "id": "system",
+          "owner_id": "system",
+          "owner_name": "Owner",
+          "payload": {
+            "keep": "extension"
+          },
+          "percent": 4,
+          "status": "queued",
+          "system_task": true,
+          "title": "fixture",
+          "type": "subscribe",
+          "unknown_extension": {
+            "retained": true
+          },
+          "updated_at": "2026-10-07T10:00:00"
+        }
+      },
+      "name": "query-user",
+      "outcome": {
+        "returned": {
+          "active_count": 1,
+          "generated_at": "2026-10-07T10:00:00",
+          "jobs": [
+            {
+              "ai_error_summary": null,
+              "ai_error_used": false,
+              "cancelable": true,
+              "completed_at": null,
+              "created_at": "2026-10-07T10:00:00",
+              "dry_run": false,
+              "error": null,
+              "id": "own",
+              "media_item_id": null,
+              "message": null,
+              "mikan_bangumi_id": null,
+              "owner": "Owner",
+              "percent": 4,
+              "queued": false,
+              "result_message": null,
+              "series_pair": null,
+              "status": "queued",
+              "system_task": false,
+              "title": "fixture",
+              "type": "subscribe",
+              "updated_at": "2026-10-07T10:00:00",
+              "waiting": false,
+              "result_steps": null,
+              "aisubs": null,
+              "backfill": null
+            }
+          ],
+          "ok": true
+        }
+      },
+      "persisted": {
+        "other": {
+          "created_at": "2026-10-07T10:00:00",
+          "id": "other",
+          "owner_id": "other",
+          "owner_name": "Owner",
+          "payload": {
+            "keep": "extension"
+          },
+          "percent": 4,
+          "status": "queued",
+          "title": "fixture",
+          "type": "subscribe",
+          "unknown_extension": {
+            "retained": true
+          },
+          "updated_at": "2026-10-07T10:00:00"
+        },
+        "own": {
+          "created_at": "2026-10-07T10:00:00",
+          "id": "own",
+          "owner_id": "owner",
+          "owner_name": "Owner",
+          "payload": {
+            "keep": "extension"
+          },
+          "percent": 4,
+          "status": "queued",
+          "title": "fixture",
+          "type": "subscribe",
+          "unknown_extension": {
+            "retained": true
+          },
+          "updated_at": "2026-10-07T10:00:00"
+        },
+        "system": {
+          "created_at": "2026-10-07T10:00:00",
+          "id": "system",
+          "owner_id": "system",
+          "owner_name": "Owner",
+          "payload": {
+            "keep": "extension"
+          },
+          "percent": 4,
+          "status": "queued",
+          "system_task": true,
+          "title": "fixture",
+          "type": "subscribe",
+          "unknown_extension": {
+            "retained": true
+          },
+          "updated_at": "2026-10-07T10:00:00"
+        }
+      },
+      "writes": []
+    },
+    {
+      "follow": [],
+      "initial": {
+        "other": {
+          "created_at": "2026-10-07T10:00:00",
+          "id": "other",
+          "owner_id": "other",
+          "owner_name": "Owner",
+          "payload": {
+            "keep": "extension"
+          },
+          "percent": 4,
+          "status": "queued",
+          "title": "fixture",
+          "type": "subscribe",
+          "unknown_extension": {
+            "retained": true
+          },
+          "updated_at": "2026-10-07T10:00:00"
+        },
+        "own": {
+          "created_at": "2026-10-07T10:00:00",
+          "id": "own",
+          "owner_id": "owner",
+          "owner_name": "Owner",
+          "payload": {
+            "keep": "extension"
+          },
+          "percent": 4,
+          "status": "queued",
+          "title": "fixture",
+          "type": "subscribe",
+          "unknown_extension": {
+            "retained": true
+          },
+          "updated_at": "2026-10-07T10:00:00"
+        },
+        "system": {
+          "created_at": "2026-10-07T10:00:00",
+          "id": "system",
+          "owner_id": "system",
+          "owner_name": "Owner",
+          "payload": {
+            "keep": "extension"
+          },
+          "percent": 4,
+          "status": "queued",
+          "system_task": true,
+          "title": "fixture",
+          "type": "subscribe",
+          "unknown_extension": {
+            "retained": true
+          },
+          "updated_at": "2026-10-07T10:00:00"
+        }
+      },
+      "name": "query-admin",
+      "outcome": {
+        "returned": {
+          "active_count": 1,
+          "generated_at": "2026-10-07T10:00:00",
+          "jobs": [
+            {
+              "ai_error_summary": null,
+              "ai_error_used": false,
+              "cancelable": true,
+              "completed_at": null,
+              "created_at": "2026-10-07T10:00:00",
+              "dry_run": false,
+              "error": null,
+              "id": "system",
+              "media_item_id": null,
+              "message": null,
+              "mikan_bangumi_id": null,
+              "owner": "Owner",
+              "percent": 4,
+              "queued": false,
+              "result_message": null,
+              "series_pair": null,
+              "status": "queued",
+              "system_task": true,
+              "title": "fixture",
+              "type": "subscribe",
+              "updated_at": "2026-10-07T10:00:00",
+              "waiting": false,
+              "result_steps": null,
+              "aisubs": null,
+              "backfill": null
+            }
+          ],
+          "ok": true
+        }
+      },
+      "persisted": {
+        "other": {
+          "created_at": "2026-10-07T10:00:00",
+          "id": "other",
+          "owner_id": "other",
+          "owner_name": "Owner",
+          "payload": {
+            "keep": "extension"
+          },
+          "percent": 4,
+          "status": "queued",
+          "title": "fixture",
+          "type": "subscribe",
+          "unknown_extension": {
+            "retained": true
+          },
+          "updated_at": "2026-10-07T10:00:00"
+        },
+        "own": {
+          "created_at": "2026-10-07T10:00:00",
+          "id": "own",
+          "owner_id": "owner",
+          "owner_name": "Owner",
+          "payload": {
+            "keep": "extension"
+          },
+          "percent": 4,
+          "status": "queued",
+          "title": "fixture",
+          "type": "subscribe",
+          "unknown_extension": {
+            "retained": true
+          },
+          "updated_at": "2026-10-07T10:00:00"
+        },
+        "system": {
+          "created_at": "2026-10-07T10:00:00",
+          "id": "system",
+          "owner_id": "system",
+          "owner_name": "Owner",
+          "payload": {
+            "keep": "extension"
+          },
+          "percent": 4,
+          "status": "queued",
+          "system_task": true,
+          "title": "fixture",
+          "type": "subscribe",
+          "unknown_extension": {
+            "retained": true
+          },
+          "updated_at": "2026-10-07T10:00:00"
+        }
+      },
+      "writes": []
+    },
+    {
+      "follow": [],
+      "initial": {
+        "fixture-job": {
+          "created_at": "2026-10-07T10:00:00",
+          "id": "fixture-job",
+          "owner_id": "owner",
+          "owner_name": "Owner",
+          "payload": {
+            "keep": "extension"
+          },
+          "percent": 4,
+          "status": "queued",
+          "title": "fixture",
+          "type": "subscribe",
+          "unknown_extension": {
+            "retained": true
+          },
+          "updated_at": "2026-10-07T10:00:00"
+        }
+      },
+      "name": "cancel-queued",
+      "outcome": {
+        "returned": {
+          "cancel_requested": false,
+          "canceled": true,
+          "job": {
+            "ai_error_summary": null,
+            "ai_error_used": false,
+            "cancelable": true,
+            "completed_at": "2026-10-07T10:00:00",
+            "created_at": "2026-10-07T10:00:00",
+            "dry_run": false,
+            "error": null,
+            "id": "fixture-job",
+            "media_item_id": null,
+            "message": "任务已取消。",
+            "mikan_bangumi_id": null,
+            "owner": "Owner",
+            "percent": 100,
+            "queued": false,
+            "result_message": null,
+            "series_pair": null,
+            "status": "canceled",
+            "system_task": false,
+            "title": "fixture",
+            "type": "subscribe",
+            "updated_at": "2026-10-07T10:00:00",
+            "waiting": false,
+            "result_steps": null,
+            "aisubs": null,
+            "backfill": null
+          },
+          "ok": true
+        }
+      },
+      "persisted": {
+        "fixture-job": {
+          "cancel_requested": true,
+          "completed_at": "2026-10-07T10:00:00",
+          "created_at": "2026-10-07T10:00:00",
+          "id": "fixture-job",
+          "message": "任务已取消。",
+          "owner_id": "owner",
+          "owner_name": "Owner",
+          "payload": {
+            "keep": "extension"
+          },
+          "percent": 100,
+          "status": "canceled",
+          "title": "fixture",
+          "type": "subscribe",
+          "unknown_extension": {
+            "retained": true
+          },
+          "updated_at": "2026-10-07T10:00:00"
+        }
+      },
+      "writes": [
+        {
+          "fixture-job": {
+            "cancel_requested": true,
+            "completed_at": "2026-10-07T10:00:00",
+            "created_at": "2026-10-07T10:00:00",
+            "id": "fixture-job",
+            "message": "任务已取消。",
+            "owner_id": "owner",
+            "owner_name": "Owner",
+            "payload": {
+              "keep": "extension"
+            },
+            "percent": 100,
+            "status": "canceled",
+            "title": "fixture",
+            "type": "subscribe",
+            "unknown_extension": {
+              "retained": true
+            },
+            "updated_at": "2026-10-07T10:00:00"
+          }
+        }
+      ]
+    },
+    {
+      "follow": [],
+      "initial": {
+        "fixture-job": {
+          "created_at": "2026-10-07T10:00:00",
+          "id": "fixture-job",
+          "owner_id": "owner",
+          "owner_name": "Owner",
+          "payload": {
+            "keep": "extension"
+          },
+          "percent": 4,
+          "status": "queued",
+          "title": "fixture",
+          "type": "subscribe",
+          "unknown_extension": {
+            "retained": true
+          },
+          "updated_at": "2026-10-07T10:00:00"
+        }
+      },
+      "name": "delete-queued",
+      "outcome": {
+        "message": "任务尚未完成，请先取消任务",
+        "raised": "ValueError"
+      },
+      "persisted": {
+        "fixture-job": {
+          "created_at": "2026-10-07T10:00:00",
+          "id": "fixture-job",
+          "owner_id": "owner",
+          "owner_name": "Owner",
+          "payload": {
+            "keep": "extension"
+          },
+          "percent": 4,
+          "status": "queued",
+          "title": "fixture",
+          "type": "subscribe",
+          "unknown_extension": {
+            "retained": true
+          },
+          "updated_at": "2026-10-07T10:00:00"
+        }
+      },
+      "writes": []
+    },
+    {
+      "follow": [],
+      "initial": {
+        "fixture-job": {
+          "created_at": "2026-10-07T10:00:00",
+          "id": "fixture-job",
+          "owner_id": "owner",
+          "owner_name": "Owner",
+          "payload": {
+            "keep": "extension"
+          },
+          "percent": 4,
+          "status": "running",
+          "title": "fixture",
+          "type": "subscribe",
+          "unknown_extension": {
+            "retained": true
+          },
+          "updated_at": "2026-10-07T10:00:00"
+        }
+      },
+      "name": "cancel-running",
+      "outcome": {
+        "returned": {
+          "cancel_requested": true,
+          "canceled": false,
+          "job": {
+            "ai_error_summary": null,
+            "ai_error_used": false,
+            "cancelable": true,
+            "completed_at": null,
+            "created_at": "2026-10-07T10:00:00",
+            "dry_run": false,
+            "error": null,
+            "id": "fixture-job",
+            "media_item_id": null,
+            "message": "已请求取消，正在等待当前步骤停止。若任务已经保存订阅，则无法撤回。",
+            "mikan_bangumi_id": null,
+            "owner": "Owner",
+            "percent": 4,
+            "queued": false,
+            "result_message": null,
+            "series_pair": null,
+            "status": "canceling",
+            "system_task": false,
+            "title": "fixture",
+            "type": "subscribe",
+            "updated_at": "2026-10-07T10:00:00",
+            "waiting": false,
+            "result_steps": null,
+            "aisubs": null,
+            "backfill": null
+          },
+          "ok": true
+        }
+      },
+      "persisted": {
+        "fixture-job": {
+          "cancel_requested": true,
+          "created_at": "2026-10-07T10:00:00",
+          "id": "fixture-job",
+          "message": "已请求取消，正在等待当前步骤停止。若任务已经保存订阅，则无法撤回。",
+          "owner_id": "owner",
+          "owner_name": "Owner",
+          "payload": {
+            "keep": "extension"
+          },
+          "percent": 4,
+          "status": "canceling",
+          "title": "fixture",
+          "type": "subscribe",
+          "unknown_extension": {
+            "retained": true
+          },
+          "updated_at": "2026-10-07T10:00:00"
+        }
+      },
+      "writes": [
+        {
+          "fixture-job": {
+            "cancel_requested": true,
+            "created_at": "2026-10-07T10:00:00",
+            "id": "fixture-job",
+            "message": "已请求取消，正在等待当前步骤停止。若任务已经保存订阅，则无法撤回。",
+            "owner_id": "owner",
+            "owner_name": "Owner",
+            "payload": {
+              "keep": "extension"
+            },
+            "percent": 4,
+            "status": "canceling",
+            "title": "fixture",
+            "type": "subscribe",
+            "unknown_extension": {
+              "retained": true
+            },
+            "updated_at": "2026-10-07T10:00:00"
+          }
+        }
+      ]
+    },
+    {
+      "follow": [],
+      "initial": {
+        "fixture-job": {
+          "created_at": "2026-10-07T10:00:00",
+          "id": "fixture-job",
+          "owner_id": "owner",
+          "owner_name": "Owner",
+          "payload": {
+            "keep": "extension"
+          },
+          "percent": 4,
+          "status": "running",
+          "title": "fixture",
+          "type": "subscribe",
+          "unknown_extension": {
+            "retained": true
+          },
+          "updated_at": "2026-10-07T10:00:00"
+        }
+      },
+      "name": "delete-running",
+      "outcome": {
+        "message": "任务尚未完成，请先取消任务",
+        "raised": "ValueError"
+      },
+      "persisted": {
+        "fixture-job": {
+          "created_at": "2026-10-07T10:00:00",
+          "id": "fixture-job",
+          "owner_id": "owner",
+          "owner_name": "Owner",
+          "payload": {
+            "keep": "extension"
+          },
+          "percent": 4,
+          "status": "running",
+          "title": "fixture",
+          "type": "subscribe",
+          "unknown_extension": {
+            "retained": true
+          },
+          "updated_at": "2026-10-07T10:00:00"
+        }
+      },
+      "writes": []
+    },
+    {
+      "follow": [],
+      "initial": {
+        "fixture-job": {
+          "created_at": "2026-10-07T10:00:00",
+          "id": "fixture-job",
+          "owner_id": "owner",
+          "owner_name": "Owner",
+          "payload": {
+            "keep": "extension"
+          },
+          "percent": 4,
+          "status": "waiting_input",
+          "title": "fixture",
+          "type": "subscribe",
+          "unknown_extension": {
+            "retained": true
+          },
+          "updated_at": "2026-10-07T10:00:00"
+        }
+      },
+      "name": "cancel-waiting_input",
+      "outcome": {
+        "returned": {
+          "cancel_failed": true,
+          "error": "任务已经完成，无法取消",
+          "job": {
+            "ai_error_summary": null,
+            "ai_error_used": false,
+            "cancelable": true,
+            "completed_at": null,
+            "created_at": "2026-10-07T10:00:00",
+            "dry_run": false,
+            "error": null,
+            "id": "fixture-job",
+            "media_item_id": null,
+            "message": null,
+            "mikan_bangumi_id": null,
+            "owner": "Owner",
+            "percent": 4,
+            "queued": false,
+            "result_message": null,
+            "series_pair": null,
+            "status": "waiting_input",
+            "system_task": false,
+            "title": "fixture",
+            "type": "subscribe",
+            "updated_at": "2026-10-07T10:00:00",
+            "waiting": false,
+            "result_steps": null,
+            "aisubs": null,
+            "backfill": null
+          },
+          "ok": false
+        }
+      },
+      "persisted": {
+        "fixture-job": {
+          "created_at": "2026-10-07T10:00:00",
+          "id": "fixture-job",
+          "owner_id": "owner",
+          "owner_name": "Owner",
+          "payload": {
+            "keep": "extension"
+          },
+          "percent": 4,
+          "status": "waiting_input",
+          "title": "fixture",
+          "type": "subscribe",
+          "unknown_extension": {
+            "retained": true
+          },
+          "updated_at": "2026-10-07T10:00:00"
+        }
+      },
+      "writes": []
+    },
+    {
+      "follow": [],
+      "initial": {
+        "fixture-job": {
+          "created_at": "2026-10-07T10:00:00",
+          "id": "fixture-job",
+          "owner_id": "owner",
+          "owner_name": "Owner",
+          "payload": {
+            "keep": "extension"
+          },
+          "percent": 4,
+          "status": "waiting_input",
+          "title": "fixture",
+          "type": "subscribe",
+          "unknown_extension": {
+            "retained": true
+          },
+          "updated_at": "2026-10-07T10:00:00"
+        }
+      },
+      "name": "delete-waiting_input",
+      "outcome": {
+        "returned": {
+          "deleted": true,
+          "jobs": [],
+          "ok": true
+        }
+      },
+      "persisted": {},
+      "writes": [
+        {}
+      ]
+    },
+    {
+      "follow": [],
+      "initial": {
+        "fixture-job": {
+          "created_at": "2026-10-07T10:00:00",
+          "id": "fixture-job",
+          "owner_id": "owner",
+          "owner_name": "Owner",
+          "payload": {
+            "keep": "extension"
+          },
+          "percent": 4,
+          "status": "canceling",
+          "title": "fixture",
+          "type": "subscribe",
+          "unknown_extension": {
+            "retained": true
+          },
+          "updated_at": "2026-10-07T10:00:00"
+        }
+      },
+      "name": "cancel-canceling",
+      "outcome": {
+        "returned": {
+          "cancel_failed": true,
+          "error": "任务已经完成，无法取消",
+          "job": {
+            "ai_error_summary": null,
+            "ai_error_used": false,
+            "cancelable": true,
+            "completed_at": null,
+            "created_at": "2026-10-07T10:00:00",
+            "dry_run": false,
+            "error": null,
+            "id": "fixture-job",
+            "media_item_id": null,
+            "message": null,
+            "mikan_bangumi_id": null,
+            "owner": "Owner",
+            "percent": 4,
+            "queued": false,
+            "result_message": null,
+            "series_pair": null,
+            "status": "canceling",
+            "system_task": false,
+            "title": "fixture",
+            "type": "subscribe",
+            "updated_at": "2026-10-07T10:00:00",
+            "waiting": false,
+            "result_steps": null,
+            "aisubs": null,
+            "backfill": null
+          },
+          "ok": false
+        }
+      },
+      "persisted": {
+        "fixture-job": {
+          "created_at": "2026-10-07T10:00:00",
+          "id": "fixture-job",
+          "owner_id": "owner",
+          "owner_name": "Owner",
+          "payload": {
+            "keep": "extension"
+          },
+          "percent": 4,
+          "status": "canceling",
+          "title": "fixture",
+          "type": "subscribe",
+          "unknown_extension": {
+            "retained": true
+          },
+          "updated_at": "2026-10-07T10:00:00"
+        }
+      },
+      "writes": []
+    },
+    {
+      "follow": [],
+      "initial": {
+        "fixture-job": {
+          "created_at": "2026-10-07T10:00:00",
+          "id": "fixture-job",
+          "owner_id": "owner",
+          "owner_name": "Owner",
+          "payload": {
+            "keep": "extension"
+          },
+          "percent": 4,
+          "status": "canceling",
+          "title": "fixture",
+          "type": "subscribe",
+          "unknown_extension": {
+            "retained": true
+          },
+          "updated_at": "2026-10-07T10:00:00"
+        }
+      },
+      "name": "delete-canceling",
+      "outcome": {
+        "message": "任务尚未完成，请先取消任务",
+        "raised": "ValueError"
+      },
+      "persisted": {
+        "fixture-job": {
+          "created_at": "2026-10-07T10:00:00",
+          "id": "fixture-job",
+          "owner_id": "owner",
+          "owner_name": "Owner",
+          "payload": {
+            "keep": "extension"
+          },
+          "percent": 4,
+          "status": "canceling",
+          "title": "fixture",
+          "type": "subscribe",
+          "unknown_extension": {
+            "retained": true
+          },
+          "updated_at": "2026-10-07T10:00:00"
+        }
+      },
+      "writes": []
+    },
+    {
+      "follow": [],
+      "initial": {
+        "fixture-job": {
+          "created_at": "2026-10-07T10:00:00",
+          "id": "fixture-job",
+          "owner_id": "owner",
+          "owner_name": "Owner",
+          "payload": {
+            "keep": "extension"
+          },
+          "percent": 4,
+          "status": "canceled",
+          "title": "fixture",
+          "type": "subscribe",
+          "unknown_extension": {
+            "retained": true
+          },
+          "updated_at": "2026-10-07T10:00:00"
+        }
+      },
+      "name": "cancel-canceled",
+      "outcome": {
+        "returned": {
+          "cancel_failed": true,
+          "error": "任务已经完成，无法取消",
+          "job": {
+            "ai_error_summary": null,
+            "ai_error_used": false,
+            "cancelable": true,
+            "completed_at": null,
+            "created_at": "2026-10-07T10:00:00",
+            "dry_run": false,
+            "error": null,
+            "id": "fixture-job",
+            "media_item_id": null,
+            "message": null,
+            "mikan_bangumi_id": null,
+            "owner": "Owner",
+            "percent": 4,
+            "queued": false,
+            "result_message": null,
+            "series_pair": null,
+            "status": "canceled",
+            "system_task": false,
+            "title": "fixture",
+            "type": "subscribe",
+            "updated_at": "2026-10-07T10:00:00",
+            "waiting": false,
+            "result_steps": null,
+            "aisubs": null,
+            "backfill": null
+          },
+          "ok": false
+        }
+      },
+      "persisted": {
+        "fixture-job": {
+          "created_at": "2026-10-07T10:00:00",
+          "id": "fixture-job",
+          "owner_id": "owner",
+          "owner_name": "Owner",
+          "payload": {
+            "keep": "extension"
+          },
+          "percent": 4,
+          "status": "canceled",
+          "title": "fixture",
+          "type": "subscribe",
+          "unknown_extension": {
+            "retained": true
+          },
+          "updated_at": "2026-10-07T10:00:00"
+        }
+      },
+      "writes": []
+    },
+    {
+      "follow": [],
+      "initial": {
+        "fixture-job": {
+          "created_at": "2026-10-07T10:00:00",
+          "id": "fixture-job",
+          "owner_id": "owner",
+          "owner_name": "Owner",
+          "payload": {
+            "keep": "extension"
+          },
+          "percent": 4,
+          "status": "canceled",
+          "title": "fixture",
+          "type": "subscribe",
+          "unknown_extension": {
+            "retained": true
+          },
+          "updated_at": "2026-10-07T10:00:00"
+        }
+      },
+      "name": "delete-canceled",
+      "outcome": {
+        "returned": {
+          "deleted": true,
+          "jobs": [],
+          "ok": true
+        }
+      },
+      "persisted": {},
+      "writes": [
+        {}
+      ]
+    },
+    {
+      "follow": [],
+      "initial": {
+        "fixture-job": {
+          "created_at": "2026-10-07T10:00:00",
+          "id": "fixture-job",
+          "owner_id": "owner",
+          "owner_name": "Owner",
+          "payload": {
+            "keep": "extension"
+          },
+          "percent": 4,
+          "status": "succeeded",
+          "title": "fixture",
+          "type": "subscribe",
+          "unknown_extension": {
+            "retained": true
+          },
+          "updated_at": "2026-10-07T10:00:00"
+        }
+      },
+      "name": "cancel-succeeded",
+      "outcome": {
+        "returned": {
+          "cancel_failed": true,
+          "error": "任务已经完成，无法取消",
+          "job": {
+            "ai_error_summary": null,
+            "ai_error_used": false,
+            "cancelable": true,
+            "completed_at": null,
+            "created_at": "2026-10-07T10:00:00",
+            "dry_run": false,
+            "error": null,
+            "id": "fixture-job",
+            "media_item_id": null,
+            "message": null,
+            "mikan_bangumi_id": null,
+            "owner": "Owner",
+            "percent": 4,
+            "queued": false,
+            "result_message": null,
+            "series_pair": null,
+            "status": "succeeded",
+            "system_task": false,
+            "title": "fixture",
+            "type": "subscribe",
+            "updated_at": "2026-10-07T10:00:00",
+            "waiting": false,
+            "result_steps": null,
+            "aisubs": null,
+            "backfill": null
+          },
+          "ok": false
+        }
+      },
+      "persisted": {
+        "fixture-job": {
+          "created_at": "2026-10-07T10:00:00",
+          "id": "fixture-job",
+          "owner_id": "owner",
+          "owner_name": "Owner",
+          "payload": {
+            "keep": "extension"
+          },
+          "percent": 4,
+          "status": "succeeded",
+          "title": "fixture",
+          "type": "subscribe",
+          "unknown_extension": {
+            "retained": true
+          },
+          "updated_at": "2026-10-07T10:00:00"
+        }
+      },
+      "writes": []
+    },
+    {
+      "follow": [],
+      "initial": {
+        "fixture-job": {
+          "created_at": "2026-10-07T10:00:00",
+          "id": "fixture-job",
+          "owner_id": "owner",
+          "owner_name": "Owner",
+          "payload": {
+            "keep": "extension"
+          },
+          "percent": 4,
+          "status": "succeeded",
+          "title": "fixture",
+          "type": "subscribe",
+          "unknown_extension": {
+            "retained": true
+          },
+          "updated_at": "2026-10-07T10:00:00"
+        }
+      },
+      "name": "delete-succeeded",
+      "outcome": {
+        "returned": {
+          "deleted": true,
+          "jobs": [],
+          "ok": true
+        }
+      },
+      "persisted": {},
+      "writes": [
+        {}
+      ]
+    },
+    {
+      "follow": [],
+      "initial": {
+        "fixture-job": {
+          "created_at": "2026-10-07T10:00:00",
+          "id": "fixture-job",
+          "owner_id": "owner",
+          "owner_name": "Owner",
+          "payload": {
+            "keep": "extension"
+          },
+          "percent": 4,
+          "status": "failed",
+          "title": "fixture",
+          "type": "subscribe",
+          "unknown_extension": {
+            "retained": true
+          },
+          "updated_at": "2026-10-07T10:00:00"
+        }
+      },
+      "name": "cancel-failed",
+      "outcome": {
+        "returned": {
+          "cancel_failed": true,
+          "error": "任务已经完成，无法取消",
+          "job": {
+            "ai_error_summary": null,
+            "ai_error_used": false,
+            "cancelable": true,
+            "completed_at": null,
+            "created_at": "2026-10-07T10:00:00",
+            "dry_run": false,
+            "error": null,
+            "id": "fixture-job",
+            "media_item_id": null,
+            "message": null,
+            "mikan_bangumi_id": null,
+            "owner": "Owner",
+            "percent": 4,
+            "queued": false,
+            "result_message": null,
+            "series_pair": null,
+            "status": "failed",
+            "system_task": false,
+            "title": "fixture",
+            "type": "subscribe",
+            "updated_at": "2026-10-07T10:00:00",
+            "waiting": false,
+            "result_steps": null,
+            "aisubs": null,
+            "backfill": null
+          },
+          "ok": false
+        }
+      },
+      "persisted": {
+        "fixture-job": {
+          "created_at": "2026-10-07T10:00:00",
+          "id": "fixture-job",
+          "owner_id": "owner",
+          "owner_name": "Owner",
+          "payload": {
+            "keep": "extension"
+          },
+          "percent": 4,
+          "status": "failed",
+          "title": "fixture",
+          "type": "subscribe",
+          "unknown_extension": {
+            "retained": true
+          },
+          "updated_at": "2026-10-07T10:00:00"
+        }
+      },
+      "writes": []
+    },
+    {
+      "follow": [],
+      "initial": {
+        "fixture-job": {
+          "created_at": "2026-10-07T10:00:00",
+          "id": "fixture-job",
+          "owner_id": "owner",
+          "owner_name": "Owner",
+          "payload": {
+            "keep": "extension"
+          },
+          "percent": 4,
+          "status": "failed",
+          "title": "fixture",
+          "type": "subscribe",
+          "unknown_extension": {
+            "retained": true
+          },
+          "updated_at": "2026-10-07T10:00:00"
+        }
+      },
+      "name": "delete-failed",
+      "outcome": {
+        "returned": {
+          "deleted": true,
+          "jobs": [],
+          "ok": true
+        }
+      },
+      "persisted": {},
+      "writes": [
+        {}
+      ]
+    },
+    {
+      "follow": [],
+      "initial": {
+        "fixture-job": {
+          "created_at": "2026-10-07T10:00:00",
+          "id": "fixture-job",
+          "owner_id": "system",
+          "owner_name": "Owner",
+          "payload": {
+            "keep": "extension"
+          },
+          "percent": 4,
+          "status": "failed",
+          "system_task": true,
+          "title": "fixture",
+          "type": "subscribe",
+          "unknown_extension": {
+            "retained": true
+          },
+          "updated_at": "2026-10-07T10:00:00"
+        }
+      },
+      "name": "system-delete-user",
+      "outcome": {
+        "message": "任务不存在或无权操作",
+        "raised": "ValueError"
+      },
+      "persisted": {
+        "fixture-job": {
+          "created_at": "2026-10-07T10:00:00",
+          "id": "fixture-job",
+          "owner_id": "system",
+          "owner_name": "Owner",
+          "payload": {
+            "keep": "extension"
+          },
+          "percent": 4,
+          "status": "failed",
+          "system_task": true,
+          "title": "fixture",
+          "type": "subscribe",
+          "unknown_extension": {
+            "retained": true
+          },
+          "updated_at": "2026-10-07T10:00:00"
+        }
+      },
+      "writes": []
+    },
+    {
+      "follow": [],
+      "initial": {
+        "fixture-job": {
+          "created_at": "2026-10-07T10:00:00",
+          "id": "fixture-job",
+          "owner_id": "system",
+          "owner_name": "Owner",
+          "payload": {
+            "keep": "extension"
+          },
+          "percent": 4,
+          "status": "failed",
+          "system_task": true,
+          "title": "fixture",
+          "type": "subscribe",
+          "unknown_extension": {
+            "retained": true
+          },
+          "updated_at": "2026-10-07T10:00:00"
+        }
+      },
+      "name": "system-delete-admin",
+      "outcome": {
+        "returned": {
+          "deleted": true,
+          "jobs": [],
+          "ok": true
+        }
+      },
+      "persisted": {},
+      "writes": [
+        {}
+      ]
+    },
+    {
+      "follow": [],
+      "initial": {
+        "fixture-job": {
+          "cancelable": false,
+          "created_at": "2026-10-07T10:00:00",
+          "id": "fixture-job",
+          "owner_id": "owner",
+          "owner_name": "Owner",
+          "payload": {
+            "keep": "extension"
+          },
+          "percent": 4,
+          "status": "running",
+          "title": "fixture",
+          "type": "subscribe",
+          "unknown_extension": {
+            "retained": true
+          },
+          "updated_at": "2026-10-07T10:00:00"
+        }
+      },
+      "name": "uncancelable",
+      "outcome": {
+        "message": "文件已安全落盘，qB 校验阶段不可取消，以免任务停留在不一致状态",
+        "raised": "ValueError"
+      },
+      "persisted": {
+        "fixture-job": {
+          "cancelable": false,
+          "created_at": "2026-10-07T10:00:00",
+          "id": "fixture-job",
+          "owner_id": "owner",
+          "owner_name": "Owner",
+          "payload": {
+            "keep": "extension"
+          },
+          "percent": 4,
+          "status": "running",
+          "title": "fixture",
+          "type": "subscribe",
+          "unknown_extension": {
+            "retained": true
+          },
+          "updated_at": "2026-10-07T10:00:00"
+        }
+      },
+      "writes": []
+    },
+    {
+      "follow": [],
+      "initial": {
+        "fixture-job": {
+          "created_at": "2026-10-07T10:00:00",
+          "id": "fixture-job",
+          "owner_id": "owner",
+          "owner_name": "Owner",
+          "payload": {
+            "keep": "extension"
+          },
+          "percent": 4,
+          "status": "queued",
+          "title": "fixture",
+          "type": "subscribe",
+          "unknown_extension": {
+            "retained": true
+          },
+          "updated_at": "2026-10-07T10:00:00"
+        }
+      },
+      "name": "invalid-{}",
+      "outcome": {
+        "message": "job_id 不能为空",
+        "raised": "ValueError"
+      },
+      "persisted": {
+        "fixture-job": {
+          "created_at": "2026-10-07T10:00:00",
+          "id": "fixture-job",
+          "owner_id": "owner",
+          "owner_name": "Owner",
+          "payload": {
+            "keep": "extension"
+          },
+          "percent": 4,
+          "status": "queued",
+          "title": "fixture",
+          "type": "subscribe",
+          "unknown_extension": {
+            "retained": true
+          },
+          "updated_at": "2026-10-07T10:00:00"
+        }
+      },
+      "writes": []
+    },
+    {
+      "follow": [],
+      "initial": {
+        "fixture-job": {
+          "created_at": "2026-10-07T10:00:00",
+          "id": "fixture-job",
+          "owner_id": "owner",
+          "owner_name": "Owner",
+          "payload": {
+            "keep": "extension"
+          },
+          "percent": 4,
+          "status": "queued",
+          "title": "fixture",
+          "type": "subscribe",
+          "unknown_extension": {
+            "retained": true
+          },
+          "updated_at": "2026-10-07T10:00:00"
+        }
+      },
+      "name": "invalid-{'job_id': 'fixture-job', 'action': 'invalid'}",
+      "outcome": {
+        "message": "action 必须是 delete 或 cancel",
+        "raised": "ValueError"
+      },
+      "persisted": {
+        "fixture-job": {
+          "created_at": "2026-10-07T10:00:00",
+          "id": "fixture-job",
+          "owner_id": "owner",
+          "owner_name": "Owner",
+          "payload": {
+            "keep": "extension"
+          },
+          "percent": 4,
+          "status": "queued",
+          "title": "fixture",
+          "type": "subscribe",
+          "unknown_extension": {
+            "retained": true
+          },
+          "updated_at": "2026-10-07T10:00:00"
+        }
+      },
+      "writes": []
+    },
+    {
+      "follow": [],
+      "initial": {
+        "fixture-job": {
+          "created_at": "2026-10-07T10:00:00",
+          "id": "fixture-job",
+          "owner_id": "owner",
+          "owner_name": "Owner",
+          "payload": {
+            "keep": "extension"
+          },
+          "percent": 4,
+          "status": "queued",
+          "title": "fixture",
+          "type": "subscribe",
+          "unknown_extension": {
+            "retained": true
+          },
+          "updated_at": "2026-10-07T10:00:00"
+        }
+      },
+      "name": "invalid-{'job_id': 'missing', 'action': 'delete'}",
+      "outcome": {
+        "message": "任务不存在或无权操作",
+        "raised": "ValueError"
+      },
+      "persisted": {
+        "fixture-job": {
+          "created_at": "2026-10-07T10:00:00",
+          "id": "fixture-job",
+          "owner_id": "owner",
+          "owner_name": "Owner",
+          "payload": {
+            "keep": "extension"
+          },
+          "percent": 4,
+          "status": "queued",
+          "title": "fixture",
+          "type": "subscribe",
+          "unknown_extension": {
+            "retained": true
+          },
+          "updated_at": "2026-10-07T10:00:00"
+        }
+      },
+      "writes": []
+    },
+    {
+      "follow": [],
+      "initial": {
+        "canceled": {
+          "created_at": "2026-10-07T10:00:00",
+          "id": "canceled",
+          "owner_id": "owner",
+          "owner_name": "Owner",
+          "payload": {
+            "keep": "extension"
+          },
+          "percent": 4,
+          "status": "canceled",
+          "title": "fixture",
+          "type": "subscribe",
+          "unknown_extension": {
+            "retained": true
+          },
+          "updated_at": "2026-10-07T10:00:00"
+        },
+        "canceling": {
+          "created_at": "2026-10-07T10:00:00",
+          "id": "canceling",
+          "owner_id": "owner",
+          "owner_name": "Owner",
+          "payload": {
+            "keep": "extension"
+          },
+          "percent": 4,
+          "status": "canceling",
+          "title": "fixture",
+          "type": "subscribe",
+          "unknown_extension": {
+            "retained": true
+          },
+          "updated_at": "2026-10-07T10:00:00"
+        },
+        "failed": {
+          "created_at": "2026-10-07T10:00:00",
+          "id": "failed",
+          "owner_id": "owner",
+          "owner_name": "Owner",
+          "payload": {
+            "keep": "extension"
+          },
+          "percent": 4,
+          "status": "failed",
+          "title": "fixture",
+          "type": "subscribe",
+          "unknown_extension": {
+            "retained": true
+          },
+          "updated_at": "2026-10-07T10:00:00"
+        },
+        "queued": {
+          "created_at": "2026-10-07T10:00:00",
+          "id": "queued",
+          "owner_id": "owner",
+          "owner_name": "Owner",
+          "payload": {
+            "keep": "extension"
+          },
+          "percent": 4,
+          "status": "queued",
+          "title": "fixture",
+          "type": "subscribe",
+          "unknown_extension": {
+            "retained": true
+          },
+          "updated_at": "2026-10-07T10:00:00"
+        },
+        "running": {
+          "created_at": "2026-10-07T10:00:00",
+          "id": "running",
+          "owner_id": "owner",
+          "owner_name": "Owner",
+          "payload": {
+            "keep": "extension"
+          },
+          "percent": 4,
+          "status": "running",
+          "title": "fixture",
+          "type": "subscribe",
+          "unknown_extension": {
+            "retained": true
+          },
+          "updated_at": "2026-10-07T10:00:00"
+        },
+        "succeeded": {
+          "created_at": "2026-10-07T10:00:00",
+          "id": "succeeded",
+          "owner_id": "owner",
+          "owner_name": "Owner",
+          "payload": {
+            "keep": "extension"
+          },
+          "percent": 4,
+          "status": "succeeded",
+          "title": "fixture",
+          "type": "subscribe",
+          "unknown_extension": {
+            "retained": true
+          },
+          "updated_at": "2026-10-07T10:00:00"
+        },
+        "waiting_input": {
+          "created_at": "2026-10-07T10:00:00",
+          "id": "waiting_input",
+          "owner_id": "owner",
+          "owner_name": "Owner",
+          "payload": {
+            "keep": "extension"
+          },
+          "percent": 4,
+          "status": "waiting_input",
+          "title": "fixture",
+          "type": "subscribe",
+          "unknown_extension": {
+            "retained": true
+          },
+          "updated_at": "2026-10-07T10:00:00"
+        }
+      },
+      "name": "standalone-restart-policy",
+      "outcome": {
+        "returned": null
+      },
+      "persisted": {
+        "canceled": {
+          "created_at": "2026-10-07T10:00:00",
+          "id": "canceled",
+          "owner_id": "owner",
+          "owner_name": "Owner",
+          "payload": {
+            "keep": "extension"
+          },
+          "percent": 4,
+          "status": "canceled",
+          "title": "fixture",
+          "type": "subscribe",
+          "unknown_extension": {
+            "retained": true
+          },
+          "updated_at": "2026-10-07T10:00:00"
+        },
+        "canceling": {
+          "created_at": "2026-10-07T10:00:00",
+          "id": "canceling",
+          "owner_id": "owner",
+          "owner_name": "Owner",
+          "payload": {
+            "keep": "extension"
+          },
+          "percent": 4,
+          "status": "canceling",
+          "title": "fixture",
+          "type": "subscribe",
+          "unknown_extension": {
+            "retained": true
+          },
+          "updated_at": "2026-10-07T10:00:00"
+        },
+        "failed": {
+          "created_at": "2026-10-07T10:00:00",
+          "id": "failed",
+          "owner_id": "owner",
+          "owner_name": "Owner",
+          "payload": {
+            "keep": "extension"
+          },
+          "percent": 4,
+          "status": "failed",
+          "title": "fixture",
+          "type": "subscribe",
+          "unknown_extension": {
+            "retained": true
+          },
+          "updated_at": "2026-10-07T10:00:00"
+        },
+        "queued": {
+          "completed_at": "2026-10-07T10:00:00",
+          "created_at": "2026-10-07T10:00:00",
+          "error": "服务重启，后台任务未完成",
+          "id": "queued",
+          "message": "服务重启导致该后台任务中断，请确认状态后重新提交。",
+          "owner_id": "owner",
+          "owner_name": "Owner",
+          "payload": {
+            "keep": "extension"
+          },
+          "percent": 100,
+          "status": "failed",
+          "title": "fixture",
+          "type": "subscribe",
+          "unknown_extension": {
+            "retained": true
+          },
+          "updated_at": "2026-10-07T10:00:00"
+        },
+        "running": {
+          "completed_at": "2026-10-07T10:00:00",
+          "created_at": "2026-10-07T10:00:00",
+          "error": "服务重启，后台任务未完成",
+          "id": "running",
+          "message": "服务重启导致该后台任务中断，请确认状态后重新提交。",
+          "owner_id": "owner",
+          "owner_name": "Owner",
+          "payload": {
+            "keep": "extension"
+          },
+          "percent": 100,
+          "status": "failed",
+          "title": "fixture",
+          "type": "subscribe",
+          "unknown_extension": {
+            "retained": true
+          },
+          "updated_at": "2026-10-07T10:00:00"
+        },
+        "succeeded": {
+          "created_at": "2026-10-07T10:00:00",
+          "id": "succeeded",
+          "owner_id": "owner",
+          "owner_name": "Owner",
+          "payload": {
+            "keep": "extension"
+          },
+          "percent": 4,
+          "status": "succeeded",
+          "title": "fixture",
+          "type": "subscribe",
+          "unknown_extension": {
+            "retained": true
+          },
+          "updated_at": "2026-10-07T10:00:00"
+        },
+        "waiting_input": {
+          "created_at": "2026-10-07T10:00:00",
+          "id": "waiting_input",
+          "owner_id": "owner",
+          "owner_name": "Owner",
+          "payload": {
+            "keep": "extension"
+          },
+          "percent": 4,
+          "status": "waiting_input",
+          "title": "fixture",
+          "type": "subscribe",
+          "unknown_extension": {
+            "retained": true
+          },
+          "updated_at": "2026-10-07T10:00:00"
+        }
+      },
+      "writes": [
+        {
+          "canceled": {
+            "created_at": "2026-10-07T10:00:00",
+            "id": "canceled",
+            "owner_id": "owner",
+            "owner_name": "Owner",
+            "payload": {
+              "keep": "extension"
+            },
+            "percent": 4,
+            "status": "canceled",
+            "title": "fixture",
+            "type": "subscribe",
+            "unknown_extension": {
+              "retained": true
+            },
+            "updated_at": "2026-10-07T10:00:00"
+          },
+          "canceling": {
+            "created_at": "2026-10-07T10:00:00",
+            "id": "canceling",
+            "owner_id": "owner",
+            "owner_name": "Owner",
+            "payload": {
+              "keep": "extension"
+            },
+            "percent": 4,
+            "status": "canceling",
+            "title": "fixture",
+            "type": "subscribe",
+            "unknown_extension": {
+              "retained": true
+            },
+            "updated_at": "2026-10-07T10:00:00"
+          },
+          "failed": {
+            "created_at": "2026-10-07T10:00:00",
+            "id": "failed",
+            "owner_id": "owner",
+            "owner_name": "Owner",
+            "payload": {
+              "keep": "extension"
+            },
+            "percent": 4,
+            "status": "failed",
+            "title": "fixture",
+            "type": "subscribe",
+            "unknown_extension": {
+              "retained": true
+            },
+            "updated_at": "2026-10-07T10:00:00"
+          },
+          "queued": {
+            "completed_at": "2026-10-07T10:00:00",
+            "created_at": "2026-10-07T10:00:00",
+            "error": "服务重启，后台任务未完成",
+            "id": "queued",
+            "message": "服务重启导致该后台任务中断，请确认状态后重新提交。",
+            "owner_id": "owner",
+            "owner_name": "Owner",
+            "payload": {
+              "keep": "extension"
+            },
+            "percent": 100,
+            "status": "failed",
+            "title": "fixture",
+            "type": "subscribe",
+            "unknown_extension": {
+              "retained": true
+            },
+            "updated_at": "2026-10-07T10:00:00"
+          },
+          "running": {
+            "completed_at": "2026-10-07T10:00:00",
+            "created_at": "2026-10-07T10:00:00",
+            "error": "服务重启，后台任务未完成",
+            "id": "running",
+            "message": "服务重启导致该后台任务中断，请确认状态后重新提交。",
+            "owner_id": "owner",
+            "owner_name": "Owner",
+            "payload": {
+              "keep": "extension"
+            },
+            "percent": 100,
+            "status": "failed",
+            "title": "fixture",
+            "type": "subscribe",
+            "unknown_extension": {
+              "retained": true
+            },
+            "updated_at": "2026-10-07T10:00:00"
+          },
+          "succeeded": {
+            "created_at": "2026-10-07T10:00:00",
+            "id": "succeeded",
+            "owner_id": "owner",
+            "owner_name": "Owner",
+            "payload": {
+              "keep": "extension"
+            },
+            "percent": 4,
+            "status": "succeeded",
+            "title": "fixture",
+            "type": "subscribe",
+            "unknown_extension": {
+              "retained": true
+            },
+            "updated_at": "2026-10-07T10:00:00"
+          },
+          "waiting_input": {
+            "created_at": "2026-10-07T10:00:00",
+            "id": "waiting_input",
+            "owner_id": "owner",
+            "owner_name": "Owner",
+            "payload": {
+              "keep": "extension"
+            },
+            "percent": 4,
+            "status": "waiting_input",
+            "title": "fixture",
+            "type": "subscribe",
+            "unknown_extension": {
+              "retained": true
+            },
+            "updated_at": "2026-10-07T10:00:00"
+          }
+        }
+      ]
+    },
+    {
+      "follow": [
+        {
+          "follow": [
+            {
+              "id": "owner",
+              "role": "user",
+              "username": "Owner"
+            },
+            7,
+            "Fixture"
+          ],
+          "options": {
+            "overwrite": false,
+            "source_job_id": "fixture-new-job"
+          }
+        }
+      ],
+      "initial": {},
+      "name": "submit-False",
+      "outcome": {
+        "returned": {
+          "background": true,
+          "job": {
+            "ai_error_summary": null,
+            "ai_error_used": false,
+            "cancelable": true,
+            "completed_at": null,
+            "created_at": "2026-10-07T10:00:00",
+            "dry_run": false,
+            "error": null,
+            "id": "fixture-new-job",
+            "media_item_id": null,
+            "message": "已加入后台任务队列，可以继续使用页面。",
+            "mikan_bangumi_id": 7,
+            "owner": "Owner",
+            "percent": 4,
+            "queued": false,
+            "result_message": null,
+            "series_pair": null,
+            "status": "queued",
+            "system_task": false,
+            "title": "追番：Fixture",
+            "type": "subscribe",
+            "updated_at": "2026-10-07T10:00:00",
+            "waiting": false,
+            "result_steps": null,
+            "aisubs": null,
+            "backfill": null
+          },
+          "ok": true
+        }
+      },
+      "persisted": {
+        "fixture-new-job": {
+          "action_key": "fixture-action",
+          "created_at": "2026-10-07T10:00:00",
+          "dry_run": false,
+          "id": "fixture-new-job",
+          "message": "已加入后台任务队列，可以继续使用页面。",
+          "mikan_bangumi_id": 7,
+          "owner_id": "owner",
+          "owner_name": "Owner",
+          "payload": {
+            "client_action_key": "fixture-action",
+            "display_title": "Fixture",
+            "dry_run": false,
+            "extension": {
+              "keep": true
+            },
+            "mikan_bangumi_id": 7
+          },
+          "percent": 4,
+          "status": "queued",
+          "title": "追番：Fixture",
+          "type": "subscribe",
+          "updated_at": "2026-10-07T10:00:00"
+        }
+      },
+      "writes": [
+        {
+          "fixture-new-job": {
+            "action_key": "fixture-action",
+            "created_at": "2026-10-07T10:00:00",
+            "dry_run": false,
+            "id": "fixture-new-job",
+            "message": "已加入后台任务队列，可以继续使用页面。",
+            "mikan_bangumi_id": 7,
+            "owner_id": "owner",
+            "owner_name": "Owner",
+            "payload": {
+              "client_action_key": "fixture-action",
+              "display_title": "Fixture",
+              "dry_run": false,
+              "extension": {
+                "keep": true
+              },
+              "mikan_bangumi_id": 7
+            },
+            "percent": 4,
+            "status": "queued",
+            "title": "追番：Fixture",
+            "type": "subscribe",
+            "updated_at": "2026-10-07T10:00:00"
+          }
+        }
+      ]
+    },
+    {
+      "follow": [
+        {
+          "follow": [
+            {
+              "id": "owner",
+              "role": "user",
+              "username": "Owner"
+            },
+            7,
+            "Fixture"
+          ],
+          "options": {
+            "overwrite": false,
+            "source_job_id": "fixture-job"
+          }
+        }
+      ],
+      "initial": {
+        "fixture-job": {
+          "action_key": "fixture-action",
+          "created_at": "2026-10-07T10:00:00",
+          "id": "fixture-job",
+          "mikan_bangumi_id": 7,
+          "owner_id": "owner",
+          "owner_name": "Owner",
+          "payload": {
+            "keep": "extension"
+          },
+          "percent": 4,
+          "status": "queued",
+          "title": "fixture",
+          "type": "subscribe",
+          "unknown_extension": {
+            "retained": true
+          },
+          "updated_at": "2026-10-07T10:00:00"
+        }
+      },
+      "name": "dedupe-False",
+      "outcome": {
+        "returned": {
+          "background": true,
+          "existing": true,
+          "job": {
+            "ai_error_summary": null,
+            "ai_error_used": false,
+            "cancelable": true,
+            "completed_at": null,
+            "created_at": "2026-10-07T10:00:00",
+            "dry_run": false,
+            "error": null,
+            "id": "fixture-job",
+            "media_item_id": null,
+            "message": null,
+            "mikan_bangumi_id": 7,
+            "owner": "Owner",
+            "percent": 4,
+            "queued": false,
+            "result_message": null,
+            "series_pair": null,
+            "status": "queued",
+            "system_task": false,
+            "title": "fixture",
+            "type": "subscribe",
+            "updated_at": "2026-10-07T10:00:00",
+            "waiting": false,
+            "result_steps": null,
+            "aisubs": null,
+            "backfill": null
+          },
+          "ok": true
+        }
+      },
+      "persisted": {
+        "fixture-job": {
+          "action_key": "fixture-action",
+          "created_at": "2026-10-07T10:00:00",
+          "id": "fixture-job",
+          "mikan_bangumi_id": 7,
+          "owner_id": "owner",
+          "owner_name": "Owner",
+          "payload": {
+            "keep": "extension"
+          },
+          "percent": 4,
+          "status": "queued",
+          "title": "fixture",
+          "type": "subscribe",
+          "unknown_extension": {
+            "retained": true
+          },
+          "updated_at": "2026-10-07T10:00:00"
+        }
+      },
+      "writes": [
+        {
+          "fixture-job": {
+            "action_key": "fixture-action",
+            "created_at": "2026-10-07T10:00:00",
+            "id": "fixture-job",
+            "mikan_bangumi_id": 7,
+            "owner_id": "owner",
+            "owner_name": "Owner",
+            "payload": {
+              "keep": "extension"
+            },
+            "percent": 4,
+            "status": "queued",
+            "title": "fixture",
+            "type": "subscribe",
+            "unknown_extension": {
+              "retained": true
+            },
+            "updated_at": "2026-10-07T10:00:00"
+          }
+        }
+      ]
+    },
+    {
+      "follow": [],
+      "initial": {},
+      "name": "submit-True",
+      "outcome": {
+        "returned": {
+          "background": true,
+          "job": {
+            "ai_error_summary": null,
+            "ai_error_used": false,
+            "cancelable": true,
+            "completed_at": null,
+            "created_at": "2026-10-07T10:00:00",
+            "dry_run": true,
+            "error": null,
+            "id": "fixture-new-job",
+            "media_item_id": null,
+            "message": "已加入后台任务队列，可以继续使用页面。",
+            "mikan_bangumi_id": 7,
+            "owner": "Owner",
+            "percent": 4,
+            "queued": false,
+            "result_message": null,
+            "series_pair": null,
+            "status": "queued",
+            "system_task": false,
+            "title": "追番：Fixture",
+            "type": "subscribe",
+            "updated_at": "2026-10-07T10:00:00",
+            "waiting": false,
+            "result_steps": null,
+            "aisubs": null,
+            "backfill": null
+          },
+          "ok": true
+        }
+      },
+      "persisted": {
+        "fixture-new-job": {
+          "action_key": "fixture-action",
+          "created_at": "2026-10-07T10:00:00",
+          "dry_run": true,
+          "id": "fixture-new-job",
+          "message": "已加入后台任务队列，可以继续使用页面。",
+          "mikan_bangumi_id": 7,
+          "owner_id": "owner",
+          "owner_name": "Owner",
+          "payload": {
+            "client_action_key": "fixture-action",
+            "display_title": "Fixture",
+            "dry_run": true,
+            "extension": {
+              "keep": true
+            },
+            "mikan_bangumi_id": 7
+          },
+          "percent": 4,
+          "status": "queued",
+          "title": "追番：Fixture",
+          "type": "subscribe",
+          "updated_at": "2026-10-07T10:00:00"
+        }
+      },
+      "writes": [
+        {
+          "fixture-new-job": {
+            "action_key": "fixture-action",
+            "created_at": "2026-10-07T10:00:00",
+            "dry_run": true,
+            "id": "fixture-new-job",
+            "message": "已加入后台任务队列，可以继续使用页面。",
+            "mikan_bangumi_id": 7,
+            "owner_id": "owner",
+            "owner_name": "Owner",
+            "payload": {
+              "client_action_key": "fixture-action",
+              "display_title": "Fixture",
+              "dry_run": true,
+              "extension": {
+                "keep": true
+              },
+              "mikan_bangumi_id": 7
+            },
+            "percent": 4,
+            "status": "queued",
+            "title": "追番：Fixture",
+            "type": "subscribe",
+            "updated_at": "2026-10-07T10:00:00"
+          }
+        }
+      ]
+    },
+    {
+      "follow": [],
+      "initial": {
+        "fixture-job": {
+          "action_key": "fixture-action",
+          "created_at": "2026-10-07T10:00:00",
+          "id": "fixture-job",
+          "mikan_bangumi_id": 7,
+          "owner_id": "owner",
+          "owner_name": "Owner",
+          "payload": {
+            "keep": "extension"
+          },
+          "percent": 4,
+          "status": "queued",
+          "title": "fixture",
+          "type": "subscribe",
+          "unknown_extension": {
+            "retained": true
+          },
+          "updated_at": "2026-10-07T10:00:00"
+        }
+      },
+      "name": "dedupe-True",
+      "outcome": {
+        "returned": {
+          "background": true,
+          "existing": true,
+          "job": {
+            "ai_error_summary": null,
+            "ai_error_used": false,
+            "cancelable": true,
+            "completed_at": null,
+            "created_at": "2026-10-07T10:00:00",
+            "dry_run": false,
+            "error": null,
+            "id": "fixture-job",
+            "media_item_id": null,
+            "message": null,
+            "mikan_bangumi_id": 7,
+            "owner": "Owner",
+            "percent": 4,
+            "queued": false,
+            "result_message": null,
+            "series_pair": null,
+            "status": "queued",
+            "system_task": false,
+            "title": "fixture",
+            "type": "subscribe",
+            "updated_at": "2026-10-07T10:00:00",
+            "waiting": false,
+            "result_steps": null,
+            "aisubs": null,
+            "backfill": null
+          },
+          "ok": true
+        }
+      },
+      "persisted": {
+        "fixture-job": {
+          "action_key": "fixture-action",
+          "created_at": "2026-10-07T10:00:00",
+          "id": "fixture-job",
+          "mikan_bangumi_id": 7,
+          "owner_id": "owner",
+          "owner_name": "Owner",
+          "payload": {
+            "keep": "extension"
+          },
+          "percent": 4,
+          "status": "queued",
+          "title": "fixture",
+          "type": "subscribe",
+          "unknown_extension": {
+            "retained": true
+          },
+          "updated_at": "2026-10-07T10:00:00"
+        }
+      },
+      "writes": [
+        {
+          "fixture-job": {
+            "action_key": "fixture-action",
+            "created_at": "2026-10-07T10:00:00",
+            "id": "fixture-job",
+            "mikan_bangumi_id": 7,
+            "owner_id": "owner",
+            "owner_name": "Owner",
+            "payload": {
+              "keep": "extension"
+            },
+            "percent": 4,
+            "status": "queued",
+            "title": "fixture",
+            "type": "subscribe",
+            "unknown_extension": {
+              "retained": true
+            },
+            "updated_at": "2026-10-07T10:00:00"
+          }
+        }
+      ]
+    },
+    {
+      "follow": [],
+      "initial": {},
+      "name": "upload-[]",
+      "outcome": {
+        "returned": {
+          "background": false,
+          "ok": true
+        }
+      },
+      "persisted": {},
+      "writes": []
+    },
+    {
+      "follow": [],
+      "initial": {},
+      "name": "upload-['invalid']",
+      "outcome": {
+        "returned": {
+          "background": false,
+          "ok": true
+        }
+      },
+      "persisted": {},
+      "writes": []
+    },
+    {
+      "follow": [],
+      "initial": {},
+      "name": "upload-['aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa', 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA', 'bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb']",
+      "outcome": {
+        "returned": {
+          "background": true,
+          "job": {
+            "ai_error_summary": null,
+            "ai_error_used": false,
+            "cancelable": false,
+            "completed_at": null,
+            "created_at": "2026-10-07T10:00:00",
+            "dry_run": false,
+            "error": null,
+            "id": "fixture-new-job",
+            "media_item_id": null,
+            "message": "文件已安全落盘，正在等待 qB 后台校验。",
+            "mikan_bangumi_id": null,
+            "owner": "Owner",
+            "percent": 68,
+            "queued": false,
+            "result_message": null,
+            "series_pair": null,
+            "status": "queued",
+            "system_task": false,
+            "title": "上传处理：Fixture",
+            "type": "upload_finalize",
+            "updated_at": "2026-10-07T10:00:00",
+            "waiting": false,
+            "result_steps": null,
+            "aisubs": null,
+            "backfill": null
+          },
+          "ok": true
+        }
+      },
+      "persisted": {
+        "fixture-new-job": {
+          "action_key": "upload-finalize:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa,bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "cancelable": false,
+          "created_at": "2026-10-07T10:00:00",
+          "id": "fixture-new-job",
+          "message": "文件已安全落盘，正在等待 qB 后台校验。",
+          "owner_id": "owner",
+          "owner_name": "Owner",
+          "payload": {
+            "reannounce": true,
+            "save_path": "/downloads/fixture",
+            "torrent_hashes": [
+              "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+            ]
+          },
+          "percent": 68,
+          "status": "queued",
+          "title": "上传处理：Fixture",
+          "type": "upload_finalize",
+          "updated_at": "2026-10-07T10:00:00"
+        }
+      },
+      "writes": [
+        {
+          "fixture-new-job": {
+            "action_key": "upload-finalize:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa,bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+            "cancelable": false,
+            "created_at": "2026-10-07T10:00:00",
+            "id": "fixture-new-job",
+            "message": "文件已安全落盘，正在等待 qB 后台校验。",
+            "owner_id": "owner",
+            "owner_name": "Owner",
+            "payload": {
+              "reannounce": true,
+              "save_path": "/downloads/fixture",
+              "torrent_hashes": [
+                "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+              ]
+            },
+            "percent": 68,
+            "status": "queued",
+            "title": "上传处理：Fixture",
+            "type": "upload_finalize",
+            "updated_at": "2026-10-07T10:00:00"
+          }
+        }
+      ]
+    },
+    {
+      "follow": [],
+      "initial": {
+        "fixture-job": {
+          "created_at": "2026-10-07T10:00:00",
+          "error": "fixture error",
+          "id": "fixture-job",
+          "owner_id": "owner",
+          "owner_name": "Owner",
+          "payload": {
+            "keep": "extension"
+          },
+          "percent": 4,
+          "result": {
+            "message": "complete",
+            "waiting": true
+          },
+          "status": "queued",
+          "system_task": false,
+          "title": "fixture",
+          "type": "subscribe",
+          "unknown_extension": {
+            "retained": true
+          },
+          "updated_at": "2026-10-07T10:00:00"
+        }
+      },
+      "name": "public-extension",
+      "outcome": {
+        "returned": {
+          "ai_error_summary": null,
+          "ai_error_used": false,
+          "cancelable": true,
+          "completed_at": null,
+          "created_at": "2026-10-07T10:00:00",
+          "dry_run": false,
+          "error": "fixture error",
+          "id": "fixture-job",
+          "media_item_id": null,
+          "message": null,
+          "mikan_bangumi_id": null,
+          "owner": "Owner",
+          "percent": 4,
+          "queued": false,
+          "result_message": "complete",
+          "series_pair": null,
+          "status": "queued",
+          "system_task": false,
+          "title": "fixture",
+          "type": "subscribe",
+          "updated_at": "2026-10-07T10:00:00",
+          "waiting": true,
+          "result_steps": null,
+          "aisubs": null,
+          "backfill": null
+        }
+      },
+      "persisted": {
+        "fixture-job": {
+          "created_at": "2026-10-07T10:00:00",
+          "error": "fixture error",
+          "id": "fixture-job",
+          "owner_id": "owner",
+          "owner_name": "Owner",
+          "payload": {
+            "keep": "extension"
+          },
+          "percent": 4,
+          "result": {
+            "message": "complete",
+            "waiting": true
+          },
+          "status": "queued",
+          "system_task": false,
+          "title": "fixture",
+          "type": "subscribe",
+          "unknown_extension": {
+            "retained": true
+          },
+          "updated_at": "2026-10-07T10:00:00"
+        }
+      },
+      "writes": []
+    }
+  ],
+  "source_sha256": "f8a777b13e2e461e057a857262b19582ca81ac6e9787f2aa6aa1266acaed42fd"
+}

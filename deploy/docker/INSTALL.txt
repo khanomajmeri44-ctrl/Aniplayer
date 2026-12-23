@@ -1,0 +1,29 @@
+AniPlayer   /   自托管安装器
+
+1   在运行 Linux 容器的本机启动 Docker，确认已安装 Compose v2.24+ 和 Python 3.10+。
+    请先完整解压。目录中可以有空格。Windows 请勿直接在压缩包中运行。
+
+2   可选。复制 deploy/docker/env.example 为 deploy/docker/.env。
+    设置 ANIPLAYER_MEDIA 为宿主机现有媒体库的绝对路径。默认使用 deploy/docker/media。
+
+3   Windows 双击 Install.cmd，macOS 双击 Install.command，或在本目录执行 sh install.sh。
+    如系统不允许打开下载的脚本，请核对 SHA256SUMS 并在终端运行 sh install.sh。
+    安装器会匹配 Docker 引擎架构，下载并验证发行镜像。离线用户可先将同版本的
+    AniPlayer-linux-amd64.tar.gz 或 AniPlayer-linux-arm64.tar.gz 放在本文件旁，不要解压。
+    通过 sh install.sh --offline 可以禁止联网下载镜像。
+
+4   等待两个服务就绪，在 http://127.0.0.1:7894 创建管理员。媒体目录填 /media。
+    先完成管理员注册，再配置 HTTPS 反向代理。请勿直接向公网开放安装向导。
+    手机另行下载 APK，输入你自己的 HTTPS 地址即可。
+
+维护     sh install.sh status | backup | stop | start | upgrade
+更新     保留原安装目录、.env 和媒体文件。按维护指南进行备份，再显式执行 upgrade。
+说明     https://github.com/khanomajmeri44-ctrl/Aniplayer/blob/main/docs/guide/install.md
+维护     https://github.com/khanomajmeri44-ctrl/Aniplayer/blob/main/docs/guide/maintenance.md
+
+English
+Start Docker with Linux containers, Compose 2.24+ and Python 3.10+. Extract the entire
+folder, then run Install.cmd on Windows or sh install.sh on macOS/Linux. For an offline
+installation, place the matching compressed Linux image next to this file. Open the
+local address printed by the installer and create your administrator account first.
+Never share your .env, backups, tokens or state database.

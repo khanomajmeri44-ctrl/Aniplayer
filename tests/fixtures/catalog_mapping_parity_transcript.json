@@ -1,0 +1,1566 @@
+{
+  "below-threshold": {
+    "cache": {
+      "856b710c052b67c98798b4a2cd04d76e2f031ce3b4708f1ec5447e3e2e8f072e": {
+        "confidence": 0.719,
+        "episode": 2,
+        "kind": "tv"
+      }
+    },
+    "error": null,
+    "local": {
+      "files": [
+        {
+          "extension": {
+            "kept": true
+          },
+          "kind": "video",
+          "name": "unknown.mkv"
+        }
+      ],
+      "unknown_field": "retain"
+    },
+    "trace": [
+      [
+        "config"
+      ],
+      [
+        "get",
+        "episode_ai_mapping",
+        "856b710c052b67c98798b4a2cd04d76e2f031ce3b4708f1ec5447e3e2e8f072e",
+        31536000
+      ],
+      [
+        "model_factory"
+      ],
+      [
+        "available"
+      ],
+      [
+        "chat_json",
+        [
+          {
+            "content": "你是番剧文件集数映射器。只根据文件名在给定候选中选择，无法可靠判断必须返回 null。不得生成候选列表以外的集号。kind 只能是 tv 或 sp。返回 JSON：{\"mappings\":[{\"filename\":string,\"kind\":\"tv|sp\",\"episode\":number|null,\"confidence\":number}]}。confidence 低于 0.72 视为无法判断。",
+            "role": "system"
+          },
+          {
+            "content": "{\"subject\": \"观测动画\", \"candidates\": [{\"kind\": \"tv\", \"episode\": 1, \"name\": \"E1\"}, {\"kind\": \"tv\", \"episode\": 2, \"name\": \"第二话\"}, {\"kind\": \"sp\", \"episode\": 1, \"name\": \"SP\"}], \"filenames\": [\"unknown.mkv\"]}",
+            "role": "user"
+          }
+        ],
+        1200
+      ],
+      [
+        "set",
+        "episode_ai_mapping",
+        "856b710c052b67c98798b4a2cd04d76e2f031ce3b4708f1ec5447e3e2e8f072e",
+        {
+          "confidence": 0.719,
+          "episode": 2,
+          "kind": "tv"
+        }
+      ]
+    ]
+  },
+  "cached-invalid": {
+    "cache": {
+      "856b710c052b67c98798b4a2cd04d76e2f031ce3b4708f1ec5447e3e2e8f072e": {
+        "confidence": 0.99,
+        "episode": 99,
+        "kind": "tv"
+      }
+    },
+    "error": null,
+    "local": {
+      "files": [
+        {
+          "extension": {
+            "kept": true
+          },
+          "kind": "video",
+          "name": "unknown.mkv"
+        }
+      ],
+      "unknown_field": "retain"
+    },
+    "trace": [
+      [
+        "config"
+      ],
+      [
+        "get",
+        "episode_ai_mapping",
+        "856b710c052b67c98798b4a2cd04d76e2f031ce3b4708f1ec5447e3e2e8f072e",
+        31536000
+      ]
+    ]
+  },
+  "cached-malformed": {
+    "cache": {
+      "856b710c052b67c98798b4a2cd04d76e2f031ce3b4708f1ec5447e3e2e8f072e": {
+        "confidence": 0.99,
+        "episode": "bad",
+        "kind": "sp"
+      }
+    },
+    "error": null,
+    "local": {
+      "files": [
+        {
+          "extension": {
+            "kept": true
+          },
+          "kind": "video",
+          "name": "unknown.mkv"
+        }
+      ],
+      "unknown_field": "retain"
+    },
+    "trace": [
+      [
+        "config"
+      ],
+      [
+        "get",
+        "episode_ai_mapping",
+        "856b710c052b67c98798b4a2cd04d76e2f031ce3b4708f1ec5447e3e2e8f072e",
+        31536000
+      ]
+    ]
+  },
+  "cached-valid": {
+    "cache": {
+      "856b710c052b67c98798b4a2cd04d76e2f031ce3b4708f1ec5447e3e2e8f072e": {
+        "confidence": 0.5,
+        "episode": 2,
+        "kind": "tv"
+      }
+    },
+    "error": null,
+    "local": {
+      "files": [
+        {
+          "extension": {
+            "kept": true
+          },
+          "kind": "video",
+          "name": "unknown.mkv"
+        }
+      ],
+      "unknown_field": "retain"
+    },
+    "trace": [
+      [
+        "config"
+      ],
+      [
+        "get",
+        "episode_ai_mapping",
+        "856b710c052b67c98798b4a2cd04d76e2f031ce3b4708f1ec5447e3e2e8f072e",
+        31536000
+      ]
+    ]
+  },
+  "disabled": {
+    "cache": {},
+    "error": null,
+    "local": {
+      "files": [
+        {
+          "extension": {
+            "kept": true
+          },
+          "kind": "video",
+          "name": "unknown.mkv"
+        }
+      ],
+      "unknown_field": "retain"
+    },
+    "trace": [
+      [
+        "config"
+      ]
+    ]
+  },
+  "empty-response": {
+    "cache": {
+      "856b710c052b67c98798b4a2cd04d76e2f031ce3b4708f1ec5447e3e2e8f072e": {
+        "confidence": 0.0,
+        "episode": 0,
+        "kind": ""
+      }
+    },
+    "error": null,
+    "local": {
+      "files": [
+        {
+          "extension": {
+            "kept": true
+          },
+          "kind": "video",
+          "name": "unknown.mkv"
+        }
+      ],
+      "unknown_field": "retain"
+    },
+    "trace": [
+      [
+        "config"
+      ],
+      [
+        "get",
+        "episode_ai_mapping",
+        "856b710c052b67c98798b4a2cd04d76e2f031ce3b4708f1ec5447e3e2e8f072e",
+        31536000
+      ],
+      [
+        "model_factory"
+      ],
+      [
+        "available"
+      ],
+      [
+        "chat_json",
+        [
+          {
+            "content": "你是番剧文件集数映射器。只根据文件名在给定候选中选择，无法可靠判断必须返回 null。不得生成候选列表以外的集号。kind 只能是 tv 或 sp。返回 JSON：{\"mappings\":[{\"filename\":string,\"kind\":\"tv|sp\",\"episode\":number|null,\"confidence\":number}]}。confidence 低于 0.72 视为无法判断。",
+            "role": "system"
+          },
+          {
+            "content": "{\"subject\": \"观测动画\", \"candidates\": [{\"kind\": \"tv\", \"episode\": 1, \"name\": \"E1\"}, {\"kind\": \"tv\", \"episode\": 2, \"name\": \"第二话\"}, {\"kind\": \"sp\", \"episode\": 1, \"name\": \"SP\"}], \"filenames\": [\"unknown.mkv\"]}",
+            "role": "user"
+          }
+        ],
+        1200
+      ],
+      [
+        "set",
+        "episode_ai_mapping",
+        "856b710c052b67c98798b4a2cd04d76e2f031ce3b4708f1ec5447e3e2e8f072e",
+        {
+          "confidence": 0.0,
+          "episode": 0,
+          "kind": ""
+        }
+      ]
+    ]
+  },
+  "foreign-filename": {
+    "cache": {
+      "856b710c052b67c98798b4a2cd04d76e2f031ce3b4708f1ec5447e3e2e8f072e": {
+        "confidence": 0.0,
+        "episode": 0,
+        "kind": ""
+      }
+    },
+    "error": null,
+    "local": {
+      "files": [
+        {
+          "extension": {
+            "kept": true
+          },
+          "kind": "video",
+          "name": "unknown.mkv"
+        }
+      ],
+      "unknown_field": "retain"
+    },
+    "trace": [
+      [
+        "config"
+      ],
+      [
+        "get",
+        "episode_ai_mapping",
+        "856b710c052b67c98798b4a2cd04d76e2f031ce3b4708f1ec5447e3e2e8f072e",
+        31536000
+      ],
+      [
+        "model_factory"
+      ],
+      [
+        "available"
+      ],
+      [
+        "chat_json",
+        [
+          {
+            "content": "你是番剧文件集数映射器。只根据文件名在给定候选中选择，无法可靠判断必须返回 null。不得生成候选列表以外的集号。kind 只能是 tv 或 sp。返回 JSON：{\"mappings\":[{\"filename\":string,\"kind\":\"tv|sp\",\"episode\":number|null,\"confidence\":number}]}。confidence 低于 0.72 视为无法判断。",
+            "role": "system"
+          },
+          {
+            "content": "{\"subject\": \"观测动画\", \"candidates\": [{\"kind\": \"tv\", \"episode\": 1, \"name\": \"E1\"}, {\"kind\": \"tv\", \"episode\": 2, \"name\": \"第二话\"}, {\"kind\": \"sp\", \"episode\": 1, \"name\": \"SP\"}], \"filenames\": [\"unknown.mkv\"]}",
+            "role": "user"
+          }
+        ],
+        1200
+      ],
+      [
+        "set",
+        "episode_ai_mapping",
+        "856b710c052b67c98798b4a2cd04d76e2f031ce3b4708f1ec5447e3e2e8f072e",
+        {
+          "confidence": 0.0,
+          "episode": 0,
+          "kind": ""
+        }
+      ]
+    ]
+  },
+  "fractional-model-truncation": {
+    "cache": {
+      "856b710c052b67c98798b4a2cd04d76e2f031ce3b4708f1ec5447e3e2e8f072e": {
+        "confidence": 0.9,
+        "episode": 2.5,
+        "kind": "tv"
+      }
+    },
+    "error": null,
+    "local": {
+      "files": [
+        {
+          "extension": {
+            "kept": true
+          },
+          "kind": "video",
+          "name": "unknown.mkv"
+        }
+      ],
+      "unknown_field": "retain"
+    },
+    "trace": [
+      [
+        "config"
+      ],
+      [
+        "get",
+        "episode_ai_mapping",
+        "856b710c052b67c98798b4a2cd04d76e2f031ce3b4708f1ec5447e3e2e8f072e",
+        31536000
+      ],
+      [
+        "model_factory"
+      ],
+      [
+        "available"
+      ],
+      [
+        "chat_json",
+        [
+          {
+            "content": "你是番剧文件集数映射器。只根据文件名在给定候选中选择，无法可靠判断必须返回 null。不得生成候选列表以外的集号。kind 只能是 tv 或 sp。返回 JSON：{\"mappings\":[{\"filename\":string,\"kind\":\"tv|sp\",\"episode\":number|null,\"confidence\":number}]}。confidence 低于 0.72 视为无法判断。",
+            "role": "system"
+          },
+          {
+            "content": "{\"subject\": \"观测动画\", \"candidates\": [{\"kind\": \"tv\", \"episode\": 1, \"name\": \"E1\"}, {\"kind\": \"tv\", \"episode\": 2, \"name\": \"第二话\"}, {\"kind\": \"sp\", \"episode\": 1, \"name\": \"SP\"}], \"filenames\": [\"unknown.mkv\"]}",
+            "role": "user"
+          }
+        ],
+        1200
+      ],
+      [
+        "set",
+        "episode_ai_mapping",
+        "856b710c052b67c98798b4a2cd04d76e2f031ce3b4708f1ec5447e3e2e8f072e",
+        {
+          "confidence": 0.9,
+          "episode": 2.5,
+          "kind": "tv"
+        }
+      ]
+    ]
+  },
+  "invalid-confidence": {
+    "cache": {
+      "856b710c052b67c98798b4a2cd04d76e2f031ce3b4708f1ec5447e3e2e8f072e": {
+        "confidence": 0.0,
+        "episode": 0,
+        "kind": ""
+      }
+    },
+    "error": null,
+    "local": {
+      "files": [
+        {
+          "extension": {
+            "kept": true
+          },
+          "kind": "video",
+          "name": "unknown.mkv"
+        }
+      ],
+      "unknown_field": "retain"
+    },
+    "trace": [
+      [
+        "config"
+      ],
+      [
+        "get",
+        "episode_ai_mapping",
+        "856b710c052b67c98798b4a2cd04d76e2f031ce3b4708f1ec5447e3e2e8f072e",
+        31536000
+      ],
+      [
+        "model_factory"
+      ],
+      [
+        "available"
+      ],
+      [
+        "chat_json",
+        [
+          {
+            "content": "你是番剧文件集数映射器。只根据文件名在给定候选中选择，无法可靠判断必须返回 null。不得生成候选列表以外的集号。kind 只能是 tv 或 sp。返回 JSON：{\"mappings\":[{\"filename\":string,\"kind\":\"tv|sp\",\"episode\":number|null,\"confidence\":number}]}。confidence 低于 0.72 视为无法判断。",
+            "role": "system"
+          },
+          {
+            "content": "{\"subject\": \"观测动画\", \"candidates\": [{\"kind\": \"tv\", \"episode\": 1, \"name\": \"E1\"}, {\"kind\": \"tv\", \"episode\": 2, \"name\": \"第二话\"}, {\"kind\": \"sp\", \"episode\": 1, \"name\": \"SP\"}], \"filenames\": [\"unknown.mkv\"]}",
+            "role": "user"
+          }
+        ],
+        1200
+      ],
+      [
+        "set",
+        "episode_ai_mapping",
+        "856b710c052b67c98798b4a2cd04d76e2f031ce3b4708f1ec5447e3e2e8f072e",
+        {
+          "confidence": 0.0,
+          "episode": 0,
+          "kind": ""
+        }
+      ]
+    ]
+  },
+  "known-episode": {
+    "cache": {},
+    "error": null,
+    "local": {
+      "files": [
+        {
+          "episode": 1,
+          "kind": "video",
+          "name": "episode"
+        }
+      ],
+      "unknown_field": "retain"
+    },
+    "trace": [
+      [
+        "config"
+      ]
+    ]
+  },
+  "last-duplicate-wins": {
+    "cache": {
+      "856b710c052b67c98798b4a2cd04d76e2f031ce3b4708f1ec5447e3e2e8f072e": {
+        "confidence": 0.8,
+        "episode": 1,
+        "kind": "sp"
+      }
+    },
+    "error": null,
+    "local": {
+      "files": [
+        {
+          "episode": 1,
+          "episode_kind": "sp",
+          "episode_mapping_confidence": 0.8,
+          "episode_mapping_rule": "ai-validated",
+          "extension": {
+            "kept": true
+          },
+          "kind": "video",
+          "name": "unknown.mkv"
+        }
+      ],
+      "unknown_field": "retain"
+    },
+    "trace": [
+      [
+        "config"
+      ],
+      [
+        "get",
+        "episode_ai_mapping",
+        "856b710c052b67c98798b4a2cd04d76e2f031ce3b4708f1ec5447e3e2e8f072e",
+        31536000
+      ],
+      [
+        "model_factory"
+      ],
+      [
+        "available"
+      ],
+      [
+        "chat_json",
+        [
+          {
+            "content": "你是番剧文件集数映射器。只根据文件名在给定候选中选择，无法可靠判断必须返回 null。不得生成候选列表以外的集号。kind 只能是 tv 或 sp。返回 JSON：{\"mappings\":[{\"filename\":string,\"kind\":\"tv|sp\",\"episode\":number|null,\"confidence\":number}]}。confidence 低于 0.72 视为无法判断。",
+            "role": "system"
+          },
+          {
+            "content": "{\"subject\": \"观测动画\", \"candidates\": [{\"kind\": \"tv\", \"episode\": 1, \"name\": \"E1\"}, {\"kind\": \"tv\", \"episode\": 2, \"name\": \"第二话\"}, {\"kind\": \"sp\", \"episode\": 1, \"name\": \"SP\"}], \"filenames\": [\"unknown.mkv\"]}",
+            "role": "user"
+          }
+        ],
+        1200
+      ],
+      [
+        "set",
+        "episode_ai_mapping",
+        "856b710c052b67c98798b4a2cd04d76e2f031ce3b4708f1ec5447e3e2e8f072e",
+        {
+          "confidence": 0.8,
+          "episode": 1,
+          "kind": "sp"
+        }
+      ]
+    ]
+  },
+  "model-error": {
+    "cache": {},
+    "error": null,
+    "local": {
+      "files": [
+        {
+          "extension": {
+            "kept": true
+          },
+          "kind": "video",
+          "name": "unknown.mkv"
+        }
+      ],
+      "unknown_field": "retain"
+    },
+    "trace": [
+      [
+        "config"
+      ],
+      [
+        "get",
+        "episode_ai_mapping",
+        "856b710c052b67c98798b4a2cd04d76e2f031ce3b4708f1ec5447e3e2e8f072e",
+        31536000
+      ],
+      [
+        "model_factory"
+      ],
+      [
+        "available"
+      ],
+      [
+        "chat_json",
+        [
+          {
+            "content": "你是番剧文件集数映射器。只根据文件名在给定候选中选择，无法可靠判断必须返回 null。不得生成候选列表以外的集号。kind 只能是 tv 或 sp。返回 JSON：{\"mappings\":[{\"filename\":string,\"kind\":\"tv|sp\",\"episode\":number|null,\"confidence\":number}]}。confidence 低于 0.72 视为无法判断。",
+            "role": "system"
+          },
+          {
+            "content": "{\"subject\": \"观测动画\", \"candidates\": [{\"kind\": \"tv\", \"episode\": 1, \"name\": \"E1\"}, {\"kind\": \"tv\", \"episode\": 2, \"name\": \"第二话\"}, {\"kind\": \"sp\", \"episode\": 1, \"name\": \"SP\"}], \"filenames\": [\"unknown.mkv\"]}",
+            "role": "user"
+          }
+        ],
+        1200
+      ]
+    ]
+  },
+  "model-unavailable": {
+    "cache": {},
+    "error": null,
+    "local": {
+      "files": [
+        {
+          "extension": {
+            "kept": true
+          },
+          "kind": "video",
+          "name": "unknown.mkv"
+        }
+      ],
+      "unknown_field": "retain"
+    },
+    "trace": [
+      [
+        "config"
+      ],
+      [
+        "get",
+        "episode_ai_mapping",
+        "856b710c052b67c98798b4a2cd04d76e2f031ce3b4708f1ec5447e3e2e8f072e",
+        31536000
+      ],
+      [
+        "model_factory"
+      ],
+      [
+        "available"
+      ]
+    ]
+  },
+  "no-candidates": {
+    "cache": {},
+    "error": null,
+    "local": {
+      "files": [
+        {
+          "extension": {
+            "kept": true
+          },
+          "kind": "video",
+          "name": "unknown.mkv"
+        }
+      ],
+      "unknown_field": "retain"
+    },
+    "trace": [
+      [
+        "config"
+      ]
+    ]
+  },
+  "no-files": {
+    "cache": {},
+    "error": null,
+    "local": {
+      "files": [],
+      "unknown_field": "retain"
+    },
+    "trace": [
+      [
+        "config"
+      ]
+    ]
+  },
+  "non-video": {
+    "cache": {},
+    "error": null,
+    "local": {
+      "files": [
+        {
+          "kind": "audio",
+          "name": "song"
+        }
+      ],
+      "unknown_field": "retain"
+    },
+    "trace": [
+      [
+        "config"
+      ]
+    ]
+  },
+  "outside-candidates": {
+    "cache": {
+      "856b710c052b67c98798b4a2cd04d76e2f031ce3b4708f1ec5447e3e2e8f072e": {
+        "confidence": 0.99,
+        "episode": 99,
+        "kind": "tv"
+      }
+    },
+    "error": null,
+    "local": {
+      "files": [
+        {
+          "extension": {
+            "kept": true
+          },
+          "kind": "video",
+          "name": "unknown.mkv"
+        }
+      ],
+      "unknown_field": "retain"
+    },
+    "trace": [
+      [
+        "config"
+      ],
+      [
+        "get",
+        "episode_ai_mapping",
+        "856b710c052b67c98798b4a2cd04d76e2f031ce3b4708f1ec5447e3e2e8f072e",
+        31536000
+      ],
+      [
+        "model_factory"
+      ],
+      [
+        "available"
+      ],
+      [
+        "chat_json",
+        [
+          {
+            "content": "你是番剧文件集数映射器。只根据文件名在给定候选中选择，无法可靠判断必须返回 null。不得生成候选列表以外的集号。kind 只能是 tv 或 sp。返回 JSON：{\"mappings\":[{\"filename\":string,\"kind\":\"tv|sp\",\"episode\":number|null,\"confidence\":number}]}。confidence 低于 0.72 视为无法判断。",
+            "role": "system"
+          },
+          {
+            "content": "{\"subject\": \"观测动画\", \"candidates\": [{\"kind\": \"tv\", \"episode\": 1, \"name\": \"E1\"}, {\"kind\": \"tv\", \"episode\": 2, \"name\": \"第二话\"}, {\"kind\": \"sp\", \"episode\": 1, \"name\": \"SP\"}], \"filenames\": [\"unknown.mkv\"]}",
+            "role": "user"
+          }
+        ],
+        1200
+      ],
+      [
+        "set",
+        "episode_ai_mapping",
+        "856b710c052b67c98798b4a2cd04d76e2f031ce3b4708f1ec5447e3e2e8f072e",
+        {
+          "confidence": 0.99,
+          "episode": 99,
+          "kind": "tv"
+        }
+      ]
+    ]
+  },
+  "twenty-file-limit": {
+    "cache": {
+      "0af596d480168948c89a11bfad5eab56c97e4daee95030c10115ef0137d73d83": {
+        "confidence": 0.0,
+        "episode": 0,
+        "kind": ""
+      },
+      "0e58435fc2eeef00a30e3c5a5ac4648d994702dd0c3a48ead5ab3691e85089b7": {
+        "confidence": 0.0,
+        "episode": 0,
+        "kind": ""
+      },
+      "2da3dd9bd77c35696edae257323824c3fabc5233c504a8bf8e8fb20bcae8dfdf": {
+        "confidence": 0.0,
+        "episode": 0,
+        "kind": ""
+      },
+      "3cfbfa673346001ab33811aebb9de2d8f7b489304107c2eb4c89fa294c0d02b4": {
+        "confidence": 0.0,
+        "episode": 0,
+        "kind": ""
+      },
+      "3e2824dc9e4981a848b3666d375f4850ebbc07b75071e3a542534f8f9a16d925": {
+        "confidence": 0.0,
+        "episode": 0,
+        "kind": ""
+      },
+      "414dbc9a94597b1901a23dfc2cab9b0f14b92976a499ce9445c40b74ee75c667": {
+        "confidence": 0.0,
+        "episode": 0,
+        "kind": ""
+      },
+      "4a740c82018ff347b2b023af9b0d2d80a7935cf4cf7f83704461f5add3078dca": {
+        "confidence": 0.0,
+        "episode": 0,
+        "kind": ""
+      },
+      "590d1b66f3bcfc825b4566714a5ef199bd063a14043d230135681e64b9ccbf5b": {
+        "confidence": 0.0,
+        "episode": 0,
+        "kind": ""
+      },
+      "60fb7f46344cbfaf10e01a93083d910734b2bd20919a6004c86e3949d11b1b0b": {
+        "confidence": 0.0,
+        "episode": 0,
+        "kind": ""
+      },
+      "737410ac8cdb7c6a051a9653d6d0d48ffab5a3590cd8eff3e23167e8ed669219": {
+        "confidence": 0.0,
+        "episode": 0,
+        "kind": ""
+      },
+      "7675cbb7d778a81c05c8833342d3f51ba1cc9beb761c4ddf9eceeca30a74a2a0": {
+        "confidence": 0.0,
+        "episode": 0,
+        "kind": ""
+      },
+      "90769fb79c0800fe3b94d29382f3b38c8ab147a86c7a30e8e71c0ef534d627dd": {
+        "confidence": 0.0,
+        "episode": 0,
+        "kind": ""
+      },
+      "97688ea2115842b5f4601574c2e424aa98748424cc485a6652da7e0f8ff9eced": {
+        "confidence": 0.0,
+        "episode": 0,
+        "kind": ""
+      },
+      "993b00cc9f05a2823c425c009e0fb81ca98e908714c0fb7d345bf23ae407299c": {
+        "confidence": 0.0,
+        "episode": 0,
+        "kind": ""
+      },
+      "a7e5116018e9180738b0bb5a22dc714a4dd3e306875fad4984a00701a4990e12": {
+        "confidence": 0.0,
+        "episode": 0,
+        "kind": ""
+      },
+      "af11165f3e20693343b6811a0e95d21f134569f12d162cd3da42c9bf4bc27c6d": {
+        "confidence": 0.0,
+        "episode": 0,
+        "kind": ""
+      },
+      "cbd032ad326062447c8963d375a7d6ba888d923915bc5fddb237bd839edba22d": {
+        "confidence": 0.0,
+        "episode": 0,
+        "kind": ""
+      },
+      "e1ebb00bab87a3b5f85d19789cc8c4d17e6bf9aa38aaaebdbefda0839d5a2376": {
+        "confidence": 0.0,
+        "episode": 0,
+        "kind": ""
+      },
+      "e8e9b724deaa5fb592c3bfa27446249db567b64dc36768c2ef9372bb5eba3afc": {
+        "confidence": 0.0,
+        "episode": 0,
+        "kind": ""
+      },
+      "e95eda68ae5a9f29c162a49b9c09fc26d548fe98bd6d97eb30b1aebec8b97b71": {
+        "confidence": 0.0,
+        "episode": 0,
+        "kind": ""
+      }
+    },
+    "error": null,
+    "local": {
+      "files": [
+        {
+          "extension": "keep",
+          "kind": "video",
+          "name": "unknown-0.mkv"
+        },
+        {
+          "extension": "keep",
+          "kind": "video",
+          "name": "unknown-1.mkv"
+        },
+        {
+          "extension": "keep",
+          "kind": "video",
+          "name": "unknown-2.mkv"
+        },
+        {
+          "extension": "keep",
+          "kind": "video",
+          "name": "unknown-3.mkv"
+        },
+        {
+          "extension": "keep",
+          "kind": "video",
+          "name": "unknown-4.mkv"
+        },
+        {
+          "extension": "keep",
+          "kind": "video",
+          "name": "unknown-5.mkv"
+        },
+        {
+          "extension": "keep",
+          "kind": "video",
+          "name": "unknown-6.mkv"
+        },
+        {
+          "extension": "keep",
+          "kind": "video",
+          "name": "unknown-7.mkv"
+        },
+        {
+          "extension": "keep",
+          "kind": "video",
+          "name": "unknown-8.mkv"
+        },
+        {
+          "extension": "keep",
+          "kind": "video",
+          "name": "unknown-9.mkv"
+        },
+        {
+          "extension": "keep",
+          "kind": "video",
+          "name": "unknown-10.mkv"
+        },
+        {
+          "extension": "keep",
+          "kind": "video",
+          "name": "unknown-11.mkv"
+        },
+        {
+          "extension": "keep",
+          "kind": "video",
+          "name": "unknown-12.mkv"
+        },
+        {
+          "extension": "keep",
+          "kind": "video",
+          "name": "unknown-13.mkv"
+        },
+        {
+          "extension": "keep",
+          "kind": "video",
+          "name": "unknown-14.mkv"
+        },
+        {
+          "extension": "keep",
+          "kind": "video",
+          "name": "unknown-15.mkv"
+        },
+        {
+          "extension": "keep",
+          "kind": "video",
+          "name": "unknown-16.mkv"
+        },
+        {
+          "extension": "keep",
+          "kind": "video",
+          "name": "unknown-17.mkv"
+        },
+        {
+          "extension": "keep",
+          "kind": "video",
+          "name": "unknown-18.mkv"
+        },
+        {
+          "extension": "keep",
+          "kind": "video",
+          "name": "unknown-19.mkv"
+        },
+        {
+          "extension": "keep",
+          "kind": "video",
+          "name": "unknown-20.mkv"
+        },
+        {
+          "extension": "keep",
+          "kind": "video",
+          "name": "unknown-21.mkv"
+        },
+        {
+          "extension": "keep",
+          "kind": "video",
+          "name": "unknown-22.mkv"
+        }
+      ],
+      "unknown_field": "retain"
+    },
+    "trace": [
+      [
+        "config"
+      ],
+      [
+        "get",
+        "episode_ai_mapping",
+        "3cfbfa673346001ab33811aebb9de2d8f7b489304107c2eb4c89fa294c0d02b4",
+        31536000
+      ],
+      [
+        "get",
+        "episode_ai_mapping",
+        "e1ebb00bab87a3b5f85d19789cc8c4d17e6bf9aa38aaaebdbefda0839d5a2376",
+        31536000
+      ],
+      [
+        "get",
+        "episode_ai_mapping",
+        "0af596d480168948c89a11bfad5eab56c97e4daee95030c10115ef0137d73d83",
+        31536000
+      ],
+      [
+        "get",
+        "episode_ai_mapping",
+        "90769fb79c0800fe3b94d29382f3b38c8ab147a86c7a30e8e71c0ef534d627dd",
+        31536000
+      ],
+      [
+        "get",
+        "episode_ai_mapping",
+        "af11165f3e20693343b6811a0e95d21f134569f12d162cd3da42c9bf4bc27c6d",
+        31536000
+      ],
+      [
+        "get",
+        "episode_ai_mapping",
+        "97688ea2115842b5f4601574c2e424aa98748424cc485a6652da7e0f8ff9eced",
+        31536000
+      ],
+      [
+        "get",
+        "episode_ai_mapping",
+        "a7e5116018e9180738b0bb5a22dc714a4dd3e306875fad4984a00701a4990e12",
+        31536000
+      ],
+      [
+        "get",
+        "episode_ai_mapping",
+        "414dbc9a94597b1901a23dfc2cab9b0f14b92976a499ce9445c40b74ee75c667",
+        31536000
+      ],
+      [
+        "get",
+        "episode_ai_mapping",
+        "60fb7f46344cbfaf10e01a93083d910734b2bd20919a6004c86e3949d11b1b0b",
+        31536000
+      ],
+      [
+        "get",
+        "episode_ai_mapping",
+        "737410ac8cdb7c6a051a9653d6d0d48ffab5a3590cd8eff3e23167e8ed669219",
+        31536000
+      ],
+      [
+        "get",
+        "episode_ai_mapping",
+        "e95eda68ae5a9f29c162a49b9c09fc26d548fe98bd6d97eb30b1aebec8b97b71",
+        31536000
+      ],
+      [
+        "get",
+        "episode_ai_mapping",
+        "e8e9b724deaa5fb592c3bfa27446249db567b64dc36768c2ef9372bb5eba3afc",
+        31536000
+      ],
+      [
+        "get",
+        "episode_ai_mapping",
+        "7675cbb7d778a81c05c8833342d3f51ba1cc9beb761c4ddf9eceeca30a74a2a0",
+        31536000
+      ],
+      [
+        "get",
+        "episode_ai_mapping",
+        "3e2824dc9e4981a848b3666d375f4850ebbc07b75071e3a542534f8f9a16d925",
+        31536000
+      ],
+      [
+        "get",
+        "episode_ai_mapping",
+        "993b00cc9f05a2823c425c009e0fb81ca98e908714c0fb7d345bf23ae407299c",
+        31536000
+      ],
+      [
+        "get",
+        "episode_ai_mapping",
+        "2da3dd9bd77c35696edae257323824c3fabc5233c504a8bf8e8fb20bcae8dfdf",
+        31536000
+      ],
+      [
+        "get",
+        "episode_ai_mapping",
+        "590d1b66f3bcfc825b4566714a5ef199bd063a14043d230135681e64b9ccbf5b",
+        31536000
+      ],
+      [
+        "get",
+        "episode_ai_mapping",
+        "cbd032ad326062447c8963d375a7d6ba888d923915bc5fddb237bd839edba22d",
+        31536000
+      ],
+      [
+        "get",
+        "episode_ai_mapping",
+        "4a740c82018ff347b2b023af9b0d2d80a7935cf4cf7f83704461f5add3078dca",
+        31536000
+      ],
+      [
+        "get",
+        "episode_ai_mapping",
+        "0e58435fc2eeef00a30e3c5a5ac4648d994702dd0c3a48ead5ab3691e85089b7",
+        31536000
+      ],
+      [
+        "get",
+        "episode_ai_mapping",
+        "d68ddd52a7de98f69ee8ac188498cd6219d82b7a0d9f1a770003b17deefb92d5",
+        31536000
+      ],
+      [
+        "get",
+        "episode_ai_mapping",
+        "6dfd5cac437c93c70b6114728538ef5f7ad28157d60a423166287e84a4a38150",
+        31536000
+      ],
+      [
+        "get",
+        "episode_ai_mapping",
+        "310a7c7e9d954a4d1a95611380a9910d75cb57b1f4e29105bb1ce784f71c2add",
+        31536000
+      ],
+      [
+        "model_factory"
+      ],
+      [
+        "available"
+      ],
+      [
+        "chat_json",
+        [
+          {
+            "content": "你是番剧文件集数映射器。只根据文件名在给定候选中选择，无法可靠判断必须返回 null。不得生成候选列表以外的集号。kind 只能是 tv 或 sp。返回 JSON：{\"mappings\":[{\"filename\":string,\"kind\":\"tv|sp\",\"episode\":number|null,\"confidence\":number}]}。confidence 低于 0.72 视为无法判断。",
+            "role": "system"
+          },
+          {
+            "content": "{\"subject\": \"观测动画\", \"candidates\": [{\"kind\": \"tv\", \"episode\": 1, \"name\": \"E1\"}, {\"kind\": \"tv\", \"episode\": 2, \"name\": \"第二话\"}, {\"kind\": \"sp\", \"episode\": 1, \"name\": \"SP\"}], \"filenames\": [\"unknown-0.mkv\", \"unknown-1.mkv\", \"unknown-2.mkv\", \"unknown-3.mkv\", \"unknown-4.mkv\", \"unknown-5.mkv\", \"unknown-6.mkv\", \"unknown-7.mkv\", \"unknown-8.mkv\", \"unknown-9.mkv\", \"unknown-10.mkv\", \"unknown-11.mkv\", \"unknown-12.mkv\", \"unknown-13.mkv\", \"unknown-14.mkv\", \"unknown-15.mkv\", \"unknown-16.mkv\", \"unknown-17.mkv\", \"unknown-18.mkv\", \"unknown-19.mkv\"]}",
+            "role": "user"
+          }
+        ],
+        1200
+      ],
+      [
+        "set",
+        "episode_ai_mapping",
+        "3cfbfa673346001ab33811aebb9de2d8f7b489304107c2eb4c89fa294c0d02b4",
+        {
+          "confidence": 0.0,
+          "episode": 0,
+          "kind": ""
+        }
+      ],
+      [
+        "set",
+        "episode_ai_mapping",
+        "e1ebb00bab87a3b5f85d19789cc8c4d17e6bf9aa38aaaebdbefda0839d5a2376",
+        {
+          "confidence": 0.0,
+          "episode": 0,
+          "kind": ""
+        }
+      ],
+      [
+        "set",
+        "episode_ai_mapping",
+        "0af596d480168948c89a11bfad5eab56c97e4daee95030c10115ef0137d73d83",
+        {
+          "confidence": 0.0,
+          "episode": 0,
+          "kind": ""
+        }
+      ],
+      [
+        "set",
+        "episode_ai_mapping",
+        "90769fb79c0800fe3b94d29382f3b38c8ab147a86c7a30e8e71c0ef534d627dd",
+        {
+          "confidence": 0.0,
+          "episode": 0,
+          "kind": ""
+        }
+      ],
+      [
+        "set",
+        "episode_ai_mapping",
+        "af11165f3e20693343b6811a0e95d21f134569f12d162cd3da42c9bf4bc27c6d",
+        {
+          "confidence": 0.0,
+          "episode": 0,
+          "kind": ""
+        }
+      ],
+      [
+        "set",
+        "episode_ai_mapping",
+        "97688ea2115842b5f4601574c2e424aa98748424cc485a6652da7e0f8ff9eced",
+        {
+          "confidence": 0.0,
+          "episode": 0,
+          "kind": ""
+        }
+      ],
+      [
+        "set",
+        "episode_ai_mapping",
+        "a7e5116018e9180738b0bb5a22dc714a4dd3e306875fad4984a00701a4990e12",
+        {
+          "confidence": 0.0,
+          "episode": 0,
+          "kind": ""
+        }
+      ],
+      [
+        "set",
+        "episode_ai_mapping",
+        "414dbc9a94597b1901a23dfc2cab9b0f14b92976a499ce9445c40b74ee75c667",
+        {
+          "confidence": 0.0,
+          "episode": 0,
+          "kind": ""
+        }
+      ],
+      [
+        "set",
+        "episode_ai_mapping",
+        "60fb7f46344cbfaf10e01a93083d910734b2bd20919a6004c86e3949d11b1b0b",
+        {
+          "confidence": 0.0,
+          "episode": 0,
+          "kind": ""
+        }
+      ],
+      [
+        "set",
+        "episode_ai_mapping",
+        "737410ac8cdb7c6a051a9653d6d0d48ffab5a3590cd8eff3e23167e8ed669219",
+        {
+          "confidence": 0.0,
+          "episode": 0,
+          "kind": ""
+        }
+      ],
+      [
+        "set",
+        "episode_ai_mapping",
+        "e95eda68ae5a9f29c162a49b9c09fc26d548fe98bd6d97eb30b1aebec8b97b71",
+        {
+          "confidence": 0.0,
+          "episode": 0,
+          "kind": ""
+        }
+      ],
+      [
+        "set",
+        "episode_ai_mapping",
+        "e8e9b724deaa5fb592c3bfa27446249db567b64dc36768c2ef9372bb5eba3afc",
+        {
+          "confidence": 0.0,
+          "episode": 0,
+          "kind": ""
+        }
+      ],
+      [
+        "set",
+        "episode_ai_mapping",
+        "7675cbb7d778a81c05c8833342d3f51ba1cc9beb761c4ddf9eceeca30a74a2a0",
+        {
+          "confidence": 0.0,
+          "episode": 0,
+          "kind": ""
+        }
+      ],
+      [
+        "set",
+        "episode_ai_mapping",
+        "3e2824dc9e4981a848b3666d375f4850ebbc07b75071e3a542534f8f9a16d925",
+        {
+          "confidence": 0.0,
+          "episode": 0,
+          "kind": ""
+        }
+      ],
+      [
+        "set",
+        "episode_ai_mapping",
+        "993b00cc9f05a2823c425c009e0fb81ca98e908714c0fb7d345bf23ae407299c",
+        {
+          "confidence": 0.0,
+          "episode": 0,
+          "kind": ""
+        }
+      ],
+      [
+        "set",
+        "episode_ai_mapping",
+        "2da3dd9bd77c35696edae257323824c3fabc5233c504a8bf8e8fb20bcae8dfdf",
+        {
+          "confidence": 0.0,
+          "episode": 0,
+          "kind": ""
+        }
+      ],
+      [
+        "set",
+        "episode_ai_mapping",
+        "590d1b66f3bcfc825b4566714a5ef199bd063a14043d230135681e64b9ccbf5b",
+        {
+          "confidence": 0.0,
+          "episode": 0,
+          "kind": ""
+        }
+      ],
+      [
+        "set",
+        "episode_ai_mapping",
+        "cbd032ad326062447c8963d375a7d6ba888d923915bc5fddb237bd839edba22d",
+        {
+          "confidence": 0.0,
+          "episode": 0,
+          "kind": ""
+        }
+      ],
+      [
+        "set",
+        "episode_ai_mapping",
+        "4a740c82018ff347b2b023af9b0d2d80a7935cf4cf7f83704461f5add3078dca",
+        {
+          "confidence": 0.0,
+          "episode": 0,
+          "kind": ""
+        }
+      ],
+      [
+        "set",
+        "episode_ai_mapping",
+        "0e58435fc2eeef00a30e3c5a5ac4648d994702dd0c3a48ead5ab3691e85089b7",
+        {
+          "confidence": 0.0,
+          "episode": 0,
+          "kind": ""
+        }
+      ]
+    ]
+  },
+  "two-hundred-candidate-limit": {
+    "cache": {
+      "856b710c052b67c98798b4a2cd04d76e2f031ce3b4708f1ec5447e3e2e8f072e": {
+        "confidence": 0.0,
+        "episode": 0,
+        "kind": ""
+      }
+    },
+    "error": null,
+    "local": {
+      "files": [
+        {
+          "extension": {
+            "kept": true
+          },
+          "kind": "video",
+          "name": "unknown.mkv"
+        }
+      ],
+      "unknown_field": "retain"
+    },
+    "trace": [
+      [
+        "config"
+      ],
+      [
+        "get",
+        "episode_ai_mapping",
+        "856b710c052b67c98798b4a2cd04d76e2f031ce3b4708f1ec5447e3e2e8f072e",
+        31536000
+      ],
+      [
+        "model_factory"
+      ],
+      [
+        "available"
+      ],
+      [
+        "chat_json",
+        [
+          {
+            "content": "你是番剧文件集数映射器。只根据文件名在给定候选中选择，无法可靠判断必须返回 null。不得生成候选列表以外的集号。kind 只能是 tv 或 sp。返回 JSON：{\"mappings\":[{\"filename\":string,\"kind\":\"tv|sp\",\"episode\":number|null,\"confidence\":number}]}。confidence 低于 0.72 视为无法判断。",
+            "role": "system"
+          },
+          {
+            "content": "{\"subject\": \"观测动画\", \"candidates\": [{\"kind\": \"tv\", \"episode\": 1, \"name\": \"E1\"}, {\"kind\": \"tv\", \"episode\": 2, \"name\": \"E2\"}, {\"kind\": \"tv\", \"episode\": 3, \"name\": \"E3\"}, {\"kind\": \"tv\", \"episode\": 4, \"name\": \"E4\"}, {\"kind\": \"tv\", \"episode\": 5, \"name\": \"E5\"}, {\"kind\": \"tv\", \"episode\": 6, \"name\": \"E6\"}, {\"kind\": \"tv\", \"episode\": 7, \"name\": \"E7\"}, {\"kind\": \"tv\", \"episode\": 8, \"name\": \"E8\"}, {\"kind\": \"tv\", \"episode\": 9, \"name\": \"E9\"}, {\"kind\": \"tv\", \"episode\": 10, \"name\": \"E10\"}, {\"kind\": \"tv\", \"episode\": 11, \"name\": \"E11\"}, {\"kind\": \"tv\", \"episode\": 12, \"name\": \"E12\"}, {\"kind\": \"tv\", \"episode\": 13, \"name\": \"E13\"}, {\"kind\": \"tv\", \"episode\": 14, \"name\": \"E14\"}, {\"kind\": \"tv\", \"episode\": 15, \"name\": \"E15\"}, {\"kind\": \"tv\", \"episode\": 16, \"name\": \"E16\"}, {\"kind\": \"tv\", \"episode\": 17, \"name\": \"E17\"}, {\"kind\": \"tv\", \"episode\": 18, \"name\": \"E18\"}, {\"kind\": \"tv\", \"episode\": 19, \"name\": \"E19\"}, {\"kind\": \"tv\", \"episode\": 20, \"name\": \"E20\"}, {\"kind\": \"tv\", \"episode\": 21, \"name\": \"E21\"}, {\"kind\": \"tv\", \"episode\": 22, \"name\": \"E22\"}, {\"kind\": \"tv\", \"episode\": 23, \"name\": \"E23\"}, {\"kind\": \"tv\", \"episode\": 24, \"name\": \"E24\"}, {\"kind\": \"tv\", \"episode\": 25, \"name\": \"E25\"}, {\"kind\": \"tv\", \"episode\": 26, \"name\": \"E26\"}, {\"kind\": \"tv\", \"episode\": 27, \"name\": \"E27\"}, {\"kind\": \"tv\", \"episode\": 28, \"name\": \"E28\"}, {\"kind\": \"tv\", \"episode\": 29, \"name\": \"E29\"}, {\"kind\": \"tv\", \"episode\": 30, \"name\": \"E30\"}, {\"kind\": \"tv\", \"episode\": 31, \"name\": \"E31\"}, {\"kind\": \"tv\", \"episode\": 32, \"name\": \"E32\"}, {\"kind\": \"tv\", \"episode\": 33, \"name\": \"E33\"}, {\"kind\": \"tv\", \"episode\": 34, \"name\": \"E34\"}, {\"kind\": \"tv\", \"episode\": 35, \"name\": \"E35\"}, {\"kind\": \"tv\", \"episode\": 36, \"name\": \"E36\"}, {\"kind\": \"tv\", \"episode\": 37, \"name\": \"E37\"}, {\"kind\": \"tv\", \"episode\": 38, \"name\": \"E38\"}, {\"kind\": \"tv\", \"episode\": 39, \"name\": \"E39\"}, {\"kind\": \"tv\", \"episode\": 40, \"name\": \"E40\"}, {\"kind\": \"tv\", \"episode\": 41, \"name\": \"E41\"}, {\"kind\": \"tv\", \"episode\": 42, \"name\": \"E42\"}, {\"kind\": \"tv\", \"episode\": 43, \"name\": \"E43\"}, {\"kind\": \"tv\", \"episode\": 44, \"name\": \"E44\"}, {\"kind\": \"tv\", \"episode\": 45, \"name\": \"E45\"}, {\"kind\": \"tv\", \"episode\": 46, \"name\": \"E46\"}, {\"kind\": \"tv\", \"episode\": 47, \"name\": \"E47\"}, {\"kind\": \"tv\", \"episode\": 48, \"name\": \"E48\"}, {\"kind\": \"tv\", \"episode\": 49, \"name\": \"E49\"}, {\"kind\": \"tv\", \"episode\": 50, \"name\": \"E50\"}, {\"kind\": \"tv\", \"episode\": 51, \"name\": \"E51\"}, {\"kind\": \"tv\", \"episode\": 52, \"name\": \"E52\"}, {\"kind\": \"tv\", \"episode\": 53, \"name\": \"E53\"}, {\"kind\": \"tv\", \"episode\": 54, \"name\": \"E54\"}, {\"kind\": \"tv\", \"episode\": 55, \"name\": \"E55\"}, {\"kind\": \"tv\", \"episode\": 56, \"name\": \"E56\"}, {\"kind\": \"tv\", \"episode\": 57, \"name\": \"E57\"}, {\"kind\": \"tv\", \"episode\": 58, \"name\": \"E58\"}, {\"kind\": \"tv\", \"episode\": 59, \"name\": \"E59\"}, {\"kind\": \"tv\", \"episode\": 60, \"name\": \"E60\"}, {\"kind\": \"tv\", \"episode\": 61, \"name\": \"E61\"}, {\"kind\": \"tv\", \"episode\": 62, \"name\": \"E62\"}, {\"kind\": \"tv\", \"episode\": 63, \"name\": \"E63\"}, {\"kind\": \"tv\", \"episode\": 64, \"name\": \"E64\"}, {\"kind\": \"tv\", \"episode\": 65, \"name\": \"E65\"}, {\"kind\": \"tv\", \"episode\": 66, \"name\": \"E66\"}, {\"kind\": \"tv\", \"episode\": 67, \"name\": \"E67\"}, {\"kind\": \"tv\", \"episode\": 68, \"name\": \"E68\"}, {\"kind\": \"tv\", \"episode\": 69, \"name\": \"E69\"}, {\"kind\": \"tv\", \"episode\": 70, \"name\": \"E70\"}, {\"kind\": \"tv\", \"episode\": 71, \"name\": \"E71\"}, {\"kind\": \"tv\", \"episode\": 72, \"name\": \"E72\"}, {\"kind\": \"tv\", \"episode\": 73, \"name\": \"E73\"}, {\"kind\": \"tv\", \"episode\": 74, \"name\": \"E74\"}, {\"kind\": \"tv\", \"episode\": 75, \"name\": \"E75\"}, {\"kind\": \"tv\", \"episode\": 76, \"name\": \"E76\"}, {\"kind\": \"tv\", \"episode\": 77, \"name\": \"E77\"}, {\"kind\": \"tv\", \"episode\": 78, \"name\": \"E78\"}, {\"kind\": \"tv\", \"episode\": 79, \"name\": \"E79\"}, {\"kind\": \"tv\", \"episode\": 80, \"name\": \"E80\"}, {\"kind\": \"tv\", \"episode\": 81, \"name\": \"E81\"}, {\"kind\": \"tv\", \"episode\": 82, \"name\": \"E82\"}, {\"kind\": \"tv\", \"episode\": 83, \"name\": \"E83\"}, {\"kind\": \"tv\", \"episode\": 84, \"name\": \"E84\"}, {\"kind\": \"tv\", \"episode\": 85, \"name\": \"E85\"}, {\"kind\": \"tv\", \"episode\": 86, \"name\": \"E86\"}, {\"kind\": \"tv\", \"episode\": 87, \"name\": \"E87\"}, {\"kind\": \"tv\", \"episode\": 88, \"name\": \"E88\"}, {\"kind\": \"tv\", \"episode\": 89, \"name\": \"E89\"}, {\"kind\": \"tv\", \"episode\": 90, \"name\": \"E90\"}, {\"kind\": \"tv\", \"episode\": 91, \"name\": \"E91\"}, {\"kind\": \"tv\", \"episode\": 92, \"name\": \"E92\"}, {\"kind\": \"tv\", \"episode\": 93, \"name\": \"E93\"}, {\"kind\": \"tv\", \"episode\": 94, \"name\": \"E94\"}, {\"kind\": \"tv\", \"episode\": 95, \"name\": \"E95\"}, {\"kind\": \"tv\", \"episode\": 96, \"name\": \"E96\"}, {\"kind\": \"tv\", \"episode\": 97, \"name\": \"E97\"}, {\"kind\": \"tv\", \"episode\": 98, \"name\": \"E98\"}, {\"kind\": \"tv\", \"episode\": 99, \"name\": \"E99\"}, {\"kind\": \"tv\", \"episode\": 100, \"name\": \"E100\"}, {\"kind\": \"tv\", \"episode\": 101, \"name\": \"E101\"}, {\"kind\": \"tv\", \"episode\": 102, \"name\": \"E102\"}, {\"kind\": \"tv\", \"episode\": 103, \"name\": \"E103\"}, {\"kind\": \"tv\", \"episode\": 104, \"name\": \"E104\"}, {\"kind\": \"tv\", \"episode\": 105, \"name\": \"E105\"}, {\"kind\": \"tv\", \"episode\": 106, \"name\": \"E106\"}, {\"kind\": \"tv\", \"episode\": 107, \"name\": \"E107\"}, {\"kind\": \"tv\", \"episode\": 108, \"name\": \"E108\"}, {\"kind\": \"tv\", \"episode\": 109, \"name\": \"E109\"}, {\"kind\": \"tv\", \"episode\": 110, \"name\": \"E110\"}, {\"kind\": \"tv\", \"episode\": 111, \"name\": \"E111\"}, {\"kind\": \"tv\", \"episode\": 112, \"name\": \"E112\"}, {\"kind\": \"tv\", \"episode\": 113, \"name\": \"E113\"}, {\"kind\": \"tv\", \"episode\": 114, \"name\": \"E114\"}, {\"kind\": \"tv\", \"episode\": 115, \"name\": \"E115\"}, {\"kind\": \"tv\", \"episode\": 116, \"name\": \"E116\"}, {\"kind\": \"tv\", \"episode\": 117, \"name\": \"E117\"}, {\"kind\": \"tv\", \"episode\": 118, \"name\": \"E118\"}, {\"kind\": \"tv\", \"episode\": 119, \"name\": \"E119\"}, {\"kind\": \"tv\", \"episode\": 120, \"name\": \"E120\"}, {\"kind\": \"tv\", \"episode\": 121, \"name\": \"E121\"}, {\"kind\": \"tv\", \"episode\": 122, \"name\": \"E122\"}, {\"kind\": \"tv\", \"episode\": 123, \"name\": \"E123\"}, {\"kind\": \"tv\", \"episode\": 124, \"name\": \"E124\"}, {\"kind\": \"tv\", \"episode\": 125, \"name\": \"E125\"}, {\"kind\": \"tv\", \"episode\": 126, \"name\": \"E126\"}, {\"kind\": \"tv\", \"episode\": 127, \"name\": \"E127\"}, {\"kind\": \"tv\", \"episode\": 128, \"name\": \"E128\"}, {\"kind\": \"tv\", \"episode\": 129, \"name\": \"E129\"}, {\"kind\": \"tv\", \"episode\": 130, \"name\": \"E130\"}, {\"kind\": \"tv\", \"episode\": 131, \"name\": \"E131\"}, {\"kind\": \"tv\", \"episode\": 132, \"name\": \"E132\"}, {\"kind\": \"tv\", \"episode\": 133, \"name\": \"E133\"}, {\"kind\": \"tv\", \"episode\": 134, \"name\": \"E134\"}, {\"kind\": \"tv\", \"episode\": 135, \"name\": \"E135\"}, {\"kind\": \"tv\", \"episode\": 136, \"name\": \"E136\"}, {\"kind\": \"tv\", \"episode\": 137, \"name\": \"E137\"}, {\"kind\": \"tv\", \"episode\": 138, \"name\": \"E138\"}, {\"kind\": \"tv\", \"episode\": 139, \"name\": \"E139\"}, {\"kind\": \"tv\", \"episode\": 140, \"name\": \"E140\"}, {\"kind\": \"tv\", \"episode\": 141, \"name\": \"E141\"}, {\"kind\": \"tv\", \"episode\": 142, \"name\": \"E142\"}, {\"kind\": \"tv\", \"episode\": 143, \"name\": \"E143\"}, {\"kind\": \"tv\", \"episode\": 144, \"name\": \"E144\"}, {\"kind\": \"tv\", \"episode\": 145, \"name\": \"E145\"}, {\"kind\": \"tv\", \"episode\": 146, \"name\": \"E146\"}, {\"kind\": \"tv\", \"episode\": 147, \"name\": \"E147\"}, {\"kind\": \"tv\", \"episode\": 148, \"name\": \"E148\"}, {\"kind\": \"tv\", \"episode\": 149, \"name\": \"E149\"}, {\"kind\": \"tv\", \"episode\": 150, \"name\": \"E150\"}, {\"kind\": \"tv\", \"episode\": 151, \"name\": \"E151\"}, {\"kind\": \"tv\", \"episode\": 152, \"name\": \"E152\"}, {\"kind\": \"tv\", \"episode\": 153, \"name\": \"E153\"}, {\"kind\": \"tv\", \"episode\": 154, \"name\": \"E154\"}, {\"kind\": \"tv\", \"episode\": 155, \"name\": \"E155\"}, {\"kind\": \"tv\", \"episode\": 156, \"name\": \"E156\"}, {\"kind\": \"tv\", \"episode\": 157, \"name\": \"E157\"}, {\"kind\": \"tv\", \"episode\": 158, \"name\": \"E158\"}, {\"kind\": \"tv\", \"episode\": 159, \"name\": \"E159\"}, {\"kind\": \"tv\", \"episode\": 160, \"name\": \"E160\"}, {\"kind\": \"tv\", \"episode\": 161, \"name\": \"E161\"}, {\"kind\": \"tv\", \"episode\": 162, \"name\": \"E162\"}, {\"kind\": \"tv\", \"episode\": 163, \"name\": \"E163\"}, {\"kind\": \"tv\", \"episode\": 164, \"name\": \"E164\"}, {\"kind\": \"tv\", \"episode\": 165, \"name\": \"E165\"}, {\"kind\": \"tv\", \"episode\": 166, \"name\": \"E166\"}, {\"kind\": \"tv\", \"episode\": 167, \"name\": \"E167\"}, {\"kind\": \"tv\", \"episode\": 168, \"name\": \"E168\"}, {\"kind\": \"tv\", \"episode\": 169, \"name\": \"E169\"}, {\"kind\": \"tv\", \"episode\": 170, \"name\": \"E170\"}, {\"kind\": \"tv\", \"episode\": 171, \"name\": \"E171\"}, {\"kind\": \"tv\", \"episode\": 172, \"name\": \"E172\"}, {\"kind\": \"tv\", \"episode\": 173, \"name\": \"E173\"}, {\"kind\": \"tv\", \"episode\": 174, \"name\": \"E174\"}, {\"kind\": \"tv\", \"episode\": 175, \"name\": \"E175\"}, {\"kind\": \"tv\", \"episode\": 176, \"name\": \"E176\"}, {\"kind\": \"tv\", \"episode\": 177, \"name\": \"E177\"}, {\"kind\": \"tv\", \"episode\": 178, \"name\": \"E178\"}, {\"kind\": \"tv\", \"episode\": 179, \"name\": \"E179\"}, {\"kind\": \"tv\", \"episode\": 180, \"name\": \"E180\"}, {\"kind\": \"tv\", \"episode\": 181, \"name\": \"E181\"}, {\"kind\": \"tv\", \"episode\": 182, \"name\": \"E182\"}, {\"kind\": \"tv\", \"episode\": 183, \"name\": \"E183\"}, {\"kind\": \"tv\", \"episode\": 184, \"name\": \"E184\"}, {\"kind\": \"tv\", \"episode\": 185, \"name\": \"E185\"}, {\"kind\": \"tv\", \"episode\": 186, \"name\": \"E186\"}, {\"kind\": \"tv\", \"episode\": 187, \"name\": \"E187\"}, {\"kind\": \"tv\", \"episode\": 188, \"name\": \"E188\"}, {\"kind\": \"tv\", \"episode\": 189, \"name\": \"E189\"}, {\"kind\": \"tv\", \"episode\": 190, \"name\": \"E190\"}, {\"kind\": \"tv\", \"episode\": 191, \"name\": \"E191\"}, {\"kind\": \"tv\", \"episode\": 192, \"name\": \"E192\"}, {\"kind\": \"tv\", \"episode\": 193, \"name\": \"E193\"}, {\"kind\": \"tv\", \"episode\": 194, \"name\": \"E194\"}, {\"kind\": \"tv\", \"episode\": 195, \"name\": \"E195\"}, {\"kind\": \"tv\", \"episode\": 196, \"name\": \"E196\"}, {\"kind\": \"tv\", \"episode\": 197, \"name\": \"E197\"}, {\"kind\": \"tv\", \"episode\": 198, \"name\": \"E198\"}, {\"kind\": \"tv\", \"episode\": 199, \"name\": \"E199\"}, {\"kind\": \"tv\", \"episode\": 200, \"name\": \"E200\"}], \"filenames\": [\"unknown.mkv\"]}",
+            "role": "user"
+          }
+        ],
+        1200
+      ],
+      [
+        "set",
+        "episode_ai_mapping",
+        "856b710c052b67c98798b4a2cd04d76e2f031ce3b4708f1ec5447e3e2e8f072e",
+        {
+          "confidence": 0.0,
+          "episode": 0,
+          "kind": ""
+        }
+      ]
+    ]
+  },
+  "valid-sp": {
+    "cache": {
+      "856b710c052b67c98798b4a2cd04d76e2f031ce3b4708f1ec5447e3e2e8f072e": {
+        "confidence": 0.91,
+        "episode": 1,
+        "kind": "sp"
+      }
+    },
+    "error": null,
+    "local": {
+      "files": [
+        {
+          "episode": 1,
+          "episode_kind": "sp",
+          "episode_mapping_confidence": 0.91,
+          "episode_mapping_rule": "ai-validated",
+          "extension": {
+            "kept": true
+          },
+          "kind": "video",
+          "name": "unknown.mkv"
+        }
+      ],
+      "unknown_field": "retain"
+    },
+    "trace": [
+      [
+        "config"
+      ],
+      [
+        "get",
+        "episode_ai_mapping",
+        "856b710c052b67c98798b4a2cd04d76e2f031ce3b4708f1ec5447e3e2e8f072e",
+        31536000
+      ],
+      [
+        "model_factory"
+      ],
+      [
+        "available"
+      ],
+      [
+        "chat_json",
+        [
+          {
+            "content": "你是番剧文件集数映射器。只根据文件名在给定候选中选择，无法可靠判断必须返回 null。不得生成候选列表以外的集号。kind 只能是 tv 或 sp。返回 JSON：{\"mappings\":[{\"filename\":string,\"kind\":\"tv|sp\",\"episode\":number|null,\"confidence\":number}]}。confidence 低于 0.72 视为无法判断。",
+            "role": "system"
+          },
+          {
+            "content": "{\"subject\": \"观测动画\", \"candidates\": [{\"kind\": \"tv\", \"episode\": 1, \"name\": \"E1\"}, {\"kind\": \"tv\", \"episode\": 2, \"name\": \"第二话\"}, {\"kind\": \"sp\", \"episode\": 1, \"name\": \"SP\"}], \"filenames\": [\"unknown.mkv\"]}",
+            "role": "user"
+          }
+        ],
+        1200
+      ],
+      [
+        "set",
+        "episode_ai_mapping",
+        "856b710c052b67c98798b4a2cd04d76e2f031ce3b4708f1ec5447e3e2e8f072e",
+        {
+          "confidence": 0.91,
+          "episode": 1,
+          "kind": "sp"
+        }
+      ]
+    ]
+  },
+  "valid-tv": {
+    "cache": {
+      "856b710c052b67c98798b4a2cd04d76e2f031ce3b4708f1ec5447e3e2e8f072e": {
+        "confidence": 0.72,
+        "episode": 2,
+        "kind": "tv"
+      }
+    },
+    "error": null,
+    "local": {
+      "files": [
+        {
+          "episode": 2,
+          "episode_kind": "tv",
+          "episode_mapping_confidence": 0.72,
+          "episode_mapping_rule": "ai-validated",
+          "extension": {
+            "kept": true
+          },
+          "kind": "video",
+          "name": "unknown.mkv"
+        }
+      ],
+      "unknown_field": "retain"
+    },
+    "trace": [
+      [
+        "config"
+      ],
+      [
+        "get",
+        "episode_ai_mapping",
+        "856b710c052b67c98798b4a2cd04d76e2f031ce3b4708f1ec5447e3e2e8f072e",
+        31536000
+      ],
+      [
+        "model_factory"
+      ],
+      [
+        "available"
+      ],
+      [
+        "chat_json",
+        [
+          {
+            "content": "你是番剧文件集数映射器。只根据文件名在给定候选中选择，无法可靠判断必须返回 null。不得生成候选列表以外的集号。kind 只能是 tv 或 sp。返回 JSON：{\"mappings\":[{\"filename\":string,\"kind\":\"tv|sp\",\"episode\":number|null,\"confidence\":number}]}。confidence 低于 0.72 视为无法判断。",
+            "role": "system"
+          },
+          {
+            "content": "{\"subject\": \"观测动画\", \"candidates\": [{\"kind\": \"tv\", \"episode\": 1, \"name\": \"E1\"}, {\"kind\": \"tv\", \"episode\": 2, \"name\": \"第二话\"}, {\"kind\": \"sp\", \"episode\": 1, \"name\": \"SP\"}], \"filenames\": [\"unknown.mkv\"]}",
+            "role": "user"
+          }
+        ],
+        1200
+      ],
+      [
+        "set",
+        "episode_ai_mapping",
+        "856b710c052b67c98798b4a2cd04d76e2f031ce3b4708f1ec5447e3e2e8f072e",
+        {
+          "confidence": 0.72,
+          "episode": 2,
+          "kind": "tv"
+        }
+      ]
+    ]
+  },
+  "wrong-kind": {
+    "cache": {
+      "856b710c052b67c98798b4a2cd04d76e2f031ce3b4708f1ec5447e3e2e8f072e": {
+        "confidence": 0.99,
+        "episode": 1,
+        "kind": "ova"
+      }
+    },
+    "error": null,
+    "local": {
+      "files": [
+        {
+          "extension": {
+            "kept": true
+          },
+          "kind": "video",
+          "name": "unknown.mkv"
+        }
+      ],
+      "unknown_field": "retain"
+    },
+    "trace": [
+      [
+        "config"
+      ],
+      [
+        "get",
+        "episode_ai_mapping",
+        "856b710c052b67c98798b4a2cd04d76e2f031ce3b4708f1ec5447e3e2e8f072e",
+        31536000
+      ],
+      [
+        "model_factory"
+      ],
+      [
+        "available"
+      ],
+      [
+        "chat_json",
+        [
+          {
+            "content": "你是番剧文件集数映射器。只根据文件名在给定候选中选择，无法可靠判断必须返回 null。不得生成候选列表以外的集号。kind 只能是 tv 或 sp。返回 JSON：{\"mappings\":[{\"filename\":string,\"kind\":\"tv|sp\",\"episode\":number|null,\"confidence\":number}]}。confidence 低于 0.72 视为无法判断。",
+            "role": "system"
+          },
+          {
+            "content": "{\"subject\": \"观测动画\", \"candidates\": [{\"kind\": \"tv\", \"episode\": 1, \"name\": \"E1\"}, {\"kind\": \"tv\", \"episode\": 2, \"name\": \"第二话\"}, {\"kind\": \"sp\", \"episode\": 1, \"name\": \"SP\"}], \"filenames\": [\"unknown.mkv\"]}",
+            "role": "user"
+          }
+        ],
+        1200
+      ],
+      [
+        "set",
+        "episode_ai_mapping",
+        "856b710c052b67c98798b4a2cd04d76e2f031ce3b4708f1ec5447e3e2e8f072e",
+        {
+          "confidence": 0.99,
+          "episode": 1,
+          "kind": "ova"
+        }
+      ]
+    ]
+  }
+}

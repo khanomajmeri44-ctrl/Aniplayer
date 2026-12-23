@@ -1,0 +1,9 @@
+/* Prefer natural word breaks. Long release titles, group names and URLs
+   must also fit their own column without hiding text or displacing controls. */
+.detail-title,
+.detail-summary,
+.detail-facts,
+.detail-facts dd {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}

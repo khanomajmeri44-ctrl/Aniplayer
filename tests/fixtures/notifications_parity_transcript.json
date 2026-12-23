@@ -1,0 +1,455 @@
+{
+  "bad-card-id-rejected": {
+    "error": "ValueError",
+    "message": "bangumi_id is required"
+  },
+  "card-keys-0": {
+    "value": []
+  },
+  "card-keys-1": {
+    "value": [
+      "ab:19",
+      "rss:14c1d07b715a54663c77540ed189b3ef1dd4d2df"
+    ]
+  },
+  "card-keys-2": {
+    "value": [
+      "rss:90965e8b8323640ab0fc5712d25dc5a93d95d670"
+    ]
+  },
+  "card-keys-3": {
+    "value": [
+      "ab:20"
+    ]
+  },
+  "card-keys-4": {
+    "value": [
+      "ab:19",
+      "rss:14c1d07b715a54663c77540ed189b3ef1dd4d2df"
+    ]
+  },
+  "decimal-release-feed": {
+    "value": {
+      "items": [
+        {
+          "bangumi_id": 19,
+          "cover": "https://fixture.test/cover.jpg",
+          "created_at": "2026-10-06T00:00:00+00:00",
+          "episodes": [
+            2.0
+          ],
+          "id": "rel-19-da4b9237ba",
+          "read": true,
+          "read_at": "2026-10-06T00:00:00+00:00",
+          "title": "Fixture show"
+        },
+        {
+          "bangumi_id": 19,
+          "cover": "https://fixture.test/cover.jpg",
+          "created_at": "2026-10-06T00:00:00+00:00",
+          "episodes": [
+            12.5
+          ],
+          "id": "rel-19-90db4c034f",
+          "read": false,
+          "title": "Fixture show"
+        }
+      ],
+      "ok": true,
+      "unread_count": 1
+    }
+  },
+  "empty-owner-rejected": {
+    "error": "ValueError",
+    "message": "user id is required"
+  },
+  "failed-feed-does-not-forward": {
+    "value": 0
+  },
+  "feed-limit-and-ttl": {
+    "value": {
+      "count": 50,
+      "expired_kept": false,
+      "new_first": [
+        5
+      ]
+    }
+  },
+  "feed-write-failure-isolated": {
+    "value": null
+  },
+  "first-sweep-no-feed": {
+    "value": {
+      "items": [],
+      "ok": true,
+      "unread_count": 0
+    }
+  },
+  "first-sweep-no-forward": {
+    "value": []
+  },
+  "forwarding-failure-isolated": {
+    "value": null
+  },
+  "forwarding-failure-keeps-persisted-feed": {
+    "value": {
+      "items": [
+        {
+          "id": "valid",
+          "read": true,
+          "read_at": "2026-10-06T00:00:00+00:00"
+        }
+      ],
+      "ok": true,
+      "unread_count": 0
+    }
+  },
+  "hundred-ordinary-reads-write-count": {
+    "value": 0
+  },
+  "identity-0": {
+    "value": []
+  },
+  "identity-1": {
+    "value": [
+      "ab:19",
+      "rss:14c1d07b715a54663c77540ed189b3ef1dd4d2df",
+      "mikan:2968"
+    ]
+  },
+  "identity-2": {
+    "value": [
+      "rss:90965e8b8323640ab0fc5712d25dc5a93d95d670"
+    ]
+  },
+  "identity-3": {
+    "value": [
+      "ab:20"
+    ]
+  },
+  "identity-4": {
+    "value": [
+      "ab:19",
+      "rss:14c1d07b715a54663c77540ed189b3ef1dd4d2df",
+      "mikan:2968"
+    ]
+  },
+  "listing-failure-isolated": {
+    "value": null
+  },
+  "malformed-feed-filtered": {
+    "value": {
+      "items": [
+        {
+          "id": "valid",
+          "read": false
+        }
+      ],
+      "ok": true,
+      "unread_count": 1
+    }
+  },
+  "manual-follow": {
+    "value": {
+      "bangumi_id": 19,
+      "followed": true,
+      "item": {
+        "cover_remote": "https://fixture.test/cover.jpg",
+        "id": 19,
+        "rss_link": "https://mikanani.me/RSS/Bangumi?bangumiId=2968",
+        "title": "Fixture show",
+        "user_follow_keys": [
+          "ab:19",
+          "rss:14c1d07b715a54663c77540ed189b3ef1dd4d2df",
+          "mikan:2968"
+        ],
+        "user_follow_source": "manual",
+        "user_followed": true
+      },
+      "ok": true,
+      "user_follow": {
+        "count": 2
+      }
+    }
+  },
+  "manual-unfollow": {
+    "value": {
+      "bangumi_id": 19,
+      "followed": false,
+      "item": {
+        "cover_remote": "https://fixture.test/cover.jpg",
+        "id": 19,
+        "rss_link": "https://mikanani.me/RSS/Bangumi?bangumiId=2968",
+        "title": "Fixture show",
+        "user_follow_keys": [
+          "ab:19",
+          "rss:14c1d07b715a54663c77540ed189b3ef1dd4d2df",
+          "mikan:2968"
+        ],
+        "user_follow_source": null,
+        "user_followed": false
+      },
+      "ok": true,
+      "user_follow": {
+        "count": 0
+      }
+    }
+  },
+  "mark-all-read": {
+    "value": {
+      "items": [
+        {
+          "bangumi_id": 19,
+          "cover": "https://fixture.test/cover.jpg",
+          "created_at": "2026-10-06T00:00:00+00:00",
+          "episodes": [
+            2.0
+          ],
+          "id": "rel-19-da4b9237ba",
+          "read": true,
+          "read_at": "2026-10-06T00:00:00+00:00",
+          "title": "Fixture show"
+        },
+        {
+          "bangumi_id": 19,
+          "cover": "https://fixture.test/cover.jpg",
+          "created_at": "2026-10-06T00:00:00+00:00",
+          "episodes": [
+            12.5
+          ],
+          "id": "rel-19-90db4c034f",
+          "read": true,
+          "read_at": "2026-10-06T00:00:00+00:00",
+          "title": "Fixture show"
+        }
+      ],
+      "ok": true,
+      "unread_count": 0
+    }
+  },
+  "mark-other-user-id-isolated": {
+    "value": {
+      "items": [],
+      "ok": true,
+      "unread_count": 0
+    }
+  },
+  "mark-read-preserves-extension": {
+    "value": {
+      "items": [
+        {
+          "id": "valid",
+          "read": true,
+          "read_at": "2026-10-06T00:00:00+00:00"
+        }
+      ],
+      "ok": true,
+      "unread_count": 0
+    }
+  },
+  "mark-specific-read": {
+    "value": {
+      "items": [
+        {
+          "bangumi_id": 19,
+          "cover": "https://fixture.test/cover.jpg",
+          "created_at": "2026-10-06T00:00:00+00:00",
+          "episodes": [
+            2.0
+          ],
+          "id": "rel-19-da4b9237ba",
+          "read": true,
+          "read_at": "2026-10-06T00:00:00+00:00",
+          "title": "Fixture show"
+        }
+      ],
+      "ok": true,
+      "unread_count": 0
+    }
+  },
+  "matching-job-removes-subscribe-key": {
+    "value": {
+      "items": {
+        "ab:19": {
+          "bangumi_id": 19,
+          "created_at": "2026-10-06T00:00:00+00:00",
+          "key": "ab:19",
+          "source": "manual",
+          "title": "Fixture show",
+          "updated_at": "2026-10-06T00:00:00+00:00"
+        },
+        "rss:14c1d07b715a54663c77540ed189b3ef1dd4d2df": {
+          "bangumi_id": 19,
+          "created_at": "2026-10-06T00:00:00+00:00",
+          "key": "rss:14c1d07b715a54663c77540ed189b3ef1dd4d2df",
+          "source": "manual",
+          "title": "Fixture show",
+          "updated_at": "2026-10-06T00:00:00+00:00"
+        }
+      },
+      "version": 1
+    }
+  },
+  "missing-card-rejected": {
+    "error": "ValueError",
+    "message": "番剧不存在或状态缓存尚未刷新"
+  },
+  "new-release-feed": {
+    "value": {
+      "items": [
+        {
+          "bangumi_id": 19,
+          "cover": "https://fixture.test/cover.jpg",
+          "created_at": "2026-10-06T00:00:00+00:00",
+          "episodes": [
+            2.0
+          ],
+          "id": "rel-19-da4b9237ba",
+          "read": false,
+          "title": "Fixture show"
+        }
+      ],
+      "ok": true,
+      "unread_count": 1
+    }
+  },
+  "new-release-forward": {
+    "value": [
+      [
+        "u1",
+        {
+          "bangumi_id": 19,
+          "cover": "https://fixture.test/cover.jpg",
+          "created_at": "2026-10-06T00:00:00+00:00",
+          "episodes": [
+            2.0
+          ],
+          "id": "rel-19-da4b9237ba",
+          "title": "Fixture show"
+        }
+      ]
+    ]
+  },
+  "no-user-annotation": {
+    "value": {
+      "items": [
+        {
+          "cover_remote": "https://fixture.test/cover.jpg",
+          "id": 19,
+          "rss_link": "https://mikanani.me/RSS/Bangumi?bangumiId=2968",
+          "title": "Fixture show"
+        }
+      ]
+    }
+  },
+  "other-user-empty-feed": {
+    "value": {
+      "items": [],
+      "ok": true,
+      "unread_count": 0
+    }
+  },
+  "other-user-not-followed": {
+    "value": {
+      "items": [
+        {
+          "cover_remote": "https://fixture.test/cover.jpg",
+          "id": 19,
+          "rss_link": "https://mikanani.me/RSS/Bangumi?bangumiId=2968",
+          "title": "Fixture show",
+          "user_follow_keys": [
+            "ab:19",
+            "rss:14c1d07b715a54663c77540ed189b3ef1dd4d2df",
+            "mikan:2968"
+          ],
+          "user_follow_source": null,
+          "user_followed": false
+        }
+      ],
+      "user_follow": {
+        "count": 0,
+        "updated_at": null
+      }
+    }
+  },
+  "same-sweep-dedup-feed": {
+    "value": {
+      "items": [
+        {
+          "bangumi_id": 19,
+          "cover": "https://fixture.test/cover.jpg",
+          "created_at": "2026-10-06T00:00:00+00:00",
+          "episodes": [
+            2.0
+          ],
+          "id": "rel-19-da4b9237ba",
+          "read": false,
+          "title": "Fixture show"
+        }
+      ],
+      "ok": true,
+      "unread_count": 1
+    }
+  },
+  "same-sweep-no-extra-forward": {
+    "value": [
+      [
+        "u1",
+        {
+          "bangumi_id": 19,
+          "cover": "https://fixture.test/cover.jpg",
+          "created_at": "2026-10-06T00:00:00+00:00",
+          "episodes": [
+            2.0
+          ],
+          "id": "rel-19-da4b9237ba",
+          "title": "Fixture show"
+        }
+      ]
+    ]
+  },
+  "signature-filter": {
+    "value": [
+      [
+        1.0,
+        12.5
+      ],
+      "1,12.5"
+    ]
+  },
+  "subscription-follow-store": {
+    "value": {
+      "items": {
+        "ab:19": {
+          "bangumi_id": 19,
+          "created_at": "2026-10-06T00:00:00+00:00",
+          "key": "ab:19",
+          "source": "manual",
+          "title": "Fixture show",
+          "updated_at": "2026-10-06T00:00:00+00:00"
+        },
+        "mikan:2968": {
+          "created_at": "2026-10-06T00:00:00+00:00",
+          "key": "mikan:2968",
+          "mikan_bangumi_id": 2968,
+          "source": "subscribe",
+          "source_job_id": "fixture-job",
+          "title": "Fixture show",
+          "updated_at": "2026-10-06T00:00:00+00:00"
+        },
+        "rss:14c1d07b715a54663c77540ed189b3ef1dd4d2df": {
+          "bangumi_id": 19,
+          "created_at": "2026-10-06T00:00:00+00:00",
+          "key": "rss:14c1d07b715a54663c77540ed189b3ef1dd4d2df",
+          "source": "manual",
+          "title": "Fixture show",
+          "updated_at": "2026-10-06T00:00:00+00:00"
+        }
+      },
+      "version": 1
+    }
+  },
+  "unrelated-job-retains-follow": {
+    "value": true
+  }
+}

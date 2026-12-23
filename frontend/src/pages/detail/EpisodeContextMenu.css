@@ -1,0 +1,68 @@
+.episode-context-menu {
+  position: fixed;
+  z-index: 1400;
+  min-width: 236px;
+  padding: 6px;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: rgba(28, 30, 38, 0.62);
+  -webkit-backdrop-filter: blur(28px) saturate(1.35);
+  backdrop-filter: blur(28px) saturate(1.35);
+  box-shadow: 0 18px 48px rgba(0, 0, 0, 0.42);
+  animation: episode-context-menu-in 120ms ease-out;
+  /* 与播放器右键菜单同口径: 底色恒深半透明, 文字固定浅色, 不随主题反转。 */
+  color: #eef2f8;
+}
+
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .episode-context-menu { background: rgba(28, 30, 38, 0.96); }
+}
+
+@keyframes episode-context-menu-in {
+  from { opacity: 0; transform: translateY(4px) scale(0.98); }
+  to { opacity: 1; transform: none; }
+}
+
+.episode-context-menu button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 9px 12px;
+  border: 0;
+  border-radius: 9px;
+  background: transparent;
+  color: inherit;
+  font-size: 14px;
+  text-align: left;
+  cursor: pointer;
+}
+
+.episode-context-menu button:hover:not(:disabled),
+.episode-context-menu button:focus-visible {
+  background: rgba(255, 255, 255, 0.14);
+  outline: none;
+}
+
+.episode-context-menu button:disabled { opacity: 0.45; cursor: not-allowed; }
+.episode-context-menu button svg { color: rgba(238, 242, 248, 0.92); flex-shrink: 0; }
+.episode-context-menu button b { font-weight: 600; }
+.episode-context-menu button small { display: block; opacity: 0.62; font-size: 12px; margin-top: 1px; }
+
+.episode-copy-toast {
+  position: fixed;
+  left: 50%;
+  bottom: 36px;
+  transform: translateX(-50%);
+  z-index: 1500;
+  padding: 10px 18px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: rgba(28, 30, 38, 0.78);
+  -webkit-backdrop-filter: blur(20px);
+  backdrop-filter: blur(20px);
+  color: #eef2f8;
+  font-size: 14px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.32);
+  animation: episode-context-menu-in 140ms ease-out;
+}

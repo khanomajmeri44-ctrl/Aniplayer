@@ -1,0 +1,9 @@
+{
+  "name": "aniplayer-weaknet-harness",
+  "private": true,
+  "description": "Isolated browser weak-network test harness for AniPlayer player optimization acceptance.",
+  "type": "module",
+  "dependencies": {
+    "playwright": "1.49.1"
+  }
+}

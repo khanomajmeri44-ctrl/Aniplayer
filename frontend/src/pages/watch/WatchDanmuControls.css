@@ -1,0 +1,230 @@
+.watch-danmu-controls {
+  display: flex;
+  align-items: flex-start;
+  gap: 5px;
+  min-width: 0;
+}
+
+.watch-danmu-controls.below-player {
+  position: relative;
+  margin-top: 8px;
+  padding: 8px;
+  border: 1px solid rgb(255 255 255 / .84);
+  border-radius: 16px;
+  background: rgb(249 253 255 / .92);
+  color: var(--accent-deep, #20405c);
+}
+
+.watch-danmu-controls.in-fullscreen {
+  flex: none;
+  gap: inherit;
+  color: inherit;
+}
+
+.watch-danmu-button {
+  display: grid;
+  flex: none;
+  place-items: center;
+  inline-size: 44px;
+  block-size: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 10px;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+
+.watch-danmu-button svg { width: 19px; height: 19px; }
+
+.watch-danmu-button:hover,
+.watch-danmu-button[aria-expanded="true"],
+.watch-danmu-button[aria-pressed="true"] {
+  background: color-mix(in srgb, var(--accent, #8acdf3) 30%, transparent);
+}
+
+.below-player .watch-danmu-button[aria-pressed="true"] { color: #14628b; }
+
+.watch-danmu-button:focus-visible,
+.danmu-send-button:focus-visible,
+.danmu-send-options button:focus-visible {
+  outline: 2px solid var(--accent, #8acdf3);
+  outline-offset: 2px;
+}
+
+.watch-danmu-controls .watch-danmu-flyout {
+  position: absolute;
+  z-index: 36;
+  inset: auto auto calc(100% + 4px) 0;
+  width: min(350px, 100%);
+  min-width: 0;
+  max-height: min(420px, 64dvh);
+  overflow: auto;
+  overscroll-behavior: contain;
+  padding: 12px;
+  border: 1px solid rgb(255 255 255 / .95);
+  border-radius: 16px;
+  background: rgb(248 252 255 / .98);
+  color: var(--accent-deep, #20405c);
+  box-shadow: 0 14px 40px rgb(15 44 68 / .24);
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transform: none;
+}
+
+.watch-danmu-controls.in-fullscreen .watch-danmu-flyout {
+  inset: auto 9px calc(100% - 14px) auto;
+  width: min(350px, calc(100% - 18px));
+}
+
+.soft-fullscreen.web-landscape .watch-danmu-flyout {
+  max-height: min(420px, calc(100vw - 100px));
+}
+
+.danmu-send { flex: 1; min-width: 0; }
+
+.danmu-send-row {
+  display: flex;
+  align-items: stretch;
+  min-width: 0;
+  border: 1px solid color-mix(in srgb, var(--accent, #8acdf3) 33%, transparent);
+  border-radius: 11px;
+  background: #edf5fb;
+}
+
+.danmu-send-row:focus-within {
+  border-color: var(--accent, #8acdf3);
+}
+
+.danmu-send-input {
+  flex: 1;
+  min-width: 0;
+  min-height: 44px;
+  padding: 0 8px;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: inherit;
+  font-size: 14px;
+}
+
+.danmu-send-input::placeholder { text-overflow: ellipsis; }
+
+.danmu-send-button {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: 5px;
+  min-height: 44px;
+  padding: 0 12px;
+  border: 0;
+  border-radius: 0 10px 10px 0;
+  background: #1679a7;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 750;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.danmu-send-button:disabled {
+  background: #d3e3f0;
+  color: #4e6578;
+  cursor: default;
+}
+
+.danmu-send-options {
+  display: grid;
+  gap: 5px;
+  font-size: 13px;
+  font-weight: 650;
+}
+
+.danmu-send + .danmu-send-options { margin-top: 12px; }
+
+.danmu-send-modes,
+.danmu-send-colors { display: flex; flex-wrap: wrap; gap: 4px; }
+
+.danmu-send-options button {
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0 9px;
+  border: 1px solid transparent;
+  border-radius: 9px;
+  background: #edf5fb;
+  color: inherit;
+  cursor: pointer;
+}
+
+.danmu-send-options button[aria-checked="true"] {
+  border-color: #2082b2;
+  background: #d7edfb;
+  color: #105b80;
+}
+
+.danmu-send-colors button { display: grid; place-items: center; padding: 0; }
+
+.danmu-send-colors i {
+  width: 20px;
+  height: 20px;
+  border: 1px solid rgb(15 44 68 / .22);
+  border-radius: 5px;
+}
+
+.danmu-send-note { display: block; margin: 5px 0 0; color: #255777; font-size: 12px; }
+
+.danmu-send-note.ok { color: #11604a; }
+
+.danmu-send-note.error { color: #982846; }
+
+@media (max-width: 760px) {
+  .watch-danmu-controls.below-player { margin-inline: 6px; padding: 4px; gap: 2px; }
+  .danmu-send-input { font-size: 16px; }
+  .danmu-send-button svg { display: none; }
+  .danmu-send-button { padding-inline: 9px; }
+}
+
+.watch-danmu-switch { position: relative; }
+
+.watch-danmu-switch[aria-busy="true"]::after {
+  content: "";
+  position: absolute;
+  inset: 6px 6px auto auto;
+  width: 9px;
+  height: 9px;
+  border: 1.5px solid color-mix(in srgb, currentColor 24%, transparent);
+  border-top-color: currentColor;
+  border-radius: 50%;
+  animation: spin .7s linear infinite;
+}
+
+.danmu-login-entry {
+  flex: 1;
+  display: grid;
+  place-items: center;
+  width: 100%;
+  min-height: 44px;
+  padding: 0 12px;
+  border: 1px solid rgb(32 130 178 / .2);
+  border-radius: 11px;
+  background: #edf5fb;
+  color: #14628b;
+  font-weight: 700;
+}
+
+button.danmu-login-entry { cursor: pointer; }
+button.danmu-login-entry:hover { background: #d7edfb; }
+
+.danmu-account-action {
+  padding: 8px 0 0;
+  border: 0;
+  background: transparent;
+  color: #14628b;
+  cursor: pointer;
+}
+
+.danmu-login-form { display: grid; gap: 14px; color: var(--ink); }
+.danmu-login-form > p { margin: 0; }
+.danmu-login-form > button { justify-self: end; }
+html.player-soft-fullscreen .modal-backdrop:has(.danmu-login-dialog) { z-index: 2147483001; }

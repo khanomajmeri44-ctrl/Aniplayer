@@ -1,0 +1,336 @@
+[
+  {
+    "final_files": {
+      "Demo S01E01.mkv": "25a099d2c1e70ae2407dffc5477ae7cebf2e6560be48c934ad2afc3314de6429",
+      "Demo S01E01.zh.srt": "60e0b891d3f09c1ad15aafbadac679a729cd3f00abff411ae94ff6364a7d611c",
+      "Demo S01E02.zh.srt": "60e0b891d3f09c1ad15aafbadac679a729cd3f00abff411ae94ff6364a7d611c",
+      "shared.lrc": "ffb8c67d46a147425c4122d775e5134bd967c43e26a7be27fc89107fd83b4535"
+    },
+    "health": [],
+    "initial_files": {
+      "Demo S01E01.mkv": "25a099d2c1e70ae2407dffc5477ae7cebf2e6560be48c934ad2afc3314de6429",
+      "Demo S01E01.zh.srt": "60e0b891d3f09c1ad15aafbadac679a729cd3f00abff411ae94ff6364a7d611c",
+      "Demo S01E02.zh.srt": "60e0b891d3f09c1ad15aafbadac679a729cd3f00abff411ae94ff6364a7d611c",
+      "shared.lrc": "ffb8c67d46a147425c4122d775e5134bd967c43e26a7be27fc89107fd83b4535"
+    },
+    "label": "entries-normal",
+    "result": [
+      {
+        "ai_generated": false,
+        "deletable": true,
+        "format": "srt",
+        "high_fidelity": false,
+        "id": "<ID:Demo S01E01.zh.srt>",
+        "language": "中文",
+        "mtime": "<mtime>",
+        "name": "Demo S01E01.zh.srt",
+        "related": true,
+        "relative": "Demo S01E01.zh.srt",
+        "render_mode": "track",
+        "role": "primary",
+        "size": 43,
+        "source": "local",
+        "usable": true
+      },
+      {
+        "ai_generated": false,
+        "codec": "ass",
+        "deletable": false,
+        "format": "ass",
+        "high_fidelity": true,
+        "id": "aaaaaaaaaaaaaaaaaaaaaaaa",
+        "name": "内封字幕",
+        "related": true,
+        "render_label": "libass high fidelity",
+        "render_mode": "burn",
+        "source": "embedded",
+        "stream_index": 2,
+        "usable": true
+      },
+      {
+        "ai_generated": false,
+        "deletable": true,
+        "format": "lrc",
+        "high_fidelity": false,
+        "id": "<ID:shared.lrc>",
+        "language": "本地字幕",
+        "mtime": "<mtime>",
+        "name": "shared.lrc",
+        "related": false,
+        "relative": "shared.lrc",
+        "render_mode": "track",
+        "role": "primary",
+        "size": 16,
+        "source": "local",
+        "usable": true
+      }
+    ],
+    "source_unchanged": true
+  },
+  {
+    "final_files": {
+      "Demo S01E01.mkv": "25a099d2c1e70ae2407dffc5477ae7cebf2e6560be48c934ad2afc3314de6429",
+      "Demo S01E01.zh.srt": "60e0b891d3f09c1ad15aafbadac679a729cd3f00abff411ae94ff6364a7d611c",
+      "Demo S01E02.zh.srt": "60e0b891d3f09c1ad15aafbadac679a729cd3f00abff411ae94ff6364a7d611c",
+      "escape.srt": "60e0b891d3f09c1ad15aafbadac679a729cd3f00abff411ae94ff6364a7d611c",
+      "shared.lrc": "ffb8c67d46a147425c4122d775e5134bd967c43e26a7be27fc89107fd83b4535"
+    },
+    "health": [],
+    "initial_files": {
+      "Demo S01E01.mkv": "25a099d2c1e70ae2407dffc5477ae7cebf2e6560be48c934ad2afc3314de6429",
+      "Demo S01E01.zh.srt": "60e0b891d3f09c1ad15aafbadac679a729cd3f00abff411ae94ff6364a7d611c",
+      "Demo S01E02.zh.srt": "60e0b891d3f09c1ad15aafbadac679a729cd3f00abff411ae94ff6364a7d611c",
+      "escape.srt": "60e0b891d3f09c1ad15aafbadac679a729cd3f00abff411ae94ff6364a7d611c",
+      "shared.lrc": "ffb8c67d46a147425c4122d775e5134bd967c43e26a7be27fc89107fd83b4535"
+    },
+    "label": "entries-escape",
+    "result": [
+      {
+        "ai_generated": false,
+        "deletable": true,
+        "format": "srt",
+        "high_fidelity": false,
+        "id": "<ID:Demo S01E01.zh.srt>",
+        "language": "中文",
+        "mtime": "<mtime>",
+        "name": "Demo S01E01.zh.srt",
+        "related": true,
+        "relative": "Demo S01E01.zh.srt",
+        "render_mode": "track",
+        "role": "primary",
+        "size": 43,
+        "source": "local",
+        "usable": true
+      },
+      {
+        "ai_generated": false,
+        "codec": "ass",
+        "deletable": false,
+        "format": "ass",
+        "high_fidelity": true,
+        "id": "aaaaaaaaaaaaaaaaaaaaaaaa",
+        "name": "内封字幕",
+        "related": true,
+        "render_label": "libass high fidelity",
+        "render_mode": "burn",
+        "source": "embedded",
+        "stream_index": 2,
+        "usable": true
+      },
+      {
+        "deletable": true,
+        "format": "srt",
+        "high_fidelity": false,
+        "id": "<ID:escape.srt>",
+        "language": "本地字幕",
+        "mtime": "<mtime>",
+        "name": "escape.srt",
+        "related": false,
+        "relative": "escape.srt",
+        "render_mode": "track",
+        "role": "primary",
+        "size": 43,
+        "source": "local",
+        "usable": true
+      },
+      {
+        "ai_generated": false,
+        "deletable": true,
+        "format": "lrc",
+        "high_fidelity": false,
+        "id": "<ID:shared.lrc>",
+        "language": "本地字幕",
+        "mtime": "<mtime>",
+        "name": "shared.lrc",
+        "related": false,
+        "relative": "shared.lrc",
+        "render_mode": "track",
+        "role": "primary",
+        "size": 16,
+        "source": "local",
+        "usable": true
+      }
+    ],
+    "source_unchanged": true
+  },
+  {
+    "final_files": {
+      "Demo S01E01.mkv": "25a099d2c1e70ae2407dffc5477ae7cebf2e6560be48c934ad2afc3314de6429",
+      "Demo S01E01.zh.srt": "60e0b891d3f09c1ad15aafbadac679a729cd3f00abff411ae94ff6364a7d611c",
+      "Demo S01E02.zh.srt": "60e0b891d3f09c1ad15aafbadac679a729cd3f00abff411ae94ff6364a7d611c",
+      "shared.lrc": "ffb8c67d46a147425c4122d775e5134bd967c43e26a7be27fc89107fd83b4535"
+    },
+    "health": [],
+    "initial_files": {
+      "Demo S01E01.mkv": "25a099d2c1e70ae2407dffc5477ae7cebf2e6560be48c934ad2afc3314de6429",
+      "Demo S01E01.zh.srt": "60e0b891d3f09c1ad15aafbadac679a729cd3f00abff411ae94ff6364a7d611c",
+      "Demo S01E02.zh.srt": "60e0b891d3f09c1ad15aafbadac679a729cd3f00abff411ae94ff6364a7d611c",
+      "shared.lrc": "ffb8c67d46a147425c4122d775e5134bd967c43e26a7be27fc89107fd83b4535"
+    },
+    "label": "resolve-normal",
+    "result": "<ROOT>/Demo S01E01.zh.srt",
+    "source_unchanged": true
+  },
+  {
+    "error": {
+      "message": "invalid subtitle id",
+      "type": "ValueError"
+    },
+    "final_files": {
+      "Demo S01E01.mkv": "25a099d2c1e70ae2407dffc5477ae7cebf2e6560be48c934ad2afc3314de6429",
+      "Demo S01E01.zh.srt": "60e0b891d3f09c1ad15aafbadac679a729cd3f00abff411ae94ff6364a7d611c",
+      "Demo S01E02.zh.srt": "60e0b891d3f09c1ad15aafbadac679a729cd3f00abff411ae94ff6364a7d611c",
+      "shared.lrc": "ffb8c67d46a147425c4122d775e5134bd967c43e26a7be27fc89107fd83b4535"
+    },
+    "health": [],
+    "initial_files": {
+      "Demo S01E01.mkv": "25a099d2c1e70ae2407dffc5477ae7cebf2e6560be48c934ad2afc3314de6429",
+      "Demo S01E01.zh.srt": "60e0b891d3f09c1ad15aafbadac679a729cd3f00abff411ae94ff6364a7d611c",
+      "Demo S01E02.zh.srt": "60e0b891d3f09c1ad15aafbadac679a729cd3f00abff411ae94ff6364a7d611c",
+      "shared.lrc": "ffb8c67d46a147425c4122d775e5134bd967c43e26a7be27fc89107fd83b4535"
+    },
+    "label": "resolve-invalid",
+    "source_unchanged": true
+  },
+  {
+    "error": {
+      "message": "subtitle not found",
+      "type": "FileNotFoundError"
+    },
+    "final_files": {
+      "Demo S01E01.mkv": "25a099d2c1e70ae2407dffc5477ae7cebf2e6560be48c934ad2afc3314de6429",
+      "Demo S01E01.zh.srt": "60e0b891d3f09c1ad15aafbadac679a729cd3f00abff411ae94ff6364a7d611c",
+      "Demo S01E02.zh.srt": "60e0b891d3f09c1ad15aafbadac679a729cd3f00abff411ae94ff6364a7d611c",
+      "shared.lrc": "ffb8c67d46a147425c4122d775e5134bd967c43e26a7be27fc89107fd83b4535"
+    },
+    "health": [],
+    "initial_files": {
+      "Demo S01E01.mkv": "25a099d2c1e70ae2407dffc5477ae7cebf2e6560be48c934ad2afc3314de6429",
+      "Demo S01E01.zh.srt": "60e0b891d3f09c1ad15aafbadac679a729cd3f00abff411ae94ff6364a7d611c",
+      "Demo S01E02.zh.srt": "60e0b891d3f09c1ad15aafbadac679a729cd3f00abff411ae94ff6364a7d611c",
+      "shared.lrc": "ffb8c67d46a147425c4122d775e5134bd967c43e26a7be27fc89107fd83b4535"
+    },
+    "label": "resolve-missing",
+    "source_unchanged": true
+  },
+  {
+    "final_files": {
+      "Demo S01E01.mkv": "25a099d2c1e70ae2407dffc5477ae7cebf2e6560be48c934ad2afc3314de6429",
+      "Demo S01E01.zh.srt": "60e0b891d3f09c1ad15aafbadac679a729cd3f00abff411ae94ff6364a7d611c",
+      "Demo S01E02.zh.srt": "60e0b891d3f09c1ad15aafbadac679a729cd3f00abff411ae94ff6364a7d611c",
+      "shared.lrc": "ffb8c67d46a147425c4122d775e5134bd967c43e26a7be27fc89107fd83b4535"
+    },
+    "health": [],
+    "initial_files": {
+      "Demo S01E01.mkv": "25a099d2c1e70ae2407dffc5477ae7cebf2e6560be48c934ad2afc3314de6429",
+      "Demo S01E01.zh.srt": "60e0b891d3f09c1ad15aafbadac679a729cd3f00abff411ae94ff6364a7d611c",
+      "Demo S01E02.zh.srt": "60e0b891d3f09c1ad15aafbadac679a729cd3f00abff411ae94ff6364a7d611c",
+      "shared.lrc": "ffb8c67d46a147425c4122d775e5134bd967c43e26a7be27fc89107fd83b4535"
+    },
+    "label": "burn-stream",
+    "result": [
+      "stream",
+      2,
+      "ass"
+    ],
+    "source_unchanged": true
+  },
+  {
+    "final_files": {
+      "Demo S01E01.mkv": "25a099d2c1e70ae2407dffc5477ae7cebf2e6560be48c934ad2afc3314de6429",
+      "Demo S01E01.zh.srt": "60e0b891d3f09c1ad15aafbadac679a729cd3f00abff411ae94ff6364a7d611c",
+      "Demo S01E02.zh.srt": "60e0b891d3f09c1ad15aafbadac679a729cd3f00abff411ae94ff6364a7d611c",
+      "shared.lrc": "ffb8c67d46a147425c4122d775e5134bd967c43e26a7be27fc89107fd83b4535"
+    },
+    "health": [],
+    "initial_files": {
+      "Demo S01E01.mkv": "25a099d2c1e70ae2407dffc5477ae7cebf2e6560be48c934ad2afc3314de6429",
+      "Demo S01E01.zh.srt": "60e0b891d3f09c1ad15aafbadac679a729cd3f00abff411ae94ff6364a7d611c",
+      "Demo S01E02.zh.srt": "60e0b891d3f09c1ad15aafbadac679a729cd3f00abff411ae94ff6364a7d611c",
+      "shared.lrc": "ffb8c67d46a147425c4122d775e5134bd967c43e26a7be27fc89107fd83b4535"
+    },
+    "label": "burn-local",
+    "result": [
+      "file",
+      "<ROOT>/Demo S01E01.zh.srt",
+      "srt"
+    ],
+    "source_unchanged": true
+  },
+  {
+    "final_files": {
+      "Demo S01E01.mkv": "25a099d2c1e70ae2407dffc5477ae7cebf2e6560be48c934ad2afc3314de6429",
+      "Demo S01E01.zh.srt": "60e0b891d3f09c1ad15aafbadac679a729cd3f00abff411ae94ff6364a7d611c",
+      "Demo S01E02.zh.srt": "60e0b891d3f09c1ad15aafbadac679a729cd3f00abff411ae94ff6364a7d611c",
+      "shared.lrc": "ffb8c67d46a147425c4122d775e5134bd967c43e26a7be27fc89107fd83b4535"
+    },
+    "health": [
+      [
+        "<ROOT>/Demo S01E01.mkv",
+        "<ID:Demo S01E01.zh.srt>",
+        "valid"
+      ]
+    ],
+    "initial_files": {
+      "Demo S01E01.mkv": "25a099d2c1e70ae2407dffc5477ae7cebf2e6560be48c934ad2afc3314de6429",
+      "Demo S01E01.zh.srt": "60e0b891d3f09c1ad15aafbadac679a729cd3f00abff411ae94ff6364a7d611c",
+      "Demo S01E02.zh.srt": "60e0b891d3f09c1ad15aafbadac679a729cd3f00abff411ae94ff6364a7d611c",
+      "shared.lrc": "ffb8c67d46a147425c4122d775e5134bd967c43e26a7be27fc89107fd83b4535"
+    },
+    "label": "vtt-local",
+    "result": "WEBVTT\n\n00:00:01.000 --> 00:00:02.000\ncontrolled\n",
+    "source_unchanged": true
+  },
+  {
+    "error": {
+      "message": "字幕没有可显示的有效时间轴",
+      "type": "ValueError"
+    },
+    "final_files": {
+      "Demo S01E01.mkv": "25a099d2c1e70ae2407dffc5477ae7cebf2e6560be48c934ad2afc3314de6429",
+      "Demo S01E01.zh.srt": "f1234d75178d892a133a410355a5a990cf75d2f33eba25d575943d4df632f3a4",
+      "Demo S01E02.zh.srt": "60e0b891d3f09c1ad15aafbadac679a729cd3f00abff411ae94ff6364a7d611c",
+      "shared.lrc": "ffb8c67d46a147425c4122d775e5134bd967c43e26a7be27fc89107fd83b4535"
+    },
+    "health": [
+      [
+        "<ROOT>/Demo S01E01.mkv",
+        "<ID:Demo S01E01.zh.srt>",
+        "invalid",
+        "字幕没有可显示的有效时间轴"
+      ]
+    ],
+    "initial_files": {
+      "Demo S01E01.mkv": "25a099d2c1e70ae2407dffc5477ae7cebf2e6560be48c934ad2afc3314de6429",
+      "Demo S01E01.zh.srt": "f1234d75178d892a133a410355a5a990cf75d2f33eba25d575943d4df632f3a4",
+      "Demo S01E02.zh.srt": "60e0b891d3f09c1ad15aafbadac679a729cd3f00abff411ae94ff6364a7d611c",
+      "shared.lrc": "ffb8c67d46a147425c4122d775e5134bd967c43e26a7be27fc89107fd83b4535"
+    },
+    "label": "vtt-invalid",
+    "source_unchanged": true
+  },
+  {
+    "final_files": {
+      "Demo S01E01.mkv": "25a099d2c1e70ae2407dffc5477ae7cebf2e6560be48c934ad2afc3314de6429",
+      "Demo S01E01.zh.srt": "60e0b891d3f09c1ad15aafbadac679a729cd3f00abff411ae94ff6364a7d611c",
+      "Demo S01E02.zh.srt": "60e0b891d3f09c1ad15aafbadac679a729cd3f00abff411ae94ff6364a7d611c",
+      "shared.lrc": "ffb8c67d46a147425c4122d775e5134bd967c43e26a7be27fc89107fd83b4535"
+    },
+    "health": [
+      [
+        "<ROOT>/Demo S01E01.mkv",
+        "aaaaaaaaaaaaaaaaaaaaaaaa",
+        "valid"
+      ]
+    ],
+    "initial_files": {
+      "Demo S01E01.mkv": "25a099d2c1e70ae2407dffc5477ae7cebf2e6560be48c934ad2afc3314de6429",
+      "Demo S01E01.zh.srt": "60e0b891d3f09c1ad15aafbadac679a729cd3f00abff411ae94ff6364a7d611c",
+      "Demo S01E02.zh.srt": "60e0b891d3f09c1ad15aafbadac679a729cd3f00abff411ae94ff6364a7d611c",
+      "shared.lrc": "ffb8c67d46a147425c4122d775e5134bd967c43e26a7be27fc89107fd83b4535"
+    },
+    "label": "vtt-embedded",
+    "result": "WEBVTT\n\n00:00:01.000 --> 00:00:02.000\ncontrolled\n",
+    "source_unchanged": true
+  }
+]

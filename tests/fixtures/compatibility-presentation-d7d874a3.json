@@ -1,0 +1,4865 @@
+{
+  "baseline": "d7d874a3",
+  "scope": "real old video-meta/range rules; controlled inputs, no media or providers",
+  "source_sha256": "ea92f9f514573cc7e4286b1ebca8cf1588c358849f01571878c7c16936bb70eb",
+  "metadata": [
+    {
+      "codec": "h264",
+      "audio": "aac",
+      "pixel": "yuv420p",
+      "height": 0,
+      "multi": false,
+      "result": {
+        "ok": true,
+        "bangumi_id": 3,
+        "title": "fixture",
+        "raw_title": "raw",
+        "group_name": "fixture-group",
+        "cover": "/static/fixed.webp",
+        "episode": 1,
+        "episode_status": {
+          "state": "available"
+        },
+        "file": {
+          "index": 0,
+          "name": "episode-1080P.mp4",
+          "relative": "fixed.mp4",
+          "size": 10,
+          "manual_upload": false,
+          "duration": 120.0,
+          "width": 1920,
+          "height": 1080,
+          "codec_name": "h264",
+          "pix_fmt": "yuv420p",
+          "audio_codec": "aac",
+          "profile": "fixture",
+          "compatibility_required": false,
+          "quality_options": [
+            {
+              "height": 1080,
+              "label": "1080P",
+              "original": true
+            },
+            {
+              "height": 720,
+              "label": "720P",
+              "original": false
+            },
+            {
+              "height": 480,
+              "label": "480P",
+              "original": false
+            }
+          ],
+          "source_id": "fixed-source",
+          "source_label": "source",
+          "media_info": {
+            "fixture": true
+          }
+        },
+        "files": [
+          {
+            "index": 0,
+            "source_id": "fixed-source"
+          }
+        ],
+        "duration": 120.0,
+        "width": 1920,
+        "height": 1080,
+        "quality_options": [
+          {
+            "height": 1080,
+            "label": "1080P",
+            "original": true
+          },
+          {
+            "height": 720,
+            "label": "720P",
+            "original": false
+          },
+          {
+            "height": 480,
+            "label": "480P",
+            "original": false
+          }
+        ],
+        "playback_profiles": {
+          "ladder": [
+            {
+              "id": "p360",
+              "height": 360,
+              "label": "360P",
+              "video_kbps": 450,
+              "audio_kbps": 64
+            },
+            {
+              "id": "p480",
+              "height": 480,
+              "label": "480P",
+              "video_kbps": 800,
+              "audio_kbps": 96
+            },
+            {
+              "id": "p720",
+              "height": 720,
+              "label": "720P",
+              "video_kbps": 1500,
+              "audio_kbps": 96
+            },
+            {
+              "id": "p1080",
+              "height": 1080,
+              "label": "1080P",
+              "video_kbps": 3000,
+              "audio_kbps": 128
+            }
+          ],
+          "encode_policy": "v2",
+          "multi_variant_available": false
+        }
+      },
+      "calls": [
+        [
+          "video",
+          [
+            3,
+            1,
+            0,
+            "tv"
+          ]
+        ],
+        [
+          "probe",
+          "/fixture/episode-1080P.mp4"
+        ],
+        [
+          "duration",
+          "/fixture/episode-1080P.mp4"
+        ],
+        [
+          "cover",
+          "https://image.example/fixed",
+          false
+        ]
+      ]
+    },
+    {
+      "codec": "h264",
+      "audio": "aac",
+      "pixel": "yuv420p",
+      "height": 0,
+      "multi": true,
+      "result": {
+        "ok": true,
+        "bangumi_id": 3,
+        "title": "fixture",
+        "raw_title": "raw",
+        "group_name": "fixture-group",
+        "cover": "/static/fixed.webp",
+        "episode": 1,
+        "episode_status": {
+          "state": "available"
+        },
+        "file": {
+          "index": 0,
+          "name": "episode-1080P.mp4",
+          "relative": "fixed.mp4",
+          "size": 10,
+          "manual_upload": false,
+          "duration": 120.0,
+          "width": 1920,
+          "height": 1080,
+          "codec_name": "h264",
+          "pix_fmt": "yuv420p",
+          "audio_codec": "aac",
+          "profile": "fixture",
+          "compatibility_required": false,
+          "quality_options": [
+            {
+              "height": 1080,
+              "label": "1080P",
+              "original": true
+            },
+            {
+              "height": 720,
+              "label": "720P",
+              "original": false
+            },
+            {
+              "height": 480,
+              "label": "480P",
+              "original": false
+            }
+          ],
+          "source_id": "fixed-source",
+          "source_label": "source",
+          "media_info": {
+            "fixture": true
+          }
+        },
+        "files": [
+          {
+            "index": 0,
+            "source_id": "fixed-source"
+          }
+        ],
+        "duration": 120.0,
+        "width": 1920,
+        "height": 1080,
+        "quality_options": [
+          {
+            "height": 1080,
+            "label": "1080P",
+            "original": true
+          },
+          {
+            "height": 720,
+            "label": "720P",
+            "original": false
+          },
+          {
+            "height": 480,
+            "label": "480P",
+            "original": false
+          }
+        ],
+        "playback_profiles": {
+          "ladder": [
+            {
+              "id": "p360",
+              "height": 360,
+              "label": "360P",
+              "video_kbps": 450,
+              "audio_kbps": 64
+            },
+            {
+              "id": "p480",
+              "height": 480,
+              "label": "480P",
+              "video_kbps": 800,
+              "audio_kbps": 96
+            },
+            {
+              "id": "p720",
+              "height": 720,
+              "label": "720P",
+              "video_kbps": 1500,
+              "audio_kbps": 96
+            },
+            {
+              "id": "p1080",
+              "height": 1080,
+              "label": "1080P",
+              "video_kbps": 3000,
+              "audio_kbps": 128
+            }
+          ],
+          "encode_policy": "v2",
+          "multi_variant_available": true
+        }
+      },
+      "calls": [
+        [
+          "video",
+          [
+            3,
+            1,
+            0,
+            "tv"
+          ]
+        ],
+        [
+          "probe",
+          "/fixture/episode-1080P.mp4"
+        ],
+        [
+          "duration",
+          "/fixture/episode-1080P.mp4"
+        ],
+        [
+          "cover",
+          "https://image.example/fixed",
+          false
+        ]
+      ]
+    },
+    {
+      "codec": "h264",
+      "audio": "aac",
+      "pixel": "yuv420p",
+      "height": 720,
+      "multi": false,
+      "result": {
+        "ok": true,
+        "bangumi_id": 3,
+        "title": "fixture",
+        "raw_title": "raw",
+        "group_name": "fixture-group",
+        "cover": "/static/fixed.webp",
+        "episode": 1,
+        "episode_status": {
+          "state": "available"
+        },
+        "file": {
+          "index": 0,
+          "name": "episode-1080P.mp4",
+          "relative": "fixed.mp4",
+          "size": 10,
+          "manual_upload": false,
+          "duration": 120.0,
+          "width": 1920,
+          "height": 720,
+          "codec_name": "h264",
+          "pix_fmt": "yuv420p",
+          "audio_codec": "aac",
+          "profile": "fixture",
+          "compatibility_required": false,
+          "quality_options": [
+            {
+              "height": 720,
+              "label": "720P",
+              "original": true
+            },
+            {
+              "height": 480,
+              "label": "480P",
+              "original": false
+            }
+          ],
+          "source_id": "fixed-source",
+          "source_label": "source",
+          "media_info": {
+            "fixture": true
+          }
+        },
+        "files": [
+          {
+            "index": 0,
+            "source_id": "fixed-source"
+          }
+        ],
+        "duration": 120.0,
+        "width": 1920,
+        "height": 720,
+        "quality_options": [
+          {
+            "height": 720,
+            "label": "720P",
+            "original": true
+          },
+          {
+            "height": 480,
+            "label": "480P",
+            "original": false
+          }
+        ],
+        "playback_profiles": {
+          "ladder": [
+            {
+              "id": "p360",
+              "height": 360,
+              "label": "360P",
+              "video_kbps": 450,
+              "audio_kbps": 64
+            },
+            {
+              "id": "p480",
+              "height": 480,
+              "label": "480P",
+              "video_kbps": 800,
+              "audio_kbps": 96
+            },
+            {
+              "id": "p720",
+              "height": 720,
+              "label": "720P",
+              "video_kbps": 1500,
+              "audio_kbps": 96
+            }
+          ],
+          "encode_policy": "v2",
+          "multi_variant_available": true,
+          "source_height_adaptive": [
+            720,
+            480
+          ]
+        }
+      },
+      "calls": [
+        [
+          "video",
+          [
+            3,
+            1,
+            0,
+            "tv"
+          ]
+        ],
+        [
+          "probe",
+          "/fixture/episode-1080P.mp4"
+        ],
+        [
+          "duration",
+          "/fixture/episode-1080P.mp4"
+        ],
+        [
+          "cover",
+          "https://image.example/fixed",
+          false
+        ]
+      ]
+    },
+    {
+      "codec": "h264",
+      "audio": "aac",
+      "pixel": "yuv420p",
+      "height": 720,
+      "multi": true,
+      "result": {
+        "ok": true,
+        "bangumi_id": 3,
+        "title": "fixture",
+        "raw_title": "raw",
+        "group_name": "fixture-group",
+        "cover": "/static/fixed.webp",
+        "episode": 1,
+        "episode_status": {
+          "state": "available"
+        },
+        "file": {
+          "index": 0,
+          "name": "episode-1080P.mp4",
+          "relative": "fixed.mp4",
+          "size": 10,
+          "manual_upload": false,
+          "duration": 120.0,
+          "width": 1920,
+          "height": 720,
+          "codec_name": "h264",
+          "pix_fmt": "yuv420p",
+          "audio_codec": "aac",
+          "profile": "fixture",
+          "compatibility_required": false,
+          "quality_options": [
+            {
+              "height": 720,
+              "label": "720P",
+              "original": true
+            },
+            {
+              "height": 480,
+              "label": "480P",
+              "original": false
+            }
+          ],
+          "source_id": "fixed-source",
+          "source_label": "source",
+          "media_info": {
+            "fixture": true
+          }
+        },
+        "files": [
+          {
+            "index": 0,
+            "source_id": "fixed-source"
+          }
+        ],
+        "duration": 120.0,
+        "width": 1920,
+        "height": 720,
+        "quality_options": [
+          {
+            "height": 720,
+            "label": "720P",
+            "original": true
+          },
+          {
+            "height": 480,
+            "label": "480P",
+            "original": false
+          }
+        ],
+        "playback_profiles": {
+          "ladder": [
+            {
+              "id": "p360",
+              "height": 360,
+              "label": "360P",
+              "video_kbps": 450,
+              "audio_kbps": 64
+            },
+            {
+              "id": "p480",
+              "height": 480,
+              "label": "480P",
+              "video_kbps": 800,
+              "audio_kbps": 96
+            },
+            {
+              "id": "p720",
+              "height": 720,
+              "label": "720P",
+              "video_kbps": 1500,
+              "audio_kbps": 96
+            }
+          ],
+          "encode_policy": "v2",
+          "multi_variant_available": true,
+          "source_height_adaptive": [
+            720,
+            480
+          ]
+        }
+      },
+      "calls": [
+        [
+          "video",
+          [
+            3,
+            1,
+            0,
+            "tv"
+          ]
+        ],
+        [
+          "probe",
+          "/fixture/episode-1080P.mp4"
+        ],
+        [
+          "duration",
+          "/fixture/episode-1080P.mp4"
+        ],
+        [
+          "cover",
+          "https://image.example/fixed",
+          false
+        ]
+      ]
+    },
+    {
+      "codec": "h264",
+      "audio": "aac",
+      "pixel": "yuv420p",
+      "height": 1080,
+      "multi": false,
+      "result": {
+        "ok": true,
+        "bangumi_id": 3,
+        "title": "fixture",
+        "raw_title": "raw",
+        "group_name": "fixture-group",
+        "cover": "/static/fixed.webp",
+        "episode": 1,
+        "episode_status": {
+          "state": "available"
+        },
+        "file": {
+          "index": 0,
+          "name": "episode-1080P.mp4",
+          "relative": "fixed.mp4",
+          "size": 10,
+          "manual_upload": false,
+          "duration": 120.0,
+          "width": 1920,
+          "height": 1080,
+          "codec_name": "h264",
+          "pix_fmt": "yuv420p",
+          "audio_codec": "aac",
+          "profile": "fixture",
+          "compatibility_required": false,
+          "quality_options": [
+            {
+              "height": 1080,
+              "label": "1080P",
+              "original": true
+            },
+            {
+              "height": 720,
+              "label": "720P",
+              "original": false
+            },
+            {
+              "height": 480,
+              "label": "480P",
+              "original": false
+            }
+          ],
+          "source_id": "fixed-source",
+          "source_label": "source",
+          "media_info": {
+            "fixture": true
+          }
+        },
+        "files": [
+          {
+            "index": 0,
+            "source_id": "fixed-source"
+          }
+        ],
+        "duration": 120.0,
+        "width": 1920,
+        "height": 1080,
+        "quality_options": [
+          {
+            "height": 1080,
+            "label": "1080P",
+            "original": true
+          },
+          {
+            "height": 720,
+            "label": "720P",
+            "original": false
+          },
+          {
+            "height": 480,
+            "label": "480P",
+            "original": false
+          }
+        ],
+        "playback_profiles": {
+          "ladder": [
+            {
+              "id": "p360",
+              "height": 360,
+              "label": "360P",
+              "video_kbps": 450,
+              "audio_kbps": 64
+            },
+            {
+              "id": "p480",
+              "height": 480,
+              "label": "480P",
+              "video_kbps": 800,
+              "audio_kbps": 96
+            },
+            {
+              "id": "p720",
+              "height": 720,
+              "label": "720P",
+              "video_kbps": 1500,
+              "audio_kbps": 96
+            },
+            {
+              "id": "p1080",
+              "height": 1080,
+              "label": "1080P",
+              "video_kbps": 3000,
+              "audio_kbps": 128
+            }
+          ],
+          "encode_policy": "v2",
+          "multi_variant_available": true,
+          "source_height_adaptive": [
+            1080,
+            720
+          ]
+        }
+      },
+      "calls": [
+        [
+          "video",
+          [
+            3,
+            1,
+            0,
+            "tv"
+          ]
+        ],
+        [
+          "probe",
+          "/fixture/episode-1080P.mp4"
+        ],
+        [
+          "duration",
+          "/fixture/episode-1080P.mp4"
+        ],
+        [
+          "cover",
+          "https://image.example/fixed",
+          false
+        ]
+      ]
+    },
+    {
+      "codec": "h264",
+      "audio": "aac",
+      "pixel": "yuv420p",
+      "height": 1080,
+      "multi": true,
+      "result": {
+        "ok": true,
+        "bangumi_id": 3,
+        "title": "fixture",
+        "raw_title": "raw",
+        "group_name": "fixture-group",
+        "cover": "/static/fixed.webp",
+        "episode": 1,
+        "episode_status": {
+          "state": "available"
+        },
+        "file": {
+          "index": 0,
+          "name": "episode-1080P.mp4",
+          "relative": "fixed.mp4",
+          "size": 10,
+          "manual_upload": false,
+          "duration": 120.0,
+          "width": 1920,
+          "height": 1080,
+          "codec_name": "h264",
+          "pix_fmt": "yuv420p",
+          "audio_codec": "aac",
+          "profile": "fixture",
+          "compatibility_required": false,
+          "quality_options": [
+            {
+              "height": 1080,
+              "label": "1080P",
+              "original": true
+            },
+            {
+              "height": 720,
+              "label": "720P",
+              "original": false
+            },
+            {
+              "height": 480,
+              "label": "480P",
+              "original": false
+            }
+          ],
+          "source_id": "fixed-source",
+          "source_label": "source",
+          "media_info": {
+            "fixture": true
+          }
+        },
+        "files": [
+          {
+            "index": 0,
+            "source_id": "fixed-source"
+          }
+        ],
+        "duration": 120.0,
+        "width": 1920,
+        "height": 1080,
+        "quality_options": [
+          {
+            "height": 1080,
+            "label": "1080P",
+            "original": true
+          },
+          {
+            "height": 720,
+            "label": "720P",
+            "original": false
+          },
+          {
+            "height": 480,
+            "label": "480P",
+            "original": false
+          }
+        ],
+        "playback_profiles": {
+          "ladder": [
+            {
+              "id": "p360",
+              "height": 360,
+              "label": "360P",
+              "video_kbps": 450,
+              "audio_kbps": 64
+            },
+            {
+              "id": "p480",
+              "height": 480,
+              "label": "480P",
+              "video_kbps": 800,
+              "audio_kbps": 96
+            },
+            {
+              "id": "p720",
+              "height": 720,
+              "label": "720P",
+              "video_kbps": 1500,
+              "audio_kbps": 96
+            },
+            {
+              "id": "p1080",
+              "height": 1080,
+              "label": "1080P",
+              "video_kbps": 3000,
+              "audio_kbps": 128
+            }
+          ],
+          "encode_policy": "v2",
+          "multi_variant_available": true,
+          "source_height_adaptive": [
+            1080,
+            720
+          ]
+        }
+      },
+      "calls": [
+        [
+          "video",
+          [
+            3,
+            1,
+            0,
+            "tv"
+          ]
+        ],
+        [
+          "probe",
+          "/fixture/episode-1080P.mp4"
+        ],
+        [
+          "duration",
+          "/fixture/episode-1080P.mp4"
+        ],
+        [
+          "cover",
+          "https://image.example/fixed",
+          false
+        ]
+      ]
+    },
+    {
+      "codec": "h264",
+      "audio": "aac",
+      "pixel": "yuv420p",
+      "height": 2160,
+      "multi": false,
+      "result": {
+        "ok": true,
+        "bangumi_id": 3,
+        "title": "fixture",
+        "raw_title": "raw",
+        "group_name": "fixture-group",
+        "cover": "/static/fixed.webp",
+        "episode": 1,
+        "episode_status": {
+          "state": "available"
+        },
+        "file": {
+          "index": 0,
+          "name": "episode-1080P.mp4",
+          "relative": "fixed.mp4",
+          "size": 10,
+          "manual_upload": false,
+          "duration": 120.0,
+          "width": 1920,
+          "height": 2160,
+          "codec_name": "h264",
+          "pix_fmt": "yuv420p",
+          "audio_codec": "aac",
+          "profile": "fixture",
+          "compatibility_required": false,
+          "quality_options": [
+            {
+              "height": 2160,
+              "label": "4K",
+              "original": true
+            },
+            {
+              "height": 1080,
+              "label": "1080P",
+              "original": false
+            },
+            {
+              "height": 720,
+              "label": "720P",
+              "original": false
+            },
+            {
+              "height": 480,
+              "label": "480P",
+              "original": false
+            }
+          ],
+          "source_id": "fixed-source",
+          "source_label": "source",
+          "media_info": {
+            "fixture": true
+          }
+        },
+        "files": [
+          {
+            "index": 0,
+            "source_id": "fixed-source"
+          }
+        ],
+        "duration": 120.0,
+        "width": 1920,
+        "height": 2160,
+        "quality_options": [
+          {
+            "height": 2160,
+            "label": "4K",
+            "original": true
+          },
+          {
+            "height": 1080,
+            "label": "1080P",
+            "original": false
+          },
+          {
+            "height": 720,
+            "label": "720P",
+            "original": false
+          },
+          {
+            "height": 480,
+            "label": "480P",
+            "original": false
+          }
+        ],
+        "playback_profiles": {
+          "ladder": [
+            {
+              "id": "p360",
+              "height": 360,
+              "label": "360P",
+              "video_kbps": 450,
+              "audio_kbps": 64
+            },
+            {
+              "id": "p480",
+              "height": 480,
+              "label": "480P",
+              "video_kbps": 800,
+              "audio_kbps": 96
+            },
+            {
+              "id": "p720",
+              "height": 720,
+              "label": "720P",
+              "video_kbps": 1500,
+              "audio_kbps": 96
+            },
+            {
+              "id": "p1080",
+              "height": 1080,
+              "label": "1080P",
+              "video_kbps": 3000,
+              "audio_kbps": 128
+            }
+          ],
+          "encode_policy": "v2",
+          "multi_variant_available": true,
+          "source_height_adaptive": [
+            2160,
+            1080
+          ]
+        }
+      },
+      "calls": [
+        [
+          "video",
+          [
+            3,
+            1,
+            0,
+            "tv"
+          ]
+        ],
+        [
+          "probe",
+          "/fixture/episode-1080P.mp4"
+        ],
+        [
+          "duration",
+          "/fixture/episode-1080P.mp4"
+        ],
+        [
+          "cover",
+          "https://image.example/fixed",
+          false
+        ]
+      ]
+    },
+    {
+      "codec": "h264",
+      "audio": "aac",
+      "pixel": "yuv420p",
+      "height": 2160,
+      "multi": true,
+      "result": {
+        "ok": true,
+        "bangumi_id": 3,
+        "title": "fixture",
+        "raw_title": "raw",
+        "group_name": "fixture-group",
+        "cover": "/static/fixed.webp",
+        "episode": 1,
+        "episode_status": {
+          "state": "available"
+        },
+        "file": {
+          "index": 0,
+          "name": "episode-1080P.mp4",
+          "relative": "fixed.mp4",
+          "size": 10,
+          "manual_upload": false,
+          "duration": 120.0,
+          "width": 1920,
+          "height": 2160,
+          "codec_name": "h264",
+          "pix_fmt": "yuv420p",
+          "audio_codec": "aac",
+          "profile": "fixture",
+          "compatibility_required": false,
+          "quality_options": [
+            {
+              "height": 2160,
+              "label": "4K",
+              "original": true
+            },
+            {
+              "height": 1080,
+              "label": "1080P",
+              "original": false
+            },
+            {
+              "height": 720,
+              "label": "720P",
+              "original": false
+            },
+            {
+              "height": 480,
+              "label": "480P",
+              "original": false
+            }
+          ],
+          "source_id": "fixed-source",
+          "source_label": "source",
+          "media_info": {
+            "fixture": true
+          }
+        },
+        "files": [
+          {
+            "index": 0,
+            "source_id": "fixed-source"
+          }
+        ],
+        "duration": 120.0,
+        "width": 1920,
+        "height": 2160,
+        "quality_options": [
+          {
+            "height": 2160,
+            "label": "4K",
+            "original": true
+          },
+          {
+            "height": 1080,
+            "label": "1080P",
+            "original": false
+          },
+          {
+            "height": 720,
+            "label": "720P",
+            "original": false
+          },
+          {
+            "height": 480,
+            "label": "480P",
+            "original": false
+          }
+        ],
+        "playback_profiles": {
+          "ladder": [
+            {
+              "id": "p360",
+              "height": 360,
+              "label": "360P",
+              "video_kbps": 450,
+              "audio_kbps": 64
+            },
+            {
+              "id": "p480",
+              "height": 480,
+              "label": "480P",
+              "video_kbps": 800,
+              "audio_kbps": 96
+            },
+            {
+              "id": "p720",
+              "height": 720,
+              "label": "720P",
+              "video_kbps": 1500,
+              "audio_kbps": 96
+            },
+            {
+              "id": "p1080",
+              "height": 1080,
+              "label": "1080P",
+              "video_kbps": 3000,
+              "audio_kbps": 128
+            }
+          ],
+          "encode_policy": "v2",
+          "multi_variant_available": true,
+          "source_height_adaptive": [
+            2160,
+            1080
+          ]
+        }
+      },
+      "calls": [
+        [
+          "video",
+          [
+            3,
+            1,
+            0,
+            "tv"
+          ]
+        ],
+        [
+          "probe",
+          "/fixture/episode-1080P.mp4"
+        ],
+        [
+          "duration",
+          "/fixture/episode-1080P.mp4"
+        ],
+        [
+          "cover",
+          "https://image.example/fixed",
+          false
+        ]
+      ]
+    },
+    {
+      "codec": "hevc",
+      "audio": "aac",
+      "pixel": "yuv420p10le",
+      "height": 0,
+      "multi": false,
+      "result": {
+        "ok": true,
+        "bangumi_id": 3,
+        "title": "fixture",
+        "raw_title": "raw",
+        "group_name": "fixture-group",
+        "cover": "/static/fixed.webp",
+        "episode": 1,
+        "episode_status": {
+          "state": "available"
+        },
+        "file": {
+          "index": 0,
+          "name": "episode-1080P.mp4",
+          "relative": "fixed.mp4",
+          "size": 10,
+          "manual_upload": false,
+          "duration": 120.0,
+          "width": 1920,
+          "height": 1080,
+          "codec_name": "hevc",
+          "pix_fmt": "yuv420p10le",
+          "audio_codec": "aac",
+          "profile": "fixture",
+          "compatibility_required": true,
+          "quality_options": [
+            {
+              "height": 1080,
+              "label": "1080P",
+              "original": true
+            },
+            {
+              "height": 720,
+              "label": "720P",
+              "original": false
+            },
+            {
+              "height": 480,
+              "label": "480P",
+              "original": false
+            }
+          ],
+          "source_id": "fixed-source",
+          "source_label": "source",
+          "media_info": {
+            "fixture": true
+          }
+        },
+        "files": [
+          {
+            "index": 0,
+            "source_id": "fixed-source"
+          }
+        ],
+        "duration": 120.0,
+        "width": 1920,
+        "height": 1080,
+        "quality_options": [
+          {
+            "height": 1080,
+            "label": "1080P",
+            "original": true
+          },
+          {
+            "height": 720,
+            "label": "720P",
+            "original": false
+          },
+          {
+            "height": 480,
+            "label": "480P",
+            "original": false
+          }
+        ],
+        "playback_profiles": {
+          "ladder": [
+            {
+              "id": "p360",
+              "height": 360,
+              "label": "360P",
+              "video_kbps": 450,
+              "audio_kbps": 64
+            },
+            {
+              "id": "p480",
+              "height": 480,
+              "label": "480P",
+              "video_kbps": 800,
+              "audio_kbps": 96
+            },
+            {
+              "id": "p720",
+              "height": 720,
+              "label": "720P",
+              "video_kbps": 1500,
+              "audio_kbps": 96
+            },
+            {
+              "id": "p1080",
+              "height": 1080,
+              "label": "1080P",
+              "video_kbps": 3000,
+              "audio_kbps": 128
+            }
+          ],
+          "encode_policy": "v2",
+          "multi_variant_available": false
+        }
+      },
+      "calls": [
+        [
+          "video",
+          [
+            3,
+            1,
+            0,
+            "tv"
+          ]
+        ],
+        [
+          "probe",
+          "/fixture/episode-1080P.mp4"
+        ],
+        [
+          "duration",
+          "/fixture/episode-1080P.mp4"
+        ],
+        [
+          "cover",
+          "https://image.example/fixed",
+          false
+        ]
+      ]
+    },
+    {
+      "codec": "hevc",
+      "audio": "aac",
+      "pixel": "yuv420p10le",
+      "height": 0,
+      "multi": true,
+      "result": {
+        "ok": true,
+        "bangumi_id": 3,
+        "title": "fixture",
+        "raw_title": "raw",
+        "group_name": "fixture-group",
+        "cover": "/static/fixed.webp",
+        "episode": 1,
+        "episode_status": {
+          "state": "available"
+        },
+        "file": {
+          "index": 0,
+          "name": "episode-1080P.mp4",
+          "relative": "fixed.mp4",
+          "size": 10,
+          "manual_upload": false,
+          "duration": 120.0,
+          "width": 1920,
+          "height": 1080,
+          "codec_name": "hevc",
+          "pix_fmt": "yuv420p10le",
+          "audio_codec": "aac",
+          "profile": "fixture",
+          "compatibility_required": true,
+          "quality_options": [
+            {
+              "height": 1080,
+              "label": "1080P",
+              "original": true
+            },
+            {
+              "height": 720,
+              "label": "720P",
+              "original": false
+            },
+            {
+              "height": 480,
+              "label": "480P",
+              "original": false
+            }
+          ],
+          "source_id": "fixed-source",
+          "source_label": "source",
+          "media_info": {
+            "fixture": true
+          }
+        },
+        "files": [
+          {
+            "index": 0,
+            "source_id": "fixed-source"
+          }
+        ],
+        "duration": 120.0,
+        "width": 1920,
+        "height": 1080,
+        "quality_options": [
+          {
+            "height": 1080,
+            "label": "1080P",
+            "original": true
+          },
+          {
+            "height": 720,
+            "label": "720P",
+            "original": false
+          },
+          {
+            "height": 480,
+            "label": "480P",
+            "original": false
+          }
+        ],
+        "playback_profiles": {
+          "ladder": [
+            {
+              "id": "p360",
+              "height": 360,
+              "label": "360P",
+              "video_kbps": 450,
+              "audio_kbps": 64
+            },
+            {
+              "id": "p480",
+              "height": 480,
+              "label": "480P",
+              "video_kbps": 800,
+              "audio_kbps": 96
+            },
+            {
+              "id": "p720",
+              "height": 720,
+              "label": "720P",
+              "video_kbps": 1500,
+              "audio_kbps": 96
+            },
+            {
+              "id": "p1080",
+              "height": 1080,
+              "label": "1080P",
+              "video_kbps": 3000,
+              "audio_kbps": 128
+            }
+          ],
+          "encode_policy": "v2",
+          "multi_variant_available": true
+        }
+      },
+      "calls": [
+        [
+          "video",
+          [
+            3,
+            1,
+            0,
+            "tv"
+          ]
+        ],
+        [
+          "probe",
+          "/fixture/episode-1080P.mp4"
+        ],
+        [
+          "duration",
+          "/fixture/episode-1080P.mp4"
+        ],
+        [
+          "cover",
+          "https://image.example/fixed",
+          false
+        ]
+      ]
+    },
+    {
+      "codec": "hevc",
+      "audio": "aac",
+      "pixel": "yuv420p10le",
+      "height": 720,
+      "multi": false,
+      "result": {
+        "ok": true,
+        "bangumi_id": 3,
+        "title": "fixture",
+        "raw_title": "raw",
+        "group_name": "fixture-group",
+        "cover": "/static/fixed.webp",
+        "episode": 1,
+        "episode_status": {
+          "state": "available"
+        },
+        "file": {
+          "index": 0,
+          "name": "episode-1080P.mp4",
+          "relative": "fixed.mp4",
+          "size": 10,
+          "manual_upload": false,
+          "duration": 120.0,
+          "width": 1920,
+          "height": 720,
+          "codec_name": "hevc",
+          "pix_fmt": "yuv420p10le",
+          "audio_codec": "aac",
+          "profile": "fixture",
+          "compatibility_required": true,
+          "quality_options": [
+            {
+              "height": 720,
+              "label": "720P",
+              "original": true
+            },
+            {
+              "height": 480,
+              "label": "480P",
+              "original": false
+            }
+          ],
+          "source_id": "fixed-source",
+          "source_label": "source",
+          "media_info": {
+            "fixture": true
+          }
+        },
+        "files": [
+          {
+            "index": 0,
+            "source_id": "fixed-source"
+          }
+        ],
+        "duration": 120.0,
+        "width": 1920,
+        "height": 720,
+        "quality_options": [
+          {
+            "height": 720,
+            "label": "720P",
+            "original": true
+          },
+          {
+            "height": 480,
+            "label": "480P",
+            "original": false
+          }
+        ],
+        "playback_profiles": {
+          "ladder": [
+            {
+              "id": "p360",
+              "height": 360,
+              "label": "360P",
+              "video_kbps": 450,
+              "audio_kbps": 64
+            },
+            {
+              "id": "p480",
+              "height": 480,
+              "label": "480P",
+              "video_kbps": 800,
+              "audio_kbps": 96
+            },
+            {
+              "id": "p720",
+              "height": 720,
+              "label": "720P",
+              "video_kbps": 1500,
+              "audio_kbps": 96
+            }
+          ],
+          "encode_policy": "v2",
+          "multi_variant_available": true,
+          "source_height_adaptive": [
+            720,
+            480
+          ]
+        }
+      },
+      "calls": [
+        [
+          "video",
+          [
+            3,
+            1,
+            0,
+            "tv"
+          ]
+        ],
+        [
+          "probe",
+          "/fixture/episode-1080P.mp4"
+        ],
+        [
+          "duration",
+          "/fixture/episode-1080P.mp4"
+        ],
+        [
+          "cover",
+          "https://image.example/fixed",
+          false
+        ]
+      ]
+    },
+    {
+      "codec": "hevc",
+      "audio": "aac",
+      "pixel": "yuv420p10le",
+      "height": 720,
+      "multi": true,
+      "result": {
+        "ok": true,
+        "bangumi_id": 3,
+        "title": "fixture",
+        "raw_title": "raw",
+        "group_name": "fixture-group",
+        "cover": "/static/fixed.webp",
+        "episode": 1,
+        "episode_status": {
+          "state": "available"
+        },
+        "file": {
+          "index": 0,
+          "name": "episode-1080P.mp4",
+          "relative": "fixed.mp4",
+          "size": 10,
+          "manual_upload": false,
+          "duration": 120.0,
+          "width": 1920,
+          "height": 720,
+          "codec_name": "hevc",
+          "pix_fmt": "yuv420p10le",
+          "audio_codec": "aac",
+          "profile": "fixture",
+          "compatibility_required": true,
+          "quality_options": [
+            {
+              "height": 720,
+              "label": "720P",
+              "original": true
+            },
+            {
+              "height": 480,
+              "label": "480P",
+              "original": false
+            }
+          ],
+          "source_id": "fixed-source",
+          "source_label": "source",
+          "media_info": {
+            "fixture": true
+          }
+        },
+        "files": [
+          {
+            "index": 0,
+            "source_id": "fixed-source"
+          }
+        ],
+        "duration": 120.0,
+        "width": 1920,
+        "height": 720,
+        "quality_options": [
+          {
+            "height": 720,
+            "label": "720P",
+            "original": true
+          },
+          {
+            "height": 480,
+            "label": "480P",
+            "original": false
+          }
+        ],
+        "playback_profiles": {
+          "ladder": [
+            {
+              "id": "p360",
+              "height": 360,
+              "label": "360P",
+              "video_kbps": 450,
+              "audio_kbps": 64
+            },
+            {
+              "id": "p480",
+              "height": 480,
+              "label": "480P",
+              "video_kbps": 800,
+              "audio_kbps": 96
+            },
+            {
+              "id": "p720",
+              "height": 720,
+              "label": "720P",
+              "video_kbps": 1500,
+              "audio_kbps": 96
+            }
+          ],
+          "encode_policy": "v2",
+          "multi_variant_available": true,
+          "source_height_adaptive": [
+            720,
+            480
+          ]
+        }
+      },
+      "calls": [
+        [
+          "video",
+          [
+            3,
+            1,
+            0,
+            "tv"
+          ]
+        ],
+        [
+          "probe",
+          "/fixture/episode-1080P.mp4"
+        ],
+        [
+          "duration",
+          "/fixture/episode-1080P.mp4"
+        ],
+        [
+          "cover",
+          "https://image.example/fixed",
+          false
+        ]
+      ]
+    },
+    {
+      "codec": "hevc",
+      "audio": "aac",
+      "pixel": "yuv420p10le",
+      "height": 1080,
+      "multi": false,
+      "result": {
+        "ok": true,
+        "bangumi_id": 3,
+        "title": "fixture",
+        "raw_title": "raw",
+        "group_name": "fixture-group",
+        "cover": "/static/fixed.webp",
+        "episode": 1,
+        "episode_status": {
+          "state": "available"
+        },
+        "file": {
+          "index": 0,
+          "name": "episode-1080P.mp4",
+          "relative": "fixed.mp4",
+          "size": 10,
+          "manual_upload": false,
+          "duration": 120.0,
+          "width": 1920,
+          "height": 1080,
+          "codec_name": "hevc",
+          "pix_fmt": "yuv420p10le",
+          "audio_codec": "aac",
+          "profile": "fixture",
+          "compatibility_required": true,
+          "quality_options": [
+            {
+              "height": 1080,
+              "label": "1080P",
+              "original": true
+            },
+            {
+              "height": 720,
+              "label": "720P",
+              "original": false
+            },
+            {
+              "height": 480,
+              "label": "480P",
+              "original": false
+            }
+          ],
+          "source_id": "fixed-source",
+          "source_label": "source",
+          "media_info": {
+            "fixture": true
+          }
+        },
+        "files": [
+          {
+            "index": 0,
+            "source_id": "fixed-source"
+          }
+        ],
+        "duration": 120.0,
+        "width": 1920,
+        "height": 1080,
+        "quality_options": [
+          {
+            "height": 1080,
+            "label": "1080P",
+            "original": true
+          },
+          {
+            "height": 720,
+            "label": "720P",
+            "original": false
+          },
+          {
+            "height": 480,
+            "label": "480P",
+            "original": false
+          }
+        ],
+        "playback_profiles": {
+          "ladder": [
+            {
+              "id": "p360",
+              "height": 360,
+              "label": "360P",
+              "video_kbps": 450,
+              "audio_kbps": 64
+            },
+            {
+              "id": "p480",
+              "height": 480,
+              "label": "480P",
+              "video_kbps": 800,
+              "audio_kbps": 96
+            },
+            {
+              "id": "p720",
+              "height": 720,
+              "label": "720P",
+              "video_kbps": 1500,
+              "audio_kbps": 96
+            },
+            {
+              "id": "p1080",
+              "height": 1080,
+              "label": "1080P",
+              "video_kbps": 3000,
+              "audio_kbps": 128
+            }
+          ],
+          "encode_policy": "v2",
+          "multi_variant_available": true,
+          "source_height_adaptive": [
+            1080,
+            720
+          ]
+        }
+      },
+      "calls": [
+        [
+          "video",
+          [
+            3,
+            1,
+            0,
+            "tv"
+          ]
+        ],
+        [
+          "probe",
+          "/fixture/episode-1080P.mp4"
+        ],
+        [
+          "duration",
+          "/fixture/episode-1080P.mp4"
+        ],
+        [
+          "cover",
+          "https://image.example/fixed",
+          false
+        ]
+      ]
+    },
+    {
+      "codec": "hevc",
+      "audio": "aac",
+      "pixel": "yuv420p10le",
+      "height": 1080,
+      "multi": true,
+      "result": {
+        "ok": true,
+        "bangumi_id": 3,
+        "title": "fixture",
+        "raw_title": "raw",
+        "group_name": "fixture-group",
+        "cover": "/static/fixed.webp",
+        "episode": 1,
+        "episode_status": {
+          "state": "available"
+        },
+        "file": {
+          "index": 0,
+          "name": "episode-1080P.mp4",
+          "relative": "fixed.mp4",
+          "size": 10,
+          "manual_upload": false,
+          "duration": 120.0,
+          "width": 1920,
+          "height": 1080,
+          "codec_name": "hevc",
+          "pix_fmt": "yuv420p10le",
+          "audio_codec": "aac",
+          "profile": "fixture",
+          "compatibility_required": true,
+          "quality_options": [
+            {
+              "height": 1080,
+              "label": "1080P",
+              "original": true
+            },
+            {
+              "height": 720,
+              "label": "720P",
+              "original": false
+            },
+            {
+              "height": 480,
+              "label": "480P",
+              "original": false
+            }
+          ],
+          "source_id": "fixed-source",
+          "source_label": "source",
+          "media_info": {
+            "fixture": true
+          }
+        },
+        "files": [
+          {
+            "index": 0,
+            "source_id": "fixed-source"
+          }
+        ],
+        "duration": 120.0,
+        "width": 1920,
+        "height": 1080,
+        "quality_options": [
+          {
+            "height": 1080,
+            "label": "1080P",
+            "original": true
+          },
+          {
+            "height": 720,
+            "label": "720P",
+            "original": false
+          },
+          {
+            "height": 480,
+            "label": "480P",
+            "original": false
+          }
+        ],
+        "playback_profiles": {
+          "ladder": [
+            {
+              "id": "p360",
+              "height": 360,
+              "label": "360P",
+              "video_kbps": 450,
+              "audio_kbps": 64
+            },
+            {
+              "id": "p480",
+              "height": 480,
+              "label": "480P",
+              "video_kbps": 800,
+              "audio_kbps": 96
+            },
+            {
+              "id": "p720",
+              "height": 720,
+              "label": "720P",
+              "video_kbps": 1500,
+              "audio_kbps": 96
+            },
+            {
+              "id": "p1080",
+              "height": 1080,
+              "label": "1080P",
+              "video_kbps": 3000,
+              "audio_kbps": 128
+            }
+          ],
+          "encode_policy": "v2",
+          "multi_variant_available": true,
+          "source_height_adaptive": [
+            1080,
+            720
+          ]
+        }
+      },
+      "calls": [
+        [
+          "video",
+          [
+            3,
+            1,
+            0,
+            "tv"
+          ]
+        ],
+        [
+          "probe",
+          "/fixture/episode-1080P.mp4"
+        ],
+        [
+          "duration",
+          "/fixture/episode-1080P.mp4"
+        ],
+        [
+          "cover",
+          "https://image.example/fixed",
+          false
+        ]
+      ]
+    },
+    {
+      "codec": "hevc",
+      "audio": "aac",
+      "pixel": "yuv420p10le",
+      "height": 2160,
+      "multi": false,
+      "result": {
+        "ok": true,
+        "bangumi_id": 3,
+        "title": "fixture",
+        "raw_title": "raw",
+        "group_name": "fixture-group",
+        "cover": "/static/fixed.webp",
+        "episode": 1,
+        "episode_status": {
+          "state": "available"
+        },
+        "file": {
+          "index": 0,
+          "name": "episode-1080P.mp4",
+          "relative": "fixed.mp4",
+          "size": 10,
+          "manual_upload": false,
+          "duration": 120.0,
+          "width": 1920,
+          "height": 2160,
+          "codec_name": "hevc",
+          "pix_fmt": "yuv420p10le",
+          "audio_codec": "aac",
+          "profile": "fixture",
+          "compatibility_required": true,
+          "quality_options": [
+            {
+              "height": 2160,
+              "label": "4K",
+              "original": true
+            },
+            {
+              "height": 1080,
+              "label": "1080P",
+              "original": false
+            },
+            {
+              "height": 720,
+              "label": "720P",
+              "original": false
+            },
+            {
+              "height": 480,
+              "label": "480P",
+              "original": false
+            }
+          ],
+          "source_id": "fixed-source",
+          "source_label": "source",
+          "media_info": {
+            "fixture": true
+          }
+        },
+        "files": [
+          {
+            "index": 0,
+            "source_id": "fixed-source"
+          }
+        ],
+        "duration": 120.0,
+        "width": 1920,
+        "height": 2160,
+        "quality_options": [
+          {
+            "height": 2160,
+            "label": "4K",
+            "original": true
+          },
+          {
+            "height": 1080,
+            "label": "1080P",
+            "original": false
+          },
+          {
+            "height": 720,
+            "label": "720P",
+            "original": false
+          },
+          {
+            "height": 480,
+            "label": "480P",
+            "original": false
+          }
+        ],
+        "playback_profiles": {
+          "ladder": [
+            {
+              "id": "p360",
+              "height": 360,
+              "label": "360P",
+              "video_kbps": 450,
+              "audio_kbps": 64
+            },
+            {
+              "id": "p480",
+              "height": 480,
+              "label": "480P",
+              "video_kbps": 800,
+              "audio_kbps": 96
+            },
+            {
+              "id": "p720",
+              "height": 720,
+              "label": "720P",
+              "video_kbps": 1500,
+              "audio_kbps": 96
+            },
+            {
+              "id": "p1080",
+              "height": 1080,
+              "label": "1080P",
+              "video_kbps": 3000,
+              "audio_kbps": 128
+            }
+          ],
+          "encode_policy": "v2",
+          "multi_variant_available": true,
+          "source_height_adaptive": [
+            2160,
+            1080
+          ]
+        }
+      },
+      "calls": [
+        [
+          "video",
+          [
+            3,
+            1,
+            0,
+            "tv"
+          ]
+        ],
+        [
+          "probe",
+          "/fixture/episode-1080P.mp4"
+        ],
+        [
+          "duration",
+          "/fixture/episode-1080P.mp4"
+        ],
+        [
+          "cover",
+          "https://image.example/fixed",
+          false
+        ]
+      ]
+    },
+    {
+      "codec": "hevc",
+      "audio": "aac",
+      "pixel": "yuv420p10le",
+      "height": 2160,
+      "multi": true,
+      "result": {
+        "ok": true,
+        "bangumi_id": 3,
+        "title": "fixture",
+        "raw_title": "raw",
+        "group_name": "fixture-group",
+        "cover": "/static/fixed.webp",
+        "episode": 1,
+        "episode_status": {
+          "state": "available"
+        },
+        "file": {
+          "index": 0,
+          "name": "episode-1080P.mp4",
+          "relative": "fixed.mp4",
+          "size": 10,
+          "manual_upload": false,
+          "duration": 120.0,
+          "width": 1920,
+          "height": 2160,
+          "codec_name": "hevc",
+          "pix_fmt": "yuv420p10le",
+          "audio_codec": "aac",
+          "profile": "fixture",
+          "compatibility_required": true,
+          "quality_options": [
+            {
+              "height": 2160,
+              "label": "4K",
+              "original": true
+            },
+            {
+              "height": 1080,
+              "label": "1080P",
+              "original": false
+            },
+            {
+              "height": 720,
+              "label": "720P",
+              "original": false
+            },
+            {
+              "height": 480,
+              "label": "480P",
+              "original": false
+            }
+          ],
+          "source_id": "fixed-source",
+          "source_label": "source",
+          "media_info": {
+            "fixture": true
+          }
+        },
+        "files": [
+          {
+            "index": 0,
+            "source_id": "fixed-source"
+          }
+        ],
+        "duration": 120.0,
+        "width": 1920,
+        "height": 2160,
+        "quality_options": [
+          {
+            "height": 2160,
+            "label": "4K",
+            "original": true
+          },
+          {
+            "height": 1080,
+            "label": "1080P",
+            "original": false
+          },
+          {
+            "height": 720,
+            "label": "720P",
+            "original": false
+          },
+          {
+            "height": 480,
+            "label": "480P",
+            "original": false
+          }
+        ],
+        "playback_profiles": {
+          "ladder": [
+            {
+              "id": "p360",
+              "height": 360,
+              "label": "360P",
+              "video_kbps": 450,
+              "audio_kbps": 64
+            },
+            {
+              "id": "p480",
+              "height": 480,
+              "label": "480P",
+              "video_kbps": 800,
+              "audio_kbps": 96
+            },
+            {
+              "id": "p720",
+              "height": 720,
+              "label": "720P",
+              "video_kbps": 1500,
+              "audio_kbps": 96
+            },
+            {
+              "id": "p1080",
+              "height": 1080,
+              "label": "1080P",
+              "video_kbps": 3000,
+              "audio_kbps": 128
+            }
+          ],
+          "encode_policy": "v2",
+          "multi_variant_available": true,
+          "source_height_adaptive": [
+            2160,
+            1080
+          ]
+        }
+      },
+      "calls": [
+        [
+          "video",
+          [
+            3,
+            1,
+            0,
+            "tv"
+          ]
+        ],
+        [
+          "probe",
+          "/fixture/episode-1080P.mp4"
+        ],
+        [
+          "duration",
+          "/fixture/episode-1080P.mp4"
+        ],
+        [
+          "cover",
+          "https://image.example/fixed",
+          false
+        ]
+      ]
+    },
+    {
+      "codec": "h264",
+      "audio": "ac3",
+      "pixel": "yuv420p",
+      "height": 0,
+      "multi": false,
+      "result": {
+        "ok": true,
+        "bangumi_id": 3,
+        "title": "fixture",
+        "raw_title": "raw",
+        "group_name": "fixture-group",
+        "cover": "/static/fixed.webp",
+        "episode": 1,
+        "episode_status": {
+          "state": "available"
+        },
+        "file": {
+          "index": 0,
+          "name": "episode-1080P.mp4",
+          "relative": "fixed.mp4",
+          "size": 10,
+          "manual_upload": false,
+          "duration": 120.0,
+          "width": 1920,
+          "height": 1080,
+          "codec_name": "h264",
+          "pix_fmt": "yuv420p",
+          "audio_codec": "ac3",
+          "profile": "fixture",
+          "compatibility_required": true,
+          "quality_options": [
+            {
+              "height": 1080,
+              "label": "1080P",
+              "original": true
+            },
+            {
+              "height": 720,
+              "label": "720P",
+              "original": false
+            },
+            {
+              "height": 480,
+              "label": "480P",
+              "original": false
+            }
+          ],
+          "source_id": "fixed-source",
+          "source_label": "source",
+          "media_info": {
+            "fixture": true
+          }
+        },
+        "files": [
+          {
+            "index": 0,
+            "source_id": "fixed-source"
+          }
+        ],
+        "duration": 120.0,
+        "width": 1920,
+        "height": 1080,
+        "quality_options": [
+          {
+            "height": 1080,
+            "label": "1080P",
+            "original": true
+          },
+          {
+            "height": 720,
+            "label": "720P",
+            "original": false
+          },
+          {
+            "height": 480,
+            "label": "480P",
+            "original": false
+          }
+        ],
+        "playback_profiles": {
+          "ladder": [
+            {
+              "id": "p360",
+              "height": 360,
+              "label": "360P",
+              "video_kbps": 450,
+              "audio_kbps": 64
+            },
+            {
+              "id": "p480",
+              "height": 480,
+              "label": "480P",
+              "video_kbps": 800,
+              "audio_kbps": 96
+            },
+            {
+              "id": "p720",
+              "height": 720,
+              "label": "720P",
+              "video_kbps": 1500,
+              "audio_kbps": 96
+            },
+            {
+              "id": "p1080",
+              "height": 1080,
+              "label": "1080P",
+              "video_kbps": 3000,
+              "audio_kbps": 128
+            }
+          ],
+          "encode_policy": "v2",
+          "multi_variant_available": false
+        }
+      },
+      "calls": [
+        [
+          "video",
+          [
+            3,
+            1,
+            0,
+            "tv"
+          ]
+        ],
+        [
+          "probe",
+          "/fixture/episode-1080P.mp4"
+        ],
+        [
+          "duration",
+          "/fixture/episode-1080P.mp4"
+        ],
+        [
+          "cover",
+          "https://image.example/fixed",
+          false
+        ]
+      ]
+    },
+    {
+      "codec": "h264",
+      "audio": "ac3",
+      "pixel": "yuv420p",
+      "height": 0,
+      "multi": true,
+      "result": {
+        "ok": true,
+        "bangumi_id": 3,
+        "title": "fixture",
+        "raw_title": "raw",
+        "group_name": "fixture-group",
+        "cover": "/static/fixed.webp",
+        "episode": 1,
+        "episode_status": {
+          "state": "available"
+        },
+        "file": {
+          "index": 0,
+          "name": "episode-1080P.mp4",
+          "relative": "fixed.mp4",
+          "size": 10,
+          "manual_upload": false,
+          "duration": 120.0,
+          "width": 1920,
+          "height": 1080,
+          "codec_name": "h264",
+          "pix_fmt": "yuv420p",
+          "audio_codec": "ac3",
+          "profile": "fixture",
+          "compatibility_required": true,
+          "quality_options": [
+            {
+              "height": 1080,
+              "label": "1080P",
+              "original": true
+            },
+            {
+              "height": 720,
+              "label": "720P",
+              "original": false
+            },
+            {
+              "height": 480,
+              "label": "480P",
+              "original": false
+            }
+          ],
+          "source_id": "fixed-source",
+          "source_label": "source",
+          "media_info": {
+            "fixture": true
+          }
+        },
+        "files": [
+          {
+            "index": 0,
+            "source_id": "fixed-source"
+          }
+        ],
+        "duration": 120.0,
+        "width": 1920,
+        "height": 1080,
+        "quality_options": [
+          {
+            "height": 1080,
+            "label": "1080P",
+            "original": true
+          },
+          {
+            "height": 720,
+            "label": "720P",
+            "original": false
+          },
+          {
+            "height": 480,
+            "label": "480P",
+            "original": false
+          }
+        ],
+        "playback_profiles": {
+          "ladder": [
+            {
+              "id": "p360",
+              "height": 360,
+              "label": "360P",
+              "video_kbps": 450,
+              "audio_kbps": 64
+            },
+            {
+              "id": "p480",
+              "height": 480,
+              "label": "480P",
+              "video_kbps": 800,
+              "audio_kbps": 96
+            },
+            {
+              "id": "p720",
+              "height": 720,
+              "label": "720P",
+              "video_kbps": 1500,
+              "audio_kbps": 96
+            },
+            {
+              "id": "p1080",
+              "height": 1080,
+              "label": "1080P",
+              "video_kbps": 3000,
+              "audio_kbps": 128
+            }
+          ],
+          "encode_policy": "v2",
+          "multi_variant_available": true
+        }
+      },
+      "calls": [
+        [
+          "video",
+          [
+            3,
+            1,
+            0,
+            "tv"
+          ]
+        ],
+        [
+          "probe",
+          "/fixture/episode-1080P.mp4"
+        ],
+        [
+          "duration",
+          "/fixture/episode-1080P.mp4"
+        ],
+        [
+          "cover",
+          "https://image.example/fixed",
+          false
+        ]
+      ]
+    },
+    {
+      "codec": "h264",
+      "audio": "ac3",
+      "pixel": "yuv420p",
+      "height": 720,
+      "multi": false,
+      "result": {
+        "ok": true,
+        "bangumi_id": 3,
+        "title": "fixture",
+        "raw_title": "raw",
+        "group_name": "fixture-group",
+        "cover": "/static/fixed.webp",
+        "episode": 1,
+        "episode_status": {
+          "state": "available"
+        },
+        "file": {
+          "index": 0,
+          "name": "episode-1080P.mp4",
+          "relative": "fixed.mp4",
+          "size": 10,
+          "manual_upload": false,
+          "duration": 120.0,
+          "width": 1920,
+          "height": 720,
+          "codec_name": "h264",
+          "pix_fmt": "yuv420p",
+          "audio_codec": "ac3",
+          "profile": "fixture",
+          "compatibility_required": true,
+          "quality_options": [
+            {
+              "height": 720,
+              "label": "720P",
+              "original": true
+            },
+            {
+              "height": 480,
+              "label": "480P",
+              "original": false
+            }
+          ],
+          "source_id": "fixed-source",
+          "source_label": "source",
+          "media_info": {
+            "fixture": true
+          }
+        },
+        "files": [
+          {
+            "index": 0,
+            "source_id": "fixed-source"
+          }
+        ],
+        "duration": 120.0,
+        "width": 1920,
+        "height": 720,
+        "quality_options": [
+          {
+            "height": 720,
+            "label": "720P",
+            "original": true
+          },
+          {
+            "height": 480,
+            "label": "480P",
+            "original": false
+          }
+        ],
+        "playback_profiles": {
+          "ladder": [
+            {
+              "id": "p360",
+              "height": 360,
+              "label": "360P",
+              "video_kbps": 450,
+              "audio_kbps": 64
+            },
+            {
+              "id": "p480",
+              "height": 480,
+              "label": "480P",
+              "video_kbps": 800,
+              "audio_kbps": 96
+            },
+            {
+              "id": "p720",
+              "height": 720,
+              "label": "720P",
+              "video_kbps": 1500,
+              "audio_kbps": 96
+            }
+          ],
+          "encode_policy": "v2",
+          "multi_variant_available": true,
+          "source_height_adaptive": [
+            720,
+            480
+          ]
+        }
+      },
+      "calls": [
+        [
+          "video",
+          [
+            3,
+            1,
+            0,
+            "tv"
+          ]
+        ],
+        [
+          "probe",
+          "/fixture/episode-1080P.mp4"
+        ],
+        [
+          "duration",
+          "/fixture/episode-1080P.mp4"
+        ],
+        [
+          "cover",
+          "https://image.example/fixed",
+          false
+        ]
+      ]
+    },
+    {
+      "codec": "h264",
+      "audio": "ac3",
+      "pixel": "yuv420p",
+      "height": 720,
+      "multi": true,
+      "result": {
+        "ok": true,
+        "bangumi_id": 3,
+        "title": "fixture",
+        "raw_title": "raw",
+        "group_name": "fixture-group",
+        "cover": "/static/fixed.webp",
+        "episode": 1,
+        "episode_status": {
+          "state": "available"
+        },
+        "file": {
+          "index": 0,
+          "name": "episode-1080P.mp4",
+          "relative": "fixed.mp4",
+          "size": 10,
+          "manual_upload": false,
+          "duration": 120.0,
+          "width": 1920,
+          "height": 720,
+          "codec_name": "h264",
+          "pix_fmt": "yuv420p",
+          "audio_codec": "ac3",
+          "profile": "fixture",
+          "compatibility_required": true,
+          "quality_options": [
+            {
+              "height": 720,
+              "label": "720P",
+              "original": true
+            },
+            {
+              "height": 480,
+              "label": "480P",
+              "original": false
+            }
+          ],
+          "source_id": "fixed-source",
+          "source_label": "source",
+          "media_info": {
+            "fixture": true
+          }
+        },
+        "files": [
+          {
+            "index": 0,
+            "source_id": "fixed-source"
+          }
+        ],
+        "duration": 120.0,
+        "width": 1920,
+        "height": 720,
+        "quality_options": [
+          {
+            "height": 720,
+            "label": "720P",
+            "original": true
+          },
+          {
+            "height": 480,
+            "label": "480P",
+            "original": false
+          }
+        ],
+        "playback_profiles": {
+          "ladder": [
+            {
+              "id": "p360",
+              "height": 360,
+              "label": "360P",
+              "video_kbps": 450,
+              "audio_kbps": 64
+            },
+            {
+              "id": "p480",
+              "height": 480,
+              "label": "480P",
+              "video_kbps": 800,
+              "audio_kbps": 96
+            },
+            {
+              "id": "p720",
+              "height": 720,
+              "label": "720P",
+              "video_kbps": 1500,
+              "audio_kbps": 96
+            }
+          ],
+          "encode_policy": "v2",
+          "multi_variant_available": true,
+          "source_height_adaptive": [
+            720,
+            480
+          ]
+        }
+      },
+      "calls": [
+        [
+          "video",
+          [
+            3,
+            1,
+            0,
+            "tv"
+          ]
+        ],
+        [
+          "probe",
+          "/fixture/episode-1080P.mp4"
+        ],
+        [
+          "duration",
+          "/fixture/episode-1080P.mp4"
+        ],
+        [
+          "cover",
+          "https://image.example/fixed",
+          false
+        ]
+      ]
+    },
+    {
+      "codec": "h264",
+      "audio": "ac3",
+      "pixel": "yuv420p",
+      "height": 1080,
+      "multi": false,
+      "result": {
+        "ok": true,
+        "bangumi_id": 3,
+        "title": "fixture",
+        "raw_title": "raw",
+        "group_name": "fixture-group",
+        "cover": "/static/fixed.webp",
+        "episode": 1,
+        "episode_status": {
+          "state": "available"
+        },
+        "file": {
+          "index": 0,
+          "name": "episode-1080P.mp4",
+          "relative": "fixed.mp4",
+          "size": 10,
+          "manual_upload": false,
+          "duration": 120.0,
+          "width": 1920,
+          "height": 1080,
+          "codec_name": "h264",
+          "pix_fmt": "yuv420p",
+          "audio_codec": "ac3",
+          "profile": "fixture",
+          "compatibility_required": true,
+          "quality_options": [
+            {
+              "height": 1080,
+              "label": "1080P",
+              "original": true
+            },
+            {
+              "height": 720,
+              "label": "720P",
+              "original": false
+            },
+            {
+              "height": 480,
+              "label": "480P",
+              "original": false
+            }
+          ],
+          "source_id": "fixed-source",
+          "source_label": "source",
+          "media_info": {
+            "fixture": true
+          }
+        },
+        "files": [
+          {
+            "index": 0,
+            "source_id": "fixed-source"
+          }
+        ],
+        "duration": 120.0,
+        "width": 1920,
+        "height": 1080,
+        "quality_options": [
+          {
+            "height": 1080,
+            "label": "1080P",
+            "original": true
+          },
+          {
+            "height": 720,
+            "label": "720P",
+            "original": false
+          },
+          {
+            "height": 480,
+            "label": "480P",
+            "original": false
+          }
+        ],
+        "playback_profiles": {
+          "ladder": [
+            {
+              "id": "p360",
+              "height": 360,
+              "label": "360P",
+              "video_kbps": 450,
+              "audio_kbps": 64
+            },
+            {
+              "id": "p480",
+              "height": 480,
+              "label": "480P",
+              "video_kbps": 800,
+              "audio_kbps": 96
+            },
+            {
+              "id": "p720",
+              "height": 720,
+              "label": "720P",
+              "video_kbps": 1500,
+              "audio_kbps": 96
+            },
+            {
+              "id": "p1080",
+              "height": 1080,
+              "label": "1080P",
+              "video_kbps": 3000,
+              "audio_kbps": 128
+            }
+          ],
+          "encode_policy": "v2",
+          "multi_variant_available": true,
+          "source_height_adaptive": [
+            1080,
+            720
+          ]
+        }
+      },
+      "calls": [
+        [
+          "video",
+          [
+            3,
+            1,
+            0,
+            "tv"
+          ]
+        ],
+        [
+          "probe",
+          "/fixture/episode-1080P.mp4"
+        ],
+        [
+          "duration",
+          "/fixture/episode-1080P.mp4"
+        ],
+        [
+          "cover",
+          "https://image.example/fixed",
+          false
+        ]
+      ]
+    },
+    {
+      "codec": "h264",
+      "audio": "ac3",
+      "pixel": "yuv420p",
+      "height": 1080,
+      "multi": true,
+      "result": {
+        "ok": true,
+        "bangumi_id": 3,
+        "title": "fixture",
+        "raw_title": "raw",
+        "group_name": "fixture-group",
+        "cover": "/static/fixed.webp",
+        "episode": 1,
+        "episode_status": {
+          "state": "available"
+        },
+        "file": {
+          "index": 0,
+          "name": "episode-1080P.mp4",
+          "relative": "fixed.mp4",
+          "size": 10,
+          "manual_upload": false,
+          "duration": 120.0,
+          "width": 1920,
+          "height": 1080,
+          "codec_name": "h264",
+          "pix_fmt": "yuv420p",
+          "audio_codec": "ac3",
+          "profile": "fixture",
+          "compatibility_required": true,
+          "quality_options": [
+            {
+              "height": 1080,
+              "label": "1080P",
+              "original": true
+            },
+            {
+              "height": 720,
+              "label": "720P",
+              "original": false
+            },
+            {
+              "height": 480,
+              "label": "480P",
+              "original": false
+            }
+          ],
+          "source_id": "fixed-source",
+          "source_label": "source",
+          "media_info": {
+            "fixture": true
+          }
+        },
+        "files": [
+          {
+            "index": 0,
+            "source_id": "fixed-source"
+          }
+        ],
+        "duration": 120.0,
+        "width": 1920,
+        "height": 1080,
+        "quality_options": [
+          {
+            "height": 1080,
+            "label": "1080P",
+            "original": true
+          },
+          {
+            "height": 720,
+            "label": "720P",
+            "original": false
+          },
+          {
+            "height": 480,
+            "label": "480P",
+            "original": false
+          }
+        ],
+        "playback_profiles": {
+          "ladder": [
+            {
+              "id": "p360",
+              "height": 360,
+              "label": "360P",
+              "video_kbps": 450,
+              "audio_kbps": 64
+            },
+            {
+              "id": "p480",
+              "height": 480,
+              "label": "480P",
+              "video_kbps": 800,
+              "audio_kbps": 96
+            },
+            {
+              "id": "p720",
+              "height": 720,
+              "label": "720P",
+              "video_kbps": 1500,
+              "audio_kbps": 96
+            },
+            {
+              "id": "p1080",
+              "height": 1080,
+              "label": "1080P",
+              "video_kbps": 3000,
+              "audio_kbps": 128
+            }
+          ],
+          "encode_policy": "v2",
+          "multi_variant_available": true,
+          "source_height_adaptive": [
+            1080,
+            720
+          ]
+        }
+      },
+      "calls": [
+        [
+          "video",
+          [
+            3,
+            1,
+            0,
+            "tv"
+          ]
+        ],
+        [
+          "probe",
+          "/fixture/episode-1080P.mp4"
+        ],
+        [
+          "duration",
+          "/fixture/episode-1080P.mp4"
+        ],
+        [
+          "cover",
+          "https://image.example/fixed",
+          false
+        ]
+      ]
+    },
+    {
+      "codec": "h264",
+      "audio": "ac3",
+      "pixel": "yuv420p",
+      "height": 2160,
+      "multi": false,
+      "result": {
+        "ok": true,
+        "bangumi_id": 3,
+        "title": "fixture",
+        "raw_title": "raw",
+        "group_name": "fixture-group",
+        "cover": "/static/fixed.webp",
+        "episode": 1,
+        "episode_status": {
+          "state": "available"
+        },
+        "file": {
+          "index": 0,
+          "name": "episode-1080P.mp4",
+          "relative": "fixed.mp4",
+          "size": 10,
+          "manual_upload": false,
+          "duration": 120.0,
+          "width": 1920,
+          "height": 2160,
+          "codec_name": "h264",
+          "pix_fmt": "yuv420p",
+          "audio_codec": "ac3",
+          "profile": "fixture",
+          "compatibility_required": true,
+          "quality_options": [
+            {
+              "height": 2160,
+              "label": "4K",
+              "original": true
+            },
+            {
+              "height": 1080,
+              "label": "1080P",
+              "original": false
+            },
+            {
+              "height": 720,
+              "label": "720P",
+              "original": false
+            },
+            {
+              "height": 480,
+              "label": "480P",
+              "original": false
+            }
+          ],
+          "source_id": "fixed-source",
+          "source_label": "source",
+          "media_info": {
+            "fixture": true
+          }
+        },
+        "files": [
+          {
+            "index": 0,
+            "source_id": "fixed-source"
+          }
+        ],
+        "duration": 120.0,
+        "width": 1920,
+        "height": 2160,
+        "quality_options": [
+          {
+            "height": 2160,
+            "label": "4K",
+            "original": true
+          },
+          {
+            "height": 1080,
+            "label": "1080P",
+            "original": false
+          },
+          {
+            "height": 720,
+            "label": "720P",
+            "original": false
+          },
+          {
+            "height": 480,
+            "label": "480P",
+            "original": false
+          }
+        ],
+        "playback_profiles": {
+          "ladder": [
+            {
+              "id": "p360",
+              "height": 360,
+              "label": "360P",
+              "video_kbps": 450,
+              "audio_kbps": 64
+            },
+            {
+              "id": "p480",
+              "height": 480,
+              "label": "480P",
+              "video_kbps": 800,
+              "audio_kbps": 96
+            },
+            {
+              "id": "p720",
+              "height": 720,
+              "label": "720P",
+              "video_kbps": 1500,
+              "audio_kbps": 96
+            },
+            {
+              "id": "p1080",
+              "height": 1080,
+              "label": "1080P",
+              "video_kbps": 3000,
+              "audio_kbps": 128
+            }
+          ],
+          "encode_policy": "v2",
+          "multi_variant_available": true,
+          "source_height_adaptive": [
+            2160,
+            1080
+          ]
+        }
+      },
+      "calls": [
+        [
+          "video",
+          [
+            3,
+            1,
+            0,
+            "tv"
+          ]
+        ],
+        [
+          "probe",
+          "/fixture/episode-1080P.mp4"
+        ],
+        [
+          "duration",
+          "/fixture/episode-1080P.mp4"
+        ],
+        [
+          "cover",
+          "https://image.example/fixed",
+          false
+        ]
+      ]
+    },
+    {
+      "codec": "h264",
+      "audio": "ac3",
+      "pixel": "yuv420p",
+      "height": 2160,
+      "multi": true,
+      "result": {
+        "ok": true,
+        "bangumi_id": 3,
+        "title": "fixture",
+        "raw_title": "raw",
+        "group_name": "fixture-group",
+        "cover": "/static/fixed.webp",
+        "episode": 1,
+        "episode_status": {
+          "state": "available"
+        },
+        "file": {
+          "index": 0,
+          "name": "episode-1080P.mp4",
+          "relative": "fixed.mp4",
+          "size": 10,
+          "manual_upload": false,
+          "duration": 120.0,
+          "width": 1920,
+          "height": 2160,
+          "codec_name": "h264",
+          "pix_fmt": "yuv420p",
+          "audio_codec": "ac3",
+          "profile": "fixture",
+          "compatibility_required": true,
+          "quality_options": [
+            {
+              "height": 2160,
+              "label": "4K",
+              "original": true
+            },
+            {
+              "height": 1080,
+              "label": "1080P",
+              "original": false
+            },
+            {
+              "height": 720,
+              "label": "720P",
+              "original": false
+            },
+            {
+              "height": 480,
+              "label": "480P",
+              "original": false
+            }
+          ],
+          "source_id": "fixed-source",
+          "source_label": "source",
+          "media_info": {
+            "fixture": true
+          }
+        },
+        "files": [
+          {
+            "index": 0,
+            "source_id": "fixed-source"
+          }
+        ],
+        "duration": 120.0,
+        "width": 1920,
+        "height": 2160,
+        "quality_options": [
+          {
+            "height": 2160,
+            "label": "4K",
+            "original": true
+          },
+          {
+            "height": 1080,
+            "label": "1080P",
+            "original": false
+          },
+          {
+            "height": 720,
+            "label": "720P",
+            "original": false
+          },
+          {
+            "height": 480,
+            "label": "480P",
+            "original": false
+          }
+        ],
+        "playback_profiles": {
+          "ladder": [
+            {
+              "id": "p360",
+              "height": 360,
+              "label": "360P",
+              "video_kbps": 450,
+              "audio_kbps": 64
+            },
+            {
+              "id": "p480",
+              "height": 480,
+              "label": "480P",
+              "video_kbps": 800,
+              "audio_kbps": 96
+            },
+            {
+              "id": "p720",
+              "height": 720,
+              "label": "720P",
+              "video_kbps": 1500,
+              "audio_kbps": 96
+            },
+            {
+              "id": "p1080",
+              "height": 1080,
+              "label": "1080P",
+              "video_kbps": 3000,
+              "audio_kbps": 128
+            }
+          ],
+          "encode_policy": "v2",
+          "multi_variant_available": true,
+          "source_height_adaptive": [
+            2160,
+            1080
+          ]
+        }
+      },
+      "calls": [
+        [
+          "video",
+          [
+            3,
+            1,
+            0,
+            "tv"
+          ]
+        ],
+        [
+          "probe",
+          "/fixture/episode-1080P.mp4"
+        ],
+        [
+          "duration",
+          "/fixture/episode-1080P.mp4"
+        ],
+        [
+          "cover",
+          "https://image.example/fixed",
+          false
+        ]
+      ]
+    },
+    {
+      "codec": "",
+      "audio": "",
+      "pixel": "",
+      "height": 0,
+      "multi": false,
+      "result": {
+        "ok": true,
+        "bangumi_id": 3,
+        "title": "fixture",
+        "raw_title": "raw",
+        "group_name": "fixture-group",
+        "cover": "/static/fixed.webp",
+        "episode": 1,
+        "episode_status": {
+          "state": "available"
+        },
+        "file": {
+          "index": 0,
+          "name": "episode-1080P.mp4",
+          "relative": "fixed.mp4",
+          "size": 10,
+          "manual_upload": false,
+          "duration": 120.0,
+          "width": 1920,
+          "height": 1080,
+          "codec_name": "",
+          "pix_fmt": "",
+          "audio_codec": "",
+          "profile": "fixture",
+          "compatibility_required": false,
+          "quality_options": [
+            {
+              "height": 1080,
+              "label": "1080P",
+              "original": true
+            },
+            {
+              "height": 720,
+              "label": "720P",
+              "original": false
+            },
+            {
+              "height": 480,
+              "label": "480P",
+              "original": false
+            }
+          ],
+          "source_id": "fixed-source",
+          "source_label": "source",
+          "media_info": {
+            "fixture": true
+          }
+        },
+        "files": [
+          {
+            "index": 0,
+            "source_id": "fixed-source"
+          }
+        ],
+        "duration": 120.0,
+        "width": 1920,
+        "height": 1080,
+        "quality_options": [
+          {
+            "height": 1080,
+            "label": "1080P",
+            "original": true
+          },
+          {
+            "height": 720,
+            "label": "720P",
+            "original": false
+          },
+          {
+            "height": 480,
+            "label": "480P",
+            "original": false
+          }
+        ],
+        "playback_profiles": {
+          "ladder": [
+            {
+              "id": "p360",
+              "height": 360,
+              "label": "360P",
+              "video_kbps": 450,
+              "audio_kbps": 64
+            },
+            {
+              "id": "p480",
+              "height": 480,
+              "label": "480P",
+              "video_kbps": 800,
+              "audio_kbps": 96
+            },
+            {
+              "id": "p720",
+              "height": 720,
+              "label": "720P",
+              "video_kbps": 1500,
+              "audio_kbps": 96
+            },
+            {
+              "id": "p1080",
+              "height": 1080,
+              "label": "1080P",
+              "video_kbps": 3000,
+              "audio_kbps": 128
+            }
+          ],
+          "encode_policy": "v2",
+          "multi_variant_available": false
+        }
+      },
+      "calls": [
+        [
+          "video",
+          [
+            3,
+            1,
+            0,
+            "tv"
+          ]
+        ],
+        [
+          "probe",
+          "/fixture/episode-1080P.mp4"
+        ],
+        [
+          "duration",
+          "/fixture/episode-1080P.mp4"
+        ],
+        [
+          "cover",
+          "https://image.example/fixed",
+          false
+        ]
+      ]
+    },
+    {
+      "codec": "",
+      "audio": "",
+      "pixel": "",
+      "height": 0,
+      "multi": true,
+      "result": {
+        "ok": true,
+        "bangumi_id": 3,
+        "title": "fixture",
+        "raw_title": "raw",
+        "group_name": "fixture-group",
+        "cover": "/static/fixed.webp",
+        "episode": 1,
+        "episode_status": {
+          "state": "available"
+        },
+        "file": {
+          "index": 0,
+          "name": "episode-1080P.mp4",
+          "relative": "fixed.mp4",
+          "size": 10,
+          "manual_upload": false,
+          "duration": 120.0,
+          "width": 1920,
+          "height": 1080,
+          "codec_name": "",
+          "pix_fmt": "",
+          "audio_codec": "",
+          "profile": "fixture",
+          "compatibility_required": false,
+          "quality_options": [
+            {
+              "height": 1080,
+              "label": "1080P",
+              "original": true
+            },
+            {
+              "height": 720,
+              "label": "720P",
+              "original": false
+            },
+            {
+              "height": 480,
+              "label": "480P",
+              "original": false
+            }
+          ],
+          "source_id": "fixed-source",
+          "source_label": "source",
+          "media_info": {
+            "fixture": true
+          }
+        },
+        "files": [
+          {
+            "index": 0,
+            "source_id": "fixed-source"
+          }
+        ],
+        "duration": 120.0,
+        "width": 1920,
+        "height": 1080,
+        "quality_options": [
+          {
+            "height": 1080,
+            "label": "1080P",
+            "original": true
+          },
+          {
+            "height": 720,
+            "label": "720P",
+            "original": false
+          },
+          {
+            "height": 480,
+            "label": "480P",
+            "original": false
+          }
+        ],
+        "playback_profiles": {
+          "ladder": [
+            {
+              "id": "p360",
+              "height": 360,
+              "label": "360P",
+              "video_kbps": 450,
+              "audio_kbps": 64
+            },
+            {
+              "id": "p480",
+              "height": 480,
+              "label": "480P",
+              "video_kbps": 800,
+              "audio_kbps": 96
+            },
+            {
+              "id": "p720",
+              "height": 720,
+              "label": "720P",
+              "video_kbps": 1500,
+              "audio_kbps": 96
+            },
+            {
+              "id": "p1080",
+              "height": 1080,
+              "label": "1080P",
+              "video_kbps": 3000,
+              "audio_kbps": 128
+            }
+          ],
+          "encode_policy": "v2",
+          "multi_variant_available": true
+        }
+      },
+      "calls": [
+        [
+          "video",
+          [
+            3,
+            1,
+            0,
+            "tv"
+          ]
+        ],
+        [
+          "probe",
+          "/fixture/episode-1080P.mp4"
+        ],
+        [
+          "duration",
+          "/fixture/episode-1080P.mp4"
+        ],
+        [
+          "cover",
+          "https://image.example/fixed",
+          false
+        ]
+      ]
+    },
+    {
+      "codec": "",
+      "audio": "",
+      "pixel": "",
+      "height": 720,
+      "multi": false,
+      "result": {
+        "ok": true,
+        "bangumi_id": 3,
+        "title": "fixture",
+        "raw_title": "raw",
+        "group_name": "fixture-group",
+        "cover": "/static/fixed.webp",
+        "episode": 1,
+        "episode_status": {
+          "state": "available"
+        },
+        "file": {
+          "index": 0,
+          "name": "episode-1080P.mp4",
+          "relative": "fixed.mp4",
+          "size": 10,
+          "manual_upload": false,
+          "duration": 120.0,
+          "width": 1920,
+          "height": 720,
+          "codec_name": "",
+          "pix_fmt": "",
+          "audio_codec": "",
+          "profile": "fixture",
+          "compatibility_required": false,
+          "quality_options": [
+            {
+              "height": 720,
+              "label": "720P",
+              "original": true
+            },
+            {
+              "height": 480,
+              "label": "480P",
+              "original": false
+            }
+          ],
+          "source_id": "fixed-source",
+          "source_label": "source",
+          "media_info": {
+            "fixture": true
+          }
+        },
+        "files": [
+          {
+            "index": 0,
+            "source_id": "fixed-source"
+          }
+        ],
+        "duration": 120.0,
+        "width": 1920,
+        "height": 720,
+        "quality_options": [
+          {
+            "height": 720,
+            "label": "720P",
+            "original": true
+          },
+          {
+            "height": 480,
+            "label": "480P",
+            "original": false
+          }
+        ],
+        "playback_profiles": {
+          "ladder": [
+            {
+              "id": "p360",
+              "height": 360,
+              "label": "360P",
+              "video_kbps": 450,
+              "audio_kbps": 64
+            },
+            {
+              "id": "p480",
+              "height": 480,
+              "label": "480P",
+              "video_kbps": 800,
+              "audio_kbps": 96
+            },
+            {
+              "id": "p720",
+              "height": 720,
+              "label": "720P",
+              "video_kbps": 1500,
+              "audio_kbps": 96
+            }
+          ],
+          "encode_policy": "v2",
+          "multi_variant_available": false
+        }
+      },
+      "calls": [
+        [
+          "video",
+          [
+            3,
+            1,
+            0,
+            "tv"
+          ]
+        ],
+        [
+          "probe",
+          "/fixture/episode-1080P.mp4"
+        ],
+        [
+          "duration",
+          "/fixture/episode-1080P.mp4"
+        ],
+        [
+          "cover",
+          "https://image.example/fixed",
+          false
+        ]
+      ]
+    },
+    {
+      "codec": "",
+      "audio": "",
+      "pixel": "",
+      "height": 720,
+      "multi": true,
+      "result": {
+        "ok": true,
+        "bangumi_id": 3,
+        "title": "fixture",
+        "raw_title": "raw",
+        "group_name": "fixture-group",
+        "cover": "/static/fixed.webp",
+        "episode": 1,
+        "episode_status": {
+          "state": "available"
+        },
+        "file": {
+          "index": 0,
+          "name": "episode-1080P.mp4",
+          "relative": "fixed.mp4",
+          "size": 10,
+          "manual_upload": false,
+          "duration": 120.0,
+          "width": 1920,
+          "height": 720,
+          "codec_name": "",
+          "pix_fmt": "",
+          "audio_codec": "",
+          "profile": "fixture",
+          "compatibility_required": false,
+          "quality_options": [
+            {
+              "height": 720,
+              "label": "720P",
+              "original": true
+            },
+            {
+              "height": 480,
+              "label": "480P",
+              "original": false
+            }
+          ],
+          "source_id": "fixed-source",
+          "source_label": "source",
+          "media_info": {
+            "fixture": true
+          }
+        },
+        "files": [
+          {
+            "index": 0,
+            "source_id": "fixed-source"
+          }
+        ],
+        "duration": 120.0,
+        "width": 1920,
+        "height": 720,
+        "quality_options": [
+          {
+            "height": 720,
+            "label": "720P",
+            "original": true
+          },
+          {
+            "height": 480,
+            "label": "480P",
+            "original": false
+          }
+        ],
+        "playback_profiles": {
+          "ladder": [
+            {
+              "id": "p360",
+              "height": 360,
+              "label": "360P",
+              "video_kbps": 450,
+              "audio_kbps": 64
+            },
+            {
+              "id": "p480",
+              "height": 480,
+              "label": "480P",
+              "video_kbps": 800,
+              "audio_kbps": 96
+            },
+            {
+              "id": "p720",
+              "height": 720,
+              "label": "720P",
+              "video_kbps": 1500,
+              "audio_kbps": 96
+            }
+          ],
+          "encode_policy": "v2",
+          "multi_variant_available": true
+        }
+      },
+      "calls": [
+        [
+          "video",
+          [
+            3,
+            1,
+            0,
+            "tv"
+          ]
+        ],
+        [
+          "probe",
+          "/fixture/episode-1080P.mp4"
+        ],
+        [
+          "duration",
+          "/fixture/episode-1080P.mp4"
+        ],
+        [
+          "cover",
+          "https://image.example/fixed",
+          false
+        ]
+      ]
+    },
+    {
+      "codec": "",
+      "audio": "",
+      "pixel": "",
+      "height": 1080,
+      "multi": false,
+      "result": {
+        "ok": true,
+        "bangumi_id": 3,
+        "title": "fixture",
+        "raw_title": "raw",
+        "group_name": "fixture-group",
+        "cover": "/static/fixed.webp",
+        "episode": 1,
+        "episode_status": {
+          "state": "available"
+        },
+        "file": {
+          "index": 0,
+          "name": "episode-1080P.mp4",
+          "relative": "fixed.mp4",
+          "size": 10,
+          "manual_upload": false,
+          "duration": 120.0,
+          "width": 1920,
+          "height": 1080,
+          "codec_name": "",
+          "pix_fmt": "",
+          "audio_codec": "",
+          "profile": "fixture",
+          "compatibility_required": false,
+          "quality_options": [
+            {
+              "height": 1080,
+              "label": "1080P",
+              "original": true
+            },
+            {
+              "height": 720,
+              "label": "720P",
+              "original": false
+            },
+            {
+              "height": 480,
+              "label": "480P",
+              "original": false
+            }
+          ],
+          "source_id": "fixed-source",
+          "source_label": "source",
+          "media_info": {
+            "fixture": true
+          }
+        },
+        "files": [
+          {
+            "index": 0,
+            "source_id": "fixed-source"
+          }
+        ],
+        "duration": 120.0,
+        "width": 1920,
+        "height": 1080,
+        "quality_options": [
+          {
+            "height": 1080,
+            "label": "1080P",
+            "original": true
+          },
+          {
+            "height": 720,
+            "label": "720P",
+            "original": false
+          },
+          {
+            "height": 480,
+            "label": "480P",
+            "original": false
+          }
+        ],
+        "playback_profiles": {
+          "ladder": [
+            {
+              "id": "p360",
+              "height": 360,
+              "label": "360P",
+              "video_kbps": 450,
+              "audio_kbps": 64
+            },
+            {
+              "id": "p480",
+              "height": 480,
+              "label": "480P",
+              "video_kbps": 800,
+              "audio_kbps": 96
+            },
+            {
+              "id": "p720",
+              "height": 720,
+              "label": "720P",
+              "video_kbps": 1500,
+              "audio_kbps": 96
+            },
+            {
+              "id": "p1080",
+              "height": 1080,
+              "label": "1080P",
+              "video_kbps": 3000,
+              "audio_kbps": 128
+            }
+          ],
+          "encode_policy": "v2",
+          "multi_variant_available": false
+        }
+      },
+      "calls": [
+        [
+          "video",
+          [
+            3,
+            1,
+            0,
+            "tv"
+          ]
+        ],
+        [
+          "probe",
+          "/fixture/episode-1080P.mp4"
+        ],
+        [
+          "duration",
+          "/fixture/episode-1080P.mp4"
+        ],
+        [
+          "cover",
+          "https://image.example/fixed",
+          false
+        ]
+      ]
+    },
+    {
+      "codec": "",
+      "audio": "",
+      "pixel": "",
+      "height": 1080,
+      "multi": true,
+      "result": {
+        "ok": true,
+        "bangumi_id": 3,
+        "title": "fixture",
+        "raw_title": "raw",
+        "group_name": "fixture-group",
+        "cover": "/static/fixed.webp",
+        "episode": 1,
+        "episode_status": {
+          "state": "available"
+        },
+        "file": {
+          "index": 0,
+          "name": "episode-1080P.mp4",
+          "relative": "fixed.mp4",
+          "size": 10,
+          "manual_upload": false,
+          "duration": 120.0,
+          "width": 1920,
+          "height": 1080,
+          "codec_name": "",
+          "pix_fmt": "",
+          "audio_codec": "",
+          "profile": "fixture",
+          "compatibility_required": false,
+          "quality_options": [
+            {
+              "height": 1080,
+              "label": "1080P",
+              "original": true
+            },
+            {
+              "height": 720,
+              "label": "720P",
+              "original": false
+            },
+            {
+              "height": 480,
+              "label": "480P",
+              "original": false
+            }
+          ],
+          "source_id": "fixed-source",
+          "source_label": "source",
+          "media_info": {
+            "fixture": true
+          }
+        },
+        "files": [
+          {
+            "index": 0,
+            "source_id": "fixed-source"
+          }
+        ],
+        "duration": 120.0,
+        "width": 1920,
+        "height": 1080,
+        "quality_options": [
+          {
+            "height": 1080,
+            "label": "1080P",
+            "original": true
+          },
+          {
+            "height": 720,
+            "label": "720P",
+            "original": false
+          },
+          {
+            "height": 480,
+            "label": "480P",
+            "original": false
+          }
+        ],
+        "playback_profiles": {
+          "ladder": [
+            {
+              "id": "p360",
+              "height": 360,
+              "label": "360P",
+              "video_kbps": 450,
+              "audio_kbps": 64
+            },
+            {
+              "id": "p480",
+              "height": 480,
+              "label": "480P",
+              "video_kbps": 800,
+              "audio_kbps": 96
+            },
+            {
+              "id": "p720",
+              "height": 720,
+              "label": "720P",
+              "video_kbps": 1500,
+              "audio_kbps": 96
+            },
+            {
+              "id": "p1080",
+              "height": 1080,
+              "label": "1080P",
+              "video_kbps": 3000,
+              "audio_kbps": 128
+            }
+          ],
+          "encode_policy": "v2",
+          "multi_variant_available": true
+        }
+      },
+      "calls": [
+        [
+          "video",
+          [
+            3,
+            1,
+            0,
+            "tv"
+          ]
+        ],
+        [
+          "probe",
+          "/fixture/episode-1080P.mp4"
+        ],
+        [
+          "duration",
+          "/fixture/episode-1080P.mp4"
+        ],
+        [
+          "cover",
+          "https://image.example/fixed",
+          false
+        ]
+      ]
+    },
+    {
+      "codec": "",
+      "audio": "",
+      "pixel": "",
+      "height": 2160,
+      "multi": false,
+      "result": {
+        "ok": true,
+        "bangumi_id": 3,
+        "title": "fixture",
+        "raw_title": "raw",
+        "group_name": "fixture-group",
+        "cover": "/static/fixed.webp",
+        "episode": 1,
+        "episode_status": {
+          "state": "available"
+        },
+        "file": {
+          "index": 0,
+          "name": "episode-1080P.mp4",
+          "relative": "fixed.mp4",
+          "size": 10,
+          "manual_upload": false,
+          "duration": 120.0,
+          "width": 1920,
+          "height": 2160,
+          "codec_name": "",
+          "pix_fmt": "",
+          "audio_codec": "",
+          "profile": "fixture",
+          "compatibility_required": false,
+          "quality_options": [
+            {
+              "height": 2160,
+              "label": "4K",
+              "original": true
+            },
+            {
+              "height": 1080,
+              "label": "1080P",
+              "original": false
+            },
+            {
+              "height": 720,
+              "label": "720P",
+              "original": false
+            },
+            {
+              "height": 480,
+              "label": "480P",
+              "original": false
+            }
+          ],
+          "source_id": "fixed-source",
+          "source_label": "source",
+          "media_info": {
+            "fixture": true
+          }
+        },
+        "files": [
+          {
+            "index": 0,
+            "source_id": "fixed-source"
+          }
+        ],
+        "duration": 120.0,
+        "width": 1920,
+        "height": 2160,
+        "quality_options": [
+          {
+            "height": 2160,
+            "label": "4K",
+            "original": true
+          },
+          {
+            "height": 1080,
+            "label": "1080P",
+            "original": false
+          },
+          {
+            "height": 720,
+            "label": "720P",
+            "original": false
+          },
+          {
+            "height": 480,
+            "label": "480P",
+            "original": false
+          }
+        ],
+        "playback_profiles": {
+          "ladder": [
+            {
+              "id": "p360",
+              "height": 360,
+              "label": "360P",
+              "video_kbps": 450,
+              "audio_kbps": 64
+            },
+            {
+              "id": "p480",
+              "height": 480,
+              "label": "480P",
+              "video_kbps": 800,
+              "audio_kbps": 96
+            },
+            {
+              "id": "p720",
+              "height": 720,
+              "label": "720P",
+              "video_kbps": 1500,
+              "audio_kbps": 96
+            },
+            {
+              "id": "p1080",
+              "height": 1080,
+              "label": "1080P",
+              "video_kbps": 3000,
+              "audio_kbps": 128
+            }
+          ],
+          "encode_policy": "v2",
+          "multi_variant_available": false
+        }
+      },
+      "calls": [
+        [
+          "video",
+          [
+            3,
+            1,
+            0,
+            "tv"
+          ]
+        ],
+        [
+          "probe",
+          "/fixture/episode-1080P.mp4"
+        ],
+        [
+          "duration",
+          "/fixture/episode-1080P.mp4"
+        ],
+        [
+          "cover",
+          "https://image.example/fixed",
+          false
+        ]
+      ]
+    },
+    {
+      "codec": "",
+      "audio": "",
+      "pixel": "",
+      "height": 2160,
+      "multi": true,
+      "result": {
+        "ok": true,
+        "bangumi_id": 3,
+        "title": "fixture",
+        "raw_title": "raw",
+        "group_name": "fixture-group",
+        "cover": "/static/fixed.webp",
+        "episode": 1,
+        "episode_status": {
+          "state": "available"
+        },
+        "file": {
+          "index": 0,
+          "name": "episode-1080P.mp4",
+          "relative": "fixed.mp4",
+          "size": 10,
+          "manual_upload": false,
+          "duration": 120.0,
+          "width": 1920,
+          "height": 2160,
+          "codec_name": "",
+          "pix_fmt": "",
+          "audio_codec": "",
+          "profile": "fixture",
+          "compatibility_required": false,
+          "quality_options": [
+            {
+              "height": 2160,
+              "label": "4K",
+              "original": true
+            },
+            {
+              "height": 1080,
+              "label": "1080P",
+              "original": false
+            },
+            {
+              "height": 720,
+              "label": "720P",
+              "original": false
+            },
+            {
+              "height": 480,
+              "label": "480P",
+              "original": false
+            }
+          ],
+          "source_id": "fixed-source",
+          "source_label": "source",
+          "media_info": {
+            "fixture": true
+          }
+        },
+        "files": [
+          {
+            "index": 0,
+            "source_id": "fixed-source"
+          }
+        ],
+        "duration": 120.0,
+        "width": 1920,
+        "height": 2160,
+        "quality_options": [
+          {
+            "height": 2160,
+            "label": "4K",
+            "original": true
+          },
+          {
+            "height": 1080,
+            "label": "1080P",
+            "original": false
+          },
+          {
+            "height": 720,
+            "label": "720P",
+            "original": false
+          },
+          {
+            "height": 480,
+            "label": "480P",
+            "original": false
+          }
+        ],
+        "playback_profiles": {
+          "ladder": [
+            {
+              "id": "p360",
+              "height": 360,
+              "label": "360P",
+              "video_kbps": 450,
+              "audio_kbps": 64
+            },
+            {
+              "id": "p480",
+              "height": 480,
+              "label": "480P",
+              "video_kbps": 800,
+              "audio_kbps": 96
+            },
+            {
+              "id": "p720",
+              "height": 720,
+              "label": "720P",
+              "video_kbps": 1500,
+              "audio_kbps": 96
+            },
+            {
+              "id": "p1080",
+              "height": 1080,
+              "label": "1080P",
+              "video_kbps": 3000,
+              "audio_kbps": 128
+            }
+          ],
+          "encode_policy": "v2",
+          "multi_variant_available": true
+        }
+      },
+      "calls": [
+        [
+          "video",
+          [
+            3,
+            1,
+            0,
+            "tv"
+          ]
+        ],
+        [
+          "probe",
+          "/fixture/episode-1080P.mp4"
+        ],
+        [
+          "duration",
+          "/fixture/episode-1080P.mp4"
+        ],
+        [
+          "cover",
+          "https://image.example/fixed",
+          false
+        ]
+      ]
+    }
+  ],
+  "ranges": [
+    {
+      "header": null,
+      "size": 0,
+      "result": null,
+      "error": null
+    },
+    {
+      "header": "",
+      "size": 0,
+      "result": null,
+      "error": null
+    },
+    {
+      "header": "bytes=0-",
+      "size": 0,
+      "result": null,
+      "error": [
+        "ValueError",
+        "range not satisfiable"
+      ]
+    },
+    {
+      "header": "bytes=0-3",
+      "size": 0,
+      "result": null,
+      "error": [
+        "ValueError",
+        "range not satisfiable"
+      ]
+    },
+    {
+      "header": "bytes=-2",
+      "size": 0,
+      "result": null,
+      "error": [
+        "ValueError",
+        "range not satisfiable"
+      ]
+    },
+    {
+      "header": "bytes=5-100",
+      "size": 0,
+      "result": null,
+      "error": [
+        "ValueError",
+        "range not satisfiable"
+      ]
+    },
+    {
+      "header": "bytes=99-",
+      "size": 0,
+      "result": null,
+      "error": [
+        "ValueError",
+        "range not satisfiable"
+      ]
+    },
+    {
+      "header": "bytes=2-1",
+      "size": 0,
+      "result": null,
+      "error": [
+        "ValueError",
+        "range not satisfiable"
+      ]
+    },
+    {
+      "header": "bytes=-0",
+      "size": 0,
+      "result": null,
+      "error": [
+        "ValueError",
+        "invalid range"
+      ]
+    },
+    {
+      "header": "bytes=0-1,2-3",
+      "size": 0,
+      "result": null,
+      "error": [
+        "ValueError",
+        "unsupported range"
+      ]
+    },
+    {
+      "header": "items=1-2",
+      "size": 0,
+      "result": null,
+      "error": [
+        "ValueError",
+        "unsupported range"
+      ]
+    },
+    {
+      "header": "bytes=foo-3",
+      "size": 0,
+      "result": null,
+      "error": [
+        "ValueError",
+        "invalid literal for int() with base 10: 'foo'"
+      ]
+    },
+    {
+      "header": "bytes=2",
+      "size": 0,
+      "result": null,
+      "error": [
+        "ValueError",
+        "invalid range"
+      ]
+    },
+    {
+      "header": " bytes=1-2 ",
+      "size": 0,
+      "result": null,
+      "error": [
+        "ValueError",
+        "range not satisfiable"
+      ]
+    },
+    {
+      "header": null,
+      "size": 1,
+      "result": null,
+      "error": null
+    },
+    {
+      "header": "",
+      "size": 1,
+      "result": null,
+      "error": null
+    },
+    {
+      "header": "bytes=0-",
+      "size": 1,
+      "result": [
+        0,
+        0
+      ],
+      "error": null
+    },
+    {
+      "header": "bytes=0-3",
+      "size": 1,
+      "result": [
+        0,
+        0
+      ],
+      "error": null
+    },
+    {
+      "header": "bytes=-2",
+      "size": 1,
+      "result": [
+        0,
+        0
+      ],
+      "error": null
+    },
+    {
+      "header": "bytes=5-100",
+      "size": 1,
+      "result": null,
+      "error": [
+        "ValueError",
+        "range not satisfiable"
+      ]
+    },
+    {
+      "header": "bytes=99-",
+      "size": 1,
+      "result": null,
+      "error": [
+        "ValueError",
+        "range not satisfiable"
+      ]
+    },
+    {
+      "header": "bytes=2-1",
+      "size": 1,
+      "result": null,
+      "error": [
+        "ValueError",
+        "range not satisfiable"
+      ]
+    },
+    {
+      "header": "bytes=-0",
+      "size": 1,
+      "result": null,
+      "error": [
+        "ValueError",
+        "invalid range"
+      ]
+    },
+    {
+      "header": "bytes=0-1,2-3",
+      "size": 1,
+      "result": null,
+      "error": [
+        "ValueError",
+        "unsupported range"
+      ]
+    },
+    {
+      "header": "items=1-2",
+      "size": 1,
+      "result": null,
+      "error": [
+        "ValueError",
+        "unsupported range"
+      ]
+    },
+    {
+      "header": "bytes=foo-3",
+      "size": 1,
+      "result": null,
+      "error": [
+        "ValueError",
+        "invalid literal for int() with base 10: 'foo'"
+      ]
+    },
+    {
+      "header": "bytes=2",
+      "size": 1,
+      "result": null,
+      "error": [
+        "ValueError",
+        "invalid range"
+      ]
+    },
+    {
+      "header": " bytes=1-2 ",
+      "size": 1,
+      "result": null,
+      "error": [
+        "ValueError",
+        "range not satisfiable"
+      ]
+    },
+    {
+      "header": null,
+      "size": 10,
+      "result": null,
+      "error": null
+    },
+    {
+      "header": "",
+      "size": 10,
+      "result": null,
+      "error": null
+    },
+    {
+      "header": "bytes=0-",
+      "size": 10,
+      "result": [
+        0,
+        9
+      ],
+      "error": null
+    },
+    {
+      "header": "bytes=0-3",
+      "size": 10,
+      "result": [
+        0,
+        3
+      ],
+      "error": null
+    },
+    {
+      "header": "bytes=-2",
+      "size": 10,
+      "result": [
+        8,
+        9
+      ],
+      "error": null
+    },
+    {
+      "header": "bytes=5-100",
+      "size": 10,
+      "result": [
+        5,
+        9
+      ],
+      "error": null
+    },
+    {
+      "header": "bytes=99-",
+      "size": 10,
+      "result": null,
+      "error": [
+        "ValueError",
+        "range not satisfiable"
+      ]
+    },
+    {
+      "header": "bytes=2-1",
+      "size": 10,
+      "result": null,
+      "error": [
+        "ValueError",
+        "range not satisfiable"
+      ]
+    },
+    {
+      "header": "bytes=-0",
+      "size": 10,
+      "result": null,
+      "error": [
+        "ValueError",
+        "invalid range"
+      ]
+    },
+    {
+      "header": "bytes=0-1,2-3",
+      "size": 10,
+      "result": null,
+      "error": [
+        "ValueError",
+        "unsupported range"
+      ]
+    },
+    {
+      "header": "items=1-2",
+      "size": 10,
+      "result": null,
+      "error": [
+        "ValueError",
+        "unsupported range"
+      ]
+    },
+    {
+      "header": "bytes=foo-3",
+      "size": 10,
+      "result": null,
+      "error": [
+        "ValueError",
+        "invalid literal for int() with base 10: 'foo'"
+      ]
+    },
+    {
+      "header": "bytes=2",
+      "size": 10,
+      "result": null,
+      "error": [
+        "ValueError",
+        "invalid range"
+      ]
+    },
+    {
+      "header": " bytes=1-2 ",
+      "size": 10,
+      "result": [
+        1,
+        2
+      ],
+      "error": null
+    }
+  ]
+}

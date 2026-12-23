@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- Debug builds may reach any HTTP address entered on the login screen
+         (emulator host, LAN dev server, etc.). Release builds always require
+         HTTPS and keep cleartext disabled. -->
+    <base-config cleartextTrafficPermitted="true" />
+</network-security-config>

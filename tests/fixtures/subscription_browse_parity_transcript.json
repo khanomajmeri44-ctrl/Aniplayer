@@ -1,0 +1,1963 @@
+{
+  "calendar-all": {
+    "args": [],
+    "cache": {},
+    "keys_after_workers": [],
+    "keys_before_workers": [
+      "all:0:all"
+    ],
+    "return": {
+      "counts": {
+        "all": 1
+      },
+      "default_filters": [
+        "RAW"
+      ],
+      "default_requirements": "1080p 简体",
+      "generated_at": "stamp",
+      "items": [
+        {
+          "id": 7,
+          "title": "Show"
+        }
+      ]
+    },
+    "trace": [
+      [
+        "calendar",
+        [],
+        {
+          "allow_stale": true,
+          "day": null,
+          "force_refresh": false
+        }
+      ],
+      [
+        "thread",
+        "daemon"
+      ],
+      [
+        "prefetch_calendar_assets",
+        [],
+        {
+          "day": null,
+          "detail_limit": null,
+          "include_details": false
+        }
+      ]
+    ]
+  },
+  "calendar-day": {
+    "args": [],
+    "cache": {},
+    "keys_after_workers": [],
+    "keys_before_workers": [
+      "mon:1:all"
+    ],
+    "return": {
+      "counts": {
+        "all": 1
+      },
+      "default_filters": [
+        "RAW"
+      ],
+      "default_requirements": "1080p 简体",
+      "generated_at": "stamp",
+      "items": [
+        {
+          "id": 7,
+          "rating_state": "pending",
+          "title": "Show"
+        }
+      ]
+    },
+    "trace": [
+      [
+        "calendar",
+        [],
+        {
+          "allow_stale": true,
+          "day": "mon",
+          "force_refresh": false
+        }
+      ],
+      [
+        "get",
+        "mikan_detail",
+        "7"
+      ],
+      [
+        "thread",
+        "daemon"
+      ],
+      [
+        "prefetch_calendar_assets",
+        [],
+        {
+          "day": "mon",
+          "detail_limit": null,
+          "include_details": true
+        }
+      ]
+    ]
+  },
+  "calendar-failed": {
+    "args": [],
+    "cache": {},
+    "error": "OSError: controlled failure",
+    "keys_after_workers": [],
+    "keys_before_workers": [],
+    "trace": [
+      [
+        "calendar",
+        [],
+        {
+          "allow_stale": true,
+          "day": null,
+          "force_refresh": false
+        }
+      ]
+    ]
+  },
+  "calendar-forced": {
+    "args": [],
+    "cache": {},
+    "keys_after_workers": [],
+    "keys_before_workers": [
+      "fri:1:all"
+    ],
+    "return": {
+      "counts": {
+        "all": 1
+      },
+      "default_filters": [
+        "RAW"
+      ],
+      "default_requirements": "1080p 简体",
+      "generated_at": "stamp",
+      "items": [
+        {
+          "id": 7,
+          "rating_state": "pending",
+          "title": "Show"
+        }
+      ]
+    },
+    "trace": [
+      [
+        "calendar",
+        [],
+        {
+          "allow_stale": false,
+          "day": "fri",
+          "force_refresh": true
+        }
+      ],
+      [
+        "get",
+        "mikan_detail",
+        "7"
+      ],
+      [
+        "thread",
+        "daemon"
+      ],
+      [
+        "prefetch_calendar_assets",
+        [],
+        {
+          "day": "fri",
+          "detail_limit": null,
+          "include_details": true
+        }
+      ]
+    ]
+  },
+  "detail": {
+    "args": [
+      7
+    ],
+    "cache": {},
+    "keys_after_workers": [],
+    "keys_before_workers": [
+      "items:7"
+    ],
+    "return": {
+      "already_subscribed": false,
+      "bangumi": {
+        "id": 9
+      },
+      "cover_remote": "https://example.test/a.png",
+      "default_filters": [
+        "RAW"
+      ],
+      "default_requirements": "1080p 简体",
+      "existing_subscriptions": [],
+      "groups": [
+        {
+          "already_subscribed": false,
+          "id": 2,
+          "rss_id": null,
+          "rss_url": "url"
+        }
+      ],
+      "id": 7
+    },
+    "trace": [
+      [
+        "detail",
+        [
+          7
+        ],
+        {
+          "force_refresh": false,
+          "priority": true,
+          "refresh_bangumi": true
+        }
+      ],
+      [
+        "thread",
+        "daemon"
+      ],
+      [
+        "prefetch_cards",
+        [
+          [
+            {
+              "cover": "https://example.test/a.png",
+              "id": 7
+            }
+          ]
+        ],
+        {
+          "include_details": true
+        }
+      ]
+    ]
+  },
+  "detail-failed": {
+    "args": [
+      7
+    ],
+    "cache": {},
+    "error": "OSError: controlled failure",
+    "keys_after_workers": [],
+    "keys_before_workers": [],
+    "trace": [
+      [
+        "detail",
+        [
+          7
+        ],
+        {
+          "force_refresh": false,
+          "priority": true,
+          "refresh_bangumi": true
+        }
+      ]
+    ]
+  },
+  "detail-group": {
+    "args": [
+      7,
+      2,
+      true
+    ],
+    "cache": {},
+    "keys_after_workers": [],
+    "keys_before_workers": [
+      "items:7"
+    ],
+    "return": {
+      "already_subscribed": false,
+      "bangumi": {
+        "id": 9
+      },
+      "cover_remote": "https://example.test/a.png",
+      "default_filters": [
+        "RAW"
+      ],
+      "default_requirements": "1080p 简体",
+      "existing_subscriptions": [],
+      "groups": [
+        {
+          "already_subscribed": false,
+          "id": 2,
+          "rss_id": null,
+          "rss_url": "url"
+        }
+      ],
+      "id": 7,
+      "rss_preview": [
+        {
+          "episode": 0
+        },
+        {
+          "episode": 1
+        },
+        {
+          "episode": 2
+        },
+        {
+          "episode": 3
+        },
+        {
+          "episode": 4
+        },
+        {
+          "episode": 5
+        },
+        {
+          "episode": 6
+        },
+        {
+          "episode": 7
+        },
+        {
+          "episode": 8
+        },
+        {
+          "episode": 9
+        }
+      ],
+      "selected_group": {
+        "already_subscribed": false,
+        "id": 2,
+        "rss_id": null,
+        "rss_url": "url"
+      }
+    },
+    "trace": [
+      [
+        "detail",
+        [
+          7
+        ],
+        {
+          "force_refresh": true,
+          "priority": true,
+          "refresh_bangumi": true
+        }
+      ],
+      [
+        "thread",
+        "daemon"
+      ],
+      [
+        "feed_items",
+        [
+          "url"
+        ],
+        {
+          "force_refresh": true,
+          "purpose": "mikan"
+        }
+      ],
+      [
+        "prefetch_cards",
+        [
+          [
+            {
+              "cover": "https://example.test/a.png",
+              "id": 7
+            }
+          ]
+        ],
+        {
+          "include_details": true
+        }
+      ]
+    ]
+  },
+  "detail-group-large": {
+    "args": [
+      7,
+      1000000
+    ],
+    "cache": {},
+    "error": "ValueError: 字幕组 ID 无效",
+    "keys_after_workers": [],
+    "keys_before_workers": [
+      "items:7"
+    ],
+    "trace": [
+      [
+        "detail",
+        [
+          7
+        ],
+        {
+          "force_refresh": false,
+          "priority": true,
+          "refresh_bangumi": true
+        }
+      ],
+      [
+        "thread",
+        "daemon"
+      ],
+      [
+        "prefetch_cards",
+        [
+          [
+            {
+              "cover": "https://example.test/a.png",
+              "id": 7
+            }
+          ]
+        ],
+        {
+          "include_details": true
+        }
+      ]
+    ]
+  },
+  "detail-group-zero": {
+    "args": [
+      7,
+      0
+    ],
+    "cache": {},
+    "error": "ValueError: 字幕组 ID 无效",
+    "keys_after_workers": [],
+    "keys_before_workers": [
+      "items:7"
+    ],
+    "trace": [
+      [
+        "detail",
+        [
+          7
+        ],
+        {
+          "force_refresh": false,
+          "priority": true,
+          "refresh_bangumi": true
+        }
+      ],
+      [
+        "thread",
+        "daemon"
+      ],
+      [
+        "prefetch_cards",
+        [
+          [
+            {
+              "cover": "https://example.test/a.png",
+              "id": 7
+            }
+          ]
+        ],
+        {
+          "include_details": true
+        }
+      ]
+    ]
+  },
+  "detail-invalid-group": {
+    "args": [
+      7,
+      "bad"
+    ],
+    "cache": {},
+    "error": "ValueError: 字幕组 ID 无效",
+    "keys_after_workers": [],
+    "keys_before_workers": [
+      "items:7"
+    ],
+    "trace": [
+      [
+        "detail",
+        [
+          7
+        ],
+        {
+          "force_refresh": false,
+          "priority": true,
+          "refresh_bangumi": true
+        }
+      ],
+      [
+        "thread",
+        "daemon"
+      ],
+      [
+        "prefetch_cards",
+        [
+          [
+            {
+              "cover": "https://example.test/a.png",
+              "id": 7
+            }
+          ]
+        ],
+        {
+          "include_details": true
+        }
+      ]
+    ]
+  },
+  "detail-missing-group": {
+    "args": [
+      7,
+      3
+    ],
+    "cache": {},
+    "error": "ValueError: 该番剧详情页没有这个字幕组 RSS",
+    "keys_after_workers": [],
+    "keys_before_workers": [
+      "items:7"
+    ],
+    "trace": [
+      [
+        "detail",
+        [
+          7
+        ],
+        {
+          "force_refresh": false,
+          "priority": true,
+          "refresh_bangumi": true
+        }
+      ],
+      [
+        "thread",
+        "daemon"
+      ],
+      [
+        "prefetch_cards",
+        [
+          [
+            {
+              "cover": "https://example.test/a.png",
+              "id": 7
+            }
+          ]
+        ],
+        {
+          "include_details": true
+        }
+      ]
+    ]
+  },
+  "detail-rss-failed": {
+    "args": [
+      7,
+      2
+    ],
+    "cache": {},
+    "keys_after_workers": [],
+    "keys_before_workers": [
+      "items:7"
+    ],
+    "return": {
+      "already_subscribed": false,
+      "bangumi": {
+        "id": 9
+      },
+      "cover_remote": "https://example.test/a.png",
+      "default_filters": [
+        "RAW"
+      ],
+      "default_requirements": "1080p 简体",
+      "existing_subscriptions": [],
+      "groups": [
+        {
+          "already_subscribed": false,
+          "id": 2,
+          "rss_id": null,
+          "rss_url": "url"
+        }
+      ],
+      "id": 7,
+      "rss_preview_error": "OSError: controlled failure",
+      "selected_group": {
+        "already_subscribed": false,
+        "id": 2,
+        "rss_id": null,
+        "rss_url": "url"
+      }
+    },
+    "trace": [
+      [
+        "detail",
+        [
+          7
+        ],
+        {
+          "force_refresh": false,
+          "priority": true,
+          "refresh_bangumi": true
+        }
+      ],
+      [
+        "thread",
+        "daemon"
+      ],
+      [
+        "feed_items",
+        [
+          "url"
+        ],
+        {
+          "force_refresh": false,
+          "purpose": "mikan"
+        }
+      ],
+      [
+        "prefetch_cards",
+        [
+          [
+            {
+              "cover": "https://example.test/a.png",
+              "id": 7
+            }
+          ]
+        ],
+        {
+          "include_details": true
+        }
+      ]
+    ]
+  },
+  "detail-subgroup-existing": {
+    "args": [
+      7
+    ],
+    "cache": {},
+    "keys_after_workers": [],
+    "keys_before_workers": [
+      "items:7"
+    ],
+    "return": {
+      "already_subscribed": true,
+      "bangumi": {
+        "id": 9
+      },
+      "cover_remote": "https://example.test/a.png",
+      "default_filters": [
+        "RAW"
+      ],
+      "default_requirements": "1080p 简体",
+      "existing_subscriptions": [
+        {
+          "rss_id": 82,
+          "subgroup_id": 2
+        }
+      ],
+      "groups": [
+        {
+          "already_subscribed": true,
+          "id": 2,
+          "rss_id": 82,
+          "rss_url": "url"
+        }
+      ],
+      "id": 7
+    },
+    "trace": [
+      [
+        "detail",
+        [
+          7
+        ],
+        {
+          "force_refresh": false,
+          "priority": true,
+          "refresh_bangumi": true
+        }
+      ],
+      [
+        "thread",
+        "daemon"
+      ],
+      [
+        "prefetch_cards",
+        [
+          [
+            {
+              "cover": "https://example.test/a.png",
+              "id": 7
+            }
+          ]
+        ],
+        {
+          "include_details": true
+        }
+      ]
+    ]
+  },
+  "detail-url-existing": {
+    "args": [
+      7
+    ],
+    "cache": {},
+    "keys_after_workers": [],
+    "keys_before_workers": [
+      "items:7"
+    ],
+    "return": {
+      "already_subscribed": false,
+      "bangumi": {
+        "id": 9
+      },
+      "cover_remote": "https://example.test/a.png",
+      "default_filters": [
+        "RAW"
+      ],
+      "default_requirements": "1080p 简体",
+      "existing_subscriptions": [],
+      "groups": [
+        {
+          "already_subscribed": true,
+          "id": 2,
+          "rss_id": 81,
+          "rss_url": "url"
+        }
+      ],
+      "id": 7
+    },
+    "trace": [
+      [
+        "detail",
+        [
+          7
+        ],
+        {
+          "force_refresh": false,
+          "priority": true,
+          "refresh_bangumi": true
+        }
+      ],
+      [
+        "thread",
+        "daemon"
+      ],
+      [
+        "prefetch_cards",
+        [
+          [
+            {
+              "cover": "https://example.test/a.png",
+              "id": 7
+            }
+          ]
+        ],
+        {
+          "include_details": true
+        }
+      ]
+    ]
+  },
+  "detail-url-wins": {
+    "args": [
+      7
+    ],
+    "cache": {},
+    "keys_after_workers": [],
+    "keys_before_workers": [
+      "items:7"
+    ],
+    "return": {
+      "already_subscribed": true,
+      "bangumi": {
+        "id": 9
+      },
+      "cover_remote": "https://example.test/a.png",
+      "default_filters": [
+        "RAW"
+      ],
+      "default_requirements": "1080p 简体",
+      "existing_subscriptions": [
+        {
+          "rss_id": 82,
+          "subgroup_id": 2
+        }
+      ],
+      "groups": [
+        {
+          "already_subscribed": true,
+          "id": 2,
+          "rss_id": 81,
+          "rss_url": "url"
+        }
+      ],
+      "id": 7
+    },
+    "trace": [
+      [
+        "detail",
+        [
+          7
+        ],
+        {
+          "force_refresh": false,
+          "priority": true,
+          "refresh_bangumi": true
+        }
+      ],
+      [
+        "thread",
+        "daemon"
+      ],
+      [
+        "prefetch_cards",
+        [
+          [
+            {
+              "cover": "https://example.test/a.png",
+              "id": 7
+            }
+          ]
+        ],
+        {
+          "include_details": true
+        }
+      ]
+    ]
+  },
+  "enrich-bad-bangumi": {
+    "args": [
+      [
+        {
+          "id": 7
+        }
+      ]
+    ],
+    "cache": {
+      "mikan_detail/7": {
+        "bangumi": "bad"
+      }
+    },
+    "keys_after_workers": [],
+    "keys_before_workers": [],
+    "return": [
+      {
+        "bangumi": "bad",
+        "group_count": 0,
+        "id": 7,
+        "rating_state": "unavailable"
+      }
+    ],
+    "trace": [
+      [
+        "get",
+        "mikan_detail",
+        "7"
+      ],
+      [
+        "hydrate_detail_bangumi_from_cache",
+        [
+          {
+            "bangumi": "bad"
+          }
+        ],
+        {}
+      ]
+    ]
+  },
+  "enrich-bad-id": {
+    "args": [
+      [
+        {
+          "id": "bad"
+        }
+      ]
+    ],
+    "cache": {},
+    "keys_after_workers": [],
+    "keys_before_workers": [],
+    "return": [
+      {
+        "detail_error": "ValueError: invalid literal for int() with base 10: 'bad'",
+        "id": "bad",
+        "rating_state": "pending"
+      }
+    ],
+    "trace": []
+  },
+  "enrich-cold": {
+    "args": [
+      [
+        {
+          "id": 7
+        },
+        {
+          "id": 8
+        }
+      ]
+    ],
+    "cache": {},
+    "keys_after_workers": [],
+    "keys_before_workers": [],
+    "return": [
+      {
+        "id": 7,
+        "rating_state": "pending"
+      },
+      {
+        "id": 8,
+        "rating_state": "pending"
+      }
+    ],
+    "trace": [
+      [
+        "get",
+        "mikan_detail",
+        "7"
+      ],
+      [
+        "get",
+        "mikan_detail",
+        "8"
+      ]
+    ]
+  },
+  "enrich-hydrate-failed": {
+    "args": [
+      [
+        {
+          "id": 7
+        }
+      ]
+    ],
+    "cache": {
+      "mikan_detail/7": {
+        "id": 7
+      }
+    },
+    "keys_after_workers": [],
+    "keys_before_workers": [],
+    "return": [
+      {
+        "detail_error": "OSError: controlled failure",
+        "id": 7,
+        "rating_state": "pending"
+      }
+    ],
+    "trace": [
+      [
+        "get",
+        "mikan_detail",
+        "7"
+      ],
+      [
+        "hydrate_detail_bangumi_from_cache",
+        [
+          {
+            "id": 7
+          }
+        ],
+        {}
+      ]
+    ]
+  },
+  "enrich-hydrates": {
+    "args": [
+      [
+        {
+          "id": 7
+        }
+      ]
+    ],
+    "cache": {
+      "mikan_detail/7": {
+        "bangumi": {
+          "id": 9,
+          "rating_score": 7.2
+        }
+      }
+    },
+    "keys_after_workers": [],
+    "keys_before_workers": [],
+    "return": [
+      {
+        "bangumi": {
+          "id": 9,
+          "rating_score": 7.2
+        },
+        "group_count": 0,
+        "id": 7,
+        "rating_state": "ready"
+      }
+    ],
+    "trace": [
+      [
+        "get",
+        "mikan_detail",
+        "7"
+      ],
+      [
+        "hydrate_detail_bangumi_from_cache",
+        [
+          {
+            "bangumi": {
+              "id": 9
+            }
+          }
+        ],
+        {}
+      ],
+      [
+        "set",
+        "mikan_detail",
+        "7",
+        {
+          "bangumi": {
+            "id": 9,
+            "rating_score": 7.2
+          }
+        }
+      ]
+    ]
+  },
+  "enrich-network-error": {
+    "args": [
+      [
+        {
+          "id": 7
+        },
+        {
+          "id": 8
+        }
+      ]
+    ],
+    "cache": {},
+    "keys_after_workers": [],
+    "keys_before_workers": [],
+    "return": [
+      {
+        "detail_error": "OSError: controlled failure",
+        "id": 7,
+        "rating_state": "pending"
+      },
+      {
+        "detail_error": "OSError: controlled failure",
+        "id": 8,
+        "rating_state": "pending"
+      }
+    ],
+    "trace": [
+      [
+        "detail",
+        [
+          7
+        ],
+        {}
+      ],
+      [
+        "detail",
+        [
+          8
+        ],
+        {}
+      ]
+    ]
+  },
+  "enrich-network-limit": {
+    "args": [
+      [
+        {
+          "id": 7
+        },
+        {
+          "id": 8
+        }
+      ]
+    ],
+    "cache": {},
+    "keys_after_workers": [],
+    "keys_before_workers": [],
+    "return": [
+      {
+        "bangumi": {
+          "id": 9
+        },
+        "group_count": 1,
+        "id": 7,
+        "rating_state": "pending"
+      },
+      {
+        "id": 8
+      }
+    ],
+    "trace": [
+      [
+        "detail",
+        [
+          7
+        ],
+        {}
+      ],
+      [
+        "hydrate_detail_bangumi_from_cache",
+        [
+          {
+            "bangumi": {
+              "id": 9
+            },
+            "cover_remote": "https://example.test/a.png",
+            "groups": [
+              {
+                "id": 2,
+                "rss_url": "url"
+              }
+            ],
+            "id": 7
+          }
+        ],
+        {}
+      ],
+      [
+        "get",
+        "subjects",
+        "9"
+      ]
+    ]
+  },
+  "enrich-no-subject": {
+    "args": [
+      [
+        {
+          "id": 7
+        }
+      ]
+    ],
+    "cache": {
+      "mikan_detail/7": {
+        "bangumi": {}
+      }
+    },
+    "keys_after_workers": [],
+    "keys_before_workers": [],
+    "return": [
+      {
+        "bangumi": {},
+        "group_count": 0,
+        "id": 7,
+        "rating_state": "unavailable"
+      }
+    ],
+    "trace": [
+      [
+        "get",
+        "mikan_detail",
+        "7"
+      ],
+      [
+        "hydrate_detail_bangumi_from_cache",
+        [
+          {
+            "bangumi": {}
+          }
+        ],
+        {}
+      ]
+    ]
+  },
+  "enrich-pending": {
+    "args": [
+      [
+        {
+          "id": 7
+        }
+      ]
+    ],
+    "cache": {
+      "mikan_detail/7": {
+        "bangumi": {
+          "id": 9
+        }
+      }
+    },
+    "keys_after_workers": [],
+    "keys_before_workers": [],
+    "return": [
+      {
+        "bangumi": {
+          "id": 9
+        },
+        "group_count": 0,
+        "id": 7,
+        "rating_state": "pending"
+      }
+    ],
+    "trace": [
+      [
+        "get",
+        "mikan_detail",
+        "7"
+      ],
+      [
+        "hydrate_detail_bangumi_from_cache",
+        [
+          {
+            "bangumi": {
+              "id": 9
+            }
+          }
+        ],
+        {}
+      ],
+      [
+        "get",
+        "subjects",
+        "9"
+      ]
+    ]
+  },
+  "enrich-ready": {
+    "args": [
+      [
+        {
+          "id": 7
+        }
+      ]
+    ],
+    "cache": {
+      "mikan_detail/7": {
+        "bangumi": {
+          "id": 9,
+          "rating_score": 8
+        },
+        "groups": [
+          {},
+          {}
+        ]
+      }
+    },
+    "keys_after_workers": [],
+    "keys_before_workers": [],
+    "return": [
+      {
+        "bangumi": {
+          "id": 9,
+          "rating_score": 8
+        },
+        "group_count": 2,
+        "id": 7,
+        "rating_state": "ready"
+      }
+    ],
+    "trace": [
+      [
+        "get",
+        "mikan_detail",
+        "7"
+      ],
+      [
+        "hydrate_detail_bangumi_from_cache",
+        [
+          {
+            "bangumi": {
+              "id": 9,
+              "rating_score": 8
+            },
+            "groups": [
+              {},
+              {}
+            ]
+          }
+        ],
+        {}
+      ]
+    ]
+  },
+  "enrich-subject-empty": {
+    "args": [
+      [
+        {
+          "id": 7
+        }
+      ]
+    ],
+    "cache": {
+      "mikan_detail/7": {
+        "bangumi": {
+          "id": 9
+        }
+      },
+      "subjects/9": {}
+    },
+    "keys_after_workers": [],
+    "keys_before_workers": [],
+    "return": [
+      {
+        "bangumi": {
+          "id": 9
+        },
+        "group_count": 0,
+        "id": 7,
+        "rating_state": "unavailable"
+      }
+    ],
+    "trace": [
+      [
+        "get",
+        "mikan_detail",
+        "7"
+      ],
+      [
+        "hydrate_detail_bangumi_from_cache",
+        [
+          {
+            "bangumi": {
+              "id": 9
+            }
+          }
+        ],
+        {}
+      ],
+      [
+        "get",
+        "subjects",
+        "9"
+      ]
+    ]
+  },
+  "prefetch-convenience": {
+    "args": [],
+    "cache": {},
+    "keys_after_workers": [],
+    "keys_before_workers": [
+      "all:0:all"
+    ],
+    "return": null,
+    "trace": [
+      [
+        "thread",
+        "daemon"
+      ],
+      [
+        "prefetch_calendar_assets",
+        [],
+        {
+          "day": null,
+          "detail_limit": null,
+          "include_details": false
+        }
+      ]
+    ]
+  },
+  "prefetch-copy-limit": {
+    "args": [
+      [
+        {
+          "id": 1,
+          "title": "1"
+        },
+        {
+          "id": 2,
+          "title": "2"
+        },
+        {
+          "id": 3,
+          "title": "3"
+        },
+        {
+          "id": 4,
+          "title": "4"
+        },
+        {
+          "id": 5,
+          "title": "5"
+        },
+        {
+          "id": 6,
+          "title": "6"
+        },
+        {
+          "id": 7,
+          "title": "7"
+        },
+        {
+          "id": 8,
+          "title": "8"
+        },
+        {
+          "id": 9,
+          "title": "9"
+        },
+        {
+          "id": 10,
+          "title": "10"
+        },
+        {
+          "id": 11,
+          "title": "11"
+        },
+        {
+          "id": 12,
+          "title": "12"
+        },
+        {
+          "id": 13,
+          "title": "13"
+        },
+        {
+          "id": 14,
+          "title": "14"
+        },
+        {
+          "id": 15,
+          "title": "15"
+        },
+        {
+          "id": 16,
+          "title": "16"
+        },
+        {
+          "id": 17,
+          "title": "17"
+        },
+        {
+          "id": 18,
+          "title": "18"
+        },
+        {
+          "id": 19,
+          "title": "19"
+        },
+        {
+          "id": 20,
+          "title": "20"
+        },
+        {
+          "id": 21,
+          "title": "21"
+        },
+        {
+          "id": 22,
+          "title": "22"
+        },
+        {
+          "id": 23,
+          "title": "23"
+        },
+        {
+          "id": 24,
+          "title": "24"
+        },
+        {
+          "id": 25,
+          "title": "25"
+        },
+        {
+          "id": 26,
+          "title": "26"
+        },
+        {
+          "id": 27,
+          "title": "27"
+        },
+        {
+          "id": 28,
+          "title": "28"
+        },
+        {
+          "id": 29,
+          "title": "29"
+        },
+        {
+          "id": 30,
+          "title": "30"
+        },
+        {
+          "id": 31,
+          "title": "31"
+        },
+        {
+          "id": 32,
+          "title": "32"
+        },
+        {
+          "id": 33,
+          "title": "33"
+        },
+        {
+          "id": 34,
+          "title": "34"
+        },
+        {
+          "id": 35,
+          "title": "35"
+        },
+        {
+          "id": 36,
+          "title": "36"
+        },
+        {
+          "id": 37,
+          "title": "37"
+        },
+        {
+          "id": 38,
+          "title": "38"
+        },
+        {
+          "id": 39,
+          "title": "39"
+        },
+        {
+          "id": 40,
+          "title": "40"
+        },
+        {
+          "id": 41,
+          "title": "41"
+        },
+        {
+          "id": 42,
+          "title": "42"
+        }
+      ],
+      false
+    ],
+    "cache": {},
+    "keys_after_workers": [],
+    "keys_before_workers": [
+      "items:1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40"
+    ],
+    "return": true,
+    "trace": [
+      [
+        "thread",
+        "daemon"
+      ],
+      [
+        "prefetch_cards",
+        [
+          [
+            {
+              "id": 1,
+              "title": "1"
+            },
+            {
+              "id": 2,
+              "title": "2"
+            },
+            {
+              "id": 3,
+              "title": "3"
+            },
+            {
+              "id": 4,
+              "title": "4"
+            },
+            {
+              "id": 5,
+              "title": "5"
+            },
+            {
+              "id": 6,
+              "title": "6"
+            },
+            {
+              "id": 7,
+              "title": "7"
+            },
+            {
+              "id": 8,
+              "title": "8"
+            },
+            {
+              "id": 9,
+              "title": "9"
+            },
+            {
+              "id": 10,
+              "title": "10"
+            },
+            {
+              "id": 11,
+              "title": "11"
+            },
+            {
+              "id": 12,
+              "title": "12"
+            },
+            {
+              "id": 13,
+              "title": "13"
+            },
+            {
+              "id": 14,
+              "title": "14"
+            },
+            {
+              "id": 15,
+              "title": "15"
+            },
+            {
+              "id": 16,
+              "title": "16"
+            },
+            {
+              "id": 17,
+              "title": "17"
+            },
+            {
+              "id": 18,
+              "title": "18"
+            },
+            {
+              "id": 19,
+              "title": "19"
+            },
+            {
+              "id": 20,
+              "title": "20"
+            },
+            {
+              "id": 21,
+              "title": "21"
+            },
+            {
+              "id": 22,
+              "title": "22"
+            },
+            {
+              "id": 23,
+              "title": "23"
+            },
+            {
+              "id": 24,
+              "title": "24"
+            },
+            {
+              "id": 25,
+              "title": "25"
+            },
+            {
+              "id": 26,
+              "title": "26"
+            },
+            {
+              "id": 27,
+              "title": "27"
+            },
+            {
+              "id": 28,
+              "title": "28"
+            },
+            {
+              "id": 29,
+              "title": "29"
+            },
+            {
+              "id": 30,
+              "title": "30"
+            },
+            {
+              "id": 31,
+              "title": "31"
+            },
+            {
+              "id": 32,
+              "title": "32"
+            },
+            {
+              "id": 33,
+              "title": "33"
+            },
+            {
+              "id": 34,
+              "title": "34"
+            },
+            {
+              "id": 35,
+              "title": "35"
+            },
+            {
+              "id": 36,
+              "title": "36"
+            },
+            {
+              "id": 37,
+              "title": "37"
+            },
+            {
+              "id": 38,
+              "title": "38"
+            },
+            {
+              "id": 39,
+              "title": "39"
+            },
+            {
+              "id": 40,
+              "title": "40"
+            }
+          ]
+        ],
+        {
+          "include_details": false
+        }
+      ]
+    ]
+  },
+  "prefetch-day-limit": {
+    "args": [
+      "mon",
+      false,
+      3
+    ],
+    "cache": {},
+    "keys_after_workers": [],
+    "keys_before_workers": [
+      "mon:0:3"
+    ],
+    "return": true,
+    "trace": [
+      [
+        "thread",
+        "daemon"
+      ],
+      [
+        "prefetch_calendar_assets",
+        [],
+        {
+          "day": "mon",
+          "detail_limit": 3,
+          "include_details": false
+        }
+      ]
+    ]
+  },
+  "prefetch-empty": {
+    "args": [
+      []
+    ],
+    "cache": {},
+    "keys_after_workers": [],
+    "keys_before_workers": [],
+    "return": false,
+    "trace": []
+  },
+  "prefetch-failed": {
+    "args": [
+      [
+        {
+          "id": 7
+        }
+      ]
+    ],
+    "cache": {},
+    "keys_after_workers": [],
+    "keys_before_workers": [
+      "items:7"
+    ],
+    "return": true,
+    "trace": [
+      [
+        "thread",
+        "daemon"
+      ],
+      [
+        "prefetch_cards",
+        [
+          [
+            {
+              "id": 7
+            }
+          ]
+        ],
+        {
+          "include_details": true
+        }
+      ]
+    ],
+    "worker_error": "OSError: controlled failure"
+  },
+  "prefetch-no-ids": {
+    "args": [
+      [
+        {
+          "title": "x"
+        }
+      ]
+    ],
+    "cache": {},
+    "keys_after_workers": [],
+    "keys_before_workers": [],
+    "return": false,
+    "trace": []
+  },
+  "prefetch-zero-limit": {
+    "args": [
+      null,
+      true,
+      0
+    ],
+    "cache": {},
+    "keys_after_workers": [],
+    "keys_before_workers": [
+      "all:1:all"
+    ],
+    "return": true,
+    "trace": [
+      [
+        "thread",
+        "daemon"
+      ],
+      [
+        "prefetch_calendar_assets",
+        [],
+        {
+          "day": null,
+          "detail_limit": 0,
+          "include_details": true
+        }
+      ]
+    ]
+  },
+  "refresh": {
+    "args": [],
+    "cache": {},
+    "keys_after_workers": [],
+    "keys_before_workers": [
+      "all:0:all"
+    ],
+    "return": {
+      "counts": {
+        "all": 1
+      },
+      "generated_at": "stamp",
+      "message": "已刷新 Mikan 当季列表缓存",
+      "ok": true
+    },
+    "trace": [
+      [
+        "calendar",
+        [],
+        {
+          "force_refresh": true
+        }
+      ],
+      [
+        "thread",
+        "daemon"
+      ],
+      [
+        "prefetch_calendar_assets",
+        [],
+        {
+          "day": null,
+          "detail_limit": null,
+          "include_details": false
+        }
+      ]
+    ]
+  },
+  "search": {
+    "args": [
+      "Show"
+    ],
+    "cache": {},
+    "keys_after_workers": [],
+    "keys_before_workers": [
+      "items:7"
+    ],
+    "return": {
+      "counts": {
+        "all": 1
+      },
+      "default_filters": [
+        "RAW"
+      ],
+      "default_requirements": "1080p 简体",
+      "fast_results": true,
+      "generated_at": "stamp",
+      "items": [
+        {
+          "id": 7,
+          "rating_state": "pending",
+          "title": "Show"
+        }
+      ]
+    },
+    "trace": [
+      [
+        "search",
+        [
+          "Show"
+        ],
+        {
+          "force_refresh": true
+        }
+      ],
+      [
+        "get",
+        "mikan_detail",
+        "7"
+      ],
+      [
+        "thread",
+        "daemon"
+      ],
+      [
+        "prefetch_cards",
+        [
+          [
+            {
+              "id": 7,
+              "rating_state": "pending",
+              "title": "Show"
+            }
+          ]
+        ],
+        {
+          "include_details": true
+        }
+      ]
+    ]
+  },
+  "search-empty": {
+    "args": [
+      "none"
+    ],
+    "cache": {},
+    "keys_after_workers": [],
+    "keys_before_workers": [],
+    "return": {
+      "default_filters": [
+        "RAW"
+      ],
+      "default_requirements": "1080p 简体",
+      "fast_results": true,
+      "items": []
+    },
+    "trace": [
+      [
+        "search",
+        [
+          "none"
+        ],
+        {
+          "force_refresh": false
+        }
+      ]
+    ]
+  },
+  "search-failed": {
+    "args": [
+      "Show"
+    ],
+    "cache": {},
+    "error": "OSError: controlled failure",
+    "keys_after_workers": [],
+    "keys_before_workers": [],
+    "trace": [
+      [
+        "search",
+        [
+          "Show"
+        ],
+        {
+          "force_refresh": false
+        }
+      ]
+    ]
+  }
+}

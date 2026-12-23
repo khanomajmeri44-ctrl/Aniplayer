@@ -1,0 +1,1034 @@
+[
+  {
+    "files": {
+      "Demo S01E01.mkv": "25a099d2c1e70ae2407dffc5477ae7cebf2e6560be48c934ad2afc3314de6429"
+    },
+    "label": "settings-enabled",
+    "result": {
+      "api_key": "controlled-test-key",
+      "base_url": "https://controlled.invalid/api/v1"
+    },
+    "source_unchanged": true,
+    "trace": []
+  },
+  {
+    "error": {
+      "message": "OpenSubtitles 尚未在系统设置中启用",
+      "type": "ValueError"
+    },
+    "files": {
+      "Demo S01E01.mkv": "25a099d2c1e70ae2407dffc5477ae7cebf2e6560be48c934ad2afc3314de6429"
+    },
+    "label": "settings-disabled",
+    "source_unchanged": true,
+    "trace": []
+  },
+  {
+    "error": {
+      "message": "OpenSubtitles API Key 尚未配置",
+      "type": "ValueError"
+    },
+    "files": {
+      "Demo S01E01.mkv": "25a099d2c1e70ae2407dffc5477ae7cebf2e6560be48c934ad2afc3314de6429"
+    },
+    "label": "settings-empty",
+    "source_unchanged": true,
+    "trace": []
+  },
+  {
+    "files": {
+      "Demo S01E01.mkv": "25a099d2c1e70ae2407dffc5477ae7cebf2e6560be48c934ad2afc3314de6429"
+    },
+    "label": "get-clean-query",
+    "result": {
+      "data": [
+        {
+          "attributes": {
+            "download_count": 4,
+            "files": [
+              {
+                "file_id": 23,
+                "file_name": "controlled.zh.srt"
+              }
+            ],
+            "language": "zh-cn"
+          }
+        }
+      ]
+    },
+    "source_unchanged": true,
+    "trace": [
+      {
+        "purpose": "opensubtitles"
+      },
+      {
+        "body": null,
+        "headers": [
+          [
+            "Accept",
+            "application/json"
+          ],
+          [
+            "Api-key",
+            "controlled-test-key"
+          ],
+          [
+            "User-agent",
+            "AniPlayer/0.1 (AutoBangumi status dashboard)"
+          ]
+        ],
+        "method": "GET",
+        "timeout": 8,
+        "url": "https://controlled.invalid/api/v1/subtitles?query=Demo&episode_number=0"
+      }
+    ]
+  },
+  {
+    "files": {
+      "Demo S01E01.mkv": "25a099d2c1e70ae2407dffc5477ae7cebf2e6560be48c934ad2afc3314de6429"
+    },
+    "label": "post-download-ticket",
+    "result": {
+      "data": [
+        {
+          "attributes": {
+            "download_count": 4,
+            "files": [
+              {
+                "file_id": 23,
+                "file_name": "controlled.zh.srt"
+              }
+            ],
+            "language": "zh-cn"
+          }
+        }
+      ]
+    },
+    "source_unchanged": true,
+    "trace": [
+      {
+        "purpose": "opensubtitles"
+      },
+      {
+        "body": "{\"file_id\": 23}",
+        "headers": [
+          [
+            "Accept",
+            "application/json"
+          ],
+          [
+            "Api-key",
+            "controlled-test-key"
+          ],
+          [
+            "Content-type",
+            "application/json"
+          ],
+          [
+            "User-agent",
+            "AniPlayer/0.1 (AutoBangumi status dashboard)"
+          ]
+        ],
+        "method": "POST",
+        "timeout": 8,
+        "url": "https://controlled.invalid/api/v1/download"
+      }
+    ]
+  },
+  {
+    "files": {
+      "Demo S01E01.mkv": "25a099d2c1e70ae2407dffc5477ae7cebf2e6560be48c934ad2afc3314de6429"
+    },
+    "label": "request-empty",
+    "result": {},
+    "source_unchanged": true,
+    "trace": [
+      {
+        "purpose": "opensubtitles"
+      },
+      {
+        "body": null,
+        "headers": [
+          [
+            "Accept",
+            "application/json"
+          ],
+          [
+            "Api-key",
+            "controlled-test-key"
+          ],
+          [
+            "User-agent",
+            "AniPlayer/0.1 (AutoBangumi status dashboard)"
+          ]
+        ],
+        "method": "GET",
+        "timeout": 8,
+        "url": "https://controlled.invalid/api/v1/subtitles?query=Demo&episode_number=0"
+      }
+    ]
+  },
+  {
+    "error": {
+      "message": "Expecting value: line 1 column 1 (char 0)",
+      "type": "JSONDecodeError"
+    },
+    "files": {
+      "Demo S01E01.mkv": "25a099d2c1e70ae2407dffc5477ae7cebf2e6560be48c934ad2afc3314de6429"
+    },
+    "label": "request-bad-json",
+    "source_unchanged": true,
+    "trace": [
+      {
+        "purpose": "opensubtitles"
+      },
+      {
+        "body": null,
+        "headers": [
+          [
+            "Accept",
+            "application/json"
+          ],
+          [
+            "Api-key",
+            "controlled-test-key"
+          ],
+          [
+            "User-agent",
+            "AniPlayer/0.1 (AutoBangumi status dashboard)"
+          ]
+        ],
+        "method": "GET",
+        "timeout": 8,
+        "url": "https://controlled.invalid/api/v1/subtitles?query=Demo&episode_number=0"
+      }
+    ]
+  },
+  {
+    "error": {
+      "message": "OpenSubtitles HTTP 429",
+      "type": "ValueError"
+    },
+    "files": {
+      "Demo S01E01.mkv": "25a099d2c1e70ae2407dffc5477ae7cebf2e6560be48c934ad2afc3314de6429"
+    },
+    "label": "request-http-error",
+    "source_unchanged": true,
+    "trace": [
+      {
+        "purpose": "opensubtitles"
+      },
+      {
+        "body": null,
+        "headers": [
+          [
+            "Accept",
+            "application/json"
+          ],
+          [
+            "Api-key",
+            "controlled-test-key"
+          ],
+          [
+            "User-agent",
+            "AniPlayer/0.1 (AutoBangumi status dashboard)"
+          ]
+        ],
+        "method": "GET",
+        "timeout": 8,
+        "url": "https://controlled.invalid/api/v1/subtitles?query=Demo&episode_number=0"
+      }
+    ]
+  },
+  {
+    "files": {
+      "Demo S01E01.mkv": "25a099d2c1e70ae2407dffc5477ae7cebf2e6560be48c934ad2afc3314de6429"
+    },
+    "label": "request-url-retry",
+    "result": {
+      "data": [
+        {
+          "attributes": {
+            "download_count": 4,
+            "files": [
+              {
+                "file_id": 23,
+                "file_name": "controlled.zh.srt"
+              }
+            ],
+            "language": "zh-cn"
+          }
+        }
+      ]
+    },
+    "source_unchanged": true,
+    "trace": [
+      {
+        "purpose": "opensubtitles"
+      },
+      {
+        "body": null,
+        "headers": [
+          [
+            "Accept",
+            "application/json"
+          ],
+          [
+            "Api-key",
+            "controlled-test-key"
+          ],
+          [
+            "User-agent",
+            "AniPlayer/0.1 (AutoBangumi status dashboard)"
+          ]
+        ],
+        "method": "GET",
+        "timeout": 8,
+        "url": "https://controlled.invalid/api/v1/subtitles?query=Demo&episode_number=0"
+      },
+      {
+        "purpose": "opensubtitles"
+      },
+      {
+        "body": null,
+        "headers": [
+          [
+            "Accept",
+            "application/json"
+          ],
+          [
+            "Api-key",
+            "controlled-test-key"
+          ],
+          [
+            "User-agent",
+            "AniPlayer/0.1 (AutoBangumi status dashboard)"
+          ]
+        ],
+        "method": "GET",
+        "timeout": 25,
+        "url": "https://controlled.invalid/api/v1/subtitles?query=Demo&episode_number=0"
+      }
+    ]
+  },
+  {
+    "files": {
+      "Demo S01E01.mkv": "25a099d2c1e70ae2407dffc5477ae7cebf2e6560be48c934ad2afc3314de6429"
+    },
+    "label": "download-https",
+    "result": {
+      "bytes_hex": "310a30303a30303a30312c303030202d2d3e2030303a30303a30322c3030300a636f6e74726f6c6c65640a"
+    },
+    "source_unchanged": true,
+    "trace": [
+      {
+        "purpose": "opensubtitles"
+      },
+      {
+        "body": null,
+        "headers": [
+          [
+            "User-agent",
+            "AniPlayer/0.1 (AutoBangumi status dashboard)"
+          ]
+        ],
+        "method": "GET",
+        "timeout": 12,
+        "url": "https://controlled.invalid/file"
+      }
+    ]
+  },
+  {
+    "files": {
+      "Demo S01E01.mkv": "25a099d2c1e70ae2407dffc5477ae7cebf2e6560be48c934ad2afc3314de6429"
+    },
+    "label": "download-http-retry",
+    "result": {
+      "bytes_hex": "310a30303a30303a30312c303030202d2d3e2030303a30303a30322c3030300a636f6e74726f6c6c65640a"
+    },
+    "source_unchanged": true,
+    "trace": [
+      {
+        "purpose": "opensubtitles"
+      },
+      {
+        "body": null,
+        "headers": [
+          [
+            "User-agent",
+            "AniPlayer/0.1 (AutoBangumi status dashboard)"
+          ]
+        ],
+        "method": "GET",
+        "timeout": 12,
+        "url": "https://controlled.invalid/file"
+      },
+      {
+        "purpose": "opensubtitles"
+      },
+      {
+        "body": null,
+        "headers": [
+          [
+            "User-agent",
+            "AniPlayer/0.1 (AutoBangumi status dashboard)"
+          ]
+        ],
+        "method": "GET",
+        "timeout": 30,
+        "url": "https://controlled.invalid/file"
+      }
+    ]
+  },
+  {
+    "files": {
+      "Demo S01E01.mkv": "25a099d2c1e70ae2407dffc5477ae7cebf2e6560be48c934ad2afc3314de6429"
+    },
+    "label": "download-url-retry",
+    "result": {
+      "bytes_hex": "310a30303a30303a30312c303030202d2d3e2030303a30303a30322c3030300a636f6e74726f6c6c65640a"
+    },
+    "source_unchanged": true,
+    "trace": [
+      {
+        "purpose": "opensubtitles"
+      },
+      {
+        "body": null,
+        "headers": [
+          [
+            "User-agent",
+            "AniPlayer/0.1 (AutoBangumi status dashboard)"
+          ]
+        ],
+        "method": "GET",
+        "timeout": 12,
+        "url": "https://controlled.invalid/file"
+      },
+      {
+        "purpose": "opensubtitles"
+      },
+      {
+        "body": null,
+        "headers": [
+          [
+            "User-agent",
+            "AniPlayer/0.1 (AutoBangumi status dashboard)"
+          ]
+        ],
+        "method": "GET",
+        "timeout": 30,
+        "url": "https://controlled.invalid/file"
+      }
+    ]
+  },
+  {
+    "error": {
+      "message": "OpenSubtitles 返回了无效的字幕下载地址",
+      "type": "ValueError"
+    },
+    "files": {
+      "Demo S01E01.mkv": "25a099d2c1e70ae2407dffc5477ae7cebf2e6560be48c934ad2afc3314de6429"
+    },
+    "label": "download-invalid-scheme",
+    "source_unchanged": true,
+    "trace": []
+  },
+  {
+    "error": {
+      "message": "OpenSubtitles 返回了无效的字幕下载地址",
+      "type": "ValueError"
+    },
+    "files": {
+      "Demo S01E01.mkv": "25a099d2c1e70ae2407dffc5477ae7cebf2e6560be48c934ad2afc3314de6429"
+    },
+    "label": "download-missing-host",
+    "source_unchanged": true,
+    "trace": []
+  },
+  {
+    "files": {
+      "Demo S01E01.mkv": "25a099d2c1e70ae2407dffc5477ae7cebf2e6560be48c934ad2afc3314de6429"
+    },
+    "label": "search-normal",
+    "result": {
+      "ok": true,
+      "query": "Demo Demo S01E01.mkv",
+      "results": [
+        {
+          "downloads": 4,
+          "file_id": 23,
+          "language": "zh-cn",
+          "name": "controlled.zh.srt",
+          "ratings": "",
+          "source": "opensubtitles"
+        }
+      ]
+    },
+    "source_unchanged": true,
+    "trace": [
+      {
+        "path": "/subtitles",
+        "query": {
+          "episode_number": 1,
+          "languages": "zh-cn,zh-tw,zh,zho,chi",
+          "query": "Demo Demo S01E01.mkv"
+        }
+      }
+    ]
+  },
+  {
+    "files": {
+      "Demo S01E01.mkv": "25a099d2c1e70ae2407dffc5477ae7cebf2e6560be48c934ad2afc3314de6429"
+    },
+    "label": "search-language-fallback",
+    "result": {
+      "ok": true,
+      "query": "Demo Demo S01E01.mkv",
+      "results": [
+        {
+          "downloads": 4,
+          "file_id": 23,
+          "language": "zh-cn",
+          "name": "controlled.zh.srt",
+          "ratings": "",
+          "source": "opensubtitles"
+        }
+      ]
+    },
+    "source_unchanged": true,
+    "trace": [
+      {
+        "path": "/subtitles",
+        "query": {
+          "episode_number": 1,
+          "languages": "zh-cn,zh-tw,zh,zho,chi",
+          "query": "Demo Demo S01E01.mkv"
+        }
+      },
+      {
+        "path": "/subtitles",
+        "query": {
+          "episode_number": 1,
+          "languages": "chi",
+          "query": "Demo Demo S01E01.mkv"
+        }
+      },
+      {
+        "path": "/subtitles",
+        "query": {
+          "episode_number": 1,
+          "query": "Demo Demo S01E01.mkv"
+        }
+      }
+    ]
+  },
+  {
+    "error": {
+      "message": "controlled language rejection",
+      "type": "ValueError"
+    },
+    "files": {
+      "Demo S01E01.mkv": "25a099d2c1e70ae2407dffc5477ae7cebf2e6560be48c934ad2afc3314de6429"
+    },
+    "label": "search-all-fail",
+    "source_unchanged": true,
+    "trace": [
+      {
+        "path": "/subtitles",
+        "query": {
+          "episode_number": 1,
+          "languages": "zh-cn,zh-tw,zh,zho,chi",
+          "query": "Demo Demo S01E01.mkv"
+        }
+      },
+      {
+        "path": "/subtitles",
+        "query": {
+          "episode_number": 1,
+          "languages": "chi",
+          "query": "Demo Demo S01E01.mkv"
+        }
+      },
+      {
+        "path": "/subtitles",
+        "query": {
+          "episode_number": 1,
+          "query": "Demo Demo S01E01.mkv"
+        }
+      }
+    ]
+  },
+  {
+    "files": {
+      "Demo S01E01.mkv": "25a099d2c1e70ae2407dffc5477ae7cebf2e6560be48c934ad2afc3314de6429"
+    },
+    "label": "search-malformed",
+    "result": {
+      "ok": true,
+      "query": "Demo Demo S01E01.mkv",
+      "results": [
+        {
+          "downloads": 2,
+          "file_id": 6,
+          "language": "chi",
+          "name": "zh.srt",
+          "ratings": "",
+          "source": "opensubtitles"
+        },
+        {
+          "downloads": 8,
+          "file_id": 5,
+          "language": "en",
+          "name": "OpenSubtitles",
+          "ratings": "",
+          "source": "opensubtitles"
+        }
+      ]
+    },
+    "source_unchanged": true,
+    "trace": [
+      {
+        "path": "/subtitles",
+        "query": {
+          "episode_number": 1,
+          "languages": "zh-cn,zh-tw,zh,zho,chi",
+          "query": "Demo Demo S01E01.mkv"
+        }
+      }
+    ]
+  },
+  {
+    "files": {
+      "Demo S01E01.OpenSubtitles.remote.srt": "60e0b891d3f09c1ad15aafbadac679a729cd3f00abff411ae94ff6364a7d611c",
+      "Demo S01E01.mkv": "25a099d2c1e70ae2407dffc5477ae7cebf2e6560be48c934ad2afc3314de6429"
+    },
+    "label": "download-good",
+    "result": {
+      "ok": true,
+      "query": "controlled-query",
+      "selected": {
+        "downloads": 4,
+        "file_id": 23,
+        "language": "zh-cn",
+        "name": "controlled.zh.srt",
+        "ratings": "",
+        "source": "opensubtitles"
+      },
+      "subtitle": {
+        "format": "srt",
+        "id": "<ID:Demo S01E01.OpenSubtitles.remote.srt>",
+        "language": "本地字幕",
+        "name": "Demo S01E01.OpenSubtitles.remote.srt",
+        "size": 43,
+        "source": "opensubtitles"
+      },
+      "subtitles": [
+        {
+          "id": "controlled-local"
+        }
+      ]
+    },
+    "source_unchanged": true,
+    "trace": [
+      {
+        "data": {
+          "file_id": 23
+        },
+        "path": "/download"
+      },
+      {
+        "download": "https://controlled.invalid/file"
+      }
+    ]
+  },
+  {
+    "files": {
+      "Demo S01E01.OpenSubtitles.remote.srt": "60e0b891d3f09c1ad15aafbadac679a729cd3f00abff411ae94ff6364a7d611c",
+      "Demo S01E01.mkv": "25a099d2c1e70ae2407dffc5477ae7cebf2e6560be48c934ad2afc3314de6429"
+    },
+    "label": "download-gzip",
+    "result": {
+      "ok": true,
+      "query": "controlled-query",
+      "selected": {
+        "downloads": 4,
+        "file_id": 23,
+        "language": "zh-cn",
+        "name": "controlled.zh.srt",
+        "ratings": "",
+        "source": "opensubtitles"
+      },
+      "subtitle": {
+        "format": "srt",
+        "id": "<ID:Demo S01E01.OpenSubtitles.remote.srt>",
+        "language": "本地字幕",
+        "name": "Demo S01E01.OpenSubtitles.remote.srt",
+        "size": 43,
+        "source": "opensubtitles"
+      },
+      "subtitles": [
+        {
+          "id": "controlled-local"
+        }
+      ]
+    },
+    "source_unchanged": true,
+    "trace": [
+      {
+        "data": {
+          "file_id": 23
+        },
+        "path": "/download"
+      },
+      {
+        "download": "https://controlled.invalid/file"
+      }
+    ]
+  },
+  {
+    "files": {
+      "Demo S01E01.OpenSubtitles.inside.zh.srt": "60e0b891d3f09c1ad15aafbadac679a729cd3f00abff411ae94ff6364a7d611c",
+      "Demo S01E01.mkv": "25a099d2c1e70ae2407dffc5477ae7cebf2e6560be48c934ad2afc3314de6429"
+    },
+    "label": "download-zip",
+    "result": {
+      "ok": true,
+      "query": "controlled-query",
+      "selected": {
+        "downloads": 4,
+        "file_id": 23,
+        "language": "zh-cn",
+        "name": "controlled.zh.srt",
+        "ratings": "",
+        "source": "opensubtitles"
+      },
+      "subtitle": {
+        "format": "srt",
+        "id": "<ID:Demo S01E01.OpenSubtitles.inside.zh.srt>",
+        "language": "中文",
+        "name": "Demo S01E01.OpenSubtitles.inside.zh.srt",
+        "size": 43,
+        "source": "opensubtitles"
+      },
+      "subtitles": [
+        {
+          "id": "controlled-local"
+        }
+      ]
+    },
+    "source_unchanged": true,
+    "trace": [
+      {
+        "data": {
+          "file_id": 23
+        },
+        "path": "/download"
+      },
+      {
+        "download": "https://controlled.invalid/file"
+      }
+    ]
+  },
+  {
+    "error": {
+      "message": "OpenSubtitles 没有找到这一集的中文字幕",
+      "type": "FileNotFoundError"
+    },
+    "files": {
+      "Demo S01E01.mkv": "25a099d2c1e70ae2407dffc5477ae7cebf2e6560be48c934ad2afc3314de6429"
+    },
+    "label": "download-no-results",
+    "source_unchanged": true,
+    "trace": []
+  },
+  {
+    "error": {
+      "message": "OpenSubtitles 返回了无效的下载响应",
+      "type": "ValueError"
+    },
+    "files": {
+      "Demo S01E01.mkv": "25a099d2c1e70ae2407dffc5477ae7cebf2e6560be48c934ad2afc3314de6429"
+    },
+    "label": "download-bad-ticket",
+    "source_unchanged": true,
+    "trace": [
+      {
+        "data": {
+          "file_id": 23
+        },
+        "path": "/download"
+      }
+    ]
+  },
+  {
+    "error": {
+      "message": "OpenSubtitles 没有返回字幕下载链接",
+      "type": "ValueError"
+    },
+    "files": {
+      "Demo S01E01.mkv": "25a099d2c1e70ae2407dffc5477ae7cebf2e6560be48c934ad2afc3314de6429"
+    },
+    "label": "download-no-link",
+    "source_unchanged": true,
+    "trace": [
+      {
+        "data": {
+          "file_id": 23
+        },
+        "path": "/download"
+      }
+    ]
+  },
+  {
+    "files": {
+      "Demo S01E01.mkv": "25a099d2c1e70ae2407dffc5477ae7cebf2e6560be48c934ad2afc3314de6429"
+    },
+    "label": "test-good",
+    "result": {
+      "base_url": "https://controlled.invalid/api/v1",
+      "elapsed_ms": 24,
+      "language_count": null,
+      "message": "字幕 API 可用，搜索接口正常，测试查询返回 3 条。",
+      "ok": true,
+      "test_query_results": 3
+    },
+    "source_unchanged": true,
+    "trace": [
+      {
+        "purpose": "opensubtitles"
+      },
+      {
+        "body": null,
+        "headers": [
+          [
+            "Accept",
+            "application/json"
+          ],
+          [
+            "Api-key",
+            "controlled-test-key"
+          ],
+          [
+            "User-agent",
+            "AniPlayer/0.1 (AutoBangumi status dashboard)"
+          ]
+        ],
+        "method": "GET",
+        "timeout": 8,
+        "url": "https://controlled.invalid/api/v1/subtitles?query=test"
+      }
+    ]
+  },
+  {
+    "files": {
+      "Demo S01E01.mkv": "25a099d2c1e70ae2407dffc5477ae7cebf2e6560be48c934ad2afc3314de6429"
+    },
+    "label": "test-entries-only",
+    "result": {
+      "base_url": "https://controlled.invalid/api/v1",
+      "elapsed_ms": 24,
+      "language_count": null,
+      "message": "字幕 API 可用，搜索接口正常。",
+      "ok": true,
+      "test_query_results": null
+    },
+    "source_unchanged": true,
+    "trace": [
+      {
+        "purpose": "opensubtitles"
+      },
+      {
+        "body": null,
+        "headers": [
+          [
+            "Accept",
+            "application/json"
+          ],
+          [
+            "Api-key",
+            "controlled-test-key"
+          ],
+          [
+            "User-agent",
+            "AniPlayer/0.1 (AutoBangumi status dashboard)"
+          ]
+        ],
+        "method": "GET",
+        "timeout": 8,
+        "url": "https://controlled.invalid/api/v1/subtitles?query=test"
+      }
+    ]
+  },
+  {
+    "error": {
+      "message": "OpenSubtitles 返回了无法识别的响应",
+      "type": "ValueError"
+    },
+    "files": {
+      "Demo S01E01.mkv": "25a099d2c1e70ae2407dffc5477ae7cebf2e6560be48c934ad2afc3314de6429"
+    },
+    "label": "test-unrecognized",
+    "source_unchanged": true,
+    "trace": [
+      {
+        "purpose": "opensubtitles"
+      },
+      {
+        "body": null,
+        "headers": [
+          [
+            "Accept",
+            "application/json"
+          ],
+          [
+            "Api-key",
+            "controlled-test-key"
+          ],
+          [
+            "User-agent",
+            "AniPlayer/0.1 (AutoBangumi status dashboard)"
+          ]
+        ],
+        "method": "GET",
+        "timeout": 8,
+        "url": "https://controlled.invalid/api/v1/subtitles?query=test"
+      }
+    ]
+  },
+  {
+    "error": {
+      "message": "OpenSubtitles HTTP 429",
+      "type": "ValueError"
+    },
+    "files": {
+      "Demo S01E01.mkv": "25a099d2c1e70ae2407dffc5477ae7cebf2e6560be48c934ad2afc3314de6429"
+    },
+    "label": "test-http-error",
+    "source_unchanged": true,
+    "trace": [
+      {
+        "purpose": "opensubtitles"
+      },
+      {
+        "body": null,
+        "headers": [
+          [
+            "Accept",
+            "application/json"
+          ],
+          [
+            "Api-key",
+            "controlled-test-key"
+          ],
+          [
+            "User-agent",
+            "AniPlayer/0.1 (AutoBangumi status dashboard)"
+          ]
+        ],
+        "method": "GET",
+        "timeout": 8,
+        "url": "https://controlled.invalid/api/v1/subtitles?query=test"
+      }
+    ]
+  },
+  {
+    "files": {
+      "Demo S01E01.mkv": "25a099d2c1e70ae2407dffc5477ae7cebf2e6560be48c934ad2afc3314de6429"
+    },
+    "label": "test-url-retry",
+    "result": {
+      "base_url": "https://controlled.invalid/api/v1",
+      "elapsed_ms": 24,
+      "language_count": null,
+      "message": "字幕 API 可用，搜索接口正常，测试查询返回 3 条。",
+      "ok": true,
+      "test_query_results": 3
+    },
+    "source_unchanged": true,
+    "trace": [
+      {
+        "purpose": "opensubtitles"
+      },
+      {
+        "body": null,
+        "headers": [
+          [
+            "Accept",
+            "application/json"
+          ],
+          [
+            "Api-key",
+            "controlled-test-key"
+          ],
+          [
+            "User-agent",
+            "AniPlayer/0.1 (AutoBangumi status dashboard)"
+          ]
+        ],
+        "method": "GET",
+        "timeout": 8,
+        "url": "https://controlled.invalid/api/v1/subtitles?query=test"
+      },
+      {
+        "purpose": "opensubtitles"
+      },
+      {
+        "body": null,
+        "headers": [
+          [
+            "Accept",
+            "application/json"
+          ],
+          [
+            "Api-key",
+            "controlled-test-key"
+          ],
+          [
+            "User-agent",
+            "AniPlayer/0.1 (AutoBangumi status dashboard)"
+          ]
+        ],
+        "method": "GET",
+        "timeout": 25,
+        "url": "https://controlled.invalid/api/v1/subtitles?query=test"
+      }
+    ]
+  },
+  {
+    "error": {
+      "message": "OpenSubtitles API Key has been marked for clearing",
+      "type": "ValueError"
+    },
+    "files": {
+      "Demo S01E01.mkv": "25a099d2c1e70ae2407dffc5477ae7cebf2e6560be48c934ad2afc3314de6429"
+    },
+    "label": "test-clear",
+    "source_unchanged": true,
+    "trace": []
+  },
+  {
+    "error": {
+      "message": "OpenSubtitles API Key is empty",
+      "type": "ValueError"
+    },
+    "files": {
+      "Demo S01E01.mkv": "25a099d2c1e70ae2407dffc5477ae7cebf2e6560be48c934ad2afc3314de6429"
+    },
+    "label": "test-empty",
+    "source_unchanged": true,
+    "trace": []
+  },
+  {
+    "error": {
+      "message": "OpenSubtitles API key is too long",
+      "type": "ValueError"
+    },
+    "files": {
+      "Demo S01E01.mkv": "25a099d2c1e70ae2407dffc5477ae7cebf2e6560be48c934ad2afc3314de6429"
+    },
+    "label": "test-long-key",
+    "source_unchanged": true,
+    "trace": []
+  }
+]

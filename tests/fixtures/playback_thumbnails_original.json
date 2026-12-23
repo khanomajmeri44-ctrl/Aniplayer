@@ -1,0 +1,1190 @@
+{
+  "both-failed": {
+    "body": "7b2264657461696c223a22e69a82e697b6e697a0e6b395e7949fe68890e589a7e99b86e5b081e99da2227d",
+    "cache_files": {},
+    "headers": {
+      "cache-control": "no-store",
+      "content-type": "application/json"
+    },
+    "legacy_key_input": "$ROOT/video.mkv:16:1000000000000",
+    "status": 503,
+    "trace": [
+      [
+        "video",
+        7,
+        11.5,
+        2
+      ],
+      [
+        "trusted",
+        "$ROOT/video.mkv"
+      ],
+      [
+        "readable",
+        "$ROOT/video.mkv"
+      ],
+      [
+        "process",
+        [
+          "controlled-ffmpeg",
+          "-v",
+          "error",
+          "-i",
+          "$ROOT/video.mkv",
+          "-vf",
+          "select=eq(n\\,47),scale=640:-2",
+          "-frames:v",
+          "1",
+          "-q:v",
+          "3",
+          "-y",
+          "$ROOT/static/episode-thumbnails/.$LEGACY_DIGEST.$PID.captured-token.tmp.jpg"
+        ],
+        {
+          "check": false,
+          "stderr": -1,
+          "stdout": -3,
+          "timeout": 45
+        }
+      ],
+      [
+        "process",
+        [
+          "controlled-ffmpeg",
+          "-v",
+          "error",
+          "-ss",
+          "2",
+          "-i",
+          "$ROOT/video.mkv",
+          "-frames:v",
+          "1",
+          "-vf",
+          "scale=640:-2",
+          "-q:v",
+          "3",
+          "-y",
+          "$ROOT/static/episode-thumbnails/.$LEGACY_DIGEST.$PID.captured-token.tmp.jpg"
+        ],
+        {
+          "check": false,
+          "stderr": -1,
+          "stdout": -3,
+          "timeout": 45
+        }
+      ]
+    ]
+  },
+  "both-oserror": {
+    "body": "7b2264657461696c223a22e69a82e697b6e697a0e6b395e7949fe68890e589a7e99b86e5b081e99da2227d",
+    "cache_files": {},
+    "headers": {
+      "cache-control": "no-store",
+      "content-type": "application/json"
+    },
+    "legacy_key_input": "$ROOT/video.mkv:16:1000000000000",
+    "status": 503,
+    "trace": [
+      [
+        "video",
+        7,
+        11.5,
+        2
+      ],
+      [
+        "trusted",
+        "$ROOT/video.mkv"
+      ],
+      [
+        "readable",
+        "$ROOT/video.mkv"
+      ],
+      [
+        "process",
+        [
+          "controlled-ffmpeg",
+          "-v",
+          "error",
+          "-i",
+          "$ROOT/video.mkv",
+          "-vf",
+          "select=eq(n\\,47),scale=640:-2",
+          "-frames:v",
+          "1",
+          "-q:v",
+          "3",
+          "-y",
+          "$ROOT/static/episode-thumbnails/.$LEGACY_DIGEST.$PID.captured-token.tmp.jpg"
+        ],
+        {
+          "check": false,
+          "stderr": -1,
+          "stdout": -3,
+          "timeout": 45
+        }
+      ],
+      [
+        "process",
+        [
+          "controlled-ffmpeg",
+          "-v",
+          "error",
+          "-ss",
+          "2",
+          "-i",
+          "$ROOT/video.mkv",
+          "-frames:v",
+          "1",
+          "-vf",
+          "scale=640:-2",
+          "-q:v",
+          "3",
+          "-y",
+          "$ROOT/static/episode-thumbnails/.$LEGACY_DIGEST.$PID.captured-token.tmp.jpg"
+        ],
+        {
+          "check": false,
+          "stderr": -1,
+          "stdout": -3,
+          "timeout": 45
+        }
+      ]
+    ]
+  },
+  "both-timeout": {
+    "body": "7b2264657461696c223a22e69a82e697b6e697a0e6b395e7949fe68890e589a7e99b86e5b081e99da2227d",
+    "cache_files": {},
+    "headers": {
+      "cache-control": "no-store",
+      "content-type": "application/json"
+    },
+    "legacy_key_input": "$ROOT/video.mkv:16:1000000000000",
+    "status": 503,
+    "trace": [
+      [
+        "video",
+        7,
+        11.5,
+        2
+      ],
+      [
+        "trusted",
+        "$ROOT/video.mkv"
+      ],
+      [
+        "readable",
+        "$ROOT/video.mkv"
+      ],
+      [
+        "process",
+        [
+          "controlled-ffmpeg",
+          "-v",
+          "error",
+          "-i",
+          "$ROOT/video.mkv",
+          "-vf",
+          "select=eq(n\\,47),scale=640:-2",
+          "-frames:v",
+          "1",
+          "-q:v",
+          "3",
+          "-y",
+          "$ROOT/static/episode-thumbnails/.$LEGACY_DIGEST.$PID.captured-token.tmp.jpg"
+        ],
+        {
+          "check": false,
+          "stderr": -1,
+          "stdout": -3,
+          "timeout": 45
+        }
+      ],
+      [
+        "process",
+        [
+          "controlled-ffmpeg",
+          "-v",
+          "error",
+          "-ss",
+          "2",
+          "-i",
+          "$ROOT/video.mkv",
+          "-frames:v",
+          "1",
+          "-vf",
+          "scale=640:-2",
+          "-q:v",
+          "3",
+          "-y",
+          "$ROOT/static/episode-thumbnails/.$LEGACY_DIGEST.$PID.captured-token.tmp.jpg"
+        ],
+        {
+          "check": false,
+          "stderr": -1,
+          "stdout": -3,
+          "timeout": 45
+        }
+      ]
+    ]
+  },
+  "cold-123": {
+    "body": "67656e6572617465642d6a706567",
+    "cache_files": {
+      "$LEGACY_DIGEST.jpg": "67656e6572617465642d6a706567"
+    },
+    "headers": {
+      "cache-control": "private, no-cache",
+      "content-type": "image/jpeg"
+    },
+    "legacy_key_input": "$ROOT/video.mkv:16:1000000000000",
+    "status": 200,
+    "trace": [
+      [
+        "video",
+        7,
+        11.5,
+        2
+      ],
+      [
+        "trusted",
+        "$ROOT/video.mkv"
+      ],
+      [
+        "readable",
+        "$ROOT/video.mkv"
+      ],
+      [
+        "process",
+        [
+          "controlled-ffmpeg",
+          "-v",
+          "error",
+          "-i",
+          "$ROOT/video.mkv",
+          "-vf",
+          "select=eq(n\\,47),scale=640:-2",
+          "-frames:v",
+          "1",
+          "-q:v",
+          "3",
+          "-y",
+          "$ROOT/static/episode-thumbnails/.$LEGACY_DIGEST.$PID.captured-token.tmp.jpg"
+        ],
+        {
+          "check": false,
+          "stderr": -1,
+          "stdout": -3,
+          "timeout": 45
+        }
+      ]
+    ]
+  },
+  "cold-160": {
+    "body": "67656e6572617465642d6a706567",
+    "cache_files": {
+      "$LEGACY_DIGEST.w160.jpg": "67656e6572617465642d6a706567"
+    },
+    "headers": {
+      "cache-control": "private, no-cache",
+      "content-type": "image/jpeg"
+    },
+    "legacy_key_input": "$ROOT/video.mkv:16:1000000000000",
+    "status": 200,
+    "trace": [
+      [
+        "video",
+        7,
+        11.5,
+        2
+      ],
+      [
+        "trusted",
+        "$ROOT/video.mkv"
+      ],
+      [
+        "readable",
+        "$ROOT/video.mkv"
+      ],
+      [
+        "process",
+        [
+          "controlled-ffmpeg",
+          "-v",
+          "error",
+          "-i",
+          "$ROOT/video.mkv",
+          "-vf",
+          "select=eq(n\\,47),scale=160:-2",
+          "-frames:v",
+          "1",
+          "-q:v",
+          "3",
+          "-y",
+          "$ROOT/static/episode-thumbnails/.$LEGACY_DIGEST.$PID.captured-token.tmp.jpg"
+        ],
+        {
+          "check": false,
+          "stderr": -1,
+          "stdout": -3,
+          "timeout": 45
+        }
+      ]
+    ]
+  },
+  "cold-288": {
+    "body": "67656e6572617465642d6a706567",
+    "cache_files": {
+      "$LEGACY_DIGEST.w288.jpg": "67656e6572617465642d6a706567"
+    },
+    "headers": {
+      "cache-control": "private, no-cache",
+      "content-type": "image/jpeg"
+    },
+    "legacy_key_input": "$ROOT/video.mkv:16:1000000000000",
+    "status": 200,
+    "trace": [
+      [
+        "video",
+        7,
+        11.5,
+        2
+      ],
+      [
+        "trusted",
+        "$ROOT/video.mkv"
+      ],
+      [
+        "readable",
+        "$ROOT/video.mkv"
+      ],
+      [
+        "process",
+        [
+          "controlled-ffmpeg",
+          "-v",
+          "error",
+          "-i",
+          "$ROOT/video.mkv",
+          "-vf",
+          "select=eq(n\\,47),scale=288:-2",
+          "-frames:v",
+          "1",
+          "-q:v",
+          "3",
+          "-y",
+          "$ROOT/static/episode-thumbnails/.$LEGACY_DIGEST.$PID.captured-token.tmp.jpg"
+        ],
+        {
+          "check": false,
+          "stderr": -1,
+          "stdout": -3,
+          "timeout": 45
+        }
+      ]
+    ]
+  },
+  "cold-480": {
+    "body": "67656e6572617465642d6a706567",
+    "cache_files": {
+      "$LEGACY_DIGEST.w480.jpg": "67656e6572617465642d6a706567"
+    },
+    "headers": {
+      "cache-control": "private, no-cache",
+      "content-type": "image/jpeg"
+    },
+    "legacy_key_input": "$ROOT/video.mkv:16:1000000000000",
+    "status": 200,
+    "trace": [
+      [
+        "video",
+        7,
+        11.5,
+        2
+      ],
+      [
+        "trusted",
+        "$ROOT/video.mkv"
+      ],
+      [
+        "readable",
+        "$ROOT/video.mkv"
+      ],
+      [
+        "process",
+        [
+          "controlled-ffmpeg",
+          "-v",
+          "error",
+          "-i",
+          "$ROOT/video.mkv",
+          "-vf",
+          "select=eq(n\\,47),scale=480:-2",
+          "-frames:v",
+          "1",
+          "-q:v",
+          "3",
+          "-y",
+          "$ROOT/static/episode-thumbnails/.$LEGACY_DIGEST.$PID.captured-token.tmp.jpg"
+        ],
+        {
+          "check": false,
+          "stderr": -1,
+          "stdout": -3,
+          "timeout": 45
+        }
+      ]
+    ]
+  },
+  "cold-640": {
+    "body": "67656e6572617465642d6a706567",
+    "cache_files": {
+      "$LEGACY_DIGEST.jpg": "67656e6572617465642d6a706567"
+    },
+    "headers": {
+      "cache-control": "private, no-cache",
+      "content-type": "image/jpeg"
+    },
+    "legacy_key_input": "$ROOT/video.mkv:16:1000000000000",
+    "status": 200,
+    "trace": [
+      [
+        "video",
+        7,
+        11.5,
+        2
+      ],
+      [
+        "trusted",
+        "$ROOT/video.mkv"
+      ],
+      [
+        "readable",
+        "$ROOT/video.mkv"
+      ],
+      [
+        "process",
+        [
+          "controlled-ffmpeg",
+          "-v",
+          "error",
+          "-i",
+          "$ROOT/video.mkv",
+          "-vf",
+          "select=eq(n\\,47),scale=640:-2",
+          "-frames:v",
+          "1",
+          "-q:v",
+          "3",
+          "-y",
+          "$ROOT/static/episode-thumbnails/.$LEGACY_DIGEST.$PID.captured-token.tmp.jpg"
+        ],
+        {
+          "check": false,
+          "stderr": -1,
+          "stdout": -3,
+          "timeout": 45
+        }
+      ]
+    ]
+  },
+  "denied": {
+    "body": "7b2264657461696c223a2261757468656e7469636174696f6e207265717569726564227d",
+    "cache_files": {},
+    "headers": {
+      "cache-control": "no-store",
+      "content-type": "application/json"
+    },
+    "legacy_key_input": "$ROOT/video.mkv:16:1000000000000",
+    "status": 401,
+    "trace": []
+  },
+  "first-failed": {
+    "body": "67656e6572617465642d6a706567",
+    "cache_files": {
+      "$LEGACY_DIGEST.jpg": "67656e6572617465642d6a706567"
+    },
+    "headers": {
+      "cache-control": "private, no-cache",
+      "content-type": "image/jpeg"
+    },
+    "legacy_key_input": "$ROOT/video.mkv:16:1000000000000",
+    "status": 200,
+    "trace": [
+      [
+        "video",
+        7,
+        11.5,
+        2
+      ],
+      [
+        "trusted",
+        "$ROOT/video.mkv"
+      ],
+      [
+        "readable",
+        "$ROOT/video.mkv"
+      ],
+      [
+        "process",
+        [
+          "controlled-ffmpeg",
+          "-v",
+          "error",
+          "-i",
+          "$ROOT/video.mkv",
+          "-vf",
+          "select=eq(n\\,47),scale=640:-2",
+          "-frames:v",
+          "1",
+          "-q:v",
+          "3",
+          "-y",
+          "$ROOT/static/episode-thumbnails/.$LEGACY_DIGEST.$PID.captured-token.tmp.jpg"
+        ],
+        {
+          "check": false,
+          "stderr": -1,
+          "stdout": -3,
+          "timeout": 45
+        }
+      ],
+      [
+        "process",
+        [
+          "controlled-ffmpeg",
+          "-v",
+          "error",
+          "-ss",
+          "2",
+          "-i",
+          "$ROOT/video.mkv",
+          "-frames:v",
+          "1",
+          "-vf",
+          "scale=640:-2",
+          "-q:v",
+          "3",
+          "-y",
+          "$ROOT/static/episode-thumbnails/.$LEGACY_DIGEST.$PID.captured-token.tmp.jpg"
+        ],
+        {
+          "check": false,
+          "stderr": -1,
+          "stdout": -3,
+          "timeout": 45
+        }
+      ]
+    ]
+  },
+  "first-timeout": {
+    "body": "67656e6572617465642d6a706567",
+    "cache_files": {
+      "$LEGACY_DIGEST.jpg": "67656e6572617465642d6a706567"
+    },
+    "headers": {
+      "cache-control": "private, no-cache",
+      "content-type": "image/jpeg"
+    },
+    "legacy_key_input": "$ROOT/video.mkv:16:1000000000000",
+    "status": 200,
+    "trace": [
+      [
+        "video",
+        7,
+        11.5,
+        2
+      ],
+      [
+        "trusted",
+        "$ROOT/video.mkv"
+      ],
+      [
+        "readable",
+        "$ROOT/video.mkv"
+      ],
+      [
+        "process",
+        [
+          "controlled-ffmpeg",
+          "-v",
+          "error",
+          "-i",
+          "$ROOT/video.mkv",
+          "-vf",
+          "select=eq(n\\,47),scale=640:-2",
+          "-frames:v",
+          "1",
+          "-q:v",
+          "3",
+          "-y",
+          "$ROOT/static/episode-thumbnails/.$LEGACY_DIGEST.$PID.captured-token.tmp.jpg"
+        ],
+        {
+          "check": false,
+          "stderr": -1,
+          "stdout": -3,
+          "timeout": 45
+        }
+      ],
+      [
+        "process",
+        [
+          "controlled-ffmpeg",
+          "-v",
+          "error",
+          "-ss",
+          "2",
+          "-i",
+          "$ROOT/video.mkv",
+          "-frames:v",
+          "1",
+          "-vf",
+          "scale=640:-2",
+          "-q:v",
+          "3",
+          "-y",
+          "$ROOT/static/episode-thumbnails/.$LEGACY_DIGEST.$PID.captured-token.tmp.jpg"
+        ],
+        {
+          "check": false,
+          "stderr": -1,
+          "stdout": -3,
+          "timeout": 45
+        }
+      ]
+    ]
+  },
+  "missing": {
+    "body": "7b2264657461696c223a22e8a786e9a291e69687e4bbb6e4b88de5ad98e59ca8227d",
+    "cache_files": {},
+    "headers": {
+      "cache-control": "no-store",
+      "content-type": "application/json"
+    },
+    "legacy_key_input": "$ROOT/video.mkv:16:1000000000000",
+    "status": 404,
+    "trace": [
+      [
+        "video",
+        7,
+        11.5,
+        2
+      ]
+    ]
+  },
+  "queue-full": {
+    "body": "7b2264657461696c223a22e5b081e99da2e7949fe68890e68e92e9989fe4b8adefbc8ce8afb7e7a88de5908ee9878de8af95227d",
+    "cache_files": {},
+    "headers": {
+      "cache-control": "no-store",
+      "content-type": "application/json"
+    },
+    "legacy_key_input": "$ROOT/video.mkv:16:1000000000000",
+    "status": 503,
+    "trace": [
+      [
+        "video",
+        7,
+        11.5,
+        2
+      ],
+      [
+        "trusted",
+        "$ROOT/video.mkv"
+      ],
+      [
+        "readable",
+        "$ROOT/video.mkv"
+      ]
+    ]
+  },
+  "read-busy": {
+    "body": "7b2264657461696c223a22e5aa92e4bd93e6ada3e59ca8e58786e5a487efbc8ce8afb7e7a88de5908ee9878de8af95227d",
+    "cache_files": {},
+    "headers": {
+      "cache-control": "no-store",
+      "content-type": "application/json"
+    },
+    "legacy_key_input": "$ROOT/video.mkv:16:1000000000000",
+    "status": 503,
+    "trace": [
+      [
+        "video",
+        7,
+        11.5,
+        2
+      ],
+      [
+        "trusted",
+        "$ROOT/video.mkv"
+      ],
+      [
+        "readable",
+        "$ROOT/video.mkv"
+      ]
+    ]
+  },
+  "read-hang": {
+    "body": "7b2264657461696c223a22e5aa92e4bd93e69687e4bbb6e69a82e697b6e697a0e6b395e8afbbe58f96efbc88e5ad98e582a8e697a0e5938de5ba94efbc89efbc8ce8afb7e7a88de5908ee9878de8af95227d",
+    "cache_files": {},
+    "headers": {
+      "cache-control": "no-store",
+      "content-type": "application/json"
+    },
+    "legacy_key_input": "$ROOT/video.mkv:16:1000000000000",
+    "status": 503,
+    "trace": [
+      [
+        "video",
+        7,
+        11.5,
+        2
+      ],
+      [
+        "trusted",
+        "$ROOT/video.mkv"
+      ],
+      [
+        "readable",
+        "$ROOT/video.mkv"
+      ]
+    ]
+  },
+  "scale-160": {
+    "body": "67656e6572617465642d6a706567",
+    "cache_files": {
+      "$LEGACY_DIGEST.jpg": "686973746f726963616c2d6d6173746572",
+      "$LEGACY_DIGEST.w160.jpg": "67656e6572617465642d6a706567"
+    },
+    "headers": {
+      "cache-control": "private, no-cache",
+      "content-type": "image/jpeg"
+    },
+    "legacy_key_input": "$ROOT/video.mkv:16:1000000000000",
+    "status": 200,
+    "trace": [
+      [
+        "video",
+        7,
+        11.5,
+        2
+      ],
+      [
+        "trusted",
+        "$ROOT/video.mkv"
+      ],
+      [
+        "readable",
+        "$ROOT/video.mkv"
+      ],
+      [
+        "process",
+        [
+          "controlled-ffmpeg",
+          "-v",
+          "error",
+          "-i",
+          "$ROOT/static/episode-thumbnails/$LEGACY_DIGEST.jpg",
+          "-vf",
+          "scale=160:-2",
+          "-q:v",
+          "5",
+          "-y",
+          "$ROOT/static/episode-thumbnails/.$LEGACY_DIGEST.$PID.captured-token.w160.tmp.jpg"
+        ],
+        {
+          "check": false,
+          "stderr": -1,
+          "stdout": -3,
+          "timeout": 15
+        }
+      ]
+    ]
+  },
+  "scale-288": {
+    "body": "67656e6572617465642d6a706567",
+    "cache_files": {
+      "$LEGACY_DIGEST.jpg": "686973746f726963616c2d6d6173746572",
+      "$LEGACY_DIGEST.w288.jpg": "67656e6572617465642d6a706567"
+    },
+    "headers": {
+      "cache-control": "private, no-cache",
+      "content-type": "image/jpeg"
+    },
+    "legacy_key_input": "$ROOT/video.mkv:16:1000000000000",
+    "status": 200,
+    "trace": [
+      [
+        "video",
+        7,
+        11.5,
+        2
+      ],
+      [
+        "trusted",
+        "$ROOT/video.mkv"
+      ],
+      [
+        "readable",
+        "$ROOT/video.mkv"
+      ],
+      [
+        "process",
+        [
+          "controlled-ffmpeg",
+          "-v",
+          "error",
+          "-i",
+          "$ROOT/static/episode-thumbnails/$LEGACY_DIGEST.jpg",
+          "-vf",
+          "scale=288:-2",
+          "-q:v",
+          "5",
+          "-y",
+          "$ROOT/static/episode-thumbnails/.$LEGACY_DIGEST.$PID.captured-token.w288.tmp.jpg"
+        ],
+        {
+          "check": false,
+          "stderr": -1,
+          "stdout": -3,
+          "timeout": 15
+        }
+      ]
+    ]
+  },
+  "scale-480": {
+    "body": "67656e6572617465642d6a706567",
+    "cache_files": {
+      "$LEGACY_DIGEST.jpg": "686973746f726963616c2d6d6173746572",
+      "$LEGACY_DIGEST.w480.jpg": "67656e6572617465642d6a706567"
+    },
+    "headers": {
+      "cache-control": "private, no-cache",
+      "content-type": "image/jpeg"
+    },
+    "legacy_key_input": "$ROOT/video.mkv:16:1000000000000",
+    "status": 200,
+    "trace": [
+      [
+        "video",
+        7,
+        11.5,
+        2
+      ],
+      [
+        "trusted",
+        "$ROOT/video.mkv"
+      ],
+      [
+        "readable",
+        "$ROOT/video.mkv"
+      ],
+      [
+        "process",
+        [
+          "controlled-ffmpeg",
+          "-v",
+          "error",
+          "-i",
+          "$ROOT/static/episode-thumbnails/$LEGACY_DIGEST.jpg",
+          "-vf",
+          "scale=480:-2",
+          "-q:v",
+          "5",
+          "-y",
+          "$ROOT/static/episode-thumbnails/.$LEGACY_DIGEST.$PID.captured-token.w480.tmp.jpg"
+        ],
+        {
+          "check": false,
+          "stderr": -1,
+          "stdout": -3,
+          "timeout": 15
+        }
+      ]
+    ]
+  },
+  "scale-failed": {
+    "body": "67656e6572617465642d6a706567",
+    "cache_files": {
+      "$LEGACY_DIGEST.jpg": "686973746f726963616c2d6d6173746572",
+      "$LEGACY_DIGEST.w288.jpg": "67656e6572617465642d6a706567"
+    },
+    "headers": {
+      "cache-control": "private, no-cache",
+      "content-type": "image/jpeg"
+    },
+    "legacy_key_input": "$ROOT/video.mkv:16:1000000000000",
+    "status": 200,
+    "trace": [
+      [
+        "video",
+        7,
+        11.5,
+        2
+      ],
+      [
+        "trusted",
+        "$ROOT/video.mkv"
+      ],
+      [
+        "readable",
+        "$ROOT/video.mkv"
+      ],
+      [
+        "process",
+        [
+          "controlled-ffmpeg",
+          "-v",
+          "error",
+          "-i",
+          "$ROOT/static/episode-thumbnails/$LEGACY_DIGEST.jpg",
+          "-vf",
+          "scale=288:-2",
+          "-q:v",
+          "5",
+          "-y",
+          "$ROOT/static/episode-thumbnails/.$LEGACY_DIGEST.$PID.captured-token.w288.tmp.jpg"
+        ],
+        {
+          "check": false,
+          "stderr": -1,
+          "stdout": -3,
+          "timeout": 15
+        }
+      ],
+      [
+        "process",
+        [
+          "controlled-ffmpeg",
+          "-v",
+          "error",
+          "-i",
+          "$ROOT/video.mkv",
+          "-vf",
+          "select=eq(n\\,47),scale=288:-2",
+          "-frames:v",
+          "1",
+          "-q:v",
+          "3",
+          "-y",
+          "$ROOT/static/episode-thumbnails/.$LEGACY_DIGEST.$PID.captured-token.tmp.jpg"
+        ],
+        {
+          "check": false,
+          "stderr": -1,
+          "stdout": -3,
+          "timeout": 45
+        }
+      ]
+    ]
+  },
+  "scale-timeout": {
+    "body": "67656e6572617465642d6a706567",
+    "cache_files": {
+      "$LEGACY_DIGEST.jpg": "686973746f726963616c2d6d6173746572",
+      "$LEGACY_DIGEST.w288.jpg": "67656e6572617465642d6a706567"
+    },
+    "headers": {
+      "cache-control": "private, no-cache",
+      "content-type": "image/jpeg"
+    },
+    "legacy_key_input": "$ROOT/video.mkv:16:1000000000000",
+    "status": 200,
+    "trace": [
+      [
+        "video",
+        7,
+        11.5,
+        2
+      ],
+      [
+        "trusted",
+        "$ROOT/video.mkv"
+      ],
+      [
+        "readable",
+        "$ROOT/video.mkv"
+      ],
+      [
+        "process",
+        [
+          "controlled-ffmpeg",
+          "-v",
+          "error",
+          "-i",
+          "$ROOT/static/episode-thumbnails/$LEGACY_DIGEST.jpg",
+          "-vf",
+          "scale=288:-2",
+          "-q:v",
+          "5",
+          "-y",
+          "$ROOT/static/episode-thumbnails/.$LEGACY_DIGEST.$PID.captured-token.w288.tmp.jpg"
+        ],
+        {
+          "check": false,
+          "stderr": -1,
+          "stdout": -3,
+          "timeout": 15
+        }
+      ],
+      [
+        "process",
+        [
+          "controlled-ffmpeg",
+          "-v",
+          "error",
+          "-i",
+          "$ROOT/video.mkv",
+          "-vf",
+          "select=eq(n\\,47),scale=288:-2",
+          "-frames:v",
+          "1",
+          "-q:v",
+          "3",
+          "-y",
+          "$ROOT/static/episode-thumbnails/.$LEGACY_DIGEST.$PID.captured-token.tmp.jpg"
+        ],
+        {
+          "check": false,
+          "stderr": -1,
+          "stdout": -3,
+          "timeout": 45
+        }
+      ]
+    ]
+  },
+  "untrusted": {
+    "body": "7b2264657461696c223a22e8a786e9a291e69687e4bbb6e4b88de5ad98e59ca8227d",
+    "cache_files": {},
+    "headers": {
+      "cache-control": "no-store",
+      "content-type": "application/json"
+    },
+    "legacy_key_input": "$ROOT/video.mkv:16:1000000000000",
+    "status": 404,
+    "trace": [
+      [
+        "video",
+        7,
+        11.5,
+        2
+      ],
+      [
+        "trusted",
+        "$ROOT/video.mkv"
+      ]
+    ]
+  },
+  "warm-160": {
+    "body": "686973746f726963616c2d6a706567",
+    "cache_files": {
+      "$LEGACY_DIGEST.w160.jpg": "686973746f726963616c2d6a706567"
+    },
+    "headers": {
+      "cache-control": "private, no-cache",
+      "content-type": "image/jpeg"
+    },
+    "legacy_key_input": "$ROOT/video.mkv:16:1000000000000",
+    "status": 200,
+    "trace": [
+      [
+        "video",
+        7,
+        11.5,
+        2
+      ],
+      [
+        "trusted",
+        "$ROOT/video.mkv"
+      ],
+      [
+        "readable",
+        "$ROOT/video.mkv"
+      ]
+    ]
+  },
+  "warm-288": {
+    "body": "686973746f726963616c2d6a706567",
+    "cache_files": {
+      "$LEGACY_DIGEST.w288.jpg": "686973746f726963616c2d6a706567"
+    },
+    "headers": {
+      "cache-control": "private, no-cache",
+      "content-type": "image/jpeg"
+    },
+    "legacy_key_input": "$ROOT/video.mkv:16:1000000000000",
+    "status": 200,
+    "trace": [
+      [
+        "video",
+        7,
+        11.5,
+        2
+      ],
+      [
+        "trusted",
+        "$ROOT/video.mkv"
+      ],
+      [
+        "readable",
+        "$ROOT/video.mkv"
+      ]
+    ]
+  },
+  "warm-480": {
+    "body": "686973746f726963616c2d6a706567",
+    "cache_files": {
+      "$LEGACY_DIGEST.w480.jpg": "686973746f726963616c2d6a706567"
+    },
+    "headers": {
+      "cache-control": "private, no-cache",
+      "content-type": "image/jpeg"
+    },
+    "legacy_key_input": "$ROOT/video.mkv:16:1000000000000",
+    "status": 200,
+    "trace": [
+      [
+        "video",
+        7,
+        11.5,
+        2
+      ],
+      [
+        "trusted",
+        "$ROOT/video.mkv"
+      ],
+      [
+        "readable",
+        "$ROOT/video.mkv"
+      ]
+    ]
+  },
+  "warm-640": {
+    "body": "686973746f726963616c2d6a706567",
+    "cache_files": {
+      "$LEGACY_DIGEST.jpg": "686973746f726963616c2d6a706567"
+    },
+    "headers": {
+      "cache-control": "private, no-cache",
+      "content-type": "image/jpeg"
+    },
+    "legacy_key_input": "$ROOT/video.mkv:16:1000000000000",
+    "status": 200,
+    "trace": [
+      [
+        "video",
+        7,
+        11.5,
+        2
+      ],
+      [
+        "trusted",
+        "$ROOT/video.mkv"
+      ],
+      [
+        "readable",
+        "$ROOT/video.mkv"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,594 @@
+{
+  "adopt-newer-store": {
+    "value": {
+      "cache_age_seconds": 5,
+      "items": [
+        {
+          "id": 20,
+          "title": "new persisted"
+        }
+      ],
+      "last_refresh_error": null,
+      "next_refresh_in_seconds": 55,
+      "refresh_interval_seconds": 60,
+      "refresh_started_at": null,
+      "refreshing": false,
+      "smart_follow_waiting": [
+        {
+          "fixture-waiting": true
+        }
+      ]
+    }
+  },
+  "adopt-no-store-write": {
+    "value": []
+  },
+  "adopt-without-refresh": {
+    "value": []
+  },
+  "build-failure-retains-previous-snapshot": {
+    "value": {
+      "calls": [
+        [
+          "process",
+          2
+        ],
+        [
+          "build",
+          false
+        ]
+      ],
+      "error": "ValueError: fixture build failed",
+      "latest": {
+        "fixture-extension": true,
+        "items": [
+          {
+            "id": 19,
+            "title": "fixture"
+          }
+        ],
+        "ok": true,
+        "smart_follow_result": {
+          "checked": 1
+        },
+        "smart_follow_waiting": [
+          {
+            "fixture-waiting": true
+          }
+        ]
+      },
+      "refreshing": false,
+      "timestamp": 200.0,
+      "writes": [
+        [
+          {
+            "fixture-extension": true,
+            "items": [
+              {
+                "id": 19,
+                "title": "fixture"
+              }
+            ],
+            "ok": true,
+            "smart_follow_result": {
+              "checked": 1
+            },
+            "smart_follow_waiting": [
+              {
+                "fixture-waiting": true
+              }
+            ]
+          },
+          200.0
+        ],
+        [
+          {
+            "fixture-extension": true,
+            "items": [
+              {
+                "id": 19,
+                "title": "fixture"
+              }
+            ],
+            "ok": true,
+            "smart_follow_result": {
+              "checked": 1
+            },
+            "smart_follow_waiting": [
+              {
+                "fixture-waiting": true
+              }
+            ]
+          },
+          200.0
+        ]
+      ]
+    }
+  },
+  "empty-snapshot": {
+    "value": {
+      "cache_age_seconds": null,
+      "errors": [],
+      "generated_at": null,
+      "items": [],
+      "last_refresh_error": null,
+      "next_refresh_in_seconds": null,
+      "ok": false,
+      "qb_health": {},
+      "refresh_interval_seconds": 60,
+      "refresh_started_at": null,
+      "refreshing": false,
+      "settings": {
+        "fixture-setting": true
+      },
+      "smart_follow_waiting": [
+        {
+          "fixture-waiting": true
+        }
+      ],
+      "totals": {
+        "downloading": 0,
+        "items": 0,
+        "missing": 0,
+        "ok": 0,
+        "partial": 0,
+        "qb_total": 0,
+        "unknown": 0
+      },
+      "version": "0.1.1"
+    }
+  },
+  "empty-starts-refresh": {
+    "value": [
+      false
+    ]
+  },
+  "explicit-force-refresh": {
+    "value": {
+      "cache_age_seconds": 5,
+      "items": [
+        {
+          "id": 20,
+          "title": "new persisted"
+        }
+      ],
+      "last_refresh_error": null,
+      "next_refresh_in_seconds": 55,
+      "refresh_interval_seconds": 60,
+      "refresh_started_at": null,
+      "refreshing": false,
+      "smart_follow_waiting": [
+        {
+          "fixture-waiting": true
+        }
+      ]
+    }
+  },
+  "explicit-refresh-now": {
+    "value": {
+      "cache_age_seconds": 5,
+      "items": [
+        {
+          "id": 20,
+          "title": "new persisted"
+        }
+      ],
+      "last_refresh_error": null,
+      "next_refresh_in_seconds": 55,
+      "refresh_interval_seconds": 60,
+      "refresh_started_at": null,
+      "refreshing": false,
+      "smart_follow_waiting": [
+        {
+          "fixture-waiting": true
+        }
+      ]
+    }
+  },
+  "explicit-start-flags": {
+    "value": [
+      false,
+      true
+    ]
+  },
+  "fresh-no-start": {
+    "value": []
+  },
+  "fresh-read": {
+    "value": {
+      "cache_age_seconds": 10,
+      "items": [
+        {
+          "id": 19,
+          "nested": {
+            "preserve": true
+          },
+          "title": "fixture"
+        }
+      ],
+      "last_refresh_error": null,
+      "next_refresh_in_seconds": 50,
+      "refresh_interval_seconds": 60,
+      "refresh_started_at": null,
+      "refreshing": false,
+      "smart_follow_waiting": [
+        {
+          "fixture-waiting": true
+        }
+      ]
+    }
+  },
+  "hundred-fresh-reads-zero-write": {
+    "value": 0
+  },
+  "lookup-int-string-id": {
+    "value": {
+      "id": 19,
+      "nested": {
+        "preserve": true
+      },
+      "title": "fixture"
+    }
+  },
+  "lookup-missing": {
+    "value": null
+  },
+  "missing-store-keeps-timestamp": {
+    "value": 195.0
+  },
+  "missing-store-not-adopted": {
+    "value": false
+  },
+  "notification-failure-does-not-fail-refresh": {
+    "value": {
+      "calls": [
+        [
+          "process",
+          2
+        ],
+        [
+          "build",
+          false
+        ],
+        [
+          "notify",
+          {
+            "fixture-extension": true,
+            "items": [
+              {
+                "id": 19,
+                "title": "fixture"
+              }
+            ],
+            "ok": true,
+            "smart_follow_result": {
+              "checked": 1
+            },
+            "smart_follow_waiting": [
+              {
+                "fixture-waiting": true
+              }
+            ]
+          }
+        ]
+      ],
+      "error": null,
+      "latest": {
+        "fixture-extension": true,
+        "items": [
+          {
+            "id": 19,
+            "title": "fixture"
+          }
+        ],
+        "ok": true,
+        "smart_follow_result": {
+          "checked": 1
+        },
+        "smart_follow_waiting": [
+          {
+            "fixture-waiting": true
+          }
+        ]
+      },
+      "refreshing": false,
+      "timestamp": 200.0,
+      "writes": [
+        [
+          {
+            "fixture-extension": true,
+            "items": [
+              {
+                "id": 19,
+                "title": "fixture"
+              }
+            ],
+            "ok": true,
+            "smart_follow_result": {
+              "checked": 1
+            },
+            "smart_follow_waiting": [
+              {
+                "fixture-waiting": true
+              }
+            ]
+          },
+          200.0
+        ],
+        [
+          {
+            "fixture-extension": true,
+            "items": [
+              {
+                "id": 19,
+                "title": "fixture"
+              }
+            ],
+            "ok": true,
+            "smart_follow_result": {
+              "checked": 1
+            },
+            "smart_follow_waiting": [
+              {
+                "fixture-waiting": true
+              }
+            ]
+          },
+          200.0
+        ]
+      ]
+    }
+  },
+  "queue-failure-does-not-run-build": {
+    "value": {
+      "calls": [
+        [
+          "process",
+          2
+        ]
+      ],
+      "error": "RuntimeError: fixture queue failed",
+      "latest": {
+        "fixture-extension": true,
+        "items": [
+          {
+            "id": 19,
+            "title": "fixture"
+          }
+        ],
+        "ok": true,
+        "smart_follow_result": {
+          "checked": 1
+        },
+        "smart_follow_waiting": [
+          {
+            "fixture-waiting": true
+          }
+        ]
+      },
+      "refreshing": false,
+      "timestamp": 200.0,
+      "writes": [
+        [
+          {
+            "fixture-extension": true,
+            "items": [
+              {
+                "id": 19,
+                "title": "fixture"
+              }
+            ],
+            "ok": true,
+            "smart_follow_result": {
+              "checked": 1
+            },
+            "smart_follow_waiting": [
+              {
+                "fixture-waiting": true
+              }
+            ]
+          },
+          200.0
+        ],
+        [
+          {
+            "fixture-extension": true,
+            "items": [
+              {
+                "id": 19,
+                "title": "fixture"
+              }
+            ],
+            "ok": true,
+            "smart_follow_result": {
+              "checked": 1
+            },
+            "smart_follow_waiting": [
+              {
+                "fixture-waiting": true
+              }
+            ]
+          },
+          200.0
+        ]
+      ]
+    }
+  },
+  "read-failure-retains-snapshot": {
+    "value": false
+  },
+  "read-is-copy": {
+    "value": {
+      "items": [
+        {
+          "id": 19,
+          "nested": {
+            "preserve": true
+          },
+          "title": "fixture"
+        }
+      ]
+    }
+  },
+  "refresh-success-persist-before-notify": {
+    "value": {
+      "calls": [
+        [
+          "process",
+          2
+        ],
+        [
+          "build",
+          true
+        ],
+        [
+          "notify",
+          {
+            "fixture-extension": true,
+            "items": [
+              {
+                "id": 19,
+                "title": "fixture"
+              }
+            ],
+            "ok": true,
+            "smart_follow_result": {
+              "checked": 1
+            },
+            "smart_follow_waiting": [
+              {
+                "fixture-waiting": true
+              }
+            ]
+          }
+        ]
+      ],
+      "error": null,
+      "latest": {
+        "fixture-extension": true,
+        "items": [
+          {
+            "id": 19,
+            "title": "fixture"
+          }
+        ],
+        "ok": true,
+        "smart_follow_result": {
+          "checked": 1
+        },
+        "smart_follow_waiting": [
+          {
+            "fixture-waiting": true
+          }
+        ]
+      },
+      "refreshing": false,
+      "timestamp": 200.0,
+      "writes": [
+        [
+          {
+            "fixture-extension": true,
+            "items": [
+              {
+                "id": 19,
+                "title": "fixture"
+              }
+            ],
+            "ok": true,
+            "smart_follow_result": {
+              "checked": 1
+            },
+            "smart_follow_waiting": [
+              {
+                "fixture-waiting": true
+              }
+            ]
+          },
+          200.0
+        ]
+      ]
+    }
+  },
+  "same-store-not-adopted": {
+    "value": false
+  },
+  "store-failure-retains-previous-snapshot": {
+    "value": {
+      "calls": [
+        [
+          "process",
+          2
+        ],
+        [
+          "build",
+          false
+        ]
+      ],
+      "error": "OSError: fixture snapshot write failed",
+      "latest": {
+        "fixture-extension": true,
+        "items": [
+          {
+            "id": 19,
+            "title": "fixture"
+          }
+        ],
+        "ok": true,
+        "smart_follow_result": {
+          "checked": 1
+        },
+        "smart_follow_waiting": [
+          {
+            "fixture-waiting": true
+          }
+        ]
+      },
+      "refreshing": false,
+      "timestamp": 200.0,
+      "writes": [
+        [
+          {
+            "fixture-extension": true,
+            "items": [
+              {
+                "id": 19,
+                "title": "fixture"
+              }
+            ],
+            "ok": true,
+            "smart_follow_result": {
+              "checked": 1
+            },
+            "smart_follow_waiting": [
+              {
+                "fixture-waiting": true
+              }
+            ]
+          },
+          200.0
+        ],
+        [
+          {
+            "fixture-extension": true,
+            "items": [
+              {
+                "id": 19,
+                "title": "fixture"
+              }
+            ],
+            "ok": true,
+            "smart_follow_result": {
+              "checked": 1
+            },
+            "smart_follow_waiting": [
+              {
+                "fixture-waiting": true
+              }
+            ]
+          },
+          200.0
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,1395 @@
+[
+  {
+    "args": [
+      "0:01"
+    ],
+    "function": "parse_subtitle_time",
+    "kwargs": {},
+    "result": 1.0
+  },
+  {
+    "args": [
+      "1:02.3"
+    ],
+    "function": "parse_subtitle_time",
+    "kwargs": {},
+    "result": 62.3
+  },
+  {
+    "args": [
+      "01:02:03,045"
+    ],
+    "function": "parse_subtitle_time",
+    "kwargs": {},
+    "result": 3723.045
+  },
+  {
+    "args": [
+      "100:59:59.999"
+    ],
+    "function": "parse_subtitle_time",
+    "kwargs": {},
+    "result": 363599.999
+  },
+  {
+    "args": [
+      "00:60:00"
+    ],
+    "function": "parse_subtitle_time",
+    "kwargs": {},
+    "result": null
+  },
+  {
+    "args": [
+      "00:00:60"
+    ],
+    "function": "parse_subtitle_time",
+    "kwargs": {},
+    "result": null
+  },
+  {
+    "args": [
+      "bad"
+    ],
+    "function": "parse_subtitle_time",
+    "kwargs": {},
+    "result": null
+  },
+  {
+    "args": [
+      ""
+    ],
+    "function": "parse_subtitle_time",
+    "kwargs": {},
+    "result": null
+  },
+  {
+    "args": [
+      null
+    ],
+    "function": "parse_subtitle_time",
+    "kwargs": {},
+    "result": null
+  },
+  {
+    "args": [
+      0
+    ],
+    "function": "format_vtt_time",
+    "kwargs": {},
+    "result": "00:00:00.000"
+  },
+  {
+    "args": [
+      -2
+    ],
+    "function": "format_vtt_time",
+    "kwargs": {},
+    "result": "00:00:00.000"
+  },
+  {
+    "args": [
+      1.2345
+    ],
+    "function": "format_vtt_time",
+    "kwargs": {},
+    "result": "00:00:01.234"
+  },
+  {
+    "args": [
+      3600.001
+    ],
+    "function": "format_vtt_time",
+    "kwargs": {},
+    "result": "01:00:00.001"
+  },
+  {
+    "args": [
+      null
+    ],
+    "function": "format_vtt_time",
+    "kwargs": {},
+    "result": "00:00:00.000"
+  },
+  {
+    "args": [
+      "WEBVTT\n\nNOTE keep me\n\ncue-1\n00:00:01.200 --> 00:00:03.000 line:92% position:50% size:100% x-color:%2300ff00\n你好\n\n00:00:04.000 --> 00:00:04.000\ninvalid\n"
+    ],
+    "function": "subtitle_vtt_is_usable",
+    "kwargs": {},
+    "result": true
+  },
+  {
+    "args": [
+      "webvtt\n\n00:01.000 --> 00:02.000\nx"
+    ],
+    "function": "subtitle_vtt_is_usable",
+    "kwargs": {},
+    "result": true
+  },
+  {
+    "args": [
+      "WEBVTT"
+    ],
+    "function": "subtitle_vtt_is_usable",
+    "kwargs": {},
+    "result": false
+  },
+  {
+    "args": [
+      "﻿1\r\n00:00:01,200 --> 00:00:03,000\r\n你好\r\n第二行\r\n\r\n2\r\n00:00:04,000 --> 00:00:03,000\r\ninvalid\r\n"
+    ],
+    "function": "subtitle_vtt_is_usable",
+    "kwargs": {},
+    "result": false
+  },
+  {
+    "args": [
+      null
+    ],
+    "function": "subtitle_vtt_is_usable",
+    "kwargs": {},
+    "result": false
+  },
+  {
+    "args": [],
+    "function": "subtitle_vtt_settings",
+    "kwargs": {},
+    "result": ""
+  },
+  {
+    "args": [],
+    "function": "subtitle_vtt_settings",
+    "kwargs": {
+      "align": "end",
+      "bold": true,
+      "color": "#abcdef",
+      "font": "宋体\u0001",
+      "italic": true,
+      "line": -10,
+      "position": 150,
+      "region": "top",
+      "size": 300,
+      "writing": "vertical-rl"
+    },
+    "result": " line:0% position:100% align:end size:260% x-color:%23abcdef x-font:%E5%AE%8B%E4%BD%93 x-bold:1 x-italic:1 x-region:top x-writing:vertical-rl"
+  },
+  {
+    "args": [],
+    "function": "subtitle_vtt_settings",
+    "kwargs": {
+      "align": "bad",
+      "color": "red",
+      "font": " x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x ",
+      "line": {
+        "nonfinite": "nan"
+      },
+      "position": {
+        "nonfinite": "inf"
+      },
+      "region": "bad",
+      "size": "bad",
+      "writing": "bad"
+    },
+    "result": " x-font:x%20%20x%20%20x%20%20x%20%20x%20%20x%20%20x%20%20x%20%20x%20%20x%20%20x%20%20x%20%20x%20%20x%20%20x%20%20x%20%20x%20%20x%20%20x%20%20x%20%20x%20%20x%20%20x%20%20x%20%20x%20%20x%20%20x%20"
+  },
+  {
+    "args": [
+      "WEBVTT\n\nNOTE keep me\n\ncue-1\n00:00:01.200 --> 00:00:03.000 line:92% position:50% size:100% x-color:%2300ff00\n你好\n\n00:00:04.000 --> 00:00:04.000\ninvalid\n",
+      -5,
+      20,
+      130
+    ],
+    "function": "adjust_vtt_for_player",
+    "kwargs": {},
+    "result": "WEBVTT\n\nNOTE keep me\n"
+  },
+  {
+    "args": [
+      "WEBVTT\n\nNOTE keep me\n\ncue-1\n00:00:01.200 --> 00:00:03.000 line:92% position:50% size:100% x-color:%2300ff00\n你好\n\n00:00:04.000 --> 00:00:04.000\ninvalid\n",
+      0,
+      20,
+      130
+    ],
+    "function": "adjust_vtt_for_player",
+    "kwargs": {},
+    "result": "WEBVTT\n\nNOTE keep me\n\ncue-1\n00:00:01.200 --> 00:00:03.000 position:50% x-color:%2300ff00 line:20% size:130%\n你好\n"
+  },
+  {
+    "args": [
+      "WEBVTT\n\nNOTE keep me\n\ncue-1\n00:00:01.200 --> 00:00:03.000 line:92% position:50% size:100% x-color:%2300ff00\n你好\n\n00:00:04.000 --> 00:00:04.000\ninvalid\n",
+      1.5,
+      20,
+      130
+    ],
+    "function": "adjust_vtt_for_player",
+    "kwargs": {},
+    "result": "WEBVTT\n\nNOTE keep me\n\ncue-1\n00:00:02.700 --> 00:00:04.500 position:50% x-color:%2300ff00 line:20% size:130%\n你好\n"
+  },
+  {
+    "args": [
+      "WEBVTT\n\nNOTE keep me\n\ncue-1\n00:00:01.200 --> 00:00:03.000 line:92% position:50% size:100% x-color:%2300ff00\n你好\n\n00:00:04.000 --> 00:00:04.000\ninvalid\n",
+      {
+        "nonfinite": "nan"
+      },
+      20,
+      130
+    ],
+    "function": "adjust_vtt_for_player",
+    "kwargs": {},
+    "result": "WEBVTT\n\nNOTE keep me\n\ncue-1\n00:00:01.200 --> 00:00:03.000 position:50% x-color:%2300ff00 line:20% size:130%\n你好\n"
+  },
+  {
+    "args": [
+      "WEBVTT\n\nNOTE keep me\n\ncue-1\n00:00:01.200 --> 00:00:03.000 line:92% position:50% size:100% x-color:%2300ff00\n你好\n\n00:00:04.000 --> 00:00:04.000\ninvalid\n",
+      "bad",
+      20,
+      130
+    ],
+    "function": "adjust_vtt_for_player",
+    "kwargs": {},
+    "result": "WEBVTT\n\nNOTE keep me\n\ncue-1\n00:00:01.200 --> 00:00:03.000 position:50% x-color:%2300ff00 line:20% size:130%\n你好\n"
+  },
+  {
+    "args": [
+      "WEBVTT\r\n\r\nNOTE keep me\r\n\r\ncue-1\r\n00:00:01.200 --> 00:00:03.000 line:92% position:50% size:100% x-color:%2300ff00\r\n你好\r\n\r\n00:00:04.000 --> 00:00:04.000\r\ninvalid\r\n",
+      -120
+    ],
+    "function": "adjust_vtt_for_player",
+    "kwargs": {},
+    "result": "WEBVTT\n\nNOTE keep me\n"
+  },
+  {
+    "args": [
+      1.5,
+      120
+    ],
+    "function": "subtitle_player_timeline_offset",
+    "kwargs": {},
+    "result": -118.5
+  },
+  {
+    "args": [
+      -100,
+      -1
+    ],
+    "function": "subtitle_player_timeline_offset",
+    "kwargs": {},
+    "result": -5.0
+  },
+  {
+    "args": [
+      10,
+      100000
+    ],
+    "function": "subtitle_player_timeline_offset",
+    "kwargs": {},
+    "result": -86395.0
+  },
+  {
+    "args": [
+      null,
+      null
+    ],
+    "function": "subtitle_player_timeline_offset",
+    "kwargs": {},
+    "result": 0.0
+  },
+  {
+    "args": [
+      {
+        "nonfinite": "inf"
+      },
+      "bad"
+    ],
+    "function": "subtitle_player_timeline_offset",
+    "kwargs": {},
+    "result": 0.0
+  },
+  {
+    "args": [
+      1
+    ],
+    "function": "ass_alignment_settings",
+    "kwargs": {},
+    "result": {
+      "align": "start",
+      "line": 92,
+      "position": 18,
+      "region": "bottom"
+    }
+  },
+  {
+    "args": [
+      2
+    ],
+    "function": "ass_alignment_settings",
+    "kwargs": {},
+    "result": {
+      "align": "center",
+      "line": 92,
+      "position": 50,
+      "region": "bottom"
+    }
+  },
+  {
+    "args": [
+      3
+    ],
+    "function": "ass_alignment_settings",
+    "kwargs": {},
+    "result": {
+      "align": "end",
+      "line": 92,
+      "position": 82,
+      "region": "bottom"
+    }
+  },
+  {
+    "args": [
+      4
+    ],
+    "function": "ass_alignment_settings",
+    "kwargs": {},
+    "result": {
+      "align": "start",
+      "line": 50,
+      "position": 18,
+      "region": "middle"
+    }
+  },
+  {
+    "args": [
+      5
+    ],
+    "function": "ass_alignment_settings",
+    "kwargs": {},
+    "result": {
+      "align": "center",
+      "line": 50,
+      "position": 50,
+      "region": "middle"
+    }
+  },
+  {
+    "args": [
+      6
+    ],
+    "function": "ass_alignment_settings",
+    "kwargs": {},
+    "result": {
+      "align": "end",
+      "line": 50,
+      "position": 82,
+      "region": "middle"
+    }
+  },
+  {
+    "args": [
+      7
+    ],
+    "function": "ass_alignment_settings",
+    "kwargs": {},
+    "result": {
+      "align": "start",
+      "line": 5,
+      "position": 18,
+      "region": "top"
+    }
+  },
+  {
+    "args": [
+      8
+    ],
+    "function": "ass_alignment_settings",
+    "kwargs": {},
+    "result": {
+      "align": "center",
+      "line": 5,
+      "position": 50,
+      "region": "top"
+    }
+  },
+  {
+    "args": [
+      9
+    ],
+    "function": "ass_alignment_settings",
+    "kwargs": {},
+    "result": {
+      "align": "end",
+      "line": 5,
+      "position": 82,
+      "region": "top"
+    }
+  },
+  {
+    "args": [
+      0
+    ],
+    "function": "ass_alignment_settings",
+    "kwargs": {},
+    "result": {
+      "align": "center",
+      "line": 92,
+      "position": 50,
+      "region": "bottom"
+    }
+  },
+  {
+    "args": [
+      "bad"
+    ],
+    "function": "ass_alignment_settings",
+    "kwargs": {},
+    "result": {
+      "align": "center",
+      "line": 92,
+      "position": 50,
+      "region": "bottom"
+    }
+  },
+  {
+    "args": [
+      null
+    ],
+    "function": "ass_alignment_settings",
+    "kwargs": {},
+    "result": {
+      "align": "center",
+      "line": 92,
+      "position": 50,
+      "region": "bottom"
+    }
+  },
+  {
+    "args": [
+      "{\\an7\\pos(1,2)}"
+    ],
+    "function": "ass_inline_alignment",
+    "kwargs": {},
+    "result": 7
+  },
+  {
+    "args": [
+      "\\an0"
+    ],
+    "function": "ass_inline_alignment",
+    "kwargs": {},
+    "result": null
+  },
+  {
+    "args": [
+      ""
+    ],
+    "function": "ass_inline_alignment",
+    "kwargs": {},
+    "result": null
+  },
+  {
+    "args": [
+      "@宋体"
+    ],
+    "function": "ass_font_is_vertical",
+    "kwargs": {},
+    "result": true
+  },
+  {
+    "args": [
+      "宋体"
+    ],
+    "function": "ass_font_is_vertical",
+    "kwargs": {},
+    "result": false
+  },
+  {
+    "args": [
+      null
+    ],
+    "function": "ass_font_is_vertical",
+    "kwargs": {},
+    "result": false
+  },
+  {
+    "args": [
+      "{\\fn@宋体}"
+    ],
+    "function": "ass_inline_writing_mode",
+    "kwargs": {},
+    "result": "vertical-rl"
+  },
+  {
+    "args": [
+      "\\writingmode"
+    ],
+    "function": "ass_inline_writing_mode",
+    "kwargs": {},
+    "result": "vertical-rl"
+  },
+  {
+    "args": [
+      "\\VERT"
+    ],
+    "function": "ass_inline_writing_mode",
+    "kwargs": {},
+    "result": "vertical-rl"
+  },
+  {
+    "args": [
+      "\\fnArial"
+    ],
+    "function": "ass_inline_writing_mode",
+    "kwargs": {},
+    "result": null
+  },
+  {
+    "args": [
+      ""
+    ],
+    "function": "ass_inline_writing_mode",
+    "kwargs": {},
+    "result": null
+  },
+  {
+    "args": [
+      "&H112233&"
+    ],
+    "function": "ass_color_to_css",
+    "kwargs": {},
+    "result": "#332211"
+  },
+  {
+    "args": [
+      "&HFF112233"
+    ],
+    "function": "ass_color_to_css",
+    "kwargs": {},
+    "result": "#332211"
+  },
+  {
+    "args": [
+      "255"
+    ],
+    "function": "ass_color_to_css",
+    "kwargs": {},
+    "result": "#ff0000"
+  },
+  {
+    "args": [
+      "0"
+    ],
+    "function": "ass_color_to_css",
+    "kwargs": {},
+    "result": "#000000"
+  },
+  {
+    "args": [
+      "bad"
+    ],
+    "function": "ass_color_to_css",
+    "kwargs": {},
+    "result": null
+  },
+  {
+    "args": [
+      null
+    ],
+    "function": "ass_color_to_css",
+    "kwargs": {},
+    "result": null
+  },
+  {
+    "args": [
+      ""
+    ],
+    "function": "ass_bool",
+    "kwargs": {},
+    "result": false
+  },
+  {
+    "args": [
+      "0"
+    ],
+    "function": "ass_bool",
+    "kwargs": {},
+    "result": false
+  },
+  {
+    "args": [
+      "1"
+    ],
+    "function": "ass_bool",
+    "kwargs": {},
+    "result": true
+  },
+  {
+    "args": [
+      "-1"
+    ],
+    "function": "ass_bool",
+    "kwargs": {},
+    "result": true
+  },
+  {
+    "args": [
+      "2"
+    ],
+    "function": "ass_bool",
+    "kwargs": {},
+    "result": null
+  },
+  {
+    "args": [
+      null
+    ],
+    "function": "ass_bool",
+    "kwargs": {},
+    "result": false
+  },
+  {
+    "args": [
+      {
+        "alignment": "9",
+        "bold": "-1",
+        "fontname": "@微软雅黑",
+        "fontsize": "36",
+        "italic": "0",
+        "primarycolour": "&HFF112233"
+      },
+      720
+    ],
+    "function": "ass_style_settings",
+    "kwargs": {},
+    "result": {
+      "align": "end",
+      "bold": true,
+      "color": "#332211",
+      "font": "微软雅黑",
+      "italic": false,
+      "line": 5,
+      "position": 82,
+      "region": "top",
+      "size": 120.0,
+      "writing": "vertical-rl"
+    }
+  },
+  {
+    "args": [
+      {
+        "alignment": "bad",
+        "fontsize": "bad"
+      }
+    ],
+    "function": "ass_style_settings",
+    "kwargs": {},
+    "result": {
+      "align": "center",
+      "bold": false,
+      "italic": false,
+      "line": 92,
+      "position": 50,
+      "region": "bottom"
+    }
+  },
+  {
+    "args": [
+      "{\\an7\\pos(100,10)\\fn@宋体\\fs48\\1c&H112233&\\b-1\\i0}",
+      1280,
+      720
+    ],
+    "function": "ass_inline_style_settings",
+    "kwargs": {},
+    "result": {
+      "align": "start",
+      "bold": true,
+      "color": "#332211",
+      "font": "宋体",
+      "italic": false,
+      "line": 2,
+      "position": 7.8125,
+      "region": "top",
+      "size": 160.0,
+      "writing": "vertical-rl"
+    }
+  },
+  {
+    "args": [
+      "{\\move(100,400,800,900)\\vert}",
+      1280,
+      720
+    ],
+    "function": "ass_inline_style_settings",
+    "kwargs": {},
+    "result": {
+      "line": 55.55555555555556,
+      "position": 7.8125,
+      "region": "middle",
+      "writing": "vertical-rl"
+    }
+  },
+  {
+    "args": [
+      "{\\pos(1..2,2)\\fs1..2}",
+      1280,
+      720
+    ],
+    "function": "ass_inline_style_settings",
+    "kwargs": {},
+    "result": {}
+  },
+  {
+    "args": [
+      "",
+      1280,
+      720
+    ],
+    "function": "ass_inline_style_settings",
+    "kwargs": {},
+    "result": {}
+  },
+  {
+    "args": [
+      "{\\b1}甲\\N乙\\h&lt;x&gt;"
+    ],
+    "function": "clean_ass_text",
+    "kwargs": {},
+    "result": "甲\n乙 <x>"
+  },
+  {
+    "args": [
+      "{\\p1}m 0 0"
+    ],
+    "function": "clean_ass_text",
+    "kwargs": {},
+    "result": ""
+  },
+  {
+    "args": [
+      "<b>bold</b>&amp;"
+    ],
+    "function": "clean_ass_text",
+    "kwargs": {},
+    "result": "bold&"
+  },
+  {
+    "args": [
+      ""
+    ],
+    "function": "clean_ass_text",
+    "kwargs": {},
+    "result": ""
+  },
+  {
+    "args": [
+      "﻿1\r\n00:00:01,200 --> 00:00:03,000\r\n你好\r\n第二行\r\n\r\n2\r\n00:00:04,000 --> 00:00:03,000\r\ninvalid\r\n"
+    ],
+    "function": "srt_to_vtt",
+    "kwargs": {},
+    "result": "WEBVTT\n\n00:00:01.200 --> 00:00:03.000\n你好\n第二行\n"
+  },
+  {
+    "args": [
+      "bad"
+    ],
+    "function": "srt_to_vtt",
+    "kwargs": {},
+    "result": "WEBVTT\n"
+  },
+  {
+    "args": [
+      "00:01.000 --> 00:02.000\n甲"
+    ],
+    "function": "srt_to_vtt",
+    "kwargs": {},
+    "result": "WEBVTT\n\n00:00:01.000 --> 00:00:02.000\n甲\n"
+  },
+  {
+    "args": [
+      "0:00:01.200,0:00:03.000\n甲\n乙\n\n0:00:04,0:00:03\nbad"
+    ],
+    "function": "sbv_to_vtt",
+    "kwargs": {},
+    "result": "WEBVTT\n\n00:00:01.200 --> 00:00:03.000\n甲\n乙\n"
+  },
+  {
+    "args": [
+      "bad"
+    ],
+    "function": "sbv_to_vtt",
+    "kwargs": {},
+    "result": "WEBVTT\n"
+  },
+  {
+    "args": [
+      "{1}{1}25\n{25}{50}甲|乙 &amp;\n{100}{50}bad"
+    ],
+    "function": "microdvd_to_vtt",
+    "kwargs": {},
+    "result": "WEBVTT\n\n00:00:01.000 --> 00:00:02.000\n甲\n乙 &\n"
+  },
+  {
+    "args": [
+      "{24}{48}甲"
+    ],
+    "function": "microdvd_to_vtt",
+    "kwargs": {},
+    "result": "WEBVTT\n\n00:00:01.001 --> 00:00:02.002\n甲\n"
+  },
+  {
+    "args": [
+      "bad"
+    ],
+    "function": "microdvd_to_vtt",
+    "kwargs": {},
+    "result": "WEBVTT\n"
+  },
+  {
+    "args": [
+      "[10][30]甲|乙 &amp;\n[30][20]bad"
+    ],
+    "function": "mpl2_to_vtt",
+    "kwargs": {},
+    "result": "WEBVTT\n\n00:00:01.000 --> 00:00:03.000\n甲\n乙 &\n"
+  },
+  {
+    "args": [
+      "bad"
+    ],
+    "function": "mpl2_to_vtt",
+    "kwargs": {},
+    "result": "WEBVTT\n"
+  },
+  {
+    "args": [
+      "[00:01.20][00:02.000]甲\n[00:02]乙\n[99:99]外"
+    ],
+    "function": "lrc_to_vtt",
+    "kwargs": {},
+    "result": "WEBVTT\n\n00:00:01.200 --> 00:00:02.000\n甲\n\n00:00:02.000 --> 00:00:04.000\n甲\n\n00:00:02.000 --> 01:40:39.000\n乙\n\n01:40:39.000 --> 01:40:43.000\n外\n"
+  },
+  {
+    "args": [
+      "bad"
+    ],
+    "function": "lrc_to_vtt",
+    "kwargs": {},
+    "result": "WEBVTT\n"
+  },
+  {
+    "args": [
+      "<SAMI><BODY><SYNC Start=1000><P>甲<br>乙<SYNC Start='3000'><p>&nbsp;<SYNC Start=4000><p>丙</BODY></SAMI>"
+    ],
+    "function": "sami_to_vtt",
+    "kwargs": {},
+    "result": "WEBVTT\n\n00:00:01.000 --> 00:00:03.000\n甲\n乙\n\n00:00:04.000 --> 00:00:08.000\n丙\n"
+  },
+  {
+    "args": [
+      "bad"
+    ],
+    "function": "sami_to_vtt",
+    "kwargs": {},
+    "result": "WEBVTT\n"
+  },
+  {
+    "args": [
+      "<tt xmlns='urn:ttml'><body><p begin='1000ms' dur='2s'>甲<br/>乙</p><p begin='1m' end='1:02.000'>丙</p></body></tt>"
+    ],
+    "function": "ttml_to_vtt",
+    "kwargs": {},
+    "result": "WEBVTT\n\n00:00:01.000 --> 00:00:03.000\n甲乙\n\n00:01:00.000 --> 00:01:02.000\n丙\n"
+  },
+  {
+    "args": [
+      "<bad"
+    ],
+    "error": {
+      "message": "invalid TTML subtitle",
+      "type": "ValueError"
+    },
+    "function": "ttml_to_vtt",
+    "kwargs": {}
+  },
+  {
+    "args": [
+      "<!DOCTYPE tt [<!ENTITY x 'attack'>]><tt>&x;</tt>"
+    ],
+    "error": {
+      "message": "unsupported XML: DTD declarations are not allowed",
+      "type": "ValueError"
+    },
+    "function": "ttml_to_vtt",
+    "kwargs": {}
+  },
+  {
+    "args": [
+      "[Script Info]\nPlayResX: 1280\nPlayResY: 720\n[V4+ Styles]\nFormat: Name, Fontname, Fontsize, PrimaryColour, Bold, Italic, Alignment\nStyle: Default,@微软雅黑,36,&H0000FF00,-1,0,8\n[Events]\nFormat: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\nDialogue: 0,0:00:03.10,0:00:05.00,Default,,0,0,0,,{\\an3\\pos(900,600)\\fn@宋体\\fs42\\c&H112233&\\b0\\i1}甲\\N乙 &amp;\nDialogue: 0,0:00:01.00,0:00:02.00,Default,,0,0,0,,{\\p1}m 0 0 l 1 1\nDialogue: 0,0:00:00.10,0:00:01.00,Missing,,0,0,0,,普通,逗号\nDialogue: 0,0:00:06.00,0:00:05.00,Default,,0,0,0,,倒序\n"
+    ],
+    "function": "ass_to_vtt",
+    "kwargs": {},
+    "result": "WEBVTT\n\n00:00:00.100 --> 00:00:01.000 line:92% position:50% align:center x-region:bottom\n普通,逗号\n\n00:00:03.100 --> 00:00:05.000 line:85.3333% position:70.3125% align:end size:140% x-color:%23332211 x-font:%E5%AE%8B%E4%BD%93 x-italic:1 x-region:bottom x-writing:vertical-rl\n甲\n乙 &\n"
+  },
+  {
+    "args": [
+      "[Events]\nDialogue: 0,0:00:01,0:00:02,Default,,0,0,0,,甲"
+    ],
+    "function": "ass_to_vtt",
+    "kwargs": {},
+    "result": "WEBVTT\n\n00:00:01.000 --> 00:00:02.000 line:92% position:50% align:center x-region:bottom\n甲\n"
+  },
+  {
+    "args": [
+      "bad"
+    ],
+    "function": "ass_to_vtt",
+    "kwargs": {},
+    "result": "WEBVTT\n"
+  },
+  {
+    "args": [
+      "<ROOT>/encoding-utf-8-sig.srt"
+    ],
+    "function": "read_subtitle_text",
+    "kwargs": {},
+    "result": "1\n00:00:01,000 --> 00:00:02,000\n中文"
+  },
+  {
+    "args": [
+      "<ROOT>/encoding-utf-16.srt"
+    ],
+    "function": "read_subtitle_text",
+    "kwargs": {},
+    "result": "1\n00:00:01,000 --> 00:00:02,000\n中文"
+  },
+  {
+    "args": [
+      "<ROOT>/encoding-gb18030.srt"
+    ],
+    "function": "read_subtitle_text",
+    "kwargs": {},
+    "result": "਱〰〺㨰㄰〬〰ⴠ㸭〠㨰〰〺ⰲ〰ਰ탖쓎"
+  },
+  {
+    "args": [
+      "<ROOT>/encoding-big5.srt"
+    ],
+    "function": "read_subtitle_text",
+    "kwargs": {},
+    "result": "਱〰〺㨰㄰〬〰ⴠ㸭〠㨰〰〺ⰲ〰ਰ꒤"
+  },
+  {
+    "args": [
+      "<ROOT>/encoding-shift_jis.srt"
+    ],
+    "function": "read_subtitle_text",
+    "kwargs": {},
+    "result": "਱〰〺㨰㄰〬〰ⴠ㸭〠㨰〰〺ⰲ〰ਰ望箖"
+  },
+  {
+    "args": [
+      "<ROOT>/encoding-latin-1.srt"
+    ],
+    "function": "read_subtitle_text",
+    "kwargs": {},
+    "result": "਱〰〺㨰㄰〬〰ⴠ㸭〠㨰〰〺ⰲ〰ਰ慣"
+  },
+  {
+    "args": [
+      "<ROOT>/input.srt"
+    ],
+    "function": "subtitle_file_to_vtt",
+    "kwargs": {},
+    "result": "WEBVTT\n\n00:00:01.200 --> 00:00:03.000\n你好\n第二行\n"
+  },
+  {
+    "args": [
+      "<ROOT>/input.ass"
+    ],
+    "function": "subtitle_file_to_vtt",
+    "kwargs": {},
+    "result": "WEBVTT\n\n00:00:00.100 --> 00:00:01.000 line:92% position:50% align:center x-region:bottom\n普通,逗号\n\n00:00:03.100 --> 00:00:05.000 line:85.3333% position:70.3125% align:end size:140% x-color:%23332211 x-font:%E5%AE%8B%E4%BD%93 x-italic:1 x-region:bottom x-writing:vertical-rl\n甲\n乙 &\n"
+  },
+  {
+    "args": [
+      "<ROOT>/input.ssa"
+    ],
+    "function": "subtitle_file_to_vtt",
+    "kwargs": {},
+    "result": "WEBVTT\n\n00:00:00.100 --> 00:00:01.000 line:92% position:50% align:center x-region:bottom\n普通,逗号\n\n00:00:03.100 --> 00:00:05.000 line:85.3333% position:70.3125% align:end size:140% x-color:%23332211 x-font:%E5%AE%8B%E4%BD%93 x-italic:1 x-region:bottom x-writing:vertical-rl\n甲\n乙 &\n"
+  },
+  {
+    "args": [
+      "<ROOT>/input.vtt"
+    ],
+    "function": "subtitle_file_to_vtt",
+    "kwargs": {},
+    "result": "WEBVTT\n\nNOTE keep me\n\ncue-1\n00:00:01.200 --> 00:00:03.000 line:92% position:50% size:100% x-color:%2300ff00\n你好\n\n00:00:04.000 --> 00:00:04.000\ninvalid\n"
+  },
+  {
+    "args": [
+      "<ROOT>/input.vtt"
+    ],
+    "function": "subtitle_file_to_vtt",
+    "kwargs": {},
+    "result": "WEBVTT\n\n00:01.000 --> 00:02.000\n甲\n"
+  },
+  {
+    "args": [
+      "<ROOT>/input.sbv"
+    ],
+    "function": "subtitle_file_to_vtt",
+    "kwargs": {},
+    "result": "WEBVTT\n\n00:00:01.000 --> 00:00:02.000\n甲\n"
+  },
+  {
+    "args": [
+      "<ROOT>/input.sub"
+    ],
+    "function": "subtitle_file_to_vtt",
+    "kwargs": {},
+    "result": "WEBVTT\n\n00:00:01.000 --> 00:00:02.000\n甲\n"
+  },
+  {
+    "args": [
+      "<ROOT>/input.mpl2"
+    ],
+    "function": "subtitle_file_to_vtt",
+    "kwargs": {},
+    "result": "WEBVTT\n\n00:00:01.000 --> 00:00:02.000\n甲\n"
+  },
+  {
+    "args": [
+      "<ROOT>/input.lrc"
+    ],
+    "function": "subtitle_file_to_vtt",
+    "kwargs": {},
+    "result": "WEBVTT\n\n00:00:01.000 --> 00:00:05.000\n甲\n"
+  },
+  {
+    "args": [
+      "<ROOT>/input.smi"
+    ],
+    "function": "subtitle_file_to_vtt",
+    "kwargs": {},
+    "result": "WEBVTT\n\n00:00:01.000 --> 00:00:05.000\n甲\n"
+  },
+  {
+    "args": [
+      "<ROOT>/input.sami"
+    ],
+    "function": "subtitle_file_to_vtt",
+    "kwargs": {},
+    "result": "WEBVTT\n\n00:00:01.000 --> 00:00:05.000\n甲\n"
+  },
+  {
+    "args": [
+      "<ROOT>/input.ttml"
+    ],
+    "function": "subtitle_file_to_vtt",
+    "kwargs": {},
+    "result": "WEBVTT\n\n00:00:01.000 --> 00:00:02.000\n甲\n"
+  },
+  {
+    "args": [
+      "<ROOT>/input.dfxp"
+    ],
+    "function": "subtitle_file_to_vtt",
+    "kwargs": {},
+    "result": "WEBVTT\n"
+  },
+  {
+    "args": [
+      "<ROOT>/input.txt"
+    ],
+    "error": {
+      "message": "unsupported subtitle format",
+      "type": "ValueError"
+    },
+    "function": "subtitle_file_to_vtt",
+    "kwargs": {}
+  },
+  {
+    "args": [
+      "<ROOT>/番剧 E01.mkv",
+      "episode.CHS.SRT"
+    ],
+    "function": "safe_subtitle_upload_name",
+    "kwargs": {},
+    "result": "番剧 E01.episode.CHS.srt"
+  },
+  {
+    "args": [
+      "<ROOT>/番剧 E01.mkv",
+      "../sub.ass"
+    ],
+    "function": "safe_subtitle_upload_name",
+    "kwargs": {},
+    "result": "番剧 E01.sub.ass"
+  },
+  {
+    "args": [
+      "<ROOT>/番剧 E01.mkv",
+      "番剧 E01.chs.srt"
+    ],
+    "function": "safe_subtitle_upload_name",
+    "kwargs": {},
+    "result": "番剧 E01.番剧.E01.chs.srt"
+  },
+  {
+    "args": [
+      "<ROOT>/番剧 E01.mkv",
+      "../../x.txt"
+    ],
+    "error": {
+      "message": "unsupported subtitle format",
+      "type": "ValueError"
+    },
+    "function": "safe_subtitle_upload_name",
+    "kwargs": {}
+  },
+  {
+    "args": [
+      "<ROOT>/番剧 E01.mkv",
+      ".srt"
+    ],
+    "error": {
+      "message": "unsupported subtitle format",
+      "type": "ValueError"
+    },
+    "function": "safe_subtitle_upload_name",
+    "kwargs": {}
+  },
+  {
+    "args": [
+      "<ROOT>/番剧 E01.mkv",
+      "a<>?.SSA"
+    ],
+    "function": "safe_subtitle_upload_name",
+    "kwargs": {},
+    "result": "番剧 E01.a.ssa"
+  },
+  {
+    "args": [
+      "<ROOT>/番剧 E01.mkv",
+      "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.srt"
+    ],
+    "function": "safe_subtitle_upload_name",
+    "kwargs": {},
+    "result": "番剧 E01.aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.srt"
+  },
+  {
+    "args": [
+      "C:/media/a'b,[x]\\sub.ass"
+    ],
+    "function": "ffmpeg_filter_path",
+    "kwargs": {},
+    "result": "C\\:/media/a\\'b\\,\\[x\\]/sub.ass"
+  },
+  {
+    "args": [
+      "C:/media/a'b,[x]\\sub.ass",
+      "C:/fonts",
+      "ass",
+      1920,
+      1080,
+      null
+    ],
+    "function": "ffmpeg_text_subtitle_filter",
+    "kwargs": {},
+    "result": "ass='C\\:/media/a\\'b\\,\\[x\\]/sub.ass':fontsdir='C\\:/fonts':original_size=1920x1080:shaping=complex"
+  },
+  {
+    "args": [
+      "C:/media/a'b,[x]\\sub.ass",
+      "C:/fonts",
+      ".SSA",
+      1920,
+      1080,
+      null
+    ],
+    "function": "ffmpeg_text_subtitle_filter",
+    "kwargs": {},
+    "result": "ass='C\\:/media/a\\'b\\,\\[x\\]/sub.ass':fontsdir='C\\:/fonts':original_size=1920x1080:shaping=complex"
+  },
+  {
+    "args": [
+      "C:/media/a'b,[x]\\sub.ass",
+      "C:/fonts",
+      "srt",
+      1920,
+      1080,
+      null
+    ],
+    "function": "ffmpeg_text_subtitle_filter",
+    "kwargs": {},
+    "result": "subtitles='C\\:/media/a\\'b\\,\\[x\\]/sub.ass':fontsdir='C\\:/fonts':original_size=1920x1080:wrap_unicode=1"
+  },
+  {
+    "args": [
+      "C:/media/a'b,[x]\\sub.ass",
+      "C:/fonts",
+      "ass",
+      1920,
+      1080,
+      2
+    ],
+    "function": "ffmpeg_text_subtitle_filter",
+    "kwargs": {},
+    "result": "subtitles='C\\:/media/a\\'b\\,\\[x\\]/sub.ass':si=2:fontsdir='C\\:/fonts':original_size=1920x1080:wrap_unicode=1"
+  },
+  {
+    "args": [
+      "C:/media/a'b,[x]\\sub.ass",
+      "C:/fonts",
+      null,
+      1920,
+      1080,
+      -3
+    ],
+    "function": "ffmpeg_text_subtitle_filter",
+    "kwargs": {},
+    "result": "subtitles='C\\:/media/a\\'b\\,\\[x\\]/sub.ass':si=0:fontsdir='C\\:/fonts':original_size=1920x1080:wrap_unicode=1"
+  },
+  {
+    "args": [
+      "ass=trusted",
+      "scale=720:-2",
+      0
+    ],
+    "function": "ffmpeg_subtitle_timeline_chain",
+    "kwargs": {},
+    "result": "ass=trusted,scale=720:-2"
+  },
+  {
+    "args": [
+      "ass=trusted",
+      "scale=720:-2",
+      0.0004
+    ],
+    "function": "ffmpeg_subtitle_timeline_chain",
+    "kwargs": {},
+    "result": "ass=trusted,scale=720:-2"
+  },
+  {
+    "args": [
+      "ass=trusted",
+      "scale=720:-2",
+      120.25
+    ],
+    "function": "ffmpeg_subtitle_timeline_chain",
+    "kwargs": {},
+    "result": "setpts=PTS+120.250/TB,ass=trusted,setpts=PTS-120.250/TB,scale=720:-2"
+  },
+  {
+    "args": [
+      "ass=trusted",
+      "scale=720:-2",
+      -1
+    ],
+    "function": "ffmpeg_subtitle_timeline_chain",
+    "kwargs": {},
+    "result": "ass=trusted,scale=720:-2"
+  },
+  {
+    "args": [
+      "ass=trusted",
+      "scale=720:-2",
+      "bad"
+    ],
+    "function": "ffmpeg_subtitle_timeline_chain",
+    "kwargs": {},
+    "result": "ass=trusted,scale=720:-2"
+  },
+  {
+    "args": [
+      {
+        "bytes_hex": "efbbbf310d0a30303a30303a30312c323030202d2d3e2030303a30303a30332c3030300d0ae4bda0e5a5bd0d0ae7acace4ba8ce8a18c0d0a0d0a320d0a30303a30303a30342c303030202d2d3e2030303a30303a30332c3030300d0a696e76616c69640d0a"
+      },
+      "download.bin"
+    ],
+    "function": "extract_subtitle_archive",
+    "kwargs": {},
+    "result": [
+      "download.srt",
+      {
+        "bytes_hex": "efbbbf310d0a30303a30303a30312c323030202d2d3e2030303a30303a30332c3030300d0ae4bda0e5a5bd0d0ae7acace4ba8ce8a18c0d0a0d0a320d0a30303a30303a30342c303030202d2d3e2030303a30303a30332c3030300d0a696e76616c69640d0a"
+      }
+    ]
+  },
+  {
+    "args": [
+      {
+        "bytes_hex": "1f8b08000000000002ff7bbf7bbf212f978181150819ea18191828e8eada2940058c750c0c0c78b99eec5df074e95e5eaee76bd63cd9d5f362610f2f172f97115c9b094815166d99796589399929bc5c00386d087665000000"
+      },
+      "download.srt"
+    ],
+    "function": "extract_subtitle_archive",
+    "kwargs": {},
+    "result": [
+      "download.srt",
+      {
+        "bytes_hex": "efbbbf310d0a30303a30303a30312c323030202d2d3e2030303a30303a30332c3030300d0ae4bda0e5a5bd0d0ae7acace4ba8ce8a18c0d0a0d0a320d0a30303a30303a30342c303030202d2d3e2030303a30303a30332c3030300d0a696e76616c69640d0a"
+      }
+    ]
+  },
+  {
+    "args": [
+      {
+        "bytes_hex": "504b0304140000000000000021500002832c070000000700000006000000656e2e737274656e676c697368504b030414000000000000002150142798fb07000000070000000d0000006e65737465642f7a682e6173736368696e657365504b030414000000000000002150a290288f05000000050000000c00000073686f72742e63682e73727473686f7274504b01021403140000000000000021500002832c0700000007000000060000000000000000000000800100000000656e2e737274504b0102140314000000000000002150142798fb07000000070000000d000000000000000000000080012b0000006e65737465642f7a682e617373504b0102140314000000000000002150a290288f05000000050000000c000000000000000000000080015d00000073686f72742e63682e737274504b05060000000003000300a90000008c0000000000"
+      },
+      "download.bin"
+    ],
+    "function": "extract_subtitle_archive",
+    "kwargs": {},
+    "result": [
+      "short.ch.srt",
+      {
+        "bytes_hex": "73686f7274"
+      }
+    ]
+  },
+  {
+    "args": [
+      {
+        "bytes_hex": "504b03041400000000000000215002e60fc509000000090000000e0000002e2e2f6f7574736964652e737274736166652d6e616d65504b010214031400000000000000215002e60fc509000000090000000e00000000000000000000008001000000002e2e2f6f7574736964652e737274504b050600000000010001003c000000350000000000"
+      },
+      "download.bin"
+    ],
+    "function": "extract_subtitle_archive",
+    "kwargs": {},
+    "result": [
+      "outside.srt",
+      {
+        "bytes_hex": "736166652d6e616d65"
+      }
+    ]
+  },
+  {
+    "args": [
+      {
+        "bytes_hex": "504b03041400000000000000215034b4f13a0b0000000b00000009000000656d7074792e747874756e737570706f72746564504b010214031400000000000000215034b4f13a0b0000000b000000090000000000000000000000800100000000656d7074792e747874504b0506000000000100010037000000320000000000"
+      },
+      "download.bin"
+    ],
+    "error": {
+      "message": "downloaded archive contains no supported subtitle file",
+      "type": "ValueError"
+    },
+    "function": "extract_subtitle_archive",
+    "kwargs": {}
+  },
+  {
+    "args": [
+      {
+        "bytes_hex": "504b696e76616c6964"
+      },
+      "download.srt"
+    ],
+    "error": {
+      "message": "File is not a zip file",
+      "type": "BadZipFile"
+    },
+    "function": "extract_subtitle_archive",
+    "kwargs": {}
+  }
+]

@@ -1,0 +1,2929 @@
+{
+  "assets-cached": {
+    "error": null,
+    "historical_input": {
+      "fonts": [
+        {
+          "name": "historical.ttf",
+          "stream_index": 4,
+          "unknown": true
+        }
+      ],
+      "subtitles": [
+        {
+          "codec": "ass",
+          "id": "historical",
+          "language_code": "zh-hant",
+          "title": "繁体 commentary",
+          "unknown_extension": {
+            "keep": true
+          }
+        }
+      ]
+    },
+    "saved": [],
+    "source_unchanged": true,
+    "trace": [
+      [
+        "read",
+        "embedded_subtitles",
+        "<VIDEO_KEY>:subtitle-assets-v4",
+        2592000
+      ]
+    ],
+    "value": {
+      "fonts": [
+        {
+          "name": "historical.ttf",
+          "stream_index": 4,
+          "unknown": true
+        }
+      ],
+      "subtitles": [
+        {
+          "codec": "ass",
+          "id": "historical",
+          "language": "中文 - 繁体",
+          "language_code": "zh-hant",
+          "role": "supplemental",
+          "title": "繁体 commentary",
+          "unknown_extension": {
+            "keep": true
+          }
+        }
+      ]
+    }
+  },
+  "assets-cached-invalid-rows": {
+    "error": null,
+    "historical_input": {
+      "fonts": [
+        null,
+        {
+          "name": "keep.ttf"
+        }
+      ],
+      "subtitles": [
+        null,
+        3,
+        {
+          "codec": "subrip",
+          "name": "简体"
+        }
+      ]
+    },
+    "saved": [],
+    "source_unchanged": true,
+    "trace": [
+      [
+        "read",
+        "embedded_subtitles",
+        "<VIDEO_KEY>:subtitle-assets-v4",
+        2592000
+      ]
+    ],
+    "value": {
+      "fonts": [
+        {
+          "name": "keep.ttf"
+        }
+      ],
+      "subtitles": [
+        {
+          "codec": "subrip",
+          "language": "中文 - 简体",
+          "name": "简体",
+          "role": "primary"
+        }
+      ]
+    }
+  },
+  "assets-empty": {
+    "error": null,
+    "historical_input": null,
+    "saved": [
+      [
+        "embedded_subtitles",
+        "<VIDEO_KEY>:subtitle-assets-v4",
+        {
+          "fonts": [],
+          "subtitles": []
+        }
+      ]
+    ],
+    "source_unchanged": true,
+    "trace": [
+      [
+        "read",
+        "embedded_subtitles",
+        "<VIDEO_KEY>:subtitle-assets-v4",
+        2592000
+      ],
+      [
+        "probe",
+        [
+          "controlled-ffprobe",
+          "-v",
+          "error",
+          "-show_entries",
+          "stream=index,codec_name,codec_type,extradata_size:stream_tags=language,title,filename,mimetype:stream_disposition=default,forced,hearing_impaired,visual_impaired,comment,descriptions",
+          "-of",
+          "json",
+          "<ROOT>/media/video.mkv"
+        ],
+        "<ROOT>/media/video.mkv",
+        15
+      ]
+    ],
+    "value": {
+      "fonts": [],
+      "subtitles": []
+    }
+  },
+  "assets-failed-process": {
+    "error": null,
+    "historical_input": null,
+    "saved": [],
+    "source_unchanged": true,
+    "trace": [
+      [
+        "read",
+        "embedded_subtitles",
+        "<VIDEO_KEY>:subtitle-assets-v4",
+        2592000
+      ],
+      [
+        "probe",
+        [
+          "controlled-ffprobe",
+          "-v",
+          "error",
+          "-show_entries",
+          "stream=index,codec_name,codec_type,extradata_size:stream_tags=language,title,filename,mimetype:stream_disposition=default,forced,hearing_impaired,visual_impaired,comment,descriptions",
+          "-of",
+          "json",
+          "<ROOT>/media/video.mkv"
+        ],
+        "<ROOT>/media/video.mkv",
+        15
+      ]
+    ],
+    "value": {
+      "fonts": [],
+      "subtitles": []
+    }
+  },
+  "assets-font-count-limit": {
+    "error": null,
+    "historical_input": null,
+    "saved": [
+      [
+        "embedded_subtitles",
+        "<VIDEO_KEY>:subtitle-assets-v4",
+        {
+          "fonts": [
+            {
+              "codec": "ttf",
+              "mimetype": "",
+              "name": "attachment-0.ttf",
+              "size": 4,
+              "stream_index": 0
+            },
+            {
+              "codec": "ttf",
+              "mimetype": "",
+              "name": "attachment-1.ttf",
+              "size": 4,
+              "stream_index": 1
+            },
+            {
+              "codec": "ttf",
+              "mimetype": "",
+              "name": "attachment-2.ttf",
+              "size": 4,
+              "stream_index": 2
+            },
+            {
+              "codec": "ttf",
+              "mimetype": "",
+              "name": "attachment-3.ttf",
+              "size": 4,
+              "stream_index": 3
+            },
+            {
+              "codec": "ttf",
+              "mimetype": "",
+              "name": "attachment-4.ttf",
+              "size": 4,
+              "stream_index": 4
+            },
+            {
+              "codec": "ttf",
+              "mimetype": "",
+              "name": "attachment-5.ttf",
+              "size": 4,
+              "stream_index": 5
+            },
+            {
+              "codec": "ttf",
+              "mimetype": "",
+              "name": "attachment-6.ttf",
+              "size": 4,
+              "stream_index": 6
+            },
+            {
+              "codec": "ttf",
+              "mimetype": "",
+              "name": "attachment-7.ttf",
+              "size": 4,
+              "stream_index": 7
+            },
+            {
+              "codec": "ttf",
+              "mimetype": "",
+              "name": "attachment-8.ttf",
+              "size": 4,
+              "stream_index": 8
+            },
+            {
+              "codec": "ttf",
+              "mimetype": "",
+              "name": "attachment-9.ttf",
+              "size": 4,
+              "stream_index": 9
+            },
+            {
+              "codec": "ttf",
+              "mimetype": "",
+              "name": "attachment-10.ttf",
+              "size": 4,
+              "stream_index": 10
+            },
+            {
+              "codec": "ttf",
+              "mimetype": "",
+              "name": "attachment-11.ttf",
+              "size": 4,
+              "stream_index": 11
+            },
+            {
+              "codec": "ttf",
+              "mimetype": "",
+              "name": "attachment-12.ttf",
+              "size": 4,
+              "stream_index": 12
+            },
+            {
+              "codec": "ttf",
+              "mimetype": "",
+              "name": "attachment-13.ttf",
+              "size": 4,
+              "stream_index": 13
+            },
+            {
+              "codec": "ttf",
+              "mimetype": "",
+              "name": "attachment-14.ttf",
+              "size": 4,
+              "stream_index": 14
+            },
+            {
+              "codec": "ttf",
+              "mimetype": "",
+              "name": "attachment-15.ttf",
+              "size": 4,
+              "stream_index": 15
+            },
+            {
+              "codec": "ttf",
+              "mimetype": "",
+              "name": "attachment-16.ttf",
+              "size": 4,
+              "stream_index": 16
+            },
+            {
+              "codec": "ttf",
+              "mimetype": "",
+              "name": "attachment-17.ttf",
+              "size": 4,
+              "stream_index": 17
+            },
+            {
+              "codec": "ttf",
+              "mimetype": "",
+              "name": "attachment-18.ttf",
+              "size": 4,
+              "stream_index": 18
+            },
+            {
+              "codec": "ttf",
+              "mimetype": "",
+              "name": "attachment-19.ttf",
+              "size": 4,
+              "stream_index": 19
+            },
+            {
+              "codec": "ttf",
+              "mimetype": "",
+              "name": "attachment-20.ttf",
+              "size": 4,
+              "stream_index": 20
+            },
+            {
+              "codec": "ttf",
+              "mimetype": "",
+              "name": "attachment-21.ttf",
+              "size": 4,
+              "stream_index": 21
+            },
+            {
+              "codec": "ttf",
+              "mimetype": "",
+              "name": "attachment-22.ttf",
+              "size": 4,
+              "stream_index": 22
+            },
+            {
+              "codec": "ttf",
+              "mimetype": "",
+              "name": "attachment-23.ttf",
+              "size": 4,
+              "stream_index": 23
+            },
+            {
+              "codec": "ttf",
+              "mimetype": "",
+              "name": "attachment-24.ttf",
+              "size": 4,
+              "stream_index": 24
+            },
+            {
+              "codec": "ttf",
+              "mimetype": "",
+              "name": "attachment-25.ttf",
+              "size": 4,
+              "stream_index": 25
+            },
+            {
+              "codec": "ttf",
+              "mimetype": "",
+              "name": "attachment-26.ttf",
+              "size": 4,
+              "stream_index": 26
+            },
+            {
+              "codec": "ttf",
+              "mimetype": "",
+              "name": "attachment-27.ttf",
+              "size": 4,
+              "stream_index": 27
+            },
+            {
+              "codec": "ttf",
+              "mimetype": "",
+              "name": "attachment-28.ttf",
+              "size": 4,
+              "stream_index": 28
+            },
+            {
+              "codec": "ttf",
+              "mimetype": "",
+              "name": "attachment-29.ttf",
+              "size": 4,
+              "stream_index": 29
+            },
+            {
+              "codec": "ttf",
+              "mimetype": "",
+              "name": "attachment-30.ttf",
+              "size": 4,
+              "stream_index": 30
+            },
+            {
+              "codec": "ttf",
+              "mimetype": "",
+              "name": "attachment-31.ttf",
+              "size": 4,
+              "stream_index": 31
+            },
+            {
+              "codec": "ttf",
+              "mimetype": "",
+              "name": "attachment-32.ttf",
+              "size": 4,
+              "stream_index": 32
+            },
+            {
+              "codec": "ttf",
+              "mimetype": "",
+              "name": "attachment-33.ttf",
+              "size": 4,
+              "stream_index": 33
+            },
+            {
+              "codec": "ttf",
+              "mimetype": "",
+              "name": "attachment-34.ttf",
+              "size": 4,
+              "stream_index": 34
+            },
+            {
+              "codec": "ttf",
+              "mimetype": "",
+              "name": "attachment-35.ttf",
+              "size": 4,
+              "stream_index": 35
+            },
+            {
+              "codec": "ttf",
+              "mimetype": "",
+              "name": "attachment-36.ttf",
+              "size": 4,
+              "stream_index": 36
+            },
+            {
+              "codec": "ttf",
+              "mimetype": "",
+              "name": "attachment-37.ttf",
+              "size": 4,
+              "stream_index": 37
+            },
+            {
+              "codec": "ttf",
+              "mimetype": "",
+              "name": "attachment-38.ttf",
+              "size": 4,
+              "stream_index": 38
+            },
+            {
+              "codec": "ttf",
+              "mimetype": "",
+              "name": "attachment-39.ttf",
+              "size": 4,
+              "stream_index": 39
+            },
+            {
+              "codec": "ttf",
+              "mimetype": "",
+              "name": "attachment-40.ttf",
+              "size": 4,
+              "stream_index": 40
+            },
+            {
+              "codec": "ttf",
+              "mimetype": "",
+              "name": "attachment-41.ttf",
+              "size": 4,
+              "stream_index": 41
+            },
+            {
+              "codec": "ttf",
+              "mimetype": "",
+              "name": "attachment-42.ttf",
+              "size": 4,
+              "stream_index": 42
+            },
+            {
+              "codec": "ttf",
+              "mimetype": "",
+              "name": "attachment-43.ttf",
+              "size": 4,
+              "stream_index": 43
+            },
+            {
+              "codec": "ttf",
+              "mimetype": "",
+              "name": "attachment-44.ttf",
+              "size": 4,
+              "stream_index": 44
+            },
+            {
+              "codec": "ttf",
+              "mimetype": "",
+              "name": "attachment-45.ttf",
+              "size": 4,
+              "stream_index": 45
+            },
+            {
+              "codec": "ttf",
+              "mimetype": "",
+              "name": "attachment-46.ttf",
+              "size": 4,
+              "stream_index": 46
+            },
+            {
+              "codec": "ttf",
+              "mimetype": "",
+              "name": "attachment-47.ttf",
+              "size": 4,
+              "stream_index": 47
+            },
+            {
+              "codec": "ttf",
+              "mimetype": "",
+              "name": "attachment-48.ttf",
+              "size": 4,
+              "stream_index": 48
+            },
+            {
+              "codec": "ttf",
+              "mimetype": "",
+              "name": "attachment-49.ttf",
+              "size": 4,
+              "stream_index": 49
+            },
+            {
+              "codec": "ttf",
+              "mimetype": "",
+              "name": "attachment-50.ttf",
+              "size": 4,
+              "stream_index": 50
+            },
+            {
+              "codec": "ttf",
+              "mimetype": "",
+              "name": "attachment-51.ttf",
+              "size": 4,
+              "stream_index": 51
+            },
+            {
+              "codec": "ttf",
+              "mimetype": "",
+              "name": "attachment-52.ttf",
+              "size": 4,
+              "stream_index": 52
+            },
+            {
+              "codec": "ttf",
+              "mimetype": "",
+              "name": "attachment-53.ttf",
+              "size": 4,
+              "stream_index": 53
+            },
+            {
+              "codec": "ttf",
+              "mimetype": "",
+              "name": "attachment-54.ttf",
+              "size": 4,
+              "stream_index": 54
+            },
+            {
+              "codec": "ttf",
+              "mimetype": "",
+              "name": "attachment-55.ttf",
+              "size": 4,
+              "stream_index": 55
+            },
+            {
+              "codec": "ttf",
+              "mimetype": "",
+              "name": "attachment-56.ttf",
+              "size": 4,
+              "stream_index": 56
+            },
+            {
+              "codec": "ttf",
+              "mimetype": "",
+              "name": "attachment-57.ttf",
+              "size": 4,
+              "stream_index": 57
+            },
+            {
+              "codec": "ttf",
+              "mimetype": "",
+              "name": "attachment-58.ttf",
+              "size": 4,
+              "stream_index": 58
+            },
+            {
+              "codec": "ttf",
+              "mimetype": "",
+              "name": "attachment-59.ttf",
+              "size": 4,
+              "stream_index": 59
+            },
+            {
+              "codec": "ttf",
+              "mimetype": "",
+              "name": "attachment-60.ttf",
+              "size": 4,
+              "stream_index": 60
+            },
+            {
+              "codec": "ttf",
+              "mimetype": "",
+              "name": "attachment-61.ttf",
+              "size": 4,
+              "stream_index": 61
+            },
+            {
+              "codec": "ttf",
+              "mimetype": "",
+              "name": "attachment-62.ttf",
+              "size": 4,
+              "stream_index": 62
+            },
+            {
+              "codec": "ttf",
+              "mimetype": "",
+              "name": "attachment-63.ttf",
+              "size": 4,
+              "stream_index": 63
+            }
+          ],
+          "subtitles": [
+            {
+              "codec": "ass",
+              "deletable": false,
+              "disposition": {},
+              "embedded_font_count": 64,
+              "embedded_fonts_truncated": true,
+              "format": "ass",
+              "high_fidelity": true,
+              "id": "<STREAM_70>",
+              "image": false,
+              "language": "本地字幕",
+              "language_code": "",
+              "name": "内封字幕",
+              "render_label": "libass high fidelity",
+              "render_mode": "burn",
+              "role": "primary",
+              "source": "embedded",
+              "stream_index": 70,
+              "title": ""
+            }
+          ]
+        }
+      ]
+    ],
+    "source_unchanged": true,
+    "trace": [
+      [
+        "read",
+        "embedded_subtitles",
+        "<VIDEO_KEY>:subtitle-assets-v4",
+        2592000
+      ],
+      [
+        "probe",
+        [
+          "controlled-ffprobe",
+          "-v",
+          "error",
+          "-show_entries",
+          "stream=index,codec_name,codec_type,extradata_size:stream_tags=language,title,filename,mimetype:stream_disposition=default,forced,hearing_impaired,visual_impaired,comment,descriptions",
+          "-of",
+          "json",
+          "<ROOT>/media/video.mkv"
+        ],
+        "<ROOT>/media/video.mkv",
+        15
+      ]
+    ],
+    "value": {
+      "fonts": [
+        {
+          "codec": "ttf",
+          "mimetype": "",
+          "name": "attachment-0.ttf",
+          "size": 4,
+          "stream_index": 0
+        },
+        {
+          "codec": "ttf",
+          "mimetype": "",
+          "name": "attachment-1.ttf",
+          "size": 4,
+          "stream_index": 1
+        },
+        {
+          "codec": "ttf",
+          "mimetype": "",
+          "name": "attachment-2.ttf",
+          "size": 4,
+          "stream_index": 2
+        },
+        {
+          "codec": "ttf",
+          "mimetype": "",
+          "name": "attachment-3.ttf",
+          "size": 4,
+          "stream_index": 3
+        },
+        {
+          "codec": "ttf",
+          "mimetype": "",
+          "name": "attachment-4.ttf",
+          "size": 4,
+          "stream_index": 4
+        },
+        {
+          "codec": "ttf",
+          "mimetype": "",
+          "name": "attachment-5.ttf",
+          "size": 4,
+          "stream_index": 5
+        },
+        {
+          "codec": "ttf",
+          "mimetype": "",
+          "name": "attachment-6.ttf",
+          "size": 4,
+          "stream_index": 6
+        },
+        {
+          "codec": "ttf",
+          "mimetype": "",
+          "name": "attachment-7.ttf",
+          "size": 4,
+          "stream_index": 7
+        },
+        {
+          "codec": "ttf",
+          "mimetype": "",
+          "name": "attachment-8.ttf",
+          "size": 4,
+          "stream_index": 8
+        },
+        {
+          "codec": "ttf",
+          "mimetype": "",
+          "name": "attachment-9.ttf",
+          "size": 4,
+          "stream_index": 9
+        },
+        {
+          "codec": "ttf",
+          "mimetype": "",
+          "name": "attachment-10.ttf",
+          "size": 4,
+          "stream_index": 10
+        },
+        {
+          "codec": "ttf",
+          "mimetype": "",
+          "name": "attachment-11.ttf",
+          "size": 4,
+          "stream_index": 11
+        },
+        {
+          "codec": "ttf",
+          "mimetype": "",
+          "name": "attachment-12.ttf",
+          "size": 4,
+          "stream_index": 12
+        },
+        {
+          "codec": "ttf",
+          "mimetype": "",
+          "name": "attachment-13.ttf",
+          "size": 4,
+          "stream_index": 13
+        },
+        {
+          "codec": "ttf",
+          "mimetype": "",
+          "name": "attachment-14.ttf",
+          "size": 4,
+          "stream_index": 14
+        },
+        {
+          "codec": "ttf",
+          "mimetype": "",
+          "name": "attachment-15.ttf",
+          "size": 4,
+          "stream_index": 15
+        },
+        {
+          "codec": "ttf",
+          "mimetype": "",
+          "name": "attachment-16.ttf",
+          "size": 4,
+          "stream_index": 16
+        },
+        {
+          "codec": "ttf",
+          "mimetype": "",
+          "name": "attachment-17.ttf",
+          "size": 4,
+          "stream_index": 17
+        },
+        {
+          "codec": "ttf",
+          "mimetype": "",
+          "name": "attachment-18.ttf",
+          "size": 4,
+          "stream_index": 18
+        },
+        {
+          "codec": "ttf",
+          "mimetype": "",
+          "name": "attachment-19.ttf",
+          "size": 4,
+          "stream_index": 19
+        },
+        {
+          "codec": "ttf",
+          "mimetype": "",
+          "name": "attachment-20.ttf",
+          "size": 4,
+          "stream_index": 20
+        },
+        {
+          "codec": "ttf",
+          "mimetype": "",
+          "name": "attachment-21.ttf",
+          "size": 4,
+          "stream_index": 21
+        },
+        {
+          "codec": "ttf",
+          "mimetype": "",
+          "name": "attachment-22.ttf",
+          "size": 4,
+          "stream_index": 22
+        },
+        {
+          "codec": "ttf",
+          "mimetype": "",
+          "name": "attachment-23.ttf",
+          "size": 4,
+          "stream_index": 23
+        },
+        {
+          "codec": "ttf",
+          "mimetype": "",
+          "name": "attachment-24.ttf",
+          "size": 4,
+          "stream_index": 24
+        },
+        {
+          "codec": "ttf",
+          "mimetype": "",
+          "name": "attachment-25.ttf",
+          "size": 4,
+          "stream_index": 25
+        },
+        {
+          "codec": "ttf",
+          "mimetype": "",
+          "name": "attachment-26.ttf",
+          "size": 4,
+          "stream_index": 26
+        },
+        {
+          "codec": "ttf",
+          "mimetype": "",
+          "name": "attachment-27.ttf",
+          "size": 4,
+          "stream_index": 27
+        },
+        {
+          "codec": "ttf",
+          "mimetype": "",
+          "name": "attachment-28.ttf",
+          "size": 4,
+          "stream_index": 28
+        },
+        {
+          "codec": "ttf",
+          "mimetype": "",
+          "name": "attachment-29.ttf",
+          "size": 4,
+          "stream_index": 29
+        },
+        {
+          "codec": "ttf",
+          "mimetype": "",
+          "name": "attachment-30.ttf",
+          "size": 4,
+          "stream_index": 30
+        },
+        {
+          "codec": "ttf",
+          "mimetype": "",
+          "name": "attachment-31.ttf",
+          "size": 4,
+          "stream_index": 31
+        },
+        {
+          "codec": "ttf",
+          "mimetype": "",
+          "name": "attachment-32.ttf",
+          "size": 4,
+          "stream_index": 32
+        },
+        {
+          "codec": "ttf",
+          "mimetype": "",
+          "name": "attachment-33.ttf",
+          "size": 4,
+          "stream_index": 33
+        },
+        {
+          "codec": "ttf",
+          "mimetype": "",
+          "name": "attachment-34.ttf",
+          "size": 4,
+          "stream_index": 34
+        },
+        {
+          "codec": "ttf",
+          "mimetype": "",
+          "name": "attachment-35.ttf",
+          "size": 4,
+          "stream_index": 35
+        },
+        {
+          "codec": "ttf",
+          "mimetype": "",
+          "name": "attachment-36.ttf",
+          "size": 4,
+          "stream_index": 36
+        },
+        {
+          "codec": "ttf",
+          "mimetype": "",
+          "name": "attachment-37.ttf",
+          "size": 4,
+          "stream_index": 37
+        },
+        {
+          "codec": "ttf",
+          "mimetype": "",
+          "name": "attachment-38.ttf",
+          "size": 4,
+          "stream_index": 38
+        },
+        {
+          "codec": "ttf",
+          "mimetype": "",
+          "name": "attachment-39.ttf",
+          "size": 4,
+          "stream_index": 39
+        },
+        {
+          "codec": "ttf",
+          "mimetype": "",
+          "name": "attachment-40.ttf",
+          "size": 4,
+          "stream_index": 40
+        },
+        {
+          "codec": "ttf",
+          "mimetype": "",
+          "name": "attachment-41.ttf",
+          "size": 4,
+          "stream_index": 41
+        },
+        {
+          "codec": "ttf",
+          "mimetype": "",
+          "name": "attachment-42.ttf",
+          "size": 4,
+          "stream_index": 42
+        },
+        {
+          "codec": "ttf",
+          "mimetype": "",
+          "name": "attachment-43.ttf",
+          "size": 4,
+          "stream_index": 43
+        },
+        {
+          "codec": "ttf",
+          "mimetype": "",
+          "name": "attachment-44.ttf",
+          "size": 4,
+          "stream_index": 44
+        },
+        {
+          "codec": "ttf",
+          "mimetype": "",
+          "name": "attachment-45.ttf",
+          "size": 4,
+          "stream_index": 45
+        },
+        {
+          "codec": "ttf",
+          "mimetype": "",
+          "name": "attachment-46.ttf",
+          "size": 4,
+          "stream_index": 46
+        },
+        {
+          "codec": "ttf",
+          "mimetype": "",
+          "name": "attachment-47.ttf",
+          "size": 4,
+          "stream_index": 47
+        },
+        {
+          "codec": "ttf",
+          "mimetype": "",
+          "name": "attachment-48.ttf",
+          "size": 4,
+          "stream_index": 48
+        },
+        {
+          "codec": "ttf",
+          "mimetype": "",
+          "name": "attachment-49.ttf",
+          "size": 4,
+          "stream_index": 49
+        },
+        {
+          "codec": "ttf",
+          "mimetype": "",
+          "name": "attachment-50.ttf",
+          "size": 4,
+          "stream_index": 50
+        },
+        {
+          "codec": "ttf",
+          "mimetype": "",
+          "name": "attachment-51.ttf",
+          "size": 4,
+          "stream_index": 51
+        },
+        {
+          "codec": "ttf",
+          "mimetype": "",
+          "name": "attachment-52.ttf",
+          "size": 4,
+          "stream_index": 52
+        },
+        {
+          "codec": "ttf",
+          "mimetype": "",
+          "name": "attachment-53.ttf",
+          "size": 4,
+          "stream_index": 53
+        },
+        {
+          "codec": "ttf",
+          "mimetype": "",
+          "name": "attachment-54.ttf",
+          "size": 4,
+          "stream_index": 54
+        },
+        {
+          "codec": "ttf",
+          "mimetype": "",
+          "name": "attachment-55.ttf",
+          "size": 4,
+          "stream_index": 55
+        },
+        {
+          "codec": "ttf",
+          "mimetype": "",
+          "name": "attachment-56.ttf",
+          "size": 4,
+          "stream_index": 56
+        },
+        {
+          "codec": "ttf",
+          "mimetype": "",
+          "name": "attachment-57.ttf",
+          "size": 4,
+          "stream_index": 57
+        },
+        {
+          "codec": "ttf",
+          "mimetype": "",
+          "name": "attachment-58.ttf",
+          "size": 4,
+          "stream_index": 58
+        },
+        {
+          "codec": "ttf",
+          "mimetype": "",
+          "name": "attachment-59.ttf",
+          "size": 4,
+          "stream_index": 59
+        },
+        {
+          "codec": "ttf",
+          "mimetype": "",
+          "name": "attachment-60.ttf",
+          "size": 4,
+          "stream_index": 60
+        },
+        {
+          "codec": "ttf",
+          "mimetype": "",
+          "name": "attachment-61.ttf",
+          "size": 4,
+          "stream_index": 61
+        },
+        {
+          "codec": "ttf",
+          "mimetype": "",
+          "name": "attachment-62.ttf",
+          "size": 4,
+          "stream_index": 62
+        },
+        {
+          "codec": "ttf",
+          "mimetype": "",
+          "name": "attachment-63.ttf",
+          "size": 4,
+          "stream_index": 63
+        }
+      ],
+      "subtitles": [
+        {
+          "codec": "ass",
+          "deletable": false,
+          "disposition": {},
+          "embedded_font_count": 64,
+          "embedded_fonts_truncated": true,
+          "format": "ass",
+          "high_fidelity": true,
+          "id": "<STREAM_70>",
+          "image": false,
+          "language": "本地字幕",
+          "language_code": "",
+          "name": "内封字幕",
+          "render_label": "libass high fidelity",
+          "render_mode": "burn",
+          "role": "primary",
+          "source": "embedded",
+          "stream_index": 70,
+          "title": ""
+        }
+      ]
+    }
+  },
+  "assets-font-invalid-tags": {
+    "error": null,
+    "historical_input": null,
+    "saved": [
+      [
+        "embedded_subtitles",
+        "<VIDEO_KEY>:subtitle-assets-v4",
+        {
+          "fonts": [
+            {
+              "codec": "ttf",
+              "mimetype": "",
+              "name": "attachment-1.ttf",
+              "size": 4,
+              "stream_index": 1
+            }
+          ],
+          "subtitles": []
+        }
+      ]
+    ],
+    "source_unchanged": true,
+    "trace": [
+      [
+        "read",
+        "embedded_subtitles",
+        "<VIDEO_KEY>:subtitle-assets-v4",
+        2592000
+      ],
+      [
+        "probe",
+        [
+          "controlled-ffprobe",
+          "-v",
+          "error",
+          "-show_entries",
+          "stream=index,codec_name,codec_type,extradata_size:stream_tags=language,title,filename,mimetype:stream_disposition=default,forced,hearing_impaired,visual_impaired,comment,descriptions",
+          "-of",
+          "json",
+          "<ROOT>/media/video.mkv"
+        ],
+        "<ROOT>/media/video.mkv",
+        15
+      ]
+    ],
+    "value": {
+      "fonts": [
+        {
+          "codec": "ttf",
+          "mimetype": "",
+          "name": "attachment-1.ttf",
+          "size": 4,
+          "stream_index": 1
+        }
+      ],
+      "subtitles": []
+    }
+  },
+  "assets-font-invalid-types": {
+    "error": null,
+    "historical_input": null,
+    "saved": [
+      [
+        "embedded_subtitles",
+        "<VIDEO_KEY>:subtitle-assets-v4",
+        {
+          "fonts": [],
+          "subtitles": []
+        }
+      ]
+    ],
+    "source_unchanged": true,
+    "trace": [
+      [
+        "read",
+        "embedded_subtitles",
+        "<VIDEO_KEY>:subtitle-assets-v4",
+        2592000
+      ],
+      [
+        "probe",
+        [
+          "controlled-ffprobe",
+          "-v",
+          "error",
+          "-show_entries",
+          "stream=index,codec_name,codec_type,extradata_size:stream_tags=language,title,filename,mimetype:stream_disposition=default,forced,hearing_impaired,visual_impaired,comment,descriptions",
+          "-of",
+          "json",
+          "<ROOT>/media/video.mkv"
+        ],
+        "<ROOT>/media/video.mkv",
+        15
+      ]
+    ],
+    "value": {
+      "fonts": [],
+      "subtitles": []
+    }
+  },
+  "assets-font-safe-fallback": {
+    "error": null,
+    "historical_input": null,
+    "saved": [
+      [
+        "embedded_subtitles",
+        "<VIDEO_KEY>:subtitle-assets-v4",
+        {
+          "fonts": [
+            {
+              "codec": "ttf",
+              "mimetype": "",
+              "name": "attachment-1.ttf",
+              "size": 4,
+              "stream_index": 1
+            },
+            {
+              "codec": "otf",
+              "mimetype": "",
+              "name": "attachment-2.otf",
+              "size": 4,
+              "stream_index": 2
+            },
+            {
+              "codec": "ttf",
+              "mimetype": "",
+              "name": "ab.ttf",
+              "size": 4,
+              "stream_index": 3
+            }
+          ],
+          "subtitles": []
+        }
+      ]
+    ],
+    "source_unchanged": true,
+    "trace": [
+      [
+        "read",
+        "embedded_subtitles",
+        "<VIDEO_KEY>:subtitle-assets-v4",
+        2592000
+      ],
+      [
+        "probe",
+        [
+          "controlled-ffprobe",
+          "-v",
+          "error",
+          "-show_entries",
+          "stream=index,codec_name,codec_type,extradata_size:stream_tags=language,title,filename,mimetype:stream_disposition=default,forced,hearing_impaired,visual_impaired,comment,descriptions",
+          "-of",
+          "json",
+          "<ROOT>/media/video.mkv"
+        ],
+        "<ROOT>/media/video.mkv",
+        15
+      ]
+    ],
+    "value": {
+      "fonts": [
+        {
+          "codec": "ttf",
+          "mimetype": "",
+          "name": "attachment-1.ttf",
+          "size": 4,
+          "stream_index": 1
+        },
+        {
+          "codec": "otf",
+          "mimetype": "",
+          "name": "attachment-2.otf",
+          "size": 4,
+          "stream_index": 2
+        },
+        {
+          "codec": "ttf",
+          "mimetype": "",
+          "name": "ab.ttf",
+          "size": 4,
+          "stream_index": 3
+        }
+      ],
+      "subtitles": []
+    }
+  },
+  "assets-font-total-limit": {
+    "error": null,
+    "historical_input": null,
+    "saved": [
+      [
+        "embedded_subtitles",
+        "<VIDEO_KEY>:subtitle-assets-v4",
+        {
+          "fonts": [
+            {
+              "codec": "ttf",
+              "mimetype": "",
+              "name": "attachment-0.ttf",
+              "size": 67108864,
+              "stream_index": 0
+            },
+            {
+              "codec": "ttf",
+              "mimetype": "",
+              "name": "attachment-1.ttf",
+              "size": 67108864,
+              "stream_index": 1
+            },
+            {
+              "codec": "ttf",
+              "mimetype": "",
+              "name": "attachment-2.ttf",
+              "size": 67108864,
+              "stream_index": 2
+            },
+            {
+              "codec": "ttf",
+              "mimetype": "",
+              "name": "attachment-3.ttf",
+              "size": 67108864,
+              "stream_index": 3
+            }
+          ],
+          "subtitles": [
+            {
+              "codec": "ssa",
+              "deletable": false,
+              "disposition": {},
+              "embedded_font_count": 4,
+              "embedded_fonts_truncated": true,
+              "format": "ssa",
+              "high_fidelity": true,
+              "id": "<STREAM_7>",
+              "image": false,
+              "language": "本地字幕",
+              "language_code": "",
+              "name": "内封字幕",
+              "render_label": "libass high fidelity",
+              "render_mode": "burn",
+              "role": "primary",
+              "source": "embedded",
+              "stream_index": 7,
+              "title": ""
+            }
+          ]
+        }
+      ]
+    ],
+    "source_unchanged": true,
+    "trace": [
+      [
+        "read",
+        "embedded_subtitles",
+        "<VIDEO_KEY>:subtitle-assets-v4",
+        2592000
+      ],
+      [
+        "probe",
+        [
+          "controlled-ffprobe",
+          "-v",
+          "error",
+          "-show_entries",
+          "stream=index,codec_name,codec_type,extradata_size:stream_tags=language,title,filename,mimetype:stream_disposition=default,forced,hearing_impaired,visual_impaired,comment,descriptions",
+          "-of",
+          "json",
+          "<ROOT>/media/video.mkv"
+        ],
+        "<ROOT>/media/video.mkv",
+        15
+      ]
+    ],
+    "value": {
+      "fonts": [
+        {
+          "codec": "ttf",
+          "mimetype": "",
+          "name": "attachment-0.ttf",
+          "size": 67108864,
+          "stream_index": 0
+        },
+        {
+          "codec": "ttf",
+          "mimetype": "",
+          "name": "attachment-1.ttf",
+          "size": 67108864,
+          "stream_index": 1
+        },
+        {
+          "codec": "ttf",
+          "mimetype": "",
+          "name": "attachment-2.ttf",
+          "size": 67108864,
+          "stream_index": 2
+        },
+        {
+          "codec": "ttf",
+          "mimetype": "",
+          "name": "attachment-3.ttf",
+          "size": 67108864,
+          "stream_index": 3
+        }
+      ],
+      "subtitles": [
+        {
+          "codec": "ssa",
+          "deletable": false,
+          "disposition": {},
+          "embedded_font_count": 4,
+          "embedded_fonts_truncated": true,
+          "format": "ssa",
+          "high_fidelity": true,
+          "id": "<STREAM_7>",
+          "image": false,
+          "language": "本地字幕",
+          "language_code": "",
+          "name": "内封字幕",
+          "render_label": "libass high fidelity",
+          "render_mode": "burn",
+          "role": "primary",
+          "source": "embedded",
+          "stream_index": 7,
+          "title": ""
+        }
+      ]
+    }
+  },
+  "assets-invalid-json": {
+    "error": null,
+    "historical_input": null,
+    "saved": [],
+    "source_unchanged": true,
+    "trace": [
+      [
+        "read",
+        "embedded_subtitles",
+        "<VIDEO_KEY>:subtitle-assets-v4",
+        2592000
+      ],
+      [
+        "probe",
+        [
+          "controlled-ffprobe",
+          "-v",
+          "error",
+          "-show_entries",
+          "stream=index,codec_name,codec_type,extradata_size:stream_tags=language,title,filename,mimetype:stream_disposition=default,forced,hearing_impaired,visual_impaired,comment,descriptions",
+          "-of",
+          "json",
+          "<ROOT>/media/video.mkv"
+        ],
+        "<ROOT>/media/video.mkv",
+        15
+      ],
+      [
+        "probe",
+        [
+          "controlled-ffprobe",
+          "-v",
+          "error",
+          "-show_entries",
+          "stream=index,codec_name,codec_type,extradata_size:stream_tags=language,title,filename,mimetype:stream_disposition=default,forced,hearing_impaired,visual_impaired,comment,descriptions",
+          "-of",
+          "json",
+          "<ROOT>/media/video.mkv"
+        ],
+        "<ROOT>/media/video.mkv",
+        15
+      ]
+    ],
+    "value": {
+      "fonts": [],
+      "subtitles": []
+    }
+  },
+  "assets-invalid-root": {
+    "error": [
+      "AttributeError",
+      "'list' object has no attribute 'get'"
+    ],
+    "historical_input": null,
+    "saved": [],
+    "source_unchanged": true,
+    "trace": [
+      [
+        "read",
+        "embedded_subtitles",
+        "<VIDEO_KEY>:subtitle-assets-v4",
+        2592000
+      ],
+      [
+        "probe",
+        [
+          "controlled-ffprobe",
+          "-v",
+          "error",
+          "-show_entries",
+          "stream=index,codec_name,codec_type,extradata_size:stream_tags=language,title,filename,mimetype:stream_disposition=default,forced,hearing_impaired,visual_impaired,comment,descriptions",
+          "-of",
+          "json",
+          "<ROOT>/media/video.mkv"
+        ],
+        "<ROOT>/media/video.mkv",
+        15
+      ]
+    ],
+    "value": null
+  },
+  "assets-invalid-stream": {
+    "error": [
+      "AttributeError",
+      "'NoneType' object has no attribute 'get'"
+    ],
+    "historical_input": null,
+    "saved": [],
+    "source_unchanged": true,
+    "trace": [
+      [
+        "read",
+        "embedded_subtitles",
+        "<VIDEO_KEY>:subtitle-assets-v4",
+        2592000
+      ],
+      [
+        "probe",
+        [
+          "controlled-ffprobe",
+          "-v",
+          "error",
+          "-show_entries",
+          "stream=index,codec_name,codec_type,extradata_size:stream_tags=language,title,filename,mimetype:stream_disposition=default,forced,hearing_impaired,visual_impaired,comment,descriptions",
+          "-of",
+          "json",
+          "<ROOT>/media/video.mkv"
+        ],
+        "<ROOT>/media/video.mkv",
+        15
+      ]
+    ],
+    "value": null
+  },
+  "assets-mixed": {
+    "error": null,
+    "historical_input": null,
+    "saved": [
+      [
+        "embedded_subtitles",
+        "<VIDEO_KEY>:subtitle-assets-v4",
+        {
+          "fonts": [
+            {
+              "codec": "ttf",
+              "mimetype": "font/ttf",
+              "name": "字体.demo.ttf",
+              "size": 4,
+              "stream_index": 5
+            }
+          ],
+          "subtitles": [
+            {
+              "codec": "subrip",
+              "deletable": false,
+              "disposition": {
+                "default": true
+              },
+              "embedded_font_count": 1,
+              "embedded_fonts_truncated": false,
+              "format": "subrip",
+              "high_fidelity": false,
+              "id": "<STREAM_2>",
+              "image": false,
+              "language": "中文 - 简体",
+              "language_code": "zh-cn",
+              "name": "内封字幕 · 简体 注释",
+              "render_label": "WebVTT",
+              "render_mode": "track",
+              "role": "supplemental",
+              "source": "embedded",
+              "stream_index": 2,
+              "title": "简体 注释"
+            },
+            {
+              "codec": "ass",
+              "deletable": false,
+              "disposition": {},
+              "embedded_font_count": 1,
+              "embedded_fonts_truncated": false,
+              "format": "ass",
+              "high_fidelity": true,
+              "id": "<STREAM_3>",
+              "image": false,
+              "language": "中文 - 繁体",
+              "language_code": "zh-Hant",
+              "name": "内封字幕 · zh-Hant",
+              "render_label": "libass high fidelity",
+              "render_mode": "burn",
+              "role": "primary",
+              "source": "embedded",
+              "stream_index": 3,
+              "title": ""
+            },
+            {
+              "codec": "hdmv_pgs_subtitle",
+              "deletable": false,
+              "disposition": {},
+              "embedded_font_count": 1,
+              "embedded_fonts_truncated": false,
+              "format": "hdmv_pgs_subtitle",
+              "high_fidelity": true,
+              "id": "<STREAM_4>",
+              "image": true,
+              "language": "本地字幕",
+              "language_code": "",
+              "name": "内封字幕",
+              "render_label": "bitmap overlay",
+              "render_mode": "burn",
+              "role": "primary",
+              "source": "embedded",
+              "stream_index": 4,
+              "title": ""
+            }
+          ]
+        }
+      ]
+    ],
+    "source_unchanged": true,
+    "trace": [
+      [
+        "read",
+        "embedded_subtitles",
+        "<VIDEO_KEY>:subtitle-assets-v4",
+        2592000
+      ],
+      [
+        "probe",
+        [
+          "controlled-ffprobe",
+          "-v",
+          "error",
+          "-show_entries",
+          "stream=index,codec_name,codec_type,extradata_size:stream_tags=language,title,filename,mimetype:stream_disposition=default,forced,hearing_impaired,visual_impaired,comment,descriptions",
+          "-of",
+          "json",
+          "<ROOT>/media/video.mkv"
+        ],
+        "<ROOT>/media/video.mkv",
+        15
+      ]
+    ],
+    "value": {
+      "fonts": [
+        {
+          "codec": "ttf",
+          "mimetype": "font/ttf",
+          "name": "字体.demo.ttf",
+          "size": 4,
+          "stream_index": 5
+        }
+      ],
+      "subtitles": [
+        {
+          "codec": "subrip",
+          "deletable": false,
+          "disposition": {
+            "default": true
+          },
+          "embedded_font_count": 1,
+          "embedded_fonts_truncated": false,
+          "format": "subrip",
+          "high_fidelity": false,
+          "id": "<STREAM_2>",
+          "image": false,
+          "language": "中文 - 简体",
+          "language_code": "zh-cn",
+          "name": "内封字幕 · 简体 注释",
+          "render_label": "WebVTT",
+          "render_mode": "track",
+          "role": "supplemental",
+          "source": "embedded",
+          "stream_index": 2,
+          "title": "简体 注释"
+        },
+        {
+          "codec": "ass",
+          "deletable": false,
+          "disposition": {},
+          "embedded_font_count": 1,
+          "embedded_fonts_truncated": false,
+          "format": "ass",
+          "high_fidelity": true,
+          "id": "<STREAM_3>",
+          "image": false,
+          "language": "中文 - 繁体",
+          "language_code": "zh-Hant",
+          "name": "内封字幕 · zh-Hant",
+          "render_label": "libass high fidelity",
+          "render_mode": "burn",
+          "role": "primary",
+          "source": "embedded",
+          "stream_index": 3,
+          "title": ""
+        },
+        {
+          "codec": "hdmv_pgs_subtitle",
+          "deletable": false,
+          "disposition": {},
+          "embedded_font_count": 1,
+          "embedded_fonts_truncated": false,
+          "format": "hdmv_pgs_subtitle",
+          "high_fidelity": true,
+          "id": "<STREAM_4>",
+          "image": true,
+          "language": "本地字幕",
+          "language_code": "",
+          "name": "内封字幕",
+          "render_label": "bitmap overlay",
+          "render_mode": "burn",
+          "role": "primary",
+          "source": "embedded",
+          "stream_index": 4,
+          "title": ""
+        }
+      ]
+    }
+  },
+  "assets-non-subtitle-streams": {
+    "error": null,
+    "historical_input": null,
+    "saved": [
+      [
+        "embedded_subtitles",
+        "<VIDEO_KEY>:subtitle-assets-v4",
+        {
+          "fonts": [],
+          "subtitles": []
+        }
+      ]
+    ],
+    "source_unchanged": true,
+    "trace": [
+      [
+        "read",
+        "embedded_subtitles",
+        "<VIDEO_KEY>:subtitle-assets-v4",
+        2592000
+      ],
+      [
+        "probe",
+        [
+          "controlled-ffprobe",
+          "-v",
+          "error",
+          "-show_entries",
+          "stream=index,codec_name,codec_type,extradata_size:stream_tags=language,title,filename,mimetype:stream_disposition=default,forced,hearing_impaired,visual_impaired,comment,descriptions",
+          "-of",
+          "json",
+          "<ROOT>/media/video.mkv"
+        ],
+        "<ROOT>/media/video.mkv",
+        15
+      ]
+    ],
+    "value": {
+      "fonts": [],
+      "subtitles": []
+    }
+  },
+  "assets-storage-hang": {
+    "error": null,
+    "historical_input": null,
+    "saved": [],
+    "source_unchanged": true,
+    "trace": [
+      [
+        "read",
+        "embedded_subtitles",
+        "<VIDEO_KEY>:subtitle-assets-v4",
+        2592000
+      ],
+      [
+        "probe",
+        [
+          "controlled-ffprobe",
+          "-v",
+          "error",
+          "-show_entries",
+          "stream=index,codec_name,codec_type,extradata_size:stream_tags=language,title,filename,mimetype:stream_disposition=default,forced,hearing_impaired,visual_impaired,comment,descriptions",
+          "-of",
+          "json",
+          "<ROOT>/media/video.mkv"
+        ],
+        "<ROOT>/media/video.mkv",
+        15
+      ],
+      [
+        "probe",
+        [
+          "controlled-ffprobe",
+          "-v",
+          "error",
+          "-show_entries",
+          "stream=index,codec_name,codec_type,extradata_size:stream_tags=language,title,filename,mimetype:stream_disposition=default,forced,hearing_impaired,visual_impaired,comment,descriptions",
+          "-of",
+          "json",
+          "<ROOT>/media/video.mkv"
+        ],
+        "<ROOT>/media/video.mkv",
+        15
+      ]
+    ],
+    "value": {
+      "fonts": [],
+      "subtitles": []
+    }
+  },
+  "assets-subtitle-commentary": {
+    "error": null,
+    "historical_input": null,
+    "saved": [
+      [
+        "embedded_subtitles",
+        "<VIDEO_KEY>:subtitle-assets-v4",
+        {
+          "fonts": [],
+          "subtitles": [
+            {
+              "codec": "ass",
+              "deletable": false,
+              "disposition": {
+                "comment": true,
+                "forced": true
+              },
+              "embedded_font_count": 0,
+              "embedded_fonts_truncated": false,
+              "format": "ass",
+              "high_fidelity": true,
+              "id": "<STREAM_1>",
+              "image": false,
+              "language": "本地字幕",
+              "language_code": "",
+              "name": "内封字幕",
+              "render_label": "libass high fidelity",
+              "render_mode": "burn",
+              "role": "supplemental",
+              "source": "embedded",
+              "stream_index": 1,
+              "title": ""
+            }
+          ]
+        }
+      ]
+    ],
+    "source_unchanged": true,
+    "trace": [
+      [
+        "read",
+        "embedded_subtitles",
+        "<VIDEO_KEY>:subtitle-assets-v4",
+        2592000
+      ],
+      [
+        "probe",
+        [
+          "controlled-ffprobe",
+          "-v",
+          "error",
+          "-show_entries",
+          "stream=index,codec_name,codec_type,extradata_size:stream_tags=language,title,filename,mimetype:stream_disposition=default,forced,hearing_impaired,visual_impaired,comment,descriptions",
+          "-of",
+          "json",
+          "<ROOT>/media/video.mkv"
+        ],
+        "<ROOT>/media/video.mkv",
+        15
+      ]
+    ],
+    "value": {
+      "fonts": [],
+      "subtitles": [
+        {
+          "codec": "ass",
+          "deletable": false,
+          "disposition": {
+            "comment": true,
+            "forced": true
+          },
+          "embedded_font_count": 0,
+          "embedded_fonts_truncated": false,
+          "format": "ass",
+          "high_fidelity": true,
+          "id": "<STREAM_1>",
+          "image": false,
+          "language": "本地字幕",
+          "language_code": "",
+          "name": "内封字幕",
+          "render_label": "libass high fidelity",
+          "render_mode": "burn",
+          "role": "supplemental",
+          "source": "embedded",
+          "stream_index": 1,
+          "title": ""
+        }
+      ]
+    }
+  },
+  "assets-subtitle-invalid-codecs": {
+    "error": null,
+    "historical_input": null,
+    "saved": [
+      [
+        "embedded_subtitles",
+        "<VIDEO_KEY>:subtitle-assets-v4",
+        {
+          "fonts": [],
+          "subtitles": []
+        }
+      ]
+    ],
+    "source_unchanged": true,
+    "trace": [
+      [
+        "read",
+        "embedded_subtitles",
+        "<VIDEO_KEY>:subtitle-assets-v4",
+        2592000
+      ],
+      [
+        "probe",
+        [
+          "controlled-ffprobe",
+          "-v",
+          "error",
+          "-show_entries",
+          "stream=index,codec_name,codec_type,extradata_size:stream_tags=language,title,filename,mimetype:stream_disposition=default,forced,hearing_impaired,visual_impaired,comment,descriptions",
+          "-of",
+          "json",
+          "<ROOT>/media/video.mkv"
+        ],
+        "<ROOT>/media/video.mkv",
+        15
+      ]
+    ],
+    "value": {
+      "fonts": [],
+      "subtitles": []
+    }
+  },
+  "assets-subtitle-invalid-index": {
+    "error": null,
+    "historical_input": null,
+    "saved": [
+      [
+        "embedded_subtitles",
+        "<VIDEO_KEY>:subtitle-assets-v4",
+        {
+          "fonts": [],
+          "subtitles": [
+            {
+              "codec": "subrip",
+              "deletable": false,
+              "disposition": {},
+              "embedded_font_count": 0,
+              "embedded_fonts_truncated": false,
+              "format": "subrip",
+              "high_fidelity": false,
+              "id": "<STREAM_-1>",
+              "image": false,
+              "language": "本地字幕",
+              "language_code": "",
+              "name": "内封字幕",
+              "render_label": "WebVTT",
+              "render_mode": "track",
+              "role": "primary",
+              "source": "embedded",
+              "stream_index": -1,
+              "title": ""
+            }
+          ]
+        }
+      ]
+    ],
+    "source_unchanged": true,
+    "trace": [
+      [
+        "read",
+        "embedded_subtitles",
+        "<VIDEO_KEY>:subtitle-assets-v4",
+        2592000
+      ],
+      [
+        "probe",
+        [
+          "controlled-ffprobe",
+          "-v",
+          "error",
+          "-show_entries",
+          "stream=index,codec_name,codec_type,extradata_size:stream_tags=language,title,filename,mimetype:stream_disposition=default,forced,hearing_impaired,visual_impaired,comment,descriptions",
+          "-of",
+          "json",
+          "<ROOT>/media/video.mkv"
+        ],
+        "<ROOT>/media/video.mkv",
+        15
+      ]
+    ],
+    "value": {
+      "fonts": [],
+      "subtitles": [
+        {
+          "codec": "subrip",
+          "deletable": false,
+          "disposition": {},
+          "embedded_font_count": 0,
+          "embedded_fonts_truncated": false,
+          "format": "subrip",
+          "high_fidelity": false,
+          "id": "<STREAM_-1>",
+          "image": false,
+          "language": "本地字幕",
+          "language_code": "",
+          "name": "内封字幕",
+          "render_label": "WebVTT",
+          "render_mode": "track",
+          "role": "primary",
+          "source": "embedded",
+          "stream_index": -1,
+          "title": ""
+        }
+      ]
+    }
+  },
+  "assets-subtitle-invalid-tags": {
+    "error": null,
+    "historical_input": null,
+    "saved": [
+      [
+        "embedded_subtitles",
+        "<VIDEO_KEY>:subtitle-assets-v4",
+        {
+          "fonts": [],
+          "subtitles": [
+            {
+              "codec": "subrip",
+              "deletable": false,
+              "disposition": {},
+              "embedded_font_count": 0,
+              "embedded_fonts_truncated": false,
+              "format": "subrip",
+              "high_fidelity": false,
+              "id": "<STREAM_1>",
+              "image": false,
+              "language": "本地字幕",
+              "language_code": "",
+              "name": "内封字幕",
+              "render_label": "WebVTT",
+              "render_mode": "track",
+              "role": "primary",
+              "source": "embedded",
+              "stream_index": 1,
+              "title": ""
+            }
+          ]
+        }
+      ]
+    ],
+    "source_unchanged": true,
+    "trace": [
+      [
+        "read",
+        "embedded_subtitles",
+        "<VIDEO_KEY>:subtitle-assets-v4",
+        2592000
+      ],
+      [
+        "probe",
+        [
+          "controlled-ffprobe",
+          "-v",
+          "error",
+          "-show_entries",
+          "stream=index,codec_name,codec_type,extradata_size:stream_tags=language,title,filename,mimetype:stream_disposition=default,forced,hearing_impaired,visual_impaired,comment,descriptions",
+          "-of",
+          "json",
+          "<ROOT>/media/video.mkv"
+        ],
+        "<ROOT>/media/video.mkv",
+        15
+      ]
+    ],
+    "value": {
+      "fonts": [],
+      "subtitles": [
+        {
+          "codec": "subrip",
+          "deletable": false,
+          "disposition": {},
+          "embedded_font_count": 0,
+          "embedded_fonts_truncated": false,
+          "format": "subrip",
+          "high_fidelity": false,
+          "id": "<STREAM_1>",
+          "image": false,
+          "language": "本地字幕",
+          "language_code": "",
+          "name": "内封字幕",
+          "render_label": "WebVTT",
+          "render_mode": "track",
+          "role": "primary",
+          "source": "embedded",
+          "stream_index": 1,
+          "title": ""
+        }
+      ]
+    }
+  },
+  "assets-timeout": {
+    "error": null,
+    "historical_input": null,
+    "saved": [],
+    "source_unchanged": true,
+    "trace": [
+      [
+        "read",
+        "embedded_subtitles",
+        "<VIDEO_KEY>:subtitle-assets-v4",
+        2592000
+      ],
+      [
+        "probe",
+        [
+          "controlled-ffprobe",
+          "-v",
+          "error",
+          "-show_entries",
+          "stream=index,codec_name,codec_type,extradata_size:stream_tags=language,title,filename,mimetype:stream_disposition=default,forced,hearing_impaired,visual_impaired,comment,descriptions",
+          "-of",
+          "json",
+          "<ROOT>/media/video.mkv"
+        ],
+        "<ROOT>/media/video.mkv",
+        15
+      ],
+      [
+        "probe",
+        [
+          "controlled-ffprobe",
+          "-v",
+          "error",
+          "-show_entries",
+          "stream=index,codec_name,codec_type,extradata_size:stream_tags=language,title,filename,mimetype:stream_disposition=default,forced,hearing_impaired,visual_impaired,comment,descriptions",
+          "-of",
+          "json",
+          "<ROOT>/media/video.mkv"
+        ],
+        "<ROOT>/media/video.mkv",
+        15
+      ]
+    ],
+    "value": {
+      "fonts": [],
+      "subtitles": []
+    }
+  },
+  "assets-unknown-text": {
+    "error": null,
+    "historical_input": null,
+    "saved": [
+      [
+        "embedded_subtitles",
+        "<VIDEO_KEY>:subtitle-assets-v4",
+        {
+          "fonts": [],
+          "subtitles": [
+            {
+              "codec": "webvtt",
+              "deletable": false,
+              "disposition": {},
+              "embedded_font_count": 0,
+              "embedded_fonts_truncated": false,
+              "format": "webvtt",
+              "high_fidelity": false,
+              "id": "<STREAM_0>",
+              "image": false,
+              "language": "本地字幕",
+              "language_code": "en",
+              "name": "内封字幕 · English",
+              "render_label": "WebVTT",
+              "render_mode": "track",
+              "role": "primary",
+              "source": "embedded",
+              "stream_index": 0,
+              "title": "English"
+            }
+          ]
+        }
+      ]
+    ],
+    "source_unchanged": true,
+    "trace": [
+      [
+        "read",
+        "embedded_subtitles",
+        "<VIDEO_KEY>:subtitle-assets-v4",
+        2592000
+      ],
+      [
+        "probe",
+        [
+          "controlled-ffprobe",
+          "-v",
+          "error",
+          "-show_entries",
+          "stream=index,codec_name,codec_type,extradata_size:stream_tags=language,title,filename,mimetype:stream_disposition=default,forced,hearing_impaired,visual_impaired,comment,descriptions",
+          "-of",
+          "json",
+          "<ROOT>/media/video.mkv"
+        ],
+        "<ROOT>/media/video.mkv",
+        15
+      ]
+    ],
+    "value": {
+      "fonts": [],
+      "subtitles": [
+        {
+          "codec": "webvtt",
+          "deletable": false,
+          "disposition": {},
+          "embedded_font_count": 0,
+          "embedded_fonts_truncated": false,
+          "format": "webvtt",
+          "high_fidelity": false,
+          "id": "<STREAM_0>",
+          "image": false,
+          "language": "本地字幕",
+          "language_code": "en",
+          "name": "内封字幕 · English",
+          "render_label": "WebVTT",
+          "render_mode": "track",
+          "role": "primary",
+          "source": "embedded",
+          "stream_index": 0,
+          "title": "English"
+        }
+      ]
+    }
+  },
+  "assets-without-cache": {
+    "error": null,
+    "historical_input": null,
+    "saved": [],
+    "source_unchanged": true,
+    "trace": [
+      [
+        "probe",
+        [
+          "controlled-ffprobe",
+          "-v",
+          "error",
+          "-show_entries",
+          "stream=index,codec_name,codec_type,extradata_size:stream_tags=language,title,filename,mimetype:stream_disposition=default,forced,hearing_impaired,visual_impaired,comment,descriptions",
+          "-of",
+          "json",
+          "<ROOT>/media/video.mkv"
+        ],
+        "<ROOT>/media/video.mkv",
+        15
+      ]
+    ],
+    "value": {
+      "fonts": [],
+      "subtitles": [
+        {
+          "codec": "subrip",
+          "deletable": false,
+          "disposition": {},
+          "embedded_font_count": 0,
+          "embedded_fonts_truncated": false,
+          "format": "subrip",
+          "high_fidelity": false,
+          "id": "<STREAM_1>",
+          "image": false,
+          "language": "本地字幕",
+          "language_code": "",
+          "name": "内封字幕",
+          "render_label": "WebVTT",
+          "render_mode": "track",
+          "role": "primary",
+          "source": "embedded",
+          "stream_index": 1,
+          "title": ""
+        }
+      ]
+    }
+  },
+  "bundle-existing-incomplete": {
+    "error": null,
+    "files": {
+      "static/fonts/A.otf": "75706c6f616465642d61",
+      "static/fonts/ignored.txt": "69676e6f726564",
+      "static/fonts/z.ttf": "75706c6f616465642d7a",
+      "transcodes/subtitle-fonts/<BUNDLE_KEY>/.complete.json": "7b0a202022766964656f223a20223c524f4f543e2f6d656469612f766964656f2e6d6b76222c0a2020226174746163686d656e7473223a20312c0a20202275706c6f616465645f666f6e745f7374616d70223a202234373937633230623230623065336631222c0a202022637265617465645f6174223a2022323030302d30312d30315430303a30303a3030220a7d",
+      "transcodes/subtitle-fonts/<BUNDLE_KEY>/att-002-embedded.ttf": "666f6e74",
+      "transcodes/subtitle-fonts/<BUNDLE_KEY>/user-000-A.otf": "75706c6f616465642d61",
+      "transcodes/subtitle-fonts/<BUNDLE_KEY>/user-001-z.ttf": "75706c6f616465642d7a"
+    },
+    "locks": [
+      "font-bundle:<BUNDLE_KEY>"
+    ],
+    "source_unchanged": true,
+    "trace": [
+      [
+        "attachments",
+        "<ROOT>/media/video.mkv"
+      ],
+      [
+        "command",
+        [
+          "controlled-ffmpeg",
+          "-nostdin",
+          "-hide_banner",
+          "-loglevel",
+          "error",
+          "-dump_attachment:2",
+          "<ROOT>/transcodes/subtitle-fonts/.<BUNDLE_KEY>.PID.THREAD.tmp/att-002-embedded.ttf",
+          "-i",
+          "<ROOT>/media/video.mkv",
+          "-t",
+          "0",
+          "-f",
+          "null",
+          "-"
+        ],
+        {
+          "check": false,
+          "stderr": -1,
+          "stdout": -3,
+          "timeout": 60
+        }
+      ],
+      [
+        "link",
+        "<ROOT>/static/fonts/A.otf",
+        "<ROOT>/transcodes/subtitle-fonts/.<BUNDLE_KEY>.PID.THREAD.tmp/user-000-A.otf"
+      ],
+      [
+        "link",
+        "<ROOT>/static/fonts/z.ttf",
+        "<ROOT>/transcodes/subtitle-fonts/.<BUNDLE_KEY>.PID.THREAD.tmp/user-001-z.ttf"
+      ]
+    ],
+    "value": "<ROOT>/transcodes/subtitle-fonts/<BUNDLE_KEY>"
+  },
+  "bundle-hardlink-fallback": {
+    "error": null,
+    "files": {
+      "static/fonts/A.otf": "75706c6f616465642d61",
+      "static/fonts/ignored.txt": "69676e6f726564",
+      "static/fonts/z.ttf": "75706c6f616465642d7a",
+      "transcodes/subtitle-fonts/<BUNDLE_KEY>/.complete.json": "7b0a202022766964656f223a20223c524f4f543e2f6d656469612f766964656f2e6d6b76222c0a2020226174746163686d656e7473223a20312c0a20202275706c6f616465645f666f6e745f7374616d70223a202234373937633230623230623065336631222c0a202022637265617465645f6174223a2022323030302d30312d30315430303a30303a3030220a7d",
+      "transcodes/subtitle-fonts/<BUNDLE_KEY>/att-002-embedded.ttf": "666f6e74",
+      "transcodes/subtitle-fonts/<BUNDLE_KEY>/user-000-A.otf": "75706c6f616465642d61",
+      "transcodes/subtitle-fonts/<BUNDLE_KEY>/user-001-z.ttf": "75706c6f616465642d7a"
+    },
+    "locks": [
+      "font-bundle:<BUNDLE_KEY>"
+    ],
+    "source_unchanged": true,
+    "trace": [
+      [
+        "attachments",
+        "<ROOT>/media/video.mkv"
+      ],
+      [
+        "command",
+        [
+          "controlled-ffmpeg",
+          "-nostdin",
+          "-hide_banner",
+          "-loglevel",
+          "error",
+          "-dump_attachment:2",
+          "<ROOT>/transcodes/subtitle-fonts/.<BUNDLE_KEY>.PID.THREAD.tmp/att-002-embedded.ttf",
+          "-i",
+          "<ROOT>/media/video.mkv",
+          "-t",
+          "0",
+          "-f",
+          "null",
+          "-"
+        ],
+        {
+          "check": false,
+          "stderr": -1,
+          "stdout": -3,
+          "timeout": 60
+        }
+      ],
+      [
+        "link",
+        "<ROOT>/static/fonts/A.otf",
+        "<ROOT>/transcodes/subtitle-fonts/.<BUNDLE_KEY>.PID.THREAD.tmp/user-000-A.otf"
+      ],
+      [
+        "link",
+        "<ROOT>/static/fonts/z.ttf",
+        "<ROOT>/transcodes/subtitle-fonts/.<BUNDLE_KEY>.PID.THREAD.tmp/user-001-z.ttf"
+      ]
+    ],
+    "value": "<ROOT>/transcodes/subtitle-fonts/<BUNDLE_KEY>"
+  },
+  "bundle-missing-output": {
+    "error": null,
+    "files": {
+      "static/fonts/A.otf": "75706c6f616465642d61",
+      "static/fonts/ignored.txt": "69676e6f726564",
+      "static/fonts/z.ttf": "75706c6f616465642d7a"
+    },
+    "locks": [
+      "font-bundle:<BUNDLE_KEY>"
+    ],
+    "source_unchanged": true,
+    "trace": [
+      [
+        "attachments",
+        "<ROOT>/media/video.mkv"
+      ],
+      [
+        "command",
+        [
+          "controlled-ffmpeg",
+          "-nostdin",
+          "-hide_banner",
+          "-loglevel",
+          "error",
+          "-dump_attachment:2",
+          "<ROOT>/transcodes/subtitle-fonts/.<BUNDLE_KEY>.PID.THREAD.tmp/att-002-embedded.ttf",
+          "-i",
+          "<ROOT>/media/video.mkv",
+          "-t",
+          "0",
+          "-f",
+          "null",
+          "-"
+        ],
+        {
+          "check": false,
+          "stderr": -1,
+          "stdout": -3,
+          "timeout": 60
+        }
+      ]
+    ],
+    "value": "<ROOT>/static/fonts"
+  },
+  "bundle-no-attachments": {
+    "error": null,
+    "files": {
+      "static/fonts/A.otf": "75706c6f616465642d61",
+      "static/fonts/ignored.txt": "69676e6f726564",
+      "static/fonts/z.ttf": "75706c6f616465642d7a"
+    },
+    "locks": [],
+    "source_unchanged": true,
+    "trace": [
+      [
+        "attachments",
+        "<ROOT>/media/video.mkv"
+      ]
+    ],
+    "value": "<ROOT>/static/fonts"
+  },
+  "bundle-oversized-output": {
+    "error": null,
+    "files": {
+      "static/fonts/A.otf": "75706c6f616465642d61",
+      "static/fonts/ignored.txt": "69676e6f726564",
+      "static/fonts/z.ttf": "75706c6f616465642d7a"
+    },
+    "locks": [
+      "font-bundle:<BUNDLE_KEY>"
+    ],
+    "source_unchanged": true,
+    "trace": [
+      [
+        "attachments",
+        "<ROOT>/media/video.mkv"
+      ],
+      [
+        "command",
+        [
+          "controlled-ffmpeg",
+          "-nostdin",
+          "-hide_banner",
+          "-loglevel",
+          "error",
+          "-dump_attachment:2",
+          "<ROOT>/transcodes/subtitle-fonts/.<BUNDLE_KEY>.PID.THREAD.tmp/att-002-embedded.ttf",
+          "-i",
+          "<ROOT>/media/video.mkv",
+          "-t",
+          "0",
+          "-f",
+          "null",
+          "-"
+        ],
+        {
+          "check": false,
+          "stderr": -1,
+          "stdout": -3,
+          "timeout": 60
+        }
+      ]
+    ],
+    "value": "<ROOT>/static/fonts"
+  },
+  "bundle-process-failed": {
+    "error": null,
+    "files": {
+      "static/fonts/A.otf": "75706c6f616465642d61",
+      "static/fonts/ignored.txt": "69676e6f726564",
+      "static/fonts/z.ttf": "75706c6f616465642d7a"
+    },
+    "locks": [
+      "font-bundle:<BUNDLE_KEY>"
+    ],
+    "source_unchanged": true,
+    "trace": [
+      [
+        "attachments",
+        "<ROOT>/media/video.mkv"
+      ],
+      [
+        "command",
+        [
+          "controlled-ffmpeg",
+          "-nostdin",
+          "-hide_banner",
+          "-loglevel",
+          "error",
+          "-dump_attachment:2",
+          "<ROOT>/transcodes/subtitle-fonts/.<BUNDLE_KEY>.PID.THREAD.tmp/att-002-embedded.ttf",
+          "-i",
+          "<ROOT>/media/video.mkv",
+          "-t",
+          "0",
+          "-f",
+          "null",
+          "-"
+        ],
+        {
+          "check": false,
+          "stderr": -1,
+          "stdout": -3,
+          "timeout": 60
+        }
+      ]
+    ],
+    "value": "<ROOT>/static/fonts"
+  },
+  "bundle-process-timeout": {
+    "error": null,
+    "files": {
+      "static/fonts/A.otf": "75706c6f616465642d61",
+      "static/fonts/ignored.txt": "69676e6f726564",
+      "static/fonts/z.ttf": "75706c6f616465642d7a"
+    },
+    "locks": [
+      "font-bundle:<BUNDLE_KEY>"
+    ],
+    "source_unchanged": true,
+    "trace": [
+      [
+        "attachments",
+        "<ROOT>/media/video.mkv"
+      ],
+      [
+        "command",
+        [
+          "controlled-ffmpeg",
+          "-nostdin",
+          "-hide_banner",
+          "-loglevel",
+          "error",
+          "-dump_attachment:2",
+          "<ROOT>/transcodes/subtitle-fonts/.<BUNDLE_KEY>.PID.THREAD.tmp/att-002-embedded.ttf",
+          "-i",
+          "<ROOT>/media/video.mkv",
+          "-t",
+          "0",
+          "-f",
+          "null",
+          "-"
+        ],
+        {
+          "check": false,
+          "stderr": -1,
+          "stdout": -3,
+          "timeout": 60
+        }
+      ]
+    ],
+    "value": "<ROOT>/static/fonts"
+  },
+  "bundle-size-mismatch": {
+    "error": null,
+    "files": {
+      "static/fonts/A.otf": "75706c6f616465642d61",
+      "static/fonts/ignored.txt": "69676e6f726564",
+      "static/fonts/z.ttf": "75706c6f616465642d7a"
+    },
+    "locks": [
+      "font-bundle:<BUNDLE_KEY>"
+    ],
+    "source_unchanged": true,
+    "trace": [
+      [
+        "attachments",
+        "<ROOT>/media/video.mkv"
+      ],
+      [
+        "command",
+        [
+          "controlled-ffmpeg",
+          "-nostdin",
+          "-hide_banner",
+          "-loglevel",
+          "error",
+          "-dump_attachment:2",
+          "<ROOT>/transcodes/subtitle-fonts/.<BUNDLE_KEY>.PID.THREAD.tmp/att-002-embedded.ttf",
+          "-i",
+          "<ROOT>/media/video.mkv",
+          "-t",
+          "0",
+          "-f",
+          "null",
+          "-"
+        ],
+        {
+          "check": false,
+          "stderr": -1,
+          "stdout": -3,
+          "timeout": 60
+        }
+      ]
+    ],
+    "value": "<ROOT>/static/fonts"
+  },
+  "bundle-successful": {
+    "error": null,
+    "files": {
+      "static/fonts/A.otf": "75706c6f616465642d61",
+      "static/fonts/ignored.txt": "69676e6f726564",
+      "static/fonts/z.ttf": "75706c6f616465642d7a",
+      "transcodes/subtitle-fonts/<BUNDLE_KEY>/.complete.json": "7b0a202022766964656f223a20223c524f4f543e2f6d656469612f766964656f2e6d6b76222c0a2020226174746163686d656e7473223a20312c0a20202275706c6f616465645f666f6e745f7374616d70223a202234373937633230623230623065336631222c0a202022637265617465645f6174223a2022323030302d30312d30315430303a30303a3030220a7d",
+      "transcodes/subtitle-fonts/<BUNDLE_KEY>/att-002-embedded.ttf": "666f6e74",
+      "transcodes/subtitle-fonts/<BUNDLE_KEY>/user-000-A.otf": "75706c6f616465642d61",
+      "transcodes/subtitle-fonts/<BUNDLE_KEY>/user-001-z.ttf": "75706c6f616465642d7a"
+    },
+    "locks": [
+      "font-bundle:<BUNDLE_KEY>"
+    ],
+    "source_unchanged": true,
+    "trace": [
+      [
+        "attachments",
+        "<ROOT>/media/video.mkv"
+      ],
+      [
+        "command",
+        [
+          "controlled-ffmpeg",
+          "-nostdin",
+          "-hide_banner",
+          "-loglevel",
+          "error",
+          "-dump_attachment:2",
+          "<ROOT>/transcodes/subtitle-fonts/.<BUNDLE_KEY>.PID.THREAD.tmp/att-002-embedded.ttf",
+          "-i",
+          "<ROOT>/media/video.mkv",
+          "-t",
+          "0",
+          "-f",
+          "null",
+          "-"
+        ],
+        {
+          "check": false,
+          "stderr": -1,
+          "stdout": -3,
+          "timeout": 60
+        }
+      ],
+      [
+        "link",
+        "<ROOT>/static/fonts/A.otf",
+        "<ROOT>/transcodes/subtitle-fonts/.<BUNDLE_KEY>.PID.THREAD.tmp/user-000-A.otf"
+      ],
+      [
+        "link",
+        "<ROOT>/static/fonts/z.ttf",
+        "<ROOT>/transcodes/subtitle-fonts/.<BUNDLE_KEY>.PID.THREAD.tmp/user-001-z.ttf"
+      ]
+    ],
+    "value": "<ROOT>/transcodes/subtitle-fonts/<BUNDLE_KEY>"
+  },
+  "bundle-warm-marker": {
+    "error": null,
+    "files": {
+      "static/fonts/A.otf": "75706c6f616465642d61",
+      "static/fonts/ignored.txt": "69676e6f726564",
+      "static/fonts/z.ttf": "75706c6f616465642d7a",
+      "transcodes/subtitle-fonts/<BUNDLE_KEY>/.complete.json": "7b22686973746f726963616c223a747275657d"
+    },
+    "locks": [],
+    "source_unchanged": true,
+    "trace": [
+      [
+        "attachments",
+        "<ROOT>/media/video.mkv"
+      ]
+    ],
+    "value": "<ROOT>/transcodes/subtitle-fonts/<BUNDLE_KEY>"
+  },
+  "bundle-zero-output": {
+    "error": null,
+    "files": {
+      "static/fonts/A.otf": "75706c6f616465642d61",
+      "static/fonts/ignored.txt": "69676e6f726564",
+      "static/fonts/z.ttf": "75706c6f616465642d7a"
+    },
+    "locks": [
+      "font-bundle:<BUNDLE_KEY>"
+    ],
+    "source_unchanged": true,
+    "trace": [
+      [
+        "attachments",
+        "<ROOT>/media/video.mkv"
+      ],
+      [
+        "command",
+        [
+          "controlled-ffmpeg",
+          "-nostdin",
+          "-hide_banner",
+          "-loglevel",
+          "error",
+          "-dump_attachment:2",
+          "<ROOT>/transcodes/subtitle-fonts/.<BUNDLE_KEY>.PID.THREAD.tmp/att-002-embedded.ttf",
+          "-i",
+          "<ROOT>/media/video.mkv",
+          "-t",
+          "0",
+          "-f",
+          "null",
+          "-"
+        ],
+        {
+          "check": false,
+          "stderr": -1,
+          "stdout": -3,
+          "timeout": 60
+        }
+      ]
+    ],
+    "value": "<ROOT>/static/fonts"
+  },
+  "rules-": {
+    "image": false,
+    "language": "本地字幕",
+    "render": "track",
+    "role": "primary"
+  },
+  "rules-.SSA": {
+    "image": false,
+    "language": "本地字幕",
+    "render": "burn",
+    "role": "primary"
+  },
+  "rules-DVD_SUBTITLE": {
+    "image": true,
+    "language": "本地字幕",
+    "render": "burn",
+    "role": "primary"
+  },
+  "rules-English commentary": {
+    "image": false,
+    "language": "本地字幕",
+    "render": "track",
+    "role": "supplemental"
+  },
+  "rules-None": {
+    "image": false,
+    "language": "本地字幕",
+    "render": "track",
+    "role": "primary"
+  },
+  "rules-SRT": {
+    "image": false,
+    "language": "本地字幕",
+    "render": "track",
+    "role": "primary"
+  },
+  "rules-ass": {
+    "image": false,
+    "language": "本地字幕",
+    "render": "burn",
+    "role": "primary"
+  },
+  "rules-hdmv_pgs_subtitle": {
+    "image": true,
+    "language": "本地字幕",
+    "render": "burn",
+    "role": "primary"
+  },
+  "rules-japanese": {
+    "image": false,
+    "language": "本地字幕",
+    "render": "track",
+    "role": "primary"
+  },
+  "rules-jpSC signs & songs": {
+    "image": false,
+    "language": "中文 - 简体",
+    "render": "track",
+    "role": "supplemental"
+  },
+  "rules-unknown": {
+    "image": false,
+    "language": "本地字幕",
+    "render": "track",
+    "role": "primary"
+  },
+  "rules-webvtt": {
+    "image": false,
+    "language": "本地字幕",
+    "render": "track",
+    "role": "primary"
+  },
+  "rules-zh-Hant": {
+    "image": false,
+    "language": "中文 - 繁体",
+    "render": "track",
+    "role": "primary"
+  },
+  "rules-zh-cn": {
+    "image": false,
+    "language": "中文 - 简体",
+    "render": "track",
+    "role": "primary"
+  },
+  "rules-中文": {
+    "image": false,
+    "language": "中文",
+    "render": "track",
+    "role": "primary"
+  },
+  "rules-简体 评论": {
+    "image": false,
+    "language": "中文 - 简体",
+    "render": "track",
+    "role": "supplemental"
+  },
+  "rules-繁体": {
+    "image": false,
+    "language": "中文 - 繁体",
+    "render": "track",
+    "role": "primary"
+  }
+}

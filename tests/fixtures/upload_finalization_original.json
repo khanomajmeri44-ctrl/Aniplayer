@@ -1,0 +1,832 @@
+{
+  "changed-absent": {
+    "elapsed": 0.0,
+    "error": null,
+    "file": "6368616e676564",
+    "result": null,
+    "trace": [],
+    "waits": {}
+  },
+  "changed-media": {
+    "elapsed": 0.0,
+    "error": null,
+    "file": "6368616e676564",
+    "result": null,
+    "trace": [],
+    "waits": {}
+  },
+  "finalize-delayed": {
+    "elapsed": 1.5,
+    "error": null,
+    "file": null,
+    "result": [],
+    "trace": [
+      {
+        "count": 4,
+        "event": [
+          "torrents"
+        ]
+      },
+      {
+        "count": 1,
+        "event": [
+          "recheck",
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      },
+      {
+        "count": 1,
+        "event": [
+          "torrents"
+        ]
+      },
+      {
+        "count": 1,
+        "event": [
+          "resume",
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      },
+      {
+        "count": 1,
+        "event": [
+          "torrents"
+        ]
+      },
+      {
+        "count": 1,
+        "event": [
+          "force_start",
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          true
+        ]
+      },
+      {
+        "count": 1,
+        "event": [
+          "torrents"
+        ]
+      },
+      {
+        "count": 1,
+        "event": [
+          "reannounce",
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      }
+    ],
+    "waits": {
+      "0.5": 3
+    }
+  },
+  "finalize-empty": {
+    "elapsed": 0.0,
+    "error": null,
+    "file": null,
+    "result": [],
+    "trace": [],
+    "waits": {}
+  },
+  "finalize-foreign-path": {
+    "elapsed": 0.0,
+    "error": null,
+    "file": null,
+    "result": [
+      "aaaaaaaa: qB task belongs to another or unknown save directory"
+    ],
+    "trace": [
+      {
+        "count": 1,
+        "event": [
+          "torrents"
+        ]
+      }
+    ],
+    "waits": {}
+  },
+  "finalize-missing": {
+    "elapsed": 30.0,
+    "error": null,
+    "file": null,
+    "result": [
+      "aaaaaaaa: qB task did not appear at a stable location after upload"
+    ],
+    "trace": [
+      {
+        "count": 60,
+        "event": [
+          "torrents"
+        ]
+      }
+    ],
+    "waits": {
+      "0.5": 60
+    }
+  },
+  "finalize-ready": {
+    "elapsed": 0.5,
+    "error": null,
+    "file": null,
+    "result": [],
+    "trace": [
+      {
+        "count": 2,
+        "event": [
+          "torrents"
+        ]
+      },
+      {
+        "count": 1,
+        "event": [
+          "recheck",
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      },
+      {
+        "count": 1,
+        "event": [
+          "torrents"
+        ]
+      },
+      {
+        "count": 1,
+        "event": [
+          "resume",
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      },
+      {
+        "count": 1,
+        "event": [
+          "torrents"
+        ]
+      },
+      {
+        "count": 1,
+        "event": [
+          "force_start",
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          true
+        ]
+      },
+      {
+        "count": 1,
+        "event": [
+          "torrents"
+        ]
+      },
+      {
+        "count": 1,
+        "event": [
+          "reannounce",
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      }
+    ],
+    "waits": {
+      "0.5": 1
+    }
+  },
+  "finish-checking": {
+    "elapsed": 1.5,
+    "error": null,
+    "file": null,
+    "result": [],
+    "trace": [
+      {
+        "count": 1,
+        "event": [
+          "recheck",
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      },
+      {
+        "count": 3,
+        "event": [
+          "torrents"
+        ]
+      },
+      {
+        "count": 1,
+        "event": [
+          "resume",
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      },
+      {
+        "count": 1,
+        "event": [
+          "force_start",
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          true
+        ]
+      }
+    ],
+    "waits": {
+      "0.5": 3
+    }
+  },
+  "finish-empty": {
+    "elapsed": 0.0,
+    "error": null,
+    "file": null,
+    "result": [],
+    "trace": [],
+    "waits": {}
+  },
+  "finish-invalid-progress": {
+    "elapsed": 0.5,
+    "error": "ValueError: could not convert string to float: 'bad'",
+    "file": null,
+    "result": null,
+    "trace": [
+      {
+        "count": 1,
+        "event": [
+          "recheck",
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      },
+      {
+        "count": 1,
+        "event": [
+          "torrents"
+        ]
+      }
+    ],
+    "waits": {
+      "0.5": 1
+    }
+  },
+  "finish-mismatch": {
+    "elapsed": 0.5,
+    "error": null,
+    "file": null,
+    "result": [
+      "aaaaaaaa: uploaded file does not match the torrent; the file was preserved and the qB task remains paused"
+    ],
+    "trace": [
+      {
+        "count": 1,
+        "event": [
+          "recheck",
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      },
+      {
+        "count": 1,
+        "event": [
+          "torrents"
+        ]
+      },
+      {
+        "count": 1,
+        "event": [
+          "pause",
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      }
+    ],
+    "waits": {
+      "0.5": 1
+    }
+  },
+  "finish-missing": {
+    "elapsed": 0.5,
+    "error": null,
+    "file": null,
+    "result": [
+      "aaaaaaaa: qB task disappeared during verification"
+    ],
+    "trace": [
+      {
+        "count": 1,
+        "event": [
+          "recheck",
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      },
+      {
+        "count": 1,
+        "event": [
+          "torrents"
+        ]
+      }
+    ],
+    "waits": {
+      "0.5": 1
+    }
+  },
+  "finish-no-progress": {
+    "elapsed": 0.5,
+    "error": null,
+    "file": null,
+    "result": [],
+    "trace": [
+      {
+        "count": 1,
+        "event": [
+          "recheck",
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      },
+      {
+        "count": 1,
+        "event": [
+          "torrents"
+        ]
+      },
+      {
+        "count": 1,
+        "event": [
+          "resume",
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      },
+      {
+        "count": 1,
+        "event": [
+          "force_start",
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          true
+        ]
+      }
+    ],
+    "waits": {
+      "0.5": 1
+    }
+  },
+  "finish-ready": {
+    "elapsed": 0.5,
+    "error": null,
+    "file": null,
+    "result": [],
+    "trace": [
+      {
+        "count": 1,
+        "event": [
+          "recheck",
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      },
+      {
+        "count": 1,
+        "event": [
+          "torrents"
+        ]
+      },
+      {
+        "count": 1,
+        "event": [
+          "resume",
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      },
+      {
+        "count": 1,
+        "event": [
+          "force_start",
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          true
+        ]
+      }
+    ],
+    "waits": {
+      "0.5": 1
+    }
+  },
+  "finish-timeout": {
+    "elapsed": 120.5,
+    "error": null,
+    "file": null,
+    "result": [
+      "aaaaaaaa: qB verification timed out; the file was preserved and the task remains paused"
+    ],
+    "trace": [
+      {
+        "count": 1,
+        "event": [
+          "recheck",
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      },
+      {
+        "count": 240,
+        "event": [
+          "torrents"
+        ]
+      },
+      {
+        "count": 1,
+        "event": [
+          "pause",
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      }
+    ],
+    "waits": {
+      "0.5": 241
+    }
+  },
+  "force_start-error": {
+    "elapsed": 0.5,
+    "error": null,
+    "file": null,
+    "result": [
+      "aaaaaaaa resume: OSError: controlled force_start failure"
+    ],
+    "trace": [
+      {
+        "count": 1,
+        "event": [
+          "recheck",
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      },
+      {
+        "count": 1,
+        "event": [
+          "torrents"
+        ]
+      },
+      {
+        "count": 1,
+        "event": [
+          "resume",
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      },
+      {
+        "count": 1,
+        "event": [
+          "force_start",
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          true
+        ]
+      }
+    ],
+    "waits": {
+      "0.5": 1
+    }
+  },
+  "pause-empty": {
+    "elapsed": 0.0,
+    "error": null,
+    "file": null,
+    "result": [],
+    "trace": [],
+    "waits": {}
+  },
+  "pause-empty-state": {
+    "elapsed": 0.0,
+    "error": null,
+    "file": null,
+    "result": [
+      "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    ],
+    "trace": [
+      {
+        "count": 1,
+        "event": [
+          "pause",
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      },
+      {
+        "count": 1,
+        "event": [
+          "torrents"
+        ]
+      }
+    ],
+    "waits": {}
+  },
+  "pause-error": {
+    "elapsed": 0.0,
+    "error": "OSError: controlled pause failure",
+    "file": null,
+    "result": null,
+    "trace": [
+      {
+        "count": 1,
+        "event": [
+          "pause",
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      }
+    ],
+    "waits": {}
+  },
+  "pause-missing": {
+    "elapsed": 0.0,
+    "error": "RuntimeError: qB task disappeared before media replacement",
+    "file": null,
+    "result": null,
+    "trace": [
+      {
+        "count": 1,
+        "event": [
+          "pause",
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      },
+      {
+        "count": 1,
+        "event": [
+          "torrents"
+        ]
+      },
+      {
+        "count": 1,
+        "event": [
+          "resume",
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      }
+    ],
+    "waits": {}
+  },
+  "pause-partial-error": {
+    "elapsed": 0.0,
+    "error": "OSError: controlled pause failure",
+    "file": null,
+    "result": null,
+    "trace": [
+      {
+        "count": 1,
+        "event": [
+          "pause",
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      },
+      {
+        "count": 1,
+        "event": [
+          "pause",
+          "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        ]
+      },
+      {
+        "count": 1,
+        "event": [
+          "resume",
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      }
+    ],
+    "waits": {}
+  },
+  "pause-ready": {
+    "elapsed": 0.0,
+    "error": null,
+    "file": null,
+    "result": [
+      "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    ],
+    "trace": [
+      {
+        "count": 1,
+        "event": [
+          "pause",
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      },
+      {
+        "count": 1,
+        "event": [
+          "torrents"
+        ]
+      }
+    ],
+    "waits": {}
+  },
+  "pause-timeout": {
+    "elapsed": 15.0,
+    "error": "RuntimeError: qB task did not become safely paused before media replacement",
+    "file": null,
+    "result": null,
+    "trace": [
+      {
+        "count": 1,
+        "event": [
+          "pause",
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      },
+      {
+        "count": 60,
+        "event": [
+          "torrents"
+        ]
+      },
+      {
+        "count": 1,
+        "event": [
+          "resume",
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      }
+    ],
+    "waits": {
+      "0.25": 60
+    }
+  },
+  "pause-wait": {
+    "elapsed": 0.25,
+    "error": null,
+    "file": null,
+    "result": [
+      "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    ],
+    "trace": [
+      {
+        "count": 1,
+        "event": [
+          "pause",
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      },
+      {
+        "count": 2,
+        "event": [
+          "torrents"
+        ]
+      }
+    ],
+    "waits": {
+      "0.25": 1
+    }
+  },
+  "reannounce-error": {
+    "elapsed": 0.5,
+    "error": null,
+    "file": null,
+    "result": [
+      "aaaaaaaa announce: OSError: controlled reannounce failure"
+    ],
+    "trace": [
+      {
+        "count": 2,
+        "event": [
+          "torrents"
+        ]
+      },
+      {
+        "count": 1,
+        "event": [
+          "recheck",
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      },
+      {
+        "count": 1,
+        "event": [
+          "torrents"
+        ]
+      },
+      {
+        "count": 1,
+        "event": [
+          "resume",
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      },
+      {
+        "count": 1,
+        "event": [
+          "torrents"
+        ]
+      },
+      {
+        "count": 1,
+        "event": [
+          "force_start",
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          true
+        ]
+      },
+      {
+        "count": 1,
+        "event": [
+          "torrents"
+        ]
+      },
+      {
+        "count": 1,
+        "event": [
+          "reannounce",
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      }
+    ],
+    "waits": {
+      "0.5": 1
+    }
+  },
+  "recheck-error": {
+    "elapsed": 0.0,
+    "error": null,
+    "file": null,
+    "result": [
+      "aaaaaaaa recheck: OSError: controlled recheck failure"
+    ],
+    "trace": [
+      {
+        "count": 1,
+        "event": [
+          "recheck",
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      },
+      {
+        "count": 1,
+        "event": [
+          "pause",
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      }
+    ],
+    "waits": {}
+  },
+  "resume-error": {
+    "elapsed": 0.5,
+    "error": null,
+    "file": null,
+    "result": [
+      "aaaaaaaa resume: OSError: controlled resume failure"
+    ],
+    "trace": [
+      {
+        "count": 1,
+        "event": [
+          "recheck",
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      },
+      {
+        "count": 1,
+        "event": [
+          "torrents"
+        ]
+      },
+      {
+        "count": 1,
+        "event": [
+          "resume",
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      }
+    ],
+    "waits": {
+      "0.5": 1
+    }
+  },
+  "unchanged-absent": {
+    "elapsed": 0.0,
+    "error": null,
+    "file": null,
+    "result": null,
+    "trace": [
+      {
+        "count": 1,
+        "event": [
+          "resume",
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      }
+    ],
+    "waits": {}
+  },
+  "unchanged-original": {
+    "elapsed": 0.0,
+    "error": null,
+    "file": "6f726967696e616c",
+    "result": null,
+    "trace": [
+      {
+        "count": 1,
+        "event": [
+          "resume",
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      }
+    ],
+    "waits": {}
+  },
+  "unchanged-resume-error": {
+    "elapsed": 0.0,
+    "error": null,
+    "file": "6f726967696e616c",
+    "result": null,
+    "trace": [
+      {
+        "count": 1,
+        "event": [
+          "resume",
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      }
+    ],
+    "waits": {}
+  }
+}

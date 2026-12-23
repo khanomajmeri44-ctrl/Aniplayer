@@ -1,0 +1,16 @@
+{
+  "$comment": "check_i18n.py 作用域清单（--scope 过渡模式用；2026-12-16 全量覆盖批落地后门禁默认 --all 全量模式，本清单仅存档 B1-B6 迁移史）。",
+  "frontend_migrated": [
+    "App.tsx",
+    "components/Shell.tsx",
+    "lib/api.ts",
+    "lib/catalog.ts",
+    "lib/catalogText.ts",
+    "lib/jobText.ts",
+    "lib/preferencePatch.ts",
+    "lib/sessionEpoch.ts",
+    "pages/DiscoverPage.tsx",
+    "pages/LibraryPage.tsx",
+    "pages/LoginPage.tsx"
+  ]
+}

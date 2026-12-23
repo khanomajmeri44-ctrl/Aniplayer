@@ -1,0 +1,801 @@
+{
+  "above-2m": {
+    "completed_episode_count": 1,
+    "completed_video_count": 1,
+    "episodes": [
+      1.0
+    ],
+    "files": [
+      {
+        "allocated_size": 2000384,
+        "completed": true,
+        "episode": 1.0,
+        "episode_kind": "tv",
+        "kind": "video",
+        "manual_upload": false,
+        "manual_upload_pending_qb": false,
+        "mtime_ns": 1700000000123456789,
+        "name": "Show [01].mkv",
+        "path_relative": "Show [01].mkv",
+        "qb_progress": null,
+        "relative": "Show [01].mkv",
+        "scan_path_index": 0,
+        "size": 2000001,
+        "sparse_partial": false
+      }
+    ],
+    "path": "<ROOT>/above-2m/Season 1",
+    "path_exists": true,
+    "paths": [
+      "<ROOT>/above-2m/Season 1"
+    ],
+    "subtitle_count": 0,
+    "video_count": 1
+  },
+  "alias-paths": [
+    "<ROOT>/Alias (2026)/Season 01",
+    "<ROOT>/Alias (2026)/Season 1"
+  ],
+  "below-85": {
+    "completed_episode_count": 0,
+    "completed_video_count": 0,
+    "episodes": [],
+    "files": [
+      {
+        "allocated_size": 8703488,
+        "completed": false,
+        "episode": 1.0,
+        "episode_kind": "tv",
+        "kind": "video",
+        "manual_upload": false,
+        "manual_upload_pending_qb": false,
+        "mtime_ns": 1700000000123456789,
+        "name": "Show [01].mkv",
+        "path_relative": "Show [01].mkv",
+        "qb_progress": null,
+        "relative": "Show [01].mkv",
+        "scan_path_index": 0,
+        "size": 10240000,
+        "sparse_partial": true
+      }
+    ],
+    "path": "<ROOT>/below-85/Season 1",
+    "path_exists": true,
+    "paths": [
+      "<ROOT>/below-85/Season 1"
+    ],
+    "subtitle_count": 0,
+    "video_count": 1
+  },
+  "duplicate-episodes": {
+    "completed_episode_count": 1,
+    "completed_video_count": 2,
+    "episodes": [
+      1.0
+    ],
+    "files": [
+      {
+        "allocated_size": 3000320,
+        "completed": true,
+        "episode": 1.0,
+        "episode_kind": "tv",
+        "kind": "video",
+        "manual_upload": false,
+        "manual_upload_pending_qb": false,
+        "mtime_ns": 1700000000123456789,
+        "name": "A [01].mp4",
+        "path_relative": "A [01].mp4",
+        "qb_progress": null,
+        "relative": "A [01].mp4",
+        "scan_path_index": 0,
+        "size": 3000000,
+        "sparse_partial": false
+      },
+      {
+        "allocated_size": 3000320,
+        "completed": true,
+        "episode": 1.0,
+        "episode_kind": "tv",
+        "kind": "video",
+        "manual_upload": false,
+        "manual_upload_pending_qb": false,
+        "mtime_ns": 1700000000123456789,
+        "name": "B [01].mkv",
+        "path_relative": "B [01].mkv",
+        "qb_progress": null,
+        "relative": "B [01].mkv",
+        "scan_path_index": 0,
+        "size": 3000000,
+        "sparse_partial": false
+      }
+    ],
+    "path": "<ROOT>/duplicates/Season 1",
+    "path_exists": true,
+    "paths": [
+      "<ROOT>/duplicates/Season 1"
+    ],
+    "subtitle_count": 0,
+    "video_count": 2
+  },
+  "empty": {
+    "completed_episode_count": 0,
+    "completed_video_count": 0,
+    "episodes": [],
+    "files": [],
+    "path": "<ROOT>/empty/Season 1",
+    "path_exists": true,
+    "paths": [
+      "<ROOT>/empty/Season 1"
+    ],
+    "subtitle_count": 0,
+    "video_count": 0
+  },
+  "exact-2m": {
+    "completed_episode_count": 0,
+    "completed_video_count": 0,
+    "episodes": [],
+    "files": [
+      {
+        "allocated_size": 2000384,
+        "completed": false,
+        "episode": 1.0,
+        "episode_kind": "tv",
+        "kind": "video",
+        "manual_upload": false,
+        "manual_upload_pending_qb": false,
+        "mtime_ns": 1700000000123456789,
+        "name": "Show [01].mkv",
+        "path_relative": "Show [01].mkv",
+        "qb_progress": null,
+        "relative": "Show [01].mkv",
+        "scan_path_index": 0,
+        "size": 2000000,
+        "sparse_partial": false
+      }
+    ],
+    "path": "<ROOT>/exact-2m/Season 1",
+    "path_exists": true,
+    "paths": [
+      "<ROOT>/exact-2m/Season 1"
+    ],
+    "subtitle_count": 0,
+    "video_count": 1
+  },
+  "exact-85": {
+    "completed_episode_count": 1,
+    "completed_video_count": 1,
+    "episodes": [
+      1.0
+    ],
+    "files": [
+      {
+        "allocated_size": 8704000,
+        "completed": true,
+        "episode": 1.0,
+        "episode_kind": "tv",
+        "kind": "video",
+        "manual_upload": false,
+        "manual_upload_pending_qb": false,
+        "mtime_ns": 1700000000123456789,
+        "name": "Show [01].mkv",
+        "path_relative": "Show [01].mkv",
+        "qb_progress": null,
+        "relative": "Show [01].mkv",
+        "scan_path_index": 0,
+        "size": 10240000,
+        "sparse_partial": false
+      }
+    ],
+    "path": "<ROOT>/exact-85/Season 1",
+    "path_exists": true,
+    "paths": [
+      "<ROOT>/exact-85/Season 1"
+    ],
+    "subtitle_count": 0,
+    "video_count": 1
+  },
+  "exact-8m": {
+    "completed_episode_count": 1,
+    "completed_video_count": 1,
+    "episodes": [
+      1.0
+    ],
+    "files": [
+      {
+        "allocated_size": 512,
+        "completed": true,
+        "episode": 1.0,
+        "episode_kind": "tv",
+        "kind": "video",
+        "manual_upload": false,
+        "manual_upload_pending_qb": false,
+        "mtime_ns": 1700000000123456789,
+        "name": "Show [01].mkv",
+        "path_relative": "Show [01].mkv",
+        "qb_progress": null,
+        "relative": "Show [01].mkv",
+        "scan_path_index": 0,
+        "size": 8000000,
+        "sparse_partial": false
+      }
+    ],
+    "path": "<ROOT>/exact-8m/Season 1",
+    "path_exists": true,
+    "paths": [
+      "<ROOT>/exact-8m/Season 1"
+    ],
+    "subtitle_count": 0,
+    "video_count": 1
+  },
+  "manual-bad-size": {
+    "completed_episode_count": 0,
+    "completed_video_count": 0,
+    "episodes": [],
+    "files": [
+      {
+        "allocated_size": 3000320,
+        "completed": false,
+        "episode": 1.0,
+        "episode_kind": "tv",
+        "kind": "video",
+        "manual_upload": false,
+        "manual_upload_pending_qb": false,
+        "mtime_ns": 1700000000123456789,
+        "name": "Show [01].mkv",
+        "path_relative": "Show [01].mkv",
+        "qb_progress": 0.5,
+        "relative": "Show [01].mkv",
+        "scan_path_index": 0,
+        "size": 3000000,
+        "sparse_partial": false
+      }
+    ],
+    "path": "<ROOT>/manual-bad-size/Season 1",
+    "path_exists": true,
+    "paths": [
+      "<ROOT>/manual-bad-size/Season 1"
+    ],
+    "subtitle_count": 0,
+    "video_count": 1
+  },
+  "manual-mismatch": {
+    "completed_episode_count": 0,
+    "completed_video_count": 0,
+    "episodes": [],
+    "files": [
+      {
+        "allocated_size": 3000320,
+        "completed": false,
+        "episode": 1.0,
+        "episode_kind": "tv",
+        "kind": "video",
+        "manual_upload": false,
+        "manual_upload_pending_qb": false,
+        "mtime_ns": 1700000000123456789,
+        "name": "Show [01].mkv",
+        "path_relative": "Show [01].mkv",
+        "qb_progress": 0.5,
+        "relative": "Show [01].mkv",
+        "scan_path_index": 0,
+        "size": 3000000,
+        "sparse_partial": false
+      }
+    ],
+    "path": "<ROOT>/manual-mismatch/Season 1",
+    "path_exists": true,
+    "paths": [
+      "<ROOT>/manual-mismatch/Season 1"
+    ],
+    "subtitle_count": 0,
+    "video_count": 1
+  },
+  "manual-no-size": {
+    "completed_episode_count": 0,
+    "completed_video_count": 0,
+    "episodes": [],
+    "files": [
+      {
+        "allocated_size": 3000320,
+        "completed": false,
+        "episode": 1.0,
+        "episode_kind": "tv",
+        "kind": "video",
+        "manual_upload": false,
+        "manual_upload_pending_qb": false,
+        "mtime_ns": 1700000000123456789,
+        "name": "Show [01].mkv",
+        "path_relative": "Show [01].mkv",
+        "qb_progress": 0.5,
+        "relative": "Show [01].mkv",
+        "scan_path_index": 0,
+        "size": 3000000,
+        "sparse_partial": false
+      }
+    ],
+    "path": "<ROOT>/manual-no-size/Season 1",
+    "path_exists": true,
+    "paths": [
+      "<ROOT>/manual-no-size/Season 1"
+    ],
+    "subtitle_count": 0,
+    "video_count": 1
+  },
+  "manual-sparse": {
+    "completed_episode_count": 0,
+    "completed_video_count": 0,
+    "episodes": [],
+    "files": [
+      {
+        "allocated_size": 512,
+        "completed": false,
+        "episode": 1.0,
+        "episode_kind": "tv",
+        "kind": "video",
+        "manual_upload": false,
+        "manual_upload_pending_qb": false,
+        "mtime_ns": 1700000000123456789,
+        "name": "Show [01].mkv",
+        "path_relative": "Show [01].mkv",
+        "qb_progress": null,
+        "relative": "Show [01].mkv",
+        "scan_path_index": 0,
+        "size": 9000000,
+        "sparse_partial": true
+      }
+    ],
+    "path": "<ROOT>/manual-sparse/Season 1",
+    "path_exists": true,
+    "paths": [
+      "<ROOT>/manual-sparse/Season 1"
+    ],
+    "subtitle_count": 0,
+    "video_count": 1
+  },
+  "manual-valid": {
+    "completed_episode_count": 1,
+    "completed_video_count": 1,
+    "episodes": [
+      1.0
+    ],
+    "files": [
+      {
+        "allocated_size": 3000320,
+        "completed": true,
+        "episode": 1.0,
+        "episode_kind": "tv",
+        "kind": "video",
+        "manual_upload": true,
+        "manual_upload_pending_qb": true,
+        "mtime_ns": 1700000000123456789,
+        "name": "Show [01].mkv",
+        "path_relative": "Show [01].mkv",
+        "qb_progress": 0.5,
+        "relative": "Show [01].mkv",
+        "scan_path_index": 0,
+        "size": 3000000,
+        "sparse_partial": false
+      }
+    ],
+    "path": "<ROOT>/manual-valid/Season 1",
+    "path_exists": true,
+    "paths": [
+      "<ROOT>/manual-valid/Season 1"
+    ],
+    "subtitle_count": 0,
+    "video_count": 1
+  },
+  "missing": {
+    "completed_episode_count": 0,
+    "completed_video_count": 0,
+    "episodes": [],
+    "files": [],
+    "path": "<ROOT>/missing/Season 1",
+    "path_exists": false,
+    "paths": [],
+    "subtitle_count": 0,
+    "video_count": 0
+  },
+  "nested-extensions-numbering": {
+    "completed_episode_count": 2,
+    "completed_video_count": 4,
+    "episodes": [
+      1.0,
+      11.5
+    ],
+    "files": [
+      {
+        "allocated_size": 3000320,
+        "completed": true,
+        "episode": 1.0,
+        "episode_kind": "sp",
+        "kind": "video",
+        "manual_upload": false,
+        "manual_upload_pending_qb": false,
+        "mtime_ns": 1700000000123456789,
+        "name": "Show SP01.mkv",
+        "path_relative": "Show SP01.mkv",
+        "qb_progress": null,
+        "relative": "Show SP01.mkv",
+        "scan_path_index": 0,
+        "size": 3000000,
+        "sparse_partial": false
+      },
+      {
+        "allocated_size": 3000320,
+        "completed": true,
+        "episode": 1.0,
+        "episode_kind": "tv",
+        "kind": "video",
+        "manual_upload": false,
+        "manual_upload_pending_qb": false,
+        "mtime_ns": 1700000000123456789,
+        "name": "Show [01].MKV",
+        "path_relative": "Show [01].MKV",
+        "qb_progress": null,
+        "relative": "Show [01].MKV",
+        "scan_path_index": 0,
+        "size": 3000000,
+        "sparse_partial": false
+      },
+      {
+        "allocated_size": 512,
+        "completed": false,
+        "episode": 2.0,
+        "episode_kind": "tv",
+        "kind": "subtitle",
+        "manual_upload": false,
+        "manual_upload_pending_qb": false,
+        "mtime_ns": 1700000000123456789,
+        "name": "Show [02].ass",
+        "path_relative": "Show [02].ass",
+        "qb_progress": null,
+        "relative": "Show [02].ass",
+        "scan_path_index": 0,
+        "size": 100,
+        "sparse_partial": false
+      },
+      {
+        "allocated_size": 3000320,
+        "completed": true,
+        "episode": 11.5,
+        "episode_kind": "tv",
+        "kind": "video",
+        "manual_upload": false,
+        "manual_upload_pending_qb": false,
+        "mtime_ns": 1700000000123456789,
+        "name": "Show [11.5].mp4",
+        "path_relative": "nested/Show [11.5].mp4",
+        "qb_progress": null,
+        "relative": "nested/Show [11.5].mp4",
+        "scan_path_index": 0,
+        "size": 3000000,
+        "sparse_partial": false
+      },
+      {
+        "allocated_size": 3000320,
+        "completed": true,
+        "episode": null,
+        "episode_kind": "tv",
+        "kind": "video",
+        "manual_upload": false,
+        "manual_upload_pending_qb": false,
+        "mtime_ns": 1700000000123456789,
+        "name": "unknown.webm",
+        "path_relative": "unknown.webm",
+        "qb_progress": null,
+        "relative": "unknown.webm",
+        "scan_path_index": 0,
+        "size": 3000000,
+        "sparse_partial": false
+      }
+    ],
+    "path": "<ROOT>/files/Season 1",
+    "path_exists": true,
+    "paths": [
+      "<ROOT>/files/Season 1"
+    ],
+    "subtitle_count": 1,
+    "video_count": 4
+  },
+  "none": {
+    "completed_episode_count": 0,
+    "completed_video_count": 0,
+    "episodes": [],
+    "files": [],
+    "path": null,
+    "path_exists": false,
+    "paths": [],
+    "subtitle_count": 0,
+    "video_count": 0
+  },
+  "parent-io-failure": [
+    "<ROOT>/Alias (2026)/Season 01"
+  ],
+  "qb-complete": {
+    "completed_episode_count": 0,
+    "completed_video_count": 0,
+    "episodes": [],
+    "files": [
+      {
+        "allocated_size": 3000320,
+        "completed": false,
+        "episode": 1.0,
+        "episode_kind": "tv",
+        "kind": "video",
+        "manual_upload": false,
+        "manual_upload_pending_qb": false,
+        "mtime_ns": 1700000000123456789,
+        "name": "Show [01].mkv",
+        "path_relative": "Show [01].mkv",
+        "qb_progress": 0.999,
+        "relative": "Show [01].mkv",
+        "scan_path_index": 0,
+        "size": 3000000,
+        "sparse_partial": false
+      }
+    ],
+    "path": "<ROOT>/qb-complete/Season 1",
+    "path_exists": true,
+    "paths": [
+      "<ROOT>/qb-complete/Season 1"
+    ],
+    "subtitle_count": 0,
+    "video_count": 1
+  },
+  "qb-incomplete": {
+    "completed_episode_count": 0,
+    "completed_video_count": 0,
+    "episodes": [],
+    "files": [
+      {
+        "allocated_size": 3000320,
+        "completed": false,
+        "episode": 1.0,
+        "episode_kind": "tv",
+        "kind": "video",
+        "manual_upload": false,
+        "manual_upload_pending_qb": false,
+        "mtime_ns": 1700000000123456789,
+        "name": "Show [01].mkv",
+        "path_relative": "Show [01].mkv",
+        "qb_progress": 0.998,
+        "relative": "Show [01].mkv",
+        "scan_path_index": 0,
+        "size": 3000000,
+        "sparse_partial": false
+      }
+    ],
+    "path": "<ROOT>/qb-incomplete/Season 1",
+    "path_exists": true,
+    "paths": [
+      "<ROOT>/qb-incomplete/Season 1"
+    ],
+    "subtitle_count": 0,
+    "video_count": 1
+  },
+  "qb-parent-not-root": {
+    "completed_episode_count": 1,
+    "completed_video_count": 1,
+    "episodes": [
+      2.0
+    ],
+    "files": [
+      {
+        "allocated_size": 3000320,
+        "completed": true,
+        "episode": 2.0,
+        "episode_kind": "tv",
+        "kind": "video",
+        "manual_upload": false,
+        "manual_upload_pending_qb": false,
+        "mtime_ns": 1700000000123456789,
+        "name": "Show [02].mkv",
+        "path_relative": "nested/Show [02].mkv",
+        "qb_progress": null,
+        "relative": "nested/Show [02].mkv",
+        "scan_path_index": 0,
+        "size": 3000000,
+        "sparse_partial": false
+      }
+    ],
+    "path": "<ROOT>/qb-parent/Season 1",
+    "path_exists": true,
+    "paths": [
+      "<ROOT>/qb-parent/Season 1"
+    ],
+    "subtitle_count": 0,
+    "video_count": 1
+  },
+  "qb-parent-root": {
+    "completed_episode_count": 0,
+    "completed_video_count": 0,
+    "episodes": [],
+    "files": [
+      {
+        "allocated_size": 3000320,
+        "completed": false,
+        "episode": 2.0,
+        "episode_kind": "tv",
+        "kind": "video",
+        "manual_upload": false,
+        "manual_upload_pending_qb": false,
+        "mtime_ns": 1700000000123456789,
+        "name": "Show [02].mkv",
+        "path_relative": "nested/Show [02].mkv",
+        "qb_progress": 0.999,
+        "relative": "nested/Show [02].mkv",
+        "scan_path_index": 0,
+        "size": 3000000,
+        "sparse_partial": false
+      }
+    ],
+    "path": "<ROOT>/qb-parent/Season 1",
+    "path_exists": true,
+    "paths": [
+      "<ROOT>/qb-parent/Season 1"
+    ],
+    "subtitle_count": 0,
+    "video_count": 1
+  },
+  "qb-zero": {
+    "completed_episode_count": 0,
+    "completed_video_count": 0,
+    "episodes": [],
+    "files": [
+      {
+        "allocated_size": 3000320,
+        "completed": false,
+        "episode": 1.0,
+        "episode_kind": "tv",
+        "kind": "video",
+        "manual_upload": false,
+        "manual_upload_pending_qb": false,
+        "mtime_ns": 1700000000123456789,
+        "name": "Show [01].mkv",
+        "path_relative": "Show [01].mkv",
+        "qb_progress": null,
+        "relative": "Show [01].mkv",
+        "scan_path_index": 0,
+        "size": 3000000,
+        "sparse_partial": false
+      }
+    ],
+    "path": "<ROOT>/qb-zero/Season 1",
+    "path_exists": true,
+    "paths": [
+      "<ROOT>/qb-zero/Season 1"
+    ],
+    "subtitle_count": 0,
+    "video_count": 1
+  },
+  "season-aliases": {
+    "S1": [
+      "S1"
+    ],
+    "Season\t03": [
+      "Season\t03",
+      "Season 3",
+      "Season 03"
+    ],
+    "Season 00": [
+      "Season 00",
+      "Season 0"
+    ],
+    "Season 01": [
+      "Season 01",
+      "Season 1"
+    ],
+    "Season 1": [
+      "Season 1",
+      "Season 01"
+    ],
+    "Season 123": [
+      "Season 123"
+    ],
+    "Specials": [
+      "Specials"
+    ],
+    "season 2": [
+      "season 2",
+      "Season 2",
+      "Season 02"
+    ]
+  },
+  "sparse": {
+    "completed_episode_count": 0,
+    "completed_video_count": 0,
+    "episodes": [],
+    "files": [
+      {
+        "allocated_size": 512,
+        "completed": false,
+        "episode": 1.0,
+        "episode_kind": "tv",
+        "kind": "video",
+        "manual_upload": false,
+        "manual_upload_pending_qb": false,
+        "mtime_ns": 1700000000123456789,
+        "name": "Show [01].mkv",
+        "path_relative": "Show [01].mkv",
+        "qb_progress": null,
+        "relative": "Show [01].mkv",
+        "scan_path_index": 0,
+        "size": 8000001,
+        "sparse_partial": true
+      }
+    ],
+    "path": "<ROOT>/sparse/Season 1",
+    "path_exists": true,
+    "paths": [
+      "<ROOT>/sparse/Season 1"
+    ],
+    "subtitle_count": 0,
+    "video_count": 1
+  },
+  "title-year-season-aliases": {
+    "completed_episode_count": 1,
+    "completed_video_count": 1,
+    "episodes": [
+      1.0
+    ],
+    "files": [
+      {
+        "allocated_size": 3000320,
+        "completed": true,
+        "episode": 1.0,
+        "episode_kind": "tv",
+        "kind": "video",
+        "manual_upload": false,
+        "manual_upload_pending_qb": false,
+        "mtime_ns": 1700000000123456789,
+        "name": "Show [01].mkv",
+        "path_relative": "Show [01].mkv",
+        "qb_progress": null,
+        "relative": "Show [01].mkv",
+        "scan_path_index": 0,
+        "size": 3000000,
+        "sparse_partial": false
+      }
+    ],
+    "path": "<ROOT>/Alias (2026)/Season 01",
+    "path_exists": true,
+    "paths": [
+      "<ROOT>/Alias (2026)/Season 01"
+    ],
+    "subtitle_count": 0,
+    "video_count": 1
+  },
+  "zero-blocks": {
+    "completed_episode_count": 1,
+    "completed_video_count": 1,
+    "episodes": [
+      1.0
+    ],
+    "files": [
+      {
+        "allocated_size": 0,
+        "completed": true,
+        "episode": 1.0,
+        "episode_kind": "tv",
+        "kind": "video",
+        "manual_upload": false,
+        "manual_upload_pending_qb": false,
+        "mtime_ns": 1700000000123456789,
+        "name": "Show [01].mkv",
+        "path_relative": "Show [01].mkv",
+        "qb_progress": null,
+        "relative": "Show [01].mkv",
+        "scan_path_index": 0,
+        "size": 9000000,
+        "sparse_partial": false
+      }
+    ],
+    "path": "<ROOT>/zero-blocks/Season 1",
+    "path_exists": true,
+    "paths": [
+      "<ROOT>/zero-blocks/Season 1"
+    ],
+    "subtitle_count": 0,
+    "video_count": 1
+  }
+}

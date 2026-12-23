@@ -1,0 +1,6564 @@
+{
+  "auto_multi": {
+    "commands": [
+      [
+        "/usr/bin/ffmpeg",
+        "-hide_banner",
+        "-nostdin",
+        "-y",
+        "-fflags",
+        "+genpts+discardcorrupt",
+        "-threads",
+        "1",
+        "-filter_threads",
+        "1",
+        "-filter_complex_threads",
+        "1",
+        "-i",
+        "ROOT/auto_multi/Demo.mkv",
+        "-filter_complex",
+        "[0:v:0]split=2[s0][s1];[s0]scale=-2:'min(720,ih)'[v0];[s1]scale=-2:'min(360,ih)'[v1]",
+        "-map",
+        "[v0]",
+        "-map",
+        "0:a:0?",
+        "-map",
+        "[v1]",
+        "-map",
+        "0:a:0?",
+        "-sn",
+        "-dn",
+        "-c:v:0",
+        "libx264",
+        "-preset:v:0",
+        "veryfast",
+        "-tune:v:0",
+        "zerolatency",
+        "-b:v:0",
+        "1500k",
+        "-maxrate:v:0",
+        "1900k",
+        "-bufsize:v:0",
+        "3800k",
+        "-pix_fmt:v:0",
+        "yuv420p",
+        "-profile:v:0",
+        "main",
+        "-g:v:0",
+        "96",
+        "-keyint_min:v:0",
+        "96",
+        "-sc_threshold:v:0",
+        "0",
+        "-force_key_frames:v:0",
+        "expr:gte(t,n_forced*4)",
+        "-x264-params:v:0",
+        "threads=2",
+        "-level:v:0",
+        "4.1",
+        "-c:a:0",
+        "aac",
+        "-b:a:0",
+        "96k",
+        "-ac:a:0",
+        "2",
+        "-ar:a:0",
+        "48000",
+        "-filter:a:0",
+        "aresample=async=1:first_pts=0",
+        "-c:v:1",
+        "libx264",
+        "-preset:v:1",
+        "veryfast",
+        "-tune:v:1",
+        "zerolatency",
+        "-b:v:1",
+        "450k",
+        "-maxrate:v:1",
+        "600k",
+        "-bufsize:v:1",
+        "1200k",
+        "-pix_fmt:v:1",
+        "yuv420p",
+        "-profile:v:1",
+        "main",
+        "-g:v:1",
+        "96",
+        "-keyint_min:v:1",
+        "96",
+        "-sc_threshold:v:1",
+        "0",
+        "-force_key_frames:v:1",
+        "expr:gte(t,n_forced*4)",
+        "-x264-params:v:1",
+        "threads=2",
+        "-level:v:1",
+        "4.1",
+        "-c:a:1",
+        "aac",
+        "-b:a:1",
+        "64k",
+        "-ac:a:1",
+        "2",
+        "-ar:a:1",
+        "48000",
+        "-filter:a:1",
+        "aresample=async=1:first_pts=0",
+        "-max_muxing_queue_size",
+        "2048",
+        "-avoid_negative_ts",
+        "make_zero",
+        "-f",
+        "hls",
+        "-hls_time",
+        "4",
+        "-hls_list_size",
+        "0",
+        "-hls_playlist_type",
+        "event",
+        "-hls_flags",
+        "independent_segments+temp_file",
+        "-var_stream_map",
+        "v:0,a:0,name:720p v:1,a:1,name:360p",
+        "-master_pl_name",
+        "index.m3u8",
+        "-hls_segment_filename",
+        "ROOT/auto_multi/cache/KEY/seg_%v_%05d.ts",
+        "ROOT/auto_multi/cache/KEY/stream_%v.m3u8"
+      ]
+    ],
+    "error": null,
+    "events": [],
+    "files": {
+      "KEY/ffmpeg.log": "",
+      "KEY/index.m3u8": "#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1000\nstream_720p.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=1000\nstream_360p.m3u8\n",
+      "KEY/seg_360p_00000.ts": "synthetic segment observation",
+      "KEY/seg_720p_00000.ts": "synthetic segment observation",
+      "KEY/status.json": "{\n  \"ok\": true,\n  \"key\": \"KEY\",\n  \"status\": \"running\",\n  \"ready\": false,\n  \"created_at\": \"2026-10-07T00:00:00+00:00\",\n  \"updated_at\": \"2026-10-07T00:00:00+00:00\",\n  \"playlist_url\": \"/api/transcode/hls/KEY/index.m3u8\",\n  \"_hls_generation\": \"$HLS_GENERATION_1\",\n  \"source\": {\n    \"name\": \"Demo.mkv\",\n    \"size\": 21,\n    \"duration\": 1440.0,\n    \"start_time\": 0.0\n  },\n  \"quality\": {\n    \"height\": 720,\n    \"label\": \"720P\",\n    \"source_height\": 1080,\n    \"source_label\": \"1080P\",\n    \"options\": [\n      {\n        \"height\": 1080,\n        \"label\": \"1080P\",\n        \"original\": true\n      },\n      {\n        \"height\": 720,\n        \"label\": \"720P\",\n        \"original\": false\n      },\n      {\n        \"height\": 480,\n        \"label\": \"480P\",\n        \"original\": false\n      }\n    ],\n    \"multi_variant\": [\n      {\n        \"id\": \"p720\",\n        \"height\": 720,\n        \"video_kbps\": 1500,\n        \"audio_kbps\": 96\n      },\n      {\n        \"id\": \"p360\",\n        \"height\": 360,\n        \"video_kbps\": 450,\n        \"audio_kbps\": 64\n      }\n    ]\n  },\n  \"encoder\": {\n    \"codec\": \"libx264\",\n    \"preset\": \"veryfast\",\n    \"threads\": 2,\n    \"segment_seconds\": 4\n  },\n  \"pid\": 424242,\n  \"pgid\": 424242\n}",
+      "KEY/stream_360p.m3u8": "#EXTM3U\n#EXT-X-PLAYLIST-TYPE:EVENT\n#EXTINF:12.000,\nseg_360p_00000.ts\n#EXT-X-ENDLIST\n",
+      "KEY/stream_720p.m3u8": "#EXTM3U\n#EXT-X-PLAYLIST-TYPE:EVENT\n#EXTINF:12.000,\nseg_720p_00000.ts\n#EXT-X-ENDLIST\n"
+    },
+    "initial": null,
+    "requested": [
+      [
+        7,
+        1,
+        0
+      ]
+    ],
+    "result": {
+      "active_count": 1,
+      "created_at": "2026-10-07T00:00:00+00:00",
+      "encoder": {
+        "codec": "libx264",
+        "preset": "veryfast",
+        "segment_seconds": 4,
+        "threads": 2
+      },
+      "key": "KEY",
+      "ok": true,
+      "pgid": 424242,
+      "pid": 424242,
+      "playlist_url": "/api/transcode/hls/KEY/index.m3u8?generation=$HLS_GENERATION_1",
+      "quality": {
+        "height": 720,
+        "label": "720P",
+        "multi_variant": [
+          {
+            "audio_kbps": 96,
+            "height": 720,
+            "id": "p720",
+            "video_kbps": 1500
+          },
+          {
+            "audio_kbps": 64,
+            "height": 360,
+            "id": "p360",
+            "video_kbps": 450
+          }
+        ],
+        "options": [
+          {
+            "height": 1080,
+            "label": "1080P",
+            "original": true
+          },
+          {
+            "height": 720,
+            "label": "720P",
+            "original": false
+          },
+          {
+            "height": 480,
+            "label": "480P",
+            "original": false
+          }
+        ],
+        "source_height": 1080,
+        "source_label": "1080P"
+      },
+      "ready": true,
+      "source": {
+        "duration": 1440.0,
+        "name": "Demo.mkv",
+        "size": 21,
+        "start_time": 0.0
+      },
+      "status": "ready",
+      "transcoded_seconds": 12.0,
+      "transcoded_until": 12.0,
+      "updated_at": "2026-10-07T00:00:00+00:00",
+      "variants": [
+        "stream_720p.m3u8",
+        "stream_360p.m3u8"
+      ]
+    },
+    "source_sha256": "a41d8d3bd01077fcac82ff46e490754c819de7782dd23b4f4d358060063a2a34",
+    "writes": [
+      {
+        "ok": true,
+        "key": "KEY",
+        "status": "running",
+        "ready": false,
+        "created_at": "2026-10-07T00:00:00+00:00",
+        "updated_at": "2026-10-07T00:00:00+00:00",
+        "playlist_url": "/api/transcode/hls/KEY/index.m3u8",
+        "_hls_generation": "$HLS_GENERATION_1",
+        "source": {
+          "duration": 1440.0,
+          "name": "Demo.mkv",
+          "size": 21,
+          "start_time": 0.0
+        },
+        "quality": {
+          "height": 720,
+          "label": "720P",
+          "multi_variant": [
+            {
+              "audio_kbps": 96,
+              "height": 720,
+              "id": "p720",
+              "video_kbps": 1500
+            },
+            {
+              "audio_kbps": 64,
+              "height": 360,
+              "id": "p360",
+              "video_kbps": 450
+            }
+          ],
+          "options": [
+            {
+              "height": 1080,
+              "label": "1080P",
+              "original": true
+            },
+            {
+              "height": 720,
+              "label": "720P",
+              "original": false
+            },
+            {
+              "height": 480,
+              "label": "480P",
+              "original": false
+            }
+          ],
+          "source_height": 1080,
+          "source_label": "1080P"
+        },
+        "encoder": {
+          "codec": "libx264",
+          "preset": "veryfast",
+          "segment_seconds": 4,
+          "threads": 2
+        }
+      },
+      {
+        "ok": true,
+        "key": "KEY",
+        "status": "running",
+        "ready": false,
+        "created_at": "2026-10-07T00:00:00+00:00",
+        "updated_at": "2026-10-07T00:00:00+00:00",
+        "playlist_url": "/api/transcode/hls/KEY/index.m3u8",
+        "_hls_generation": "$HLS_GENERATION_1",
+        "source": {
+          "duration": 1440.0,
+          "name": "Demo.mkv",
+          "size": 21,
+          "start_time": 0.0
+        },
+        "quality": {
+          "height": 720,
+          "label": "720P",
+          "multi_variant": [
+            {
+              "audio_kbps": 96,
+              "height": 720,
+              "id": "p720",
+              "video_kbps": 1500
+            },
+            {
+              "audio_kbps": 64,
+              "height": 360,
+              "id": "p360",
+              "video_kbps": 450
+            }
+          ],
+          "options": [
+            {
+              "height": 1080,
+              "label": "1080P",
+              "original": true
+            },
+            {
+              "height": 720,
+              "label": "720P",
+              "original": false
+            },
+            {
+              "height": 480,
+              "label": "480P",
+              "original": false
+            }
+          ],
+          "source_height": 1080,
+          "source_label": "1080P"
+        },
+        "encoder": {
+          "codec": "libx264",
+          "preset": "veryfast",
+          "segment_seconds": 4,
+          "threads": 2
+        },
+        "pid": 424242,
+        "pgid": 424242
+      }
+    ]
+  },
+  "auto_short_source": {
+    "commands": [
+      [
+        "/usr/bin/ffmpeg",
+        "-hide_banner",
+        "-nostdin",
+        "-y",
+        "-fflags",
+        "+genpts+discardcorrupt",
+        "-threads",
+        "1",
+        "-filter_threads",
+        "1",
+        "-filter_complex_threads",
+        "1",
+        "-i",
+        "ROOT/auto_short_source/Demo.mkv",
+        "-vf",
+        "scale=-2:'min(360,ih)'",
+        "-map",
+        "0:v:0",
+        "-map",
+        "0:a:0?",
+        "-sn",
+        "-dn",
+        "-c:v",
+        "libx264",
+        "-preset",
+        "veryfast",
+        "-tune",
+        "zerolatency",
+        "-b:v",
+        "450k",
+        "-maxrate",
+        "600k",
+        "-bufsize",
+        "1200k",
+        "-pix_fmt",
+        "yuv420p",
+        "-profile:v",
+        "main",
+        "-level",
+        "4.1",
+        "-threads",
+        "2",
+        "-g",
+        "96",
+        "-keyint_min",
+        "96",
+        "-sc_threshold",
+        "0",
+        "-force_key_frames",
+        "expr:gte(t,n_forced*4)",
+        "-x264-params",
+        "threads=2",
+        "-c:a",
+        "aac",
+        "-b:a",
+        "64k",
+        "-ac",
+        "2",
+        "-ar",
+        "48000",
+        "-af",
+        "aresample=async=1:first_pts=0",
+        "-max_muxing_queue_size",
+        "2048",
+        "-avoid_negative_ts",
+        "make_zero",
+        "-f",
+        "hls",
+        "-hls_time",
+        "4",
+        "-hls_list_size",
+        "0",
+        "-hls_playlist_type",
+        "event",
+        "-hls_flags",
+        "independent_segments+temp_file",
+        "-hls_segment_filename",
+        "ROOT/auto_short_source/cache/KEY/seg_%05d.ts",
+        "ROOT/auto_short_source/cache/KEY/index.m3u8"
+      ]
+    ],
+    "error": null,
+    "events": [],
+    "files": {
+      "KEY/ffmpeg.log": "",
+      "KEY/index.m3u8": "#EXTM3U\n#EXT-X-PLAYLIST-TYPE:EVENT\n#EXTINF:12.000,\nseg_00000.ts\n#EXT-X-ENDLIST\n",
+      "KEY/seg_00000.ts": "synthetic segment observation",
+      "KEY/status.json": "{\n  \"ok\": true,\n  \"key\": \"KEY\",\n  \"status\": \"running\",\n  \"ready\": false,\n  \"created_at\": \"2026-10-07T00:00:00+00:00\",\n  \"updated_at\": \"2026-10-07T00:00:00+00:00\",\n  \"playlist_url\": \"/api/transcode/hls/KEY/index.m3u8\",\n  \"_hls_generation\": \"$HLS_GENERATION_1\",\n  \"source\": {\n    \"name\": \"Demo.mkv\",\n    \"size\": 21,\n    \"duration\": 1440.0,\n    \"start_time\": 0.0\n  },\n  \"quality\": {\n    \"height\": 360,\n    \"label\": \"360P\",\n    \"source_height\": 360,\n    \"source_label\": \"360P\",\n    \"options\": [\n      {\n        \"height\": 360,\n        \"label\": \"360P\",\n        \"original\": true\n      }\n    ],\n    \"profile\": {\n      \"id\": \"p360\",\n      \"height\": 360,\n      \"video_kbps\": 450,\n      \"maxrate_kbps\": 600,\n      \"bufsize_kbits\": 1200,\n      \"audio_kbps\": 64,\n      \"encode_policy\": \"v2\"\n    }\n  },\n  \"encoder\": {\n    \"codec\": \"libx264\",\n    \"preset\": \"veryfast\",\n    \"threads\": 2,\n    \"segment_seconds\": 4\n  },\n  \"pid\": 424242,\n  \"pgid\": 424242\n}"
+    },
+    "initial": null,
+    "requested": [
+      [
+        7,
+        1,
+        0
+      ]
+    ],
+    "result": {
+      "active_count": 1,
+      "created_at": "2026-10-07T00:00:00+00:00",
+      "encoder": {
+        "codec": "libx264",
+        "preset": "veryfast",
+        "segment_seconds": 4,
+        "threads": 2
+      },
+      "key": "KEY",
+      "ok": true,
+      "pgid": 424242,
+      "pid": 424242,
+      "playlist_url": "/api/transcode/hls/KEY/index.m3u8?generation=$HLS_GENERATION_1",
+      "quality": {
+        "height": 360,
+        "label": "360P",
+        "options": [
+          {
+            "height": 360,
+            "label": "360P",
+            "original": true
+          }
+        ],
+        "profile": {
+          "audio_kbps": 64,
+          "bufsize_kbits": 1200,
+          "encode_policy": "v2",
+          "height": 360,
+          "id": "p360",
+          "maxrate_kbps": 600,
+          "video_kbps": 450
+        },
+        "source_height": 360,
+        "source_label": "360P"
+      },
+      "ready": true,
+      "source": {
+        "duration": 1440.0,
+        "name": "Demo.mkv",
+        "size": 21,
+        "start_time": 0.0
+      },
+      "status": "ready",
+      "transcoded_seconds": 12.0,
+      "transcoded_until": 12.0,
+      "updated_at": "2026-10-07T00:00:00+00:00"
+    },
+    "source_sha256": "a41d8d3bd01077fcac82ff46e490754c819de7782dd23b4f4d358060063a2a34",
+    "writes": [
+      {
+        "ok": true,
+        "key": "KEY",
+        "status": "running",
+        "ready": false,
+        "created_at": "2026-10-07T00:00:00+00:00",
+        "updated_at": "2026-10-07T00:00:00+00:00",
+        "playlist_url": "/api/transcode/hls/KEY/index.m3u8",
+        "_hls_generation": "$HLS_GENERATION_1",
+        "source": {
+          "duration": 1440.0,
+          "name": "Demo.mkv",
+          "size": 21,
+          "start_time": 0.0
+        },
+        "quality": {
+          "height": 360,
+          "label": "360P",
+          "options": [
+            {
+              "height": 360,
+              "label": "360P",
+              "original": true
+            }
+          ],
+          "profile": {
+            "audio_kbps": 64,
+            "bufsize_kbits": 1200,
+            "encode_policy": "v2",
+            "height": 360,
+            "id": "p360",
+            "maxrate_kbps": 600,
+            "video_kbps": 450
+          },
+          "source_height": 360,
+          "source_label": "360P"
+        },
+        "encoder": {
+          "codec": "libx264",
+          "preset": "veryfast",
+          "segment_seconds": 4,
+          "threads": 2
+        }
+      },
+      {
+        "ok": true,
+        "key": "KEY",
+        "status": "running",
+        "ready": false,
+        "created_at": "2026-10-07T00:00:00+00:00",
+        "updated_at": "2026-10-07T00:00:00+00:00",
+        "playlist_url": "/api/transcode/hls/KEY/index.m3u8",
+        "_hls_generation": "$HLS_GENERATION_1",
+        "source": {
+          "duration": 1440.0,
+          "name": "Demo.mkv",
+          "size": 21,
+          "start_time": 0.0
+        },
+        "quality": {
+          "height": 360,
+          "label": "360P",
+          "options": [
+            {
+              "height": 360,
+              "label": "360P",
+              "original": true
+            }
+          ],
+          "profile": {
+            "audio_kbps": 64,
+            "bufsize_kbits": 1200,
+            "encode_policy": "v2",
+            "height": 360,
+            "id": "p360",
+            "maxrate_kbps": 600,
+            "video_kbps": 450
+          },
+          "source_height": 360,
+          "source_label": "360P"
+        },
+        "encoder": {
+          "codec": "libx264",
+          "preset": "veryfast",
+          "segment_seconds": 4,
+          "threads": 2
+        },
+        "pid": 424242,
+        "pgid": 424242
+      }
+    ]
+  },
+  "auto_single": {
+    "commands": [
+      [
+        "/usr/bin/ffmpeg",
+        "-hide_banner",
+        "-nostdin",
+        "-y",
+        "-fflags",
+        "+genpts+discardcorrupt",
+        "-threads",
+        "1",
+        "-filter_threads",
+        "1",
+        "-filter_complex_threads",
+        "1",
+        "-i",
+        "ROOT/auto_single/Demo.mkv",
+        "-vf",
+        "scale=-2:'min(720,ih)'",
+        "-map",
+        "0:v:0",
+        "-map",
+        "0:a:0?",
+        "-sn",
+        "-dn",
+        "-c:v",
+        "libx264",
+        "-preset",
+        "veryfast",
+        "-tune",
+        "zerolatency",
+        "-b:v",
+        "1500k",
+        "-maxrate",
+        "1900k",
+        "-bufsize",
+        "3800k",
+        "-pix_fmt",
+        "yuv420p",
+        "-profile:v",
+        "main",
+        "-level",
+        "4.1",
+        "-threads",
+        "2",
+        "-g",
+        "96",
+        "-keyint_min",
+        "96",
+        "-sc_threshold",
+        "0",
+        "-force_key_frames",
+        "expr:gte(t,n_forced*4)",
+        "-x264-params",
+        "threads=2",
+        "-c:a",
+        "aac",
+        "-b:a",
+        "96k",
+        "-ac",
+        "2",
+        "-ar",
+        "48000",
+        "-af",
+        "aresample=async=1:first_pts=0",
+        "-max_muxing_queue_size",
+        "2048",
+        "-avoid_negative_ts",
+        "make_zero",
+        "-f",
+        "hls",
+        "-hls_time",
+        "4",
+        "-hls_list_size",
+        "0",
+        "-hls_playlist_type",
+        "event",
+        "-hls_flags",
+        "independent_segments+temp_file",
+        "-hls_segment_filename",
+        "ROOT/auto_single/cache/KEY/seg_%05d.ts",
+        "ROOT/auto_single/cache/KEY/index.m3u8"
+      ]
+    ],
+    "error": null,
+    "events": [],
+    "files": {
+      "KEY/ffmpeg.log": "",
+      "KEY/index.m3u8": "#EXTM3U\n#EXT-X-PLAYLIST-TYPE:EVENT\n#EXTINF:12.000,\nseg_00000.ts\n#EXT-X-ENDLIST\n",
+      "KEY/seg_00000.ts": "synthetic segment observation",
+      "KEY/status.json": "{\n  \"ok\": true,\n  \"key\": \"KEY\",\n  \"status\": \"running\",\n  \"ready\": false,\n  \"created_at\": \"2026-10-07T00:00:00+00:00\",\n  \"updated_at\": \"2026-10-07T00:00:00+00:00\",\n  \"playlist_url\": \"/api/transcode/hls/KEY/index.m3u8\",\n  \"_hls_generation\": \"$HLS_GENERATION_1\",\n  \"source\": {\n    \"name\": \"Demo.mkv\",\n    \"size\": 21,\n    \"duration\": 1440.0,\n    \"start_time\": 0.0\n  },\n  \"quality\": {\n    \"height\": 720,\n    \"label\": \"720P\",\n    \"source_height\": 1080,\n    \"source_label\": \"1080P\",\n    \"options\": [\n      {\n        \"height\": 1080,\n        \"label\": \"1080P\",\n        \"original\": true\n      },\n      {\n        \"height\": 720,\n        \"label\": \"720P\",\n        \"original\": false\n      },\n      {\n        \"height\": 480,\n        \"label\": \"480P\",\n        \"original\": false\n      }\n    ],\n    \"profile\": {\n      \"id\": \"p720\",\n      \"height\": 720,\n      \"video_kbps\": 1500,\n      \"maxrate_kbps\": 1900,\n      \"bufsize_kbits\": 3800,\n      \"audio_kbps\": 96,\n      \"encode_policy\": \"v2\"\n    }\n  },\n  \"encoder\": {\n    \"codec\": \"libx264\",\n    \"preset\": \"veryfast\",\n    \"threads\": 2,\n    \"segment_seconds\": 4\n  },\n  \"pid\": 424242,\n  \"pgid\": 424242\n}"
+    },
+    "initial": null,
+    "requested": [
+      [
+        7,
+        1,
+        0
+      ]
+    ],
+    "result": {
+      "active_count": 1,
+      "created_at": "2026-10-07T00:00:00+00:00",
+      "encoder": {
+        "codec": "libx264",
+        "preset": "veryfast",
+        "segment_seconds": 4,
+        "threads": 2
+      },
+      "key": "KEY",
+      "ok": true,
+      "pgid": 424242,
+      "pid": 424242,
+      "playlist_url": "/api/transcode/hls/KEY/index.m3u8?generation=$HLS_GENERATION_1",
+      "quality": {
+        "height": 720,
+        "label": "720P",
+        "options": [
+          {
+            "height": 1080,
+            "label": "1080P",
+            "original": true
+          },
+          {
+            "height": 720,
+            "label": "720P",
+            "original": false
+          },
+          {
+            "height": 480,
+            "label": "480P",
+            "original": false
+          }
+        ],
+        "profile": {
+          "audio_kbps": 96,
+          "bufsize_kbits": 3800,
+          "encode_policy": "v2",
+          "height": 720,
+          "id": "p720",
+          "maxrate_kbps": 1900,
+          "video_kbps": 1500
+        },
+        "source_height": 1080,
+        "source_label": "1080P"
+      },
+      "ready": true,
+      "source": {
+        "duration": 1440.0,
+        "name": "Demo.mkv",
+        "size": 21,
+        "start_time": 0.0
+      },
+      "status": "ready",
+      "transcoded_seconds": 12.0,
+      "transcoded_until": 12.0,
+      "updated_at": "2026-10-07T00:00:00+00:00"
+    },
+    "source_sha256": "a41d8d3bd01077fcac82ff46e490754c819de7782dd23b4f4d358060063a2a34",
+    "writes": [
+      {
+        "ok": true,
+        "key": "KEY",
+        "status": "running",
+        "ready": false,
+        "created_at": "2026-10-07T00:00:00+00:00",
+        "updated_at": "2026-10-07T00:00:00+00:00",
+        "playlist_url": "/api/transcode/hls/KEY/index.m3u8",
+        "_hls_generation": "$HLS_GENERATION_1",
+        "source": {
+          "duration": 1440.0,
+          "name": "Demo.mkv",
+          "size": 21,
+          "start_time": 0.0
+        },
+        "quality": {
+          "height": 720,
+          "label": "720P",
+          "options": [
+            {
+              "height": 1080,
+              "label": "1080P",
+              "original": true
+            },
+            {
+              "height": 720,
+              "label": "720P",
+              "original": false
+            },
+            {
+              "height": 480,
+              "label": "480P",
+              "original": false
+            }
+          ],
+          "profile": {
+            "audio_kbps": 96,
+            "bufsize_kbits": 3800,
+            "encode_policy": "v2",
+            "height": 720,
+            "id": "p720",
+            "maxrate_kbps": 1900,
+            "video_kbps": 1500
+          },
+          "source_height": 1080,
+          "source_label": "1080P"
+        },
+        "encoder": {
+          "codec": "libx264",
+          "preset": "veryfast",
+          "segment_seconds": 4,
+          "threads": 2
+        }
+      },
+      {
+        "ok": true,
+        "key": "KEY",
+        "status": "running",
+        "ready": false,
+        "created_at": "2026-10-07T00:00:00+00:00",
+        "updated_at": "2026-10-07T00:00:00+00:00",
+        "playlist_url": "/api/transcode/hls/KEY/index.m3u8",
+        "_hls_generation": "$HLS_GENERATION_1",
+        "source": {
+          "duration": 1440.0,
+          "name": "Demo.mkv",
+          "size": 21,
+          "start_time": 0.0
+        },
+        "quality": {
+          "height": 720,
+          "label": "720P",
+          "options": [
+            {
+              "height": 1080,
+              "label": "1080P",
+              "original": true
+            },
+            {
+              "height": 720,
+              "label": "720P",
+              "original": false
+            },
+            {
+              "height": 480,
+              "label": "480P",
+              "original": false
+            }
+          ],
+          "profile": {
+            "audio_kbps": 96,
+            "bufsize_kbits": 3800,
+            "encode_policy": "v2",
+            "height": 720,
+            "id": "p720",
+            "maxrate_kbps": 1900,
+            "video_kbps": 1500
+          },
+          "source_height": 1080,
+          "source_label": "1080P"
+        },
+        "encoder": {
+          "codec": "libx264",
+          "preset": "veryfast",
+          "segment_seconds": 4,
+          "threads": 2
+        },
+        "pid": 424242,
+        "pgid": 424242
+      }
+    ]
+  },
+  "cover_seek": {
+    "commands": [
+      [
+        "/usr/bin/ffmpeg",
+        "-hide_banner",
+        "-nostdin",
+        "-y",
+        "-fflags",
+        "+genpts+discardcorrupt",
+        "-threads",
+        "1",
+        "-filter_threads",
+        "1",
+        "-filter_complex_threads",
+        "1",
+        "-i",
+        "ROOT/cover_seek/Demo.mkv",
+        "-vf",
+        "scale=-2:'min(720,ih)'",
+        "-map",
+        "0:v:0",
+        "-map",
+        "0:a:0?",
+        "-sn",
+        "-dn",
+        "-c:v",
+        "libx264",
+        "-preset",
+        "veryfast",
+        "-tune",
+        "zerolatency",
+        "-crf",
+        "24",
+        "-pix_fmt",
+        "yuv420p",
+        "-profile:v",
+        "main",
+        "-level",
+        "4.1",
+        "-threads",
+        "2",
+        "-g",
+        "96",
+        "-keyint_min",
+        "96",
+        "-sc_threshold",
+        "0",
+        "-force_key_frames",
+        "expr:gte(t,n_forced*4)",
+        "-x264-params",
+        "threads=2",
+        "-c:a",
+        "aac",
+        "-b:a",
+        "160k",
+        "-ac",
+        "2",
+        "-ar",
+        "48000",
+        "-af",
+        "aresample=async=1:first_pts=0",
+        "-max_muxing_queue_size",
+        "2048",
+        "-avoid_negative_ts",
+        "make_zero",
+        "-f",
+        "hls",
+        "-hls_time",
+        "4",
+        "-hls_list_size",
+        "0",
+        "-hls_playlist_type",
+        "event",
+        "-hls_flags",
+        "independent_segments+temp_file",
+        "-hls_segment_filename",
+        "ROOT/cover_seek/cache/KEY/seg_%05d.ts",
+        "ROOT/cover_seek/cache/KEY/index.m3u8"
+      ]
+    ],
+    "error": null,
+    "events": [],
+    "files": {
+      "KEY/ffmpeg.log": "",
+      "KEY/index.m3u8": "#EXTM3U\n#EXT-X-PLAYLIST-TYPE:EVENT\n#EXTINF:12.000,\nseg_00000.ts\n#EXT-X-ENDLIST\n",
+      "KEY/seg_00000.ts": "synthetic segment observation",
+      "KEY/status.json": "{\n  \"ok\": true,\n  \"key\": \"KEY\",\n  \"status\": \"running\",\n  \"ready\": false,\n  \"created_at\": \"2026-10-07T00:00:00+00:00\",\n  \"updated_at\": \"2026-10-07T00:00:00+00:00\",\n  \"playlist_url\": \"/api/transcode/hls/KEY/index.m3u8\",\n  \"_hls_generation\": \"$HLS_GENERATION_1\",\n  \"source\": {\n    \"name\": \"Demo.mkv\",\n    \"size\": 21,\n    \"duration\": 1440.0,\n    \"start_time\": 0.0\n  },\n  \"quality\": {\n    \"height\": 720,\n    \"label\": \"720P\",\n    \"source_height\": 1080,\n    \"source_label\": \"1080P\",\n    \"options\": [\n      {\n        \"height\": 1080,\n        \"label\": \"1080P\",\n        \"original\": true\n      },\n      {\n        \"height\": 720,\n        \"label\": \"720P\",\n        \"original\": false\n      },\n      {\n        \"height\": 480,\n        \"label\": \"480P\",\n        \"original\": false\n      }\n    ]\n  },\n  \"encoder\": {\n    \"codec\": \"libx264\",\n    \"preset\": \"veryfast\",\n    \"threads\": 2,\n    \"segment_seconds\": 4\n  },\n  \"pid\": 424242,\n  \"pgid\": 424242\n}",
+      "KEY2/status.json": "{\n  \"ok\": true,\n  \"key\": \"KEY2\",\n  \"status\": \"queued\",\n  \"ready\": false,\n  \"queued_at\": \"2026-10-07T00:00:00+00:00\",\n  \"updated_at\": \"2026-10-07T00:00:00+00:00\",\n  \"playlist_url\": \"/api/transcode/hls/KEY2/index.m3u8\",\n  \"active_count\": 1,\n  \"max_active\": 1,\n  \"queue_reason\": \"当前实时转码槽位已满，播放器会自动等待并重试\",\n  \"source\": {\n    \"name\": \"Demo.mkv\",\n    \"size\": 21,\n    \"duration\": 1440.0,\n    \"start_time\": 4\n  },\n  \"quality\": {\n    \"height\": 720,\n    \"label\": \"720P\",\n    \"source_height\": 1080,\n    \"source_label\": \"1080P\",\n    \"options\": [\n      {\n        \"height\": 1080,\n        \"label\": \"1080P\",\n        \"original\": true\n      },\n      {\n        \"height\": 720,\n        \"label\": \"720P\",\n        \"original\": false\n      },\n      {\n        \"height\": 480,\n        \"label\": \"480P\",\n        \"original\": false\n      }\n    ]\n  }\n}"
+    },
+    "initial": {
+      "active_count": 1,
+      "created_at": "2026-10-07T00:00:00+00:00",
+      "encoder": {
+        "codec": "libx264",
+        "preset": "veryfast",
+        "segment_seconds": 4,
+        "threads": 2
+      },
+      "key": "KEY",
+      "ok": true,
+      "pgid": 424242,
+      "pid": 424242,
+      "playlist_url": "/api/transcode/hls/KEY/index.m3u8?generation=$HLS_GENERATION_1",
+      "quality": {
+        "height": 720,
+        "label": "720P",
+        "options": [
+          {
+            "height": 1080,
+            "label": "1080P",
+            "original": true
+          },
+          {
+            "height": 720,
+            "label": "720P",
+            "original": false
+          },
+          {
+            "height": 480,
+            "label": "480P",
+            "original": false
+          }
+        ],
+        "source_height": 1080,
+        "source_label": "1080P"
+      },
+      "ready": true,
+      "source": {
+        "duration": 1440.0,
+        "name": "Demo.mkv",
+        "size": 21,
+        "start_time": 0.0
+      },
+      "status": "ready",
+      "transcoded_seconds": 12.0,
+      "transcoded_until": 12.0,
+      "updated_at": "2026-10-07T00:00:00+00:00"
+    },
+    "requested": [
+      [
+        7,
+        1,
+        0
+      ],
+      [
+        7,
+        1,
+        0
+      ]
+    ],
+    "result": {
+      "active_count": 1,
+      "key": "KEY2",
+      "max_active": 1,
+      "ok": true,
+      "playlist_url": "/api/transcode/hls/KEY2/index.m3u8",
+      "quality": {
+        "height": 720,
+        "label": "720P",
+        "options": [
+          {
+            "height": 1080,
+            "label": "1080P",
+            "original": true
+          },
+          {
+            "height": 720,
+            "label": "720P",
+            "original": false
+          },
+          {
+            "height": 480,
+            "label": "480P",
+            "original": false
+          }
+        ],
+        "source_height": 1080,
+        "source_label": "1080P"
+      },
+      "queue_reason": "当前实时转码槽位已满，播放器会自动等待并重试",
+      "queued_at": "2026-10-07T00:00:00+00:00",
+      "ready": false,
+      "source": {
+        "duration": 1440.0,
+        "name": "Demo.mkv",
+        "size": 21,
+        "start_time": 4
+      },
+      "status": "queued",
+      "updated_at": "2026-10-07T00:00:00+00:00"
+    },
+    "source_sha256": "a41d8d3bd01077fcac82ff46e490754c819de7782dd23b4f4d358060063a2a34",
+    "writes": [
+      {
+        "ok": true,
+        "key": "KEY",
+        "status": "running",
+        "ready": false,
+        "created_at": "2026-10-07T00:00:00+00:00",
+        "updated_at": "2026-10-07T00:00:00+00:00",
+        "playlist_url": "/api/transcode/hls/KEY/index.m3u8",
+        "_hls_generation": "$HLS_GENERATION_1",
+        "source": {
+          "duration": 1440.0,
+          "name": "Demo.mkv",
+          "size": 21,
+          "start_time": 0.0
+        },
+        "quality": {
+          "height": 720,
+          "label": "720P",
+          "options": [
+            {
+              "height": 1080,
+              "label": "1080P",
+              "original": true
+            },
+            {
+              "height": 720,
+              "label": "720P",
+              "original": false
+            },
+            {
+              "height": 480,
+              "label": "480P",
+              "original": false
+            }
+          ],
+          "source_height": 1080,
+          "source_label": "1080P"
+        },
+        "encoder": {
+          "codec": "libx264",
+          "preset": "veryfast",
+          "segment_seconds": 4,
+          "threads": 2
+        }
+      },
+      {
+        "ok": true,
+        "key": "KEY",
+        "status": "running",
+        "ready": false,
+        "created_at": "2026-10-07T00:00:00+00:00",
+        "updated_at": "2026-10-07T00:00:00+00:00",
+        "playlist_url": "/api/transcode/hls/KEY/index.m3u8",
+        "_hls_generation": "$HLS_GENERATION_1",
+        "source": {
+          "duration": 1440.0,
+          "name": "Demo.mkv",
+          "size": 21,
+          "start_time": 0.0
+        },
+        "quality": {
+          "height": 720,
+          "label": "720P",
+          "options": [
+            {
+              "height": 1080,
+              "label": "1080P",
+              "original": true
+            },
+            {
+              "height": 720,
+              "label": "720P",
+              "original": false
+            },
+            {
+              "height": 480,
+              "label": "480P",
+              "original": false
+            }
+          ],
+          "source_height": 1080,
+          "source_label": "1080P"
+        },
+        "encoder": {
+          "codec": "libx264",
+          "preset": "veryfast",
+          "segment_seconds": 4,
+          "threads": 2
+        },
+        "pid": 424242,
+        "pgid": 424242
+      },
+      {
+        "active_count": 1,
+        "key": "KEY2",
+        "max_active": 1,
+        "ok": true,
+        "playlist_url": "/api/transcode/hls/KEY2/index.m3u8",
+        "quality": {
+          "height": 720,
+          "label": "720P",
+          "options": [
+            {
+              "height": 1080,
+              "label": "1080P",
+              "original": true
+            },
+            {
+              "height": 720,
+              "label": "720P",
+              "original": false
+            },
+            {
+              "height": 480,
+              "label": "480P",
+              "original": false
+            }
+          ],
+          "source_height": 1080,
+          "source_label": "1080P"
+        },
+        "queue_reason": "当前实时转码槽位已满，播放器会自动等待并重试",
+        "queued_at": "2026-10-07T00:00:00+00:00",
+        "ready": false,
+        "source": {
+          "duration": 1440.0,
+          "name": "Demo.mkv",
+          "size": 21,
+          "start_time": 4
+        },
+        "status": "queued",
+        "updated_at": "2026-10-07T00:00:00+00:00"
+      }
+    ]
+  },
+  "embedded_ass": {
+    "commands": [
+      [
+        "/usr/bin/ffmpeg",
+        "-hide_banner",
+        "-nostdin",
+        "-y",
+        "-fflags",
+        "+genpts+discardcorrupt",
+        "-threads",
+        "1",
+        "-filter_threads",
+        "1",
+        "-filter_complex_threads",
+        "1",
+        "-i",
+        "ROOT/embedded_ass/Demo.mkv",
+        "-filter_complex",
+        "[0:v:0]subtitles='ROOT/embedded_ass/Demo.mkv':si=0:fontsdir='ROOT/embedded_ass/static/fonts':original_size=1920x1080:wrap_unicode=1,scale=-2:'min(720,ih)'[v]",
+        "-map",
+        "[v]",
+        "-map",
+        "0:a:0?",
+        "-sn",
+        "-dn",
+        "-c:v",
+        "libx264",
+        "-preset",
+        "veryfast",
+        "-tune",
+        "zerolatency",
+        "-crf",
+        "24",
+        "-pix_fmt",
+        "yuv420p",
+        "-profile:v",
+        "main",
+        "-level",
+        "4.1",
+        "-threads",
+        "2",
+        "-g",
+        "96",
+        "-keyint_min",
+        "96",
+        "-sc_threshold",
+        "0",
+        "-force_key_frames",
+        "expr:gte(t,n_forced*4)",
+        "-x264-params",
+        "threads=2",
+        "-c:a",
+        "aac",
+        "-b:a",
+        "160k",
+        "-ac",
+        "2",
+        "-ar",
+        "48000",
+        "-af",
+        "aresample=async=1:first_pts=0",
+        "-max_muxing_queue_size",
+        "2048",
+        "-avoid_negative_ts",
+        "make_zero",
+        "-f",
+        "hls",
+        "-hls_time",
+        "4",
+        "-hls_list_size",
+        "0",
+        "-hls_playlist_type",
+        "event",
+        "-hls_flags",
+        "independent_segments+temp_file",
+        "-hls_segment_filename",
+        "ROOT/embedded_ass/cache/KEY/seg_%05d.ts",
+        "ROOT/embedded_ass/cache/KEY/index.m3u8"
+      ]
+    ],
+    "error": null,
+    "events": [],
+    "files": {
+      "KEY/ffmpeg.log": "",
+      "KEY/index.m3u8": "#EXTM3U\n#EXT-X-PLAYLIST-TYPE:EVENT\n#EXTINF:12.000,\nseg_00000.ts\n#EXT-X-ENDLIST\n",
+      "KEY/seg_00000.ts": "synthetic segment observation",
+      "KEY/status.json": "{\n  \"ok\": true,\n  \"key\": \"KEY\",\n  \"status\": \"running\",\n  \"ready\": false,\n  \"created_at\": \"2026-10-07T00:00:00+00:00\",\n  \"updated_at\": \"2026-10-07T00:00:00+00:00\",\n  \"playlist_url\": \"/api/transcode/hls/KEY/index.m3u8\",\n  \"_hls_generation\": \"$HLS_GENERATION_1\",\n  \"source\": {\n    \"name\": \"Demo.mkv\",\n    \"size\": 21,\n    \"duration\": 1440.0,\n    \"start_time\": 0.0\n  },\n  \"quality\": {\n    \"height\": 720,\n    \"label\": \"720P\",\n    \"source_height\": 1080,\n    \"source_label\": \"1080P\",\n    \"options\": [\n      {\n        \"height\": 1080,\n        \"label\": \"1080P\",\n        \"original\": true\n      },\n      {\n        \"height\": 720,\n        \"label\": \"720P\",\n        \"original\": false\n      },\n      {\n        \"height\": 480,\n        \"label\": \"480P\",\n        \"original\": false\n      }\n    ]\n  },\n  \"encoder\": {\n    \"codec\": \"libx264\",\n    \"preset\": \"veryfast\",\n    \"threads\": 2,\n    \"segment_seconds\": 4\n  },\n  \"pid\": 424242,\n  \"pgid\": 424242\n}"
+    },
+    "initial": null,
+    "requested": [
+      [
+        7,
+        1,
+        0
+      ]
+    ],
+    "result": {
+      "active_count": 1,
+      "created_at": "2026-10-07T00:00:00+00:00",
+      "encoder": {
+        "codec": "libx264",
+        "preset": "veryfast",
+        "segment_seconds": 4,
+        "threads": 2
+      },
+      "key": "KEY",
+      "ok": true,
+      "pgid": 424242,
+      "pid": 424242,
+      "playlist_url": "/api/transcode/hls/KEY/index.m3u8?generation=$HLS_GENERATION_1",
+      "quality": {
+        "height": 720,
+        "label": "720P",
+        "options": [
+          {
+            "height": 1080,
+            "label": "1080P",
+            "original": true
+          },
+          {
+            "height": 720,
+            "label": "720P",
+            "original": false
+          },
+          {
+            "height": 480,
+            "label": "480P",
+            "original": false
+          }
+        ],
+        "source_height": 1080,
+        "source_label": "1080P"
+      },
+      "ready": true,
+      "source": {
+        "duration": 1440.0,
+        "name": "Demo.mkv",
+        "size": 21,
+        "start_time": 0.0
+      },
+      "status": "ready",
+      "transcoded_seconds": 12.0,
+      "transcoded_until": 12.0,
+      "updated_at": "2026-10-07T00:00:00+00:00"
+    },
+    "source_sha256": "a41d8d3bd01077fcac82ff46e490754c819de7782dd23b4f4d358060063a2a34",
+    "writes": [
+      {
+        "ok": true,
+        "key": "KEY",
+        "status": "running",
+        "ready": false,
+        "created_at": "2026-10-07T00:00:00+00:00",
+        "updated_at": "2026-10-07T00:00:00+00:00",
+        "playlist_url": "/api/transcode/hls/KEY/index.m3u8",
+        "_hls_generation": "$HLS_GENERATION_1",
+        "source": {
+          "duration": 1440.0,
+          "name": "Demo.mkv",
+          "size": 21,
+          "start_time": 0.0
+        },
+        "quality": {
+          "height": 720,
+          "label": "720P",
+          "options": [
+            {
+              "height": 1080,
+              "label": "1080P",
+              "original": true
+            },
+            {
+              "height": 720,
+              "label": "720P",
+              "original": false
+            },
+            {
+              "height": 480,
+              "label": "480P",
+              "original": false
+            }
+          ],
+          "source_height": 1080,
+          "source_label": "1080P"
+        },
+        "encoder": {
+          "codec": "libx264",
+          "preset": "veryfast",
+          "segment_seconds": 4,
+          "threads": 2
+        }
+      },
+      {
+        "ok": true,
+        "key": "KEY",
+        "status": "running",
+        "ready": false,
+        "created_at": "2026-10-07T00:00:00+00:00",
+        "updated_at": "2026-10-07T00:00:00+00:00",
+        "playlist_url": "/api/transcode/hls/KEY/index.m3u8",
+        "_hls_generation": "$HLS_GENERATION_1",
+        "source": {
+          "duration": 1440.0,
+          "name": "Demo.mkv",
+          "size": 21,
+          "start_time": 0.0
+        },
+        "quality": {
+          "height": 720,
+          "label": "720P",
+          "options": [
+            {
+              "height": 1080,
+              "label": "1080P",
+              "original": true
+            },
+            {
+              "height": 720,
+              "label": "720P",
+              "original": false
+            },
+            {
+              "height": 480,
+              "label": "480P",
+              "original": false
+            }
+          ],
+          "source_height": 1080,
+          "source_label": "1080P"
+        },
+        "encoder": {
+          "codec": "libx264",
+          "preset": "veryfast",
+          "segment_seconds": 4,
+          "threads": 2
+        },
+        "pid": 424242,
+        "pgid": 424242
+      }
+    ]
+  },
+  "external_ass": {
+    "commands": [
+      [
+        "/usr/bin/ffmpeg",
+        "-hide_banner",
+        "-nostdin",
+        "-y",
+        "-fflags",
+        "+genpts+discardcorrupt",
+        "-threads",
+        "1",
+        "-filter_threads",
+        "1",
+        "-filter_complex_threads",
+        "1",
+        "-i",
+        "ROOT/external_ass/Demo.mkv",
+        "-vf",
+        "ass='ROOT/external_ass/subtitle.ass':fontsdir='ROOT/external_ass/bundle':original_size=1920x1080:shaping=complex,scale=-2:'min(720,ih)'",
+        "-map",
+        "0:v:0",
+        "-map",
+        "0:a:0?",
+        "-sn",
+        "-dn",
+        "-c:v",
+        "libx264",
+        "-preset",
+        "veryfast",
+        "-tune",
+        "zerolatency",
+        "-crf",
+        "24",
+        "-pix_fmt",
+        "yuv420p",
+        "-profile:v",
+        "main",
+        "-level",
+        "4.1",
+        "-threads",
+        "2",
+        "-g",
+        "96",
+        "-keyint_min",
+        "96",
+        "-sc_threshold",
+        "0",
+        "-force_key_frames",
+        "expr:gte(t,n_forced*4)",
+        "-x264-params",
+        "threads=2",
+        "-c:a",
+        "aac",
+        "-b:a",
+        "160k",
+        "-ac",
+        "2",
+        "-ar",
+        "48000",
+        "-af",
+        "aresample=async=1:first_pts=0",
+        "-max_muxing_queue_size",
+        "2048",
+        "-avoid_negative_ts",
+        "make_zero",
+        "-f",
+        "hls",
+        "-hls_time",
+        "4",
+        "-hls_list_size",
+        "0",
+        "-hls_playlist_type",
+        "event",
+        "-hls_flags",
+        "independent_segments+temp_file",
+        "-hls_segment_filename",
+        "ROOT/external_ass/cache/KEY/seg_%05d.ts",
+        "ROOT/external_ass/cache/KEY/index.m3u8"
+      ]
+    ],
+    "error": null,
+    "events": [],
+    "files": {
+      "KEY/ffmpeg.log": "",
+      "KEY/index.m3u8": "#EXTM3U\n#EXT-X-PLAYLIST-TYPE:EVENT\n#EXTINF:12.000,\nseg_00000.ts\n#EXT-X-ENDLIST\n",
+      "KEY/seg_00000.ts": "synthetic segment observation",
+      "KEY/status.json": "{\n  \"ok\": true,\n  \"key\": \"KEY\",\n  \"status\": \"running\",\n  \"ready\": false,\n  \"created_at\": \"2026-10-07T00:00:00+00:00\",\n  \"updated_at\": \"2026-10-07T00:00:00+00:00\",\n  \"playlist_url\": \"/api/transcode/hls/KEY/index.m3u8\",\n  \"_hls_generation\": \"$HLS_GENERATION_1\",\n  \"source\": {\n    \"name\": \"Demo.mkv\",\n    \"size\": 21,\n    \"duration\": 1440.0,\n    \"start_time\": 0.0\n  },\n  \"quality\": {\n    \"height\": 720,\n    \"label\": \"720P\",\n    \"source_height\": 1080,\n    \"source_label\": \"1080P\",\n    \"options\": [\n      {\n        \"height\": 1080,\n        \"label\": \"1080P\",\n        \"original\": true\n      },\n      {\n        \"height\": 720,\n        \"label\": \"720P\",\n        \"original\": false\n      },\n      {\n        \"height\": 480,\n        \"label\": \"480P\",\n        \"original\": false\n      }\n    ]\n  },\n  \"_input_subtitles\": [\n    {\n      \"path\": \"ROOT/external_ass/subtitle.ass\",\n      \"version\": \"$SUBTITLE_FILE_VERSION\"\n    }\n  ],\n  \"encoder\": {\n    \"codec\": \"libx264\",\n    \"preset\": \"veryfast\",\n    \"threads\": 2,\n    \"segment_seconds\": 4\n  },\n  \"pid\": 424242,\n  \"pgid\": 424242\n}"
+    },
+    "initial": null,
+    "requested": [
+      [
+        7,
+        1,
+        0
+      ]
+    ],
+    "result": {
+      "active_count": 1,
+      "created_at": "2026-10-07T00:00:00+00:00",
+      "encoder": {
+        "codec": "libx264",
+        "preset": "veryfast",
+        "segment_seconds": 4,
+        "threads": 2
+      },
+      "key": "KEY",
+      "ok": true,
+      "pgid": 424242,
+      "pid": 424242,
+      "playlist_url": "/api/transcode/hls/KEY/index.m3u8?generation=$HLS_GENERATION_1",
+      "quality": {
+        "height": 720,
+        "label": "720P",
+        "options": [
+          {
+            "height": 1080,
+            "label": "1080P",
+            "original": true
+          },
+          {
+            "height": 720,
+            "label": "720P",
+            "original": false
+          },
+          {
+            "height": 480,
+            "label": "480P",
+            "original": false
+          }
+        ],
+        "source_height": 1080,
+        "source_label": "1080P"
+      },
+      "ready": true,
+      "source": {
+        "duration": 1440.0,
+        "name": "Demo.mkv",
+        "size": 21,
+        "start_time": 0.0
+      },
+      "status": "ready",
+      "transcoded_seconds": 12.0,
+      "transcoded_until": 12.0,
+      "updated_at": "2026-10-07T00:00:00+00:00"
+    },
+    "source_sha256": "a41d8d3bd01077fcac82ff46e490754c819de7782dd23b4f4d358060063a2a34",
+    "writes": [
+      {
+        "ok": true,
+        "key": "KEY",
+        "status": "running",
+        "ready": false,
+        "created_at": "2026-10-07T00:00:00+00:00",
+        "updated_at": "2026-10-07T00:00:00+00:00",
+        "playlist_url": "/api/transcode/hls/KEY/index.m3u8",
+        "_hls_generation": "$HLS_GENERATION_1",
+        "source": {
+          "duration": 1440.0,
+          "name": "Demo.mkv",
+          "size": 21,
+          "start_time": 0.0
+        },
+        "quality": {
+          "height": 720,
+          "label": "720P",
+          "options": [
+            {
+              "height": 1080,
+              "label": "1080P",
+              "original": true
+            },
+            {
+              "height": 720,
+              "label": "720P",
+              "original": false
+            },
+            {
+              "height": 480,
+              "label": "480P",
+              "original": false
+            }
+          ],
+          "source_height": 1080,
+          "source_label": "1080P"
+        },
+        "_input_subtitles": [
+          {
+            "path": "ROOT/external_ass/subtitle.ass",
+            "version": "$SUBTITLE_FILE_VERSION"
+          }
+        ],
+        "encoder": {
+          "codec": "libx264",
+          "preset": "veryfast",
+          "segment_seconds": 4,
+          "threads": 2
+        }
+      },
+      {
+        "ok": true,
+        "key": "KEY",
+        "status": "running",
+        "ready": false,
+        "created_at": "2026-10-07T00:00:00+00:00",
+        "updated_at": "2026-10-07T00:00:00+00:00",
+        "playlist_url": "/api/transcode/hls/KEY/index.m3u8",
+        "_hls_generation": "$HLS_GENERATION_1",
+        "source": {
+          "duration": 1440.0,
+          "name": "Demo.mkv",
+          "size": 21,
+          "start_time": 0.0
+        },
+        "quality": {
+          "height": 720,
+          "label": "720P",
+          "options": [
+            {
+              "height": 1080,
+              "label": "1080P",
+              "original": true
+            },
+            {
+              "height": 720,
+              "label": "720P",
+              "original": false
+            },
+            {
+              "height": 480,
+              "label": "480P",
+              "original": false
+            }
+          ],
+          "source_height": 1080,
+          "source_label": "1080P"
+        },
+        "_input_subtitles": [
+          {
+            "path": "ROOT/external_ass/subtitle.ass",
+            "version": "$SUBTITLE_FILE_VERSION"
+          }
+        ],
+        "encoder": {
+          "codec": "libx264",
+          "preset": "veryfast",
+          "segment_seconds": 4,
+          "threads": 2
+        },
+        "pid": 424242,
+        "pgid": 424242
+      }
+    ]
+  },
+  "external_srt": {
+    "commands": [
+      [
+        "/usr/bin/ffmpeg",
+        "-hide_banner",
+        "-nostdin",
+        "-y",
+        "-fflags",
+        "+genpts+discardcorrupt",
+        "-threads",
+        "1",
+        "-filter_threads",
+        "1",
+        "-filter_complex_threads",
+        "1",
+        "-i",
+        "ROOT/external_srt/Demo.mkv",
+        "-vf",
+        "subtitles='ROOT/external_srt/subtitle.srt':fontsdir='ROOT/external_srt/static/fonts':original_size=1920x1080:wrap_unicode=1,scale=-2:'min(720,ih)'",
+        "-map",
+        "0:v:0",
+        "-map",
+        "0:a:0?",
+        "-sn",
+        "-dn",
+        "-c:v",
+        "libx264",
+        "-preset",
+        "veryfast",
+        "-tune",
+        "zerolatency",
+        "-crf",
+        "24",
+        "-pix_fmt",
+        "yuv420p",
+        "-profile:v",
+        "main",
+        "-level",
+        "4.1",
+        "-threads",
+        "2",
+        "-g",
+        "96",
+        "-keyint_min",
+        "96",
+        "-sc_threshold",
+        "0",
+        "-force_key_frames",
+        "expr:gte(t,n_forced*4)",
+        "-x264-params",
+        "threads=2",
+        "-c:a",
+        "aac",
+        "-b:a",
+        "160k",
+        "-ac",
+        "2",
+        "-ar",
+        "48000",
+        "-af",
+        "aresample=async=1:first_pts=0",
+        "-max_muxing_queue_size",
+        "2048",
+        "-avoid_negative_ts",
+        "make_zero",
+        "-f",
+        "hls",
+        "-hls_time",
+        "4",
+        "-hls_list_size",
+        "0",
+        "-hls_playlist_type",
+        "event",
+        "-hls_flags",
+        "independent_segments+temp_file",
+        "-hls_segment_filename",
+        "ROOT/external_srt/cache/KEY/seg_%05d.ts",
+        "ROOT/external_srt/cache/KEY/index.m3u8"
+      ]
+    ],
+    "error": null,
+    "events": [],
+    "files": {
+      "KEY/ffmpeg.log": "",
+      "KEY/index.m3u8": "#EXTM3U\n#EXT-X-PLAYLIST-TYPE:EVENT\n#EXTINF:12.000,\nseg_00000.ts\n#EXT-X-ENDLIST\n",
+      "KEY/seg_00000.ts": "synthetic segment observation",
+      "KEY/status.json": "{\n  \"ok\": true,\n  \"key\": \"KEY\",\n  \"status\": \"running\",\n  \"ready\": false,\n  \"created_at\": \"2026-10-07T00:00:00+00:00\",\n  \"updated_at\": \"2026-10-07T00:00:00+00:00\",\n  \"playlist_url\": \"/api/transcode/hls/KEY/index.m3u8\",\n  \"_hls_generation\": \"$HLS_GENERATION_1\",\n  \"source\": {\n    \"name\": \"Demo.mkv\",\n    \"size\": 21,\n    \"duration\": 1440.0,\n    \"start_time\": 0.0\n  },\n  \"quality\": {\n    \"height\": 720,\n    \"label\": \"720P\",\n    \"source_height\": 1080,\n    \"source_label\": \"1080P\",\n    \"options\": [\n      {\n        \"height\": 1080,\n        \"label\": \"1080P\",\n        \"original\": true\n      },\n      {\n        \"height\": 720,\n        \"label\": \"720P\",\n        \"original\": false\n      },\n      {\n        \"height\": 480,\n        \"label\": \"480P\",\n        \"original\": false\n      }\n    ]\n  },\n  \"_input_subtitles\": [\n    {\n      \"path\": \"ROOT/external_srt/subtitle.srt\",\n      \"version\": \"$SUBTITLE_FILE_VERSION\"\n    }\n  ],\n  \"encoder\": {\n    \"codec\": \"libx264\",\n    \"preset\": \"veryfast\",\n    \"threads\": 2,\n    \"segment_seconds\": 4\n  },\n  \"pid\": 424242,\n  \"pgid\": 424242\n}"
+    },
+    "initial": null,
+    "requested": [
+      [
+        7,
+        1,
+        0
+      ]
+    ],
+    "result": {
+      "active_count": 1,
+      "created_at": "2026-10-07T00:00:00+00:00",
+      "encoder": {
+        "codec": "libx264",
+        "preset": "veryfast",
+        "segment_seconds": 4,
+        "threads": 2
+      },
+      "key": "KEY",
+      "ok": true,
+      "pgid": 424242,
+      "pid": 424242,
+      "playlist_url": "/api/transcode/hls/KEY/index.m3u8?generation=$HLS_GENERATION_1",
+      "quality": {
+        "height": 720,
+        "label": "720P",
+        "options": [
+          {
+            "height": 1080,
+            "label": "1080P",
+            "original": true
+          },
+          {
+            "height": 720,
+            "label": "720P",
+            "original": false
+          },
+          {
+            "height": 480,
+            "label": "480P",
+            "original": false
+          }
+        ],
+        "source_height": 1080,
+        "source_label": "1080P"
+      },
+      "ready": true,
+      "source": {
+        "duration": 1440.0,
+        "name": "Demo.mkv",
+        "size": 21,
+        "start_time": 0.0
+      },
+      "status": "ready",
+      "transcoded_seconds": 12.0,
+      "transcoded_until": 12.0,
+      "updated_at": "2026-10-07T00:00:00+00:00"
+    },
+    "source_sha256": "a41d8d3bd01077fcac82ff46e490754c819de7782dd23b4f4d358060063a2a34",
+    "writes": [
+      {
+        "ok": true,
+        "key": "KEY",
+        "status": "running",
+        "ready": false,
+        "created_at": "2026-10-07T00:00:00+00:00",
+        "updated_at": "2026-10-07T00:00:00+00:00",
+        "playlist_url": "/api/transcode/hls/KEY/index.m3u8",
+        "_hls_generation": "$HLS_GENERATION_1",
+        "source": {
+          "duration": 1440.0,
+          "name": "Demo.mkv",
+          "size": 21,
+          "start_time": 0.0
+        },
+        "quality": {
+          "height": 720,
+          "label": "720P",
+          "options": [
+            {
+              "height": 1080,
+              "label": "1080P",
+              "original": true
+            },
+            {
+              "height": 720,
+              "label": "720P",
+              "original": false
+            },
+            {
+              "height": 480,
+              "label": "480P",
+              "original": false
+            }
+          ],
+          "source_height": 1080,
+          "source_label": "1080P"
+        },
+        "_input_subtitles": [
+          {
+            "path": "ROOT/external_srt/subtitle.srt",
+            "version": "$SUBTITLE_FILE_VERSION"
+          }
+        ],
+        "encoder": {
+          "codec": "libx264",
+          "preset": "veryfast",
+          "segment_seconds": 4,
+          "threads": 2
+        }
+      },
+      {
+        "ok": true,
+        "key": "KEY",
+        "status": "running",
+        "ready": false,
+        "created_at": "2026-10-07T00:00:00+00:00",
+        "updated_at": "2026-10-07T00:00:00+00:00",
+        "playlist_url": "/api/transcode/hls/KEY/index.m3u8",
+        "_hls_generation": "$HLS_GENERATION_1",
+        "source": {
+          "duration": 1440.0,
+          "name": "Demo.mkv",
+          "size": 21,
+          "start_time": 0.0
+        },
+        "quality": {
+          "height": 720,
+          "label": "720P",
+          "options": [
+            {
+              "height": 1080,
+              "label": "1080P",
+              "original": true
+            },
+            {
+              "height": 720,
+              "label": "720P",
+              "original": false
+            },
+            {
+              "height": 480,
+              "label": "480P",
+              "original": false
+            }
+          ],
+          "source_height": 1080,
+          "source_label": "1080P"
+        },
+        "_input_subtitles": [
+          {
+            "path": "ROOT/external_srt/subtitle.srt",
+            "version": "$SUBTITLE_FILE_VERSION"
+          }
+        ],
+        "encoder": {
+          "codec": "libx264",
+          "preset": "veryfast",
+          "segment_seconds": 4,
+          "threads": 2
+        },
+        "pid": 424242,
+        "pgid": 424242
+      }
+    ]
+  },
+  "image_subtitle": {
+    "commands": [
+      [
+        "/usr/bin/ffmpeg",
+        "-hide_banner",
+        "-nostdin",
+        "-y",
+        "-fflags",
+        "+genpts+discardcorrupt",
+        "-threads",
+        "1",
+        "-filter_threads",
+        "1",
+        "-filter_complex_threads",
+        "1",
+        "-i",
+        "ROOT/image_subtitle/Demo.mkv",
+        "-filter_complex",
+        "[0:v:0][0:2]overlay,scale=-2:'min(720,ih)'[v]",
+        "-map",
+        "[v]",
+        "-map",
+        "0:a:0?",
+        "-sn",
+        "-dn",
+        "-c:v",
+        "libx264",
+        "-preset",
+        "veryfast",
+        "-tune",
+        "zerolatency",
+        "-crf",
+        "24",
+        "-pix_fmt",
+        "yuv420p",
+        "-profile:v",
+        "main",
+        "-level",
+        "4.1",
+        "-threads",
+        "2",
+        "-g",
+        "96",
+        "-keyint_min",
+        "96",
+        "-sc_threshold",
+        "0",
+        "-force_key_frames",
+        "expr:gte(t,n_forced*4)",
+        "-x264-params",
+        "threads=2",
+        "-c:a",
+        "aac",
+        "-b:a",
+        "160k",
+        "-ac",
+        "2",
+        "-ar",
+        "48000",
+        "-af",
+        "aresample=async=1:first_pts=0",
+        "-max_muxing_queue_size",
+        "2048",
+        "-avoid_negative_ts",
+        "make_zero",
+        "-f",
+        "hls",
+        "-hls_time",
+        "4",
+        "-hls_list_size",
+        "0",
+        "-hls_playlist_type",
+        "event",
+        "-hls_flags",
+        "independent_segments+temp_file",
+        "-hls_segment_filename",
+        "ROOT/image_subtitle/cache/KEY/seg_%05d.ts",
+        "ROOT/image_subtitle/cache/KEY/index.m3u8"
+      ]
+    ],
+    "error": null,
+    "events": [],
+    "files": {
+      "KEY/ffmpeg.log": "",
+      "KEY/index.m3u8": "#EXTM3U\n#EXT-X-PLAYLIST-TYPE:EVENT\n#EXTINF:12.000,\nseg_00000.ts\n#EXT-X-ENDLIST\n",
+      "KEY/seg_00000.ts": "synthetic segment observation",
+      "KEY/status.json": "{\n  \"ok\": true,\n  \"key\": \"KEY\",\n  \"status\": \"running\",\n  \"ready\": false,\n  \"created_at\": \"2026-10-07T00:00:00+00:00\",\n  \"updated_at\": \"2026-10-07T00:00:00+00:00\",\n  \"playlist_url\": \"/api/transcode/hls/KEY/index.m3u8\",\n  \"_hls_generation\": \"$HLS_GENERATION_1\",\n  \"source\": {\n    \"name\": \"Demo.mkv\",\n    \"size\": 21,\n    \"duration\": 1440.0,\n    \"start_time\": 0.0\n  },\n  \"quality\": {\n    \"height\": 720,\n    \"label\": \"720P\",\n    \"source_height\": 1080,\n    \"source_label\": \"1080P\",\n    \"options\": [\n      {\n        \"height\": 1080,\n        \"label\": \"1080P\",\n        \"original\": true\n      },\n      {\n        \"height\": 720,\n        \"label\": \"720P\",\n        \"original\": false\n      },\n      {\n        \"height\": 480,\n        \"label\": \"480P\",\n        \"original\": false\n      }\n    ]\n  },\n  \"encoder\": {\n    \"codec\": \"libx264\",\n    \"preset\": \"veryfast\",\n    \"threads\": 2,\n    \"segment_seconds\": 4\n  },\n  \"pid\": 424242,\n  \"pgid\": 424242\n}"
+    },
+    "initial": null,
+    "requested": [
+      [
+        7,
+        1,
+        0
+      ]
+    ],
+    "result": {
+      "active_count": 1,
+      "created_at": "2026-10-07T00:00:00+00:00",
+      "encoder": {
+        "codec": "libx264",
+        "preset": "veryfast",
+        "segment_seconds": 4,
+        "threads": 2
+      },
+      "key": "KEY",
+      "ok": true,
+      "pgid": 424242,
+      "pid": 424242,
+      "playlist_url": "/api/transcode/hls/KEY/index.m3u8?generation=$HLS_GENERATION_1",
+      "quality": {
+        "height": 720,
+        "label": "720P",
+        "options": [
+          {
+            "height": 1080,
+            "label": "1080P",
+            "original": true
+          },
+          {
+            "height": 720,
+            "label": "720P",
+            "original": false
+          },
+          {
+            "height": 480,
+            "label": "480P",
+            "original": false
+          }
+        ],
+        "source_height": 1080,
+        "source_label": "1080P"
+      },
+      "ready": true,
+      "source": {
+        "duration": 1440.0,
+        "name": "Demo.mkv",
+        "size": 21,
+        "start_time": 0.0
+      },
+      "status": "ready",
+      "transcoded_seconds": 12.0,
+      "transcoded_until": 12.0,
+      "updated_at": "2026-10-07T00:00:00+00:00"
+    },
+    "source_sha256": "a41d8d3bd01077fcac82ff46e490754c819de7782dd23b4f4d358060063a2a34",
+    "writes": [
+      {
+        "ok": true,
+        "key": "KEY",
+        "status": "running",
+        "ready": false,
+        "created_at": "2026-10-07T00:00:00+00:00",
+        "updated_at": "2026-10-07T00:00:00+00:00",
+        "playlist_url": "/api/transcode/hls/KEY/index.m3u8",
+        "_hls_generation": "$HLS_GENERATION_1",
+        "source": {
+          "duration": 1440.0,
+          "name": "Demo.mkv",
+          "size": 21,
+          "start_time": 0.0
+        },
+        "quality": {
+          "height": 720,
+          "label": "720P",
+          "options": [
+            {
+              "height": 1080,
+              "label": "1080P",
+              "original": true
+            },
+            {
+              "height": 720,
+              "label": "720P",
+              "original": false
+            },
+            {
+              "height": 480,
+              "label": "480P",
+              "original": false
+            }
+          ],
+          "source_height": 1080,
+          "source_label": "1080P"
+        },
+        "encoder": {
+          "codec": "libx264",
+          "preset": "veryfast",
+          "segment_seconds": 4,
+          "threads": 2
+        }
+      },
+      {
+        "ok": true,
+        "key": "KEY",
+        "status": "running",
+        "ready": false,
+        "created_at": "2026-10-07T00:00:00+00:00",
+        "updated_at": "2026-10-07T00:00:00+00:00",
+        "playlist_url": "/api/transcode/hls/KEY/index.m3u8",
+        "_hls_generation": "$HLS_GENERATION_1",
+        "source": {
+          "duration": 1440.0,
+          "name": "Demo.mkv",
+          "size": 21,
+          "start_time": 0.0
+        },
+        "quality": {
+          "height": 720,
+          "label": "720P",
+          "options": [
+            {
+              "height": 1080,
+              "label": "1080P",
+              "original": true
+            },
+            {
+              "height": 720,
+              "label": "720P",
+              "original": false
+            },
+            {
+              "height": 480,
+              "label": "480P",
+              "original": false
+            }
+          ],
+          "source_height": 1080,
+          "source_label": "1080P"
+        },
+        "encoder": {
+          "codec": "libx264",
+          "preset": "veryfast",
+          "segment_seconds": 4,
+          "threads": 2
+        },
+        "pid": 424242,
+        "pgid": 424242
+      }
+    ]
+  },
+  "invalid_key": {
+    "commands": [],
+    "error": {
+      "message": "转码 key 无效",
+      "type": "ValueError"
+    },
+    "events": [],
+    "files": {},
+    "initial": null,
+    "requested": [],
+    "result": null,
+    "source_sha256": "a41d8d3bd01077fcac82ff46e490754c819de7782dd23b4f4d358060063a2a34",
+    "writes": []
+  },
+  "invalid_stream": {
+    "commands": [],
+    "error": {
+      "message": "invalid subtitle stream",
+      "type": "ValueError"
+    },
+    "events": [],
+    "files": {},
+    "initial": null,
+    "requested": [
+      [
+        7,
+        1,
+        0
+      ]
+    ],
+    "result": null,
+    "source_sha256": "a41d8d3bd01077fcac82ff46e490754c819de7782dd23b4f4d358060063a2a34",
+    "writes": []
+  },
+  "legacy_360": {
+    "commands": [
+      [
+        "/usr/bin/ffmpeg",
+        "-hide_banner",
+        "-nostdin",
+        "-y",
+        "-fflags",
+        "+genpts+discardcorrupt",
+        "-threads",
+        "1",
+        "-filter_threads",
+        "1",
+        "-filter_complex_threads",
+        "1",
+        "-i",
+        "ROOT/legacy_360/Demo.mkv",
+        "-vf",
+        "scale=-2:'min(360,ih)'",
+        "-map",
+        "0:v:0",
+        "-map",
+        "0:a:0?",
+        "-sn",
+        "-dn",
+        "-c:v",
+        "libx264",
+        "-preset",
+        "veryfast",
+        "-tune",
+        "zerolatency",
+        "-crf",
+        "24",
+        "-pix_fmt",
+        "yuv420p",
+        "-profile:v",
+        "main",
+        "-level",
+        "4.1",
+        "-threads",
+        "2",
+        "-g",
+        "96",
+        "-keyint_min",
+        "96",
+        "-sc_threshold",
+        "0",
+        "-force_key_frames",
+        "expr:gte(t,n_forced*4)",
+        "-x264-params",
+        "threads=2",
+        "-c:a",
+        "aac",
+        "-b:a",
+        "160k",
+        "-ac",
+        "2",
+        "-ar",
+        "48000",
+        "-af",
+        "aresample=async=1:first_pts=0",
+        "-max_muxing_queue_size",
+        "2048",
+        "-avoid_negative_ts",
+        "make_zero",
+        "-f",
+        "hls",
+        "-hls_time",
+        "4",
+        "-hls_list_size",
+        "0",
+        "-hls_playlist_type",
+        "event",
+        "-hls_flags",
+        "independent_segments+temp_file",
+        "-hls_segment_filename",
+        "ROOT/legacy_360/cache/KEY/seg_%05d.ts",
+        "ROOT/legacy_360/cache/KEY/index.m3u8"
+      ]
+    ],
+    "error": null,
+    "events": [],
+    "files": {
+      "KEY/ffmpeg.log": "",
+      "KEY/index.m3u8": "#EXTM3U\n#EXT-X-PLAYLIST-TYPE:EVENT\n#EXTINF:12.000,\nseg_00000.ts\n#EXT-X-ENDLIST\n",
+      "KEY/seg_00000.ts": "synthetic segment observation",
+      "KEY/status.json": "{\n  \"ok\": true,\n  \"key\": \"KEY\",\n  \"status\": \"running\",\n  \"ready\": false,\n  \"created_at\": \"2026-10-07T00:00:00+00:00\",\n  \"updated_at\": \"2026-10-07T00:00:00+00:00\",\n  \"playlist_url\": \"/api/transcode/hls/KEY/index.m3u8\",\n  \"_hls_generation\": \"$HLS_GENERATION_1\",\n  \"source\": {\n    \"name\": \"Demo.mkv\",\n    \"size\": 21,\n    \"duration\": 1440.0,\n    \"start_time\": 0.0\n  },\n  \"quality\": {\n    \"height\": 360,\n    \"label\": \"360P\",\n    \"source_height\": 1080,\n    \"source_label\": \"1080P\",\n    \"options\": [\n      {\n        \"height\": 1080,\n        \"label\": \"1080P\",\n        \"original\": true\n      },\n      {\n        \"height\": 720,\n        \"label\": \"720P\",\n        \"original\": false\n      },\n      {\n        \"height\": 480,\n        \"label\": \"480P\",\n        \"original\": false\n      }\n    ]\n  },\n  \"encoder\": {\n    \"codec\": \"libx264\",\n    \"preset\": \"veryfast\",\n    \"threads\": 2,\n    \"segment_seconds\": 4\n  },\n  \"pid\": 424242,\n  \"pgid\": 424242\n}"
+    },
+    "initial": null,
+    "requested": [
+      [
+        7,
+        1,
+        0
+      ]
+    ],
+    "result": {
+      "active_count": 1,
+      "created_at": "2026-10-07T00:00:00+00:00",
+      "encoder": {
+        "codec": "libx264",
+        "preset": "veryfast",
+        "segment_seconds": 4,
+        "threads": 2
+      },
+      "key": "KEY",
+      "ok": true,
+      "pgid": 424242,
+      "pid": 424242,
+      "playlist_url": "/api/transcode/hls/KEY/index.m3u8?generation=$HLS_GENERATION_1",
+      "quality": {
+        "height": 360,
+        "label": "360P",
+        "options": [
+          {
+            "height": 1080,
+            "label": "1080P",
+            "original": true
+          },
+          {
+            "height": 720,
+            "label": "720P",
+            "original": false
+          },
+          {
+            "height": 480,
+            "label": "480P",
+            "original": false
+          }
+        ],
+        "source_height": 1080,
+        "source_label": "1080P"
+      },
+      "ready": true,
+      "source": {
+        "duration": 1440.0,
+        "name": "Demo.mkv",
+        "size": 21,
+        "start_time": 0.0
+      },
+      "status": "ready",
+      "transcoded_seconds": 12.0,
+      "transcoded_until": 12.0,
+      "updated_at": "2026-10-07T00:00:00+00:00"
+    },
+    "source_sha256": "a41d8d3bd01077fcac82ff46e490754c819de7782dd23b4f4d358060063a2a34",
+    "writes": [
+      {
+        "ok": true,
+        "key": "KEY",
+        "status": "running",
+        "ready": false,
+        "created_at": "2026-10-07T00:00:00+00:00",
+        "updated_at": "2026-10-07T00:00:00+00:00",
+        "playlist_url": "/api/transcode/hls/KEY/index.m3u8",
+        "_hls_generation": "$HLS_GENERATION_1",
+        "source": {
+          "duration": 1440.0,
+          "name": "Demo.mkv",
+          "size": 21,
+          "start_time": 0.0
+        },
+        "quality": {
+          "height": 360,
+          "label": "360P",
+          "options": [
+            {
+              "height": 1080,
+              "label": "1080P",
+              "original": true
+            },
+            {
+              "height": 720,
+              "label": "720P",
+              "original": false
+            },
+            {
+              "height": 480,
+              "label": "480P",
+              "original": false
+            }
+          ],
+          "source_height": 1080,
+          "source_label": "1080P"
+        },
+        "encoder": {
+          "codec": "libx264",
+          "preset": "veryfast",
+          "segment_seconds": 4,
+          "threads": 2
+        }
+      },
+      {
+        "ok": true,
+        "key": "KEY",
+        "status": "running",
+        "ready": false,
+        "created_at": "2026-10-07T00:00:00+00:00",
+        "updated_at": "2026-10-07T00:00:00+00:00",
+        "playlist_url": "/api/transcode/hls/KEY/index.m3u8",
+        "_hls_generation": "$HLS_GENERATION_1",
+        "source": {
+          "duration": 1440.0,
+          "name": "Demo.mkv",
+          "size": 21,
+          "start_time": 0.0
+        },
+        "quality": {
+          "height": 360,
+          "label": "360P",
+          "options": [
+            {
+              "height": 1080,
+              "label": "1080P",
+              "original": true
+            },
+            {
+              "height": 720,
+              "label": "720P",
+              "original": false
+            },
+            {
+              "height": 480,
+              "label": "480P",
+              "original": false
+            }
+          ],
+          "source_height": 1080,
+          "source_label": "1080P"
+        },
+        "encoder": {
+          "codec": "libx264",
+          "preset": "veryfast",
+          "segment_seconds": 4,
+          "threads": 2
+        },
+        "pid": 424242,
+        "pgid": 424242
+      }
+    ]
+  },
+  "legacy_720": {
+    "commands": [
+      [
+        "/usr/bin/ffmpeg",
+        "-hide_banner",
+        "-nostdin",
+        "-y",
+        "-fflags",
+        "+genpts+discardcorrupt",
+        "-threads",
+        "1",
+        "-filter_threads",
+        "1",
+        "-filter_complex_threads",
+        "1",
+        "-i",
+        "ROOT/legacy_720/Demo.mkv",
+        "-vf",
+        "scale=-2:'min(720,ih)'",
+        "-map",
+        "0:v:0",
+        "-map",
+        "0:a:0?",
+        "-sn",
+        "-dn",
+        "-c:v",
+        "libx264",
+        "-preset",
+        "veryfast",
+        "-tune",
+        "zerolatency",
+        "-crf",
+        "24",
+        "-pix_fmt",
+        "yuv420p",
+        "-profile:v",
+        "main",
+        "-level",
+        "4.1",
+        "-threads",
+        "2",
+        "-g",
+        "96",
+        "-keyint_min",
+        "96",
+        "-sc_threshold",
+        "0",
+        "-force_key_frames",
+        "expr:gte(t,n_forced*4)",
+        "-x264-params",
+        "threads=2",
+        "-c:a",
+        "aac",
+        "-b:a",
+        "160k",
+        "-ac",
+        "2",
+        "-ar",
+        "48000",
+        "-af",
+        "aresample=async=1:first_pts=0",
+        "-max_muxing_queue_size",
+        "2048",
+        "-avoid_negative_ts",
+        "make_zero",
+        "-f",
+        "hls",
+        "-hls_time",
+        "4",
+        "-hls_list_size",
+        "0",
+        "-hls_playlist_type",
+        "event",
+        "-hls_flags",
+        "independent_segments+temp_file",
+        "-hls_segment_filename",
+        "ROOT/legacy_720/cache/KEY/seg_%05d.ts",
+        "ROOT/legacy_720/cache/KEY/index.m3u8"
+      ]
+    ],
+    "error": null,
+    "events": [],
+    "files": {
+      "KEY/ffmpeg.log": "",
+      "KEY/index.m3u8": "#EXTM3U\n#EXT-X-PLAYLIST-TYPE:EVENT\n#EXTINF:12.000,\nseg_00000.ts\n#EXT-X-ENDLIST\n",
+      "KEY/seg_00000.ts": "synthetic segment observation",
+      "KEY/status.json": "{\n  \"ok\": true,\n  \"key\": \"KEY\",\n  \"status\": \"running\",\n  \"ready\": false,\n  \"created_at\": \"2026-10-07T00:00:00+00:00\",\n  \"updated_at\": \"2026-10-07T00:00:00+00:00\",\n  \"playlist_url\": \"/api/transcode/hls/KEY/index.m3u8\",\n  \"_hls_generation\": \"$HLS_GENERATION_1\",\n  \"source\": {\n    \"name\": \"Demo.mkv\",\n    \"size\": 21,\n    \"duration\": 1440.0,\n    \"start_time\": 0.0\n  },\n  \"quality\": {\n    \"height\": 720,\n    \"label\": \"720P\",\n    \"source_height\": 1080,\n    \"source_label\": \"1080P\",\n    \"options\": [\n      {\n        \"height\": 1080,\n        \"label\": \"1080P\",\n        \"original\": true\n      },\n      {\n        \"height\": 720,\n        \"label\": \"720P\",\n        \"original\": false\n      },\n      {\n        \"height\": 480,\n        \"label\": \"480P\",\n        \"original\": false\n      }\n    ]\n  },\n  \"encoder\": {\n    \"codec\": \"libx264\",\n    \"preset\": \"veryfast\",\n    \"threads\": 2,\n    \"segment_seconds\": 4\n  },\n  \"pid\": 424242,\n  \"pgid\": 424242\n}"
+    },
+    "initial": null,
+    "requested": [
+      [
+        7,
+        1,
+        0
+      ]
+    ],
+    "result": {
+      "active_count": 1,
+      "created_at": "2026-10-07T00:00:00+00:00",
+      "encoder": {
+        "codec": "libx264",
+        "preset": "veryfast",
+        "segment_seconds": 4,
+        "threads": 2
+      },
+      "key": "KEY",
+      "ok": true,
+      "pgid": 424242,
+      "pid": 424242,
+      "playlist_url": "/api/transcode/hls/KEY/index.m3u8?generation=$HLS_GENERATION_1",
+      "quality": {
+        "height": 720,
+        "label": "720P",
+        "options": [
+          {
+            "height": 1080,
+            "label": "1080P",
+            "original": true
+          },
+          {
+            "height": 720,
+            "label": "720P",
+            "original": false
+          },
+          {
+            "height": 480,
+            "label": "480P",
+            "original": false
+          }
+        ],
+        "source_height": 1080,
+        "source_label": "1080P"
+      },
+      "ready": true,
+      "source": {
+        "duration": 1440.0,
+        "name": "Demo.mkv",
+        "size": 21,
+        "start_time": 0.0
+      },
+      "status": "ready",
+      "transcoded_seconds": 12.0,
+      "transcoded_until": 12.0,
+      "updated_at": "2026-10-07T00:00:00+00:00"
+    },
+    "source_sha256": "a41d8d3bd01077fcac82ff46e490754c819de7782dd23b4f4d358060063a2a34",
+    "writes": [
+      {
+        "ok": true,
+        "key": "KEY",
+        "status": "running",
+        "ready": false,
+        "created_at": "2026-10-07T00:00:00+00:00",
+        "updated_at": "2026-10-07T00:00:00+00:00",
+        "playlist_url": "/api/transcode/hls/KEY/index.m3u8",
+        "_hls_generation": "$HLS_GENERATION_1",
+        "source": {
+          "duration": 1440.0,
+          "name": "Demo.mkv",
+          "size": 21,
+          "start_time": 0.0
+        },
+        "quality": {
+          "height": 720,
+          "label": "720P",
+          "options": [
+            {
+              "height": 1080,
+              "label": "1080P",
+              "original": true
+            },
+            {
+              "height": 720,
+              "label": "720P",
+              "original": false
+            },
+            {
+              "height": 480,
+              "label": "480P",
+              "original": false
+            }
+          ],
+          "source_height": 1080,
+          "source_label": "1080P"
+        },
+        "encoder": {
+          "codec": "libx264",
+          "preset": "veryfast",
+          "segment_seconds": 4,
+          "threads": 2
+        }
+      },
+      {
+        "ok": true,
+        "key": "KEY",
+        "status": "running",
+        "ready": false,
+        "created_at": "2026-10-07T00:00:00+00:00",
+        "updated_at": "2026-10-07T00:00:00+00:00",
+        "playlist_url": "/api/transcode/hls/KEY/index.m3u8",
+        "_hls_generation": "$HLS_GENERATION_1",
+        "source": {
+          "duration": 1440.0,
+          "name": "Demo.mkv",
+          "size": 21,
+          "start_time": 0.0
+        },
+        "quality": {
+          "height": 720,
+          "label": "720P",
+          "options": [
+            {
+              "height": 1080,
+              "label": "1080P",
+              "original": true
+            },
+            {
+              "height": 720,
+              "label": "720P",
+              "original": false
+            },
+            {
+              "height": 480,
+              "label": "480P",
+              "original": false
+            }
+          ],
+          "source_height": 1080,
+          "source_label": "1080P"
+        },
+        "encoder": {
+          "codec": "libx264",
+          "preset": "veryfast",
+          "segment_seconds": 4,
+          "threads": 2
+        },
+        "pid": 424242,
+        "pgid": 424242
+      }
+    ]
+  },
+  "legacy_default": {
+    "commands": [
+      [
+        "/usr/bin/ffmpeg",
+        "-hide_banner",
+        "-nostdin",
+        "-y",
+        "-fflags",
+        "+genpts+discardcorrupt",
+        "-threads",
+        "1",
+        "-filter_threads",
+        "1",
+        "-filter_complex_threads",
+        "1",
+        "-i",
+        "ROOT/legacy_default/Demo.mkv",
+        "-vf",
+        "scale=-2:'min(720,ih)'",
+        "-map",
+        "0:v:0",
+        "-map",
+        "0:a:0?",
+        "-sn",
+        "-dn",
+        "-c:v",
+        "libx264",
+        "-preset",
+        "veryfast",
+        "-tune",
+        "zerolatency",
+        "-crf",
+        "24",
+        "-pix_fmt",
+        "yuv420p",
+        "-profile:v",
+        "main",
+        "-level",
+        "4.1",
+        "-threads",
+        "2",
+        "-g",
+        "96",
+        "-keyint_min",
+        "96",
+        "-sc_threshold",
+        "0",
+        "-force_key_frames",
+        "expr:gte(t,n_forced*4)",
+        "-x264-params",
+        "threads=2",
+        "-c:a",
+        "aac",
+        "-b:a",
+        "160k",
+        "-ac",
+        "2",
+        "-ar",
+        "48000",
+        "-af",
+        "aresample=async=1:first_pts=0",
+        "-max_muxing_queue_size",
+        "2048",
+        "-avoid_negative_ts",
+        "make_zero",
+        "-f",
+        "hls",
+        "-hls_time",
+        "4",
+        "-hls_list_size",
+        "0",
+        "-hls_playlist_type",
+        "event",
+        "-hls_flags",
+        "independent_segments+temp_file",
+        "-hls_segment_filename",
+        "ROOT/legacy_default/cache/KEY/seg_%05d.ts",
+        "ROOT/legacy_default/cache/KEY/index.m3u8"
+      ]
+    ],
+    "error": null,
+    "events": [],
+    "files": {
+      "KEY/ffmpeg.log": "",
+      "KEY/index.m3u8": "#EXTM3U\n#EXT-X-PLAYLIST-TYPE:EVENT\n#EXTINF:12.000,\nseg_00000.ts\n#EXT-X-ENDLIST\n",
+      "KEY/seg_00000.ts": "synthetic segment observation",
+      "KEY/status.json": "{\n  \"ok\": true,\n  \"key\": \"KEY\",\n  \"status\": \"running\",\n  \"ready\": false,\n  \"created_at\": \"2026-10-07T00:00:00+00:00\",\n  \"updated_at\": \"2026-10-07T00:00:00+00:00\",\n  \"playlist_url\": \"/api/transcode/hls/KEY/index.m3u8\",\n  \"_hls_generation\": \"$HLS_GENERATION_1\",\n  \"source\": {\n    \"name\": \"Demo.mkv\",\n    \"size\": 21,\n    \"duration\": 1440.0,\n    \"start_time\": 0.0\n  },\n  \"quality\": {\n    \"height\": 720,\n    \"label\": \"720P\",\n    \"source_height\": 1080,\n    \"source_label\": \"1080P\",\n    \"options\": [\n      {\n        \"height\": 1080,\n        \"label\": \"1080P\",\n        \"original\": true\n      },\n      {\n        \"height\": 720,\n        \"label\": \"720P\",\n        \"original\": false\n      },\n      {\n        \"height\": 480,\n        \"label\": \"480P\",\n        \"original\": false\n      }\n    ]\n  },\n  \"encoder\": {\n    \"codec\": \"libx264\",\n    \"preset\": \"veryfast\",\n    \"threads\": 2,\n    \"segment_seconds\": 4\n  },\n  \"pid\": 424242,\n  \"pgid\": 424242\n}"
+    },
+    "initial": null,
+    "requested": [
+      [
+        7,
+        1,
+        0
+      ]
+    ],
+    "result": {
+      "active_count": 1,
+      "created_at": "2026-10-07T00:00:00+00:00",
+      "encoder": {
+        "codec": "libx264",
+        "preset": "veryfast",
+        "segment_seconds": 4,
+        "threads": 2
+      },
+      "key": "KEY",
+      "ok": true,
+      "pgid": 424242,
+      "pid": 424242,
+      "playlist_url": "/api/transcode/hls/KEY/index.m3u8?generation=$HLS_GENERATION_1",
+      "quality": {
+        "height": 720,
+        "label": "720P",
+        "options": [
+          {
+            "height": 1080,
+            "label": "1080P",
+            "original": true
+          },
+          {
+            "height": 720,
+            "label": "720P",
+            "original": false
+          },
+          {
+            "height": 480,
+            "label": "480P",
+            "original": false
+          }
+        ],
+        "source_height": 1080,
+        "source_label": "1080P"
+      },
+      "ready": true,
+      "source": {
+        "duration": 1440.0,
+        "name": "Demo.mkv",
+        "size": 21,
+        "start_time": 0.0
+      },
+      "status": "ready",
+      "transcoded_seconds": 12.0,
+      "transcoded_until": 12.0,
+      "updated_at": "2026-10-07T00:00:00+00:00"
+    },
+    "source_sha256": "a41d8d3bd01077fcac82ff46e490754c819de7782dd23b4f4d358060063a2a34",
+    "writes": [
+      {
+        "ok": true,
+        "key": "KEY",
+        "status": "running",
+        "ready": false,
+        "created_at": "2026-10-07T00:00:00+00:00",
+        "updated_at": "2026-10-07T00:00:00+00:00",
+        "playlist_url": "/api/transcode/hls/KEY/index.m3u8",
+        "_hls_generation": "$HLS_GENERATION_1",
+        "source": {
+          "duration": 1440.0,
+          "name": "Demo.mkv",
+          "size": 21,
+          "start_time": 0.0
+        },
+        "quality": {
+          "height": 720,
+          "label": "720P",
+          "options": [
+            {
+              "height": 1080,
+              "label": "1080P",
+              "original": true
+            },
+            {
+              "height": 720,
+              "label": "720P",
+              "original": false
+            },
+            {
+              "height": 480,
+              "label": "480P",
+              "original": false
+            }
+          ],
+          "source_height": 1080,
+          "source_label": "1080P"
+        },
+        "encoder": {
+          "codec": "libx264",
+          "preset": "veryfast",
+          "segment_seconds": 4,
+          "threads": 2
+        }
+      },
+      {
+        "ok": true,
+        "key": "KEY",
+        "status": "running",
+        "ready": false,
+        "created_at": "2026-10-07T00:00:00+00:00",
+        "updated_at": "2026-10-07T00:00:00+00:00",
+        "playlist_url": "/api/transcode/hls/KEY/index.m3u8",
+        "_hls_generation": "$HLS_GENERATION_1",
+        "source": {
+          "duration": 1440.0,
+          "name": "Demo.mkv",
+          "size": 21,
+          "start_time": 0.0
+        },
+        "quality": {
+          "height": 720,
+          "label": "720P",
+          "options": [
+            {
+              "height": 1080,
+              "label": "1080P",
+              "original": true
+            },
+            {
+              "height": 720,
+              "label": "720P",
+              "original": false
+            },
+            {
+              "height": 480,
+              "label": "480P",
+              "original": false
+            }
+          ],
+          "source_height": 1080,
+          "source_label": "1080P"
+        },
+        "encoder": {
+          "codec": "libx264",
+          "preset": "veryfast",
+          "segment_seconds": 4,
+          "threads": 2
+        },
+        "pid": 424242,
+        "pgid": 424242
+      }
+    ]
+  },
+  "profile_1080": {
+    "commands": [
+      [
+        "/usr/bin/ffmpeg",
+        "-hide_banner",
+        "-nostdin",
+        "-y",
+        "-fflags",
+        "+genpts+discardcorrupt",
+        "-threads",
+        "1",
+        "-filter_threads",
+        "1",
+        "-filter_complex_threads",
+        "1",
+        "-i",
+        "ROOT/profile_1080/Demo.mkv",
+        "-vf",
+        "scale=-2:'min(1080,ih)'",
+        "-map",
+        "0:v:0",
+        "-map",
+        "0:a:0?",
+        "-sn",
+        "-dn",
+        "-c:v",
+        "libx264",
+        "-preset",
+        "veryfast",
+        "-tune",
+        "zerolatency",
+        "-b:v",
+        "3000k",
+        "-maxrate",
+        "3800k",
+        "-bufsize",
+        "7600k",
+        "-pix_fmt",
+        "yuv420p",
+        "-profile:v",
+        "main",
+        "-level",
+        "4.1",
+        "-threads",
+        "2",
+        "-g",
+        "96",
+        "-keyint_min",
+        "96",
+        "-sc_threshold",
+        "0",
+        "-force_key_frames",
+        "expr:gte(t,n_forced*4)",
+        "-x264-params",
+        "threads=2",
+        "-c:a",
+        "aac",
+        "-b:a",
+        "128k",
+        "-ac",
+        "2",
+        "-ar",
+        "48000",
+        "-af",
+        "aresample=async=1:first_pts=0",
+        "-max_muxing_queue_size",
+        "2048",
+        "-avoid_negative_ts",
+        "make_zero",
+        "-f",
+        "hls",
+        "-hls_time",
+        "4",
+        "-hls_list_size",
+        "0",
+        "-hls_playlist_type",
+        "event",
+        "-hls_flags",
+        "independent_segments+temp_file",
+        "-hls_segment_filename",
+        "ROOT/profile_1080/cache/KEY/seg_%05d.ts",
+        "ROOT/profile_1080/cache/KEY/index.m3u8"
+      ]
+    ],
+    "error": null,
+    "events": [],
+    "files": {
+      "KEY/ffmpeg.log": "",
+      "KEY/index.m3u8": "#EXTM3U\n#EXT-X-PLAYLIST-TYPE:EVENT\n#EXTINF:12.000,\nseg_00000.ts\n#EXT-X-ENDLIST\n",
+      "KEY/seg_00000.ts": "synthetic segment observation",
+      "KEY/status.json": "{\n  \"ok\": true,\n  \"key\": \"KEY\",\n  \"status\": \"running\",\n  \"ready\": false,\n  \"created_at\": \"2026-10-07T00:00:00+00:00\",\n  \"updated_at\": \"2026-10-07T00:00:00+00:00\",\n  \"playlist_url\": \"/api/transcode/hls/KEY/index.m3u8\",\n  \"_hls_generation\": \"$HLS_GENERATION_1\",\n  \"source\": {\n    \"name\": \"Demo.mkv\",\n    \"size\": 21,\n    \"duration\": 1440.0,\n    \"start_time\": 0.0\n  },\n  \"quality\": {\n    \"height\": 1080,\n    \"label\": \"1080P\",\n    \"source_height\": 1080,\n    \"source_label\": \"1080P\",\n    \"options\": [\n      {\n        \"height\": 1080,\n        \"label\": \"1080P\",\n        \"original\": true\n      },\n      {\n        \"height\": 720,\n        \"label\": \"720P\",\n        \"original\": false\n      },\n      {\n        \"height\": 480,\n        \"label\": \"480P\",\n        \"original\": false\n      }\n    ],\n    \"profile\": {\n      \"id\": \"p1080\",\n      \"height\": 1080,\n      \"video_kbps\": 3000,\n      \"maxrate_kbps\": 3800,\n      \"bufsize_kbits\": 7600,\n      \"audio_kbps\": 128,\n      \"encode_policy\": \"v2\"\n    }\n  },\n  \"encoder\": {\n    \"codec\": \"libx264\",\n    \"preset\": \"veryfast\",\n    \"threads\": 2,\n    \"segment_seconds\": 4\n  },\n  \"pid\": 424242,\n  \"pgid\": 424242\n}"
+    },
+    "initial": null,
+    "requested": [
+      [
+        7,
+        1,
+        0
+      ]
+    ],
+    "result": {
+      "active_count": 1,
+      "created_at": "2026-10-07T00:00:00+00:00",
+      "encoder": {
+        "codec": "libx264",
+        "preset": "veryfast",
+        "segment_seconds": 4,
+        "threads": 2
+      },
+      "key": "KEY",
+      "ok": true,
+      "pgid": 424242,
+      "pid": 424242,
+      "playlist_url": "/api/transcode/hls/KEY/index.m3u8?generation=$HLS_GENERATION_1",
+      "quality": {
+        "height": 1080,
+        "label": "1080P",
+        "options": [
+          {
+            "height": 1080,
+            "label": "1080P",
+            "original": true
+          },
+          {
+            "height": 720,
+            "label": "720P",
+            "original": false
+          },
+          {
+            "height": 480,
+            "label": "480P",
+            "original": false
+          }
+        ],
+        "profile": {
+          "audio_kbps": 128,
+          "bufsize_kbits": 7600,
+          "encode_policy": "v2",
+          "height": 1080,
+          "id": "p1080",
+          "maxrate_kbps": 3800,
+          "video_kbps": 3000
+        },
+        "source_height": 1080,
+        "source_label": "1080P"
+      },
+      "ready": true,
+      "source": {
+        "duration": 1440.0,
+        "name": "Demo.mkv",
+        "size": 21,
+        "start_time": 0.0
+      },
+      "status": "ready",
+      "transcoded_seconds": 12.0,
+      "transcoded_until": 12.0,
+      "updated_at": "2026-10-07T00:00:00+00:00"
+    },
+    "source_sha256": "a41d8d3bd01077fcac82ff46e490754c819de7782dd23b4f4d358060063a2a34",
+    "writes": [
+      {
+        "ok": true,
+        "key": "KEY",
+        "status": "running",
+        "ready": false,
+        "created_at": "2026-10-07T00:00:00+00:00",
+        "updated_at": "2026-10-07T00:00:00+00:00",
+        "playlist_url": "/api/transcode/hls/KEY/index.m3u8",
+        "_hls_generation": "$HLS_GENERATION_1",
+        "source": {
+          "duration": 1440.0,
+          "name": "Demo.mkv",
+          "size": 21,
+          "start_time": 0.0
+        },
+        "quality": {
+          "height": 1080,
+          "label": "1080P",
+          "options": [
+            {
+              "height": 1080,
+              "label": "1080P",
+              "original": true
+            },
+            {
+              "height": 720,
+              "label": "720P",
+              "original": false
+            },
+            {
+              "height": 480,
+              "label": "480P",
+              "original": false
+            }
+          ],
+          "profile": {
+            "audio_kbps": 128,
+            "bufsize_kbits": 7600,
+            "encode_policy": "v2",
+            "height": 1080,
+            "id": "p1080",
+            "maxrate_kbps": 3800,
+            "video_kbps": 3000
+          },
+          "source_height": 1080,
+          "source_label": "1080P"
+        },
+        "encoder": {
+          "codec": "libx264",
+          "preset": "veryfast",
+          "segment_seconds": 4,
+          "threads": 2
+        }
+      },
+      {
+        "ok": true,
+        "key": "KEY",
+        "status": "running",
+        "ready": false,
+        "created_at": "2026-10-07T00:00:00+00:00",
+        "updated_at": "2026-10-07T00:00:00+00:00",
+        "playlist_url": "/api/transcode/hls/KEY/index.m3u8",
+        "_hls_generation": "$HLS_GENERATION_1",
+        "source": {
+          "duration": 1440.0,
+          "name": "Demo.mkv",
+          "size": 21,
+          "start_time": 0.0
+        },
+        "quality": {
+          "height": 1080,
+          "label": "1080P",
+          "options": [
+            {
+              "height": 1080,
+              "label": "1080P",
+              "original": true
+            },
+            {
+              "height": 720,
+              "label": "720P",
+              "original": false
+            },
+            {
+              "height": 480,
+              "label": "480P",
+              "original": false
+            }
+          ],
+          "profile": {
+            "audio_kbps": 128,
+            "bufsize_kbits": 7600,
+            "encode_policy": "v2",
+            "height": 1080,
+            "id": "p1080",
+            "maxrate_kbps": 3800,
+            "video_kbps": 3000
+          },
+          "source_height": 1080,
+          "source_label": "1080P"
+        },
+        "encoder": {
+          "codec": "libx264",
+          "preset": "veryfast",
+          "segment_seconds": 4,
+          "threads": 2
+        },
+        "pid": 424242,
+        "pgid": 424242
+      }
+    ]
+  },
+  "profile_360": {
+    "commands": [
+      [
+        "/usr/bin/ffmpeg",
+        "-hide_banner",
+        "-nostdin",
+        "-y",
+        "-fflags",
+        "+genpts+discardcorrupt",
+        "-threads",
+        "1",
+        "-filter_threads",
+        "1",
+        "-filter_complex_threads",
+        "1",
+        "-i",
+        "ROOT/profile_360/Demo.mkv",
+        "-vf",
+        "scale=-2:'min(360,ih)'",
+        "-map",
+        "0:v:0",
+        "-map",
+        "0:a:0?",
+        "-sn",
+        "-dn",
+        "-c:v",
+        "libx264",
+        "-preset",
+        "veryfast",
+        "-tune",
+        "zerolatency",
+        "-b:v",
+        "450k",
+        "-maxrate",
+        "600k",
+        "-bufsize",
+        "1200k",
+        "-pix_fmt",
+        "yuv420p",
+        "-profile:v",
+        "main",
+        "-level",
+        "4.1",
+        "-threads",
+        "2",
+        "-g",
+        "96",
+        "-keyint_min",
+        "96",
+        "-sc_threshold",
+        "0",
+        "-force_key_frames",
+        "expr:gte(t,n_forced*4)",
+        "-x264-params",
+        "threads=2",
+        "-c:a",
+        "aac",
+        "-b:a",
+        "64k",
+        "-ac",
+        "2",
+        "-ar",
+        "48000",
+        "-af",
+        "aresample=async=1:first_pts=0",
+        "-max_muxing_queue_size",
+        "2048",
+        "-avoid_negative_ts",
+        "make_zero",
+        "-f",
+        "hls",
+        "-hls_time",
+        "4",
+        "-hls_list_size",
+        "0",
+        "-hls_playlist_type",
+        "event",
+        "-hls_flags",
+        "independent_segments+temp_file",
+        "-hls_segment_filename",
+        "ROOT/profile_360/cache/KEY/seg_%05d.ts",
+        "ROOT/profile_360/cache/KEY/index.m3u8"
+      ]
+    ],
+    "error": null,
+    "events": [],
+    "files": {
+      "KEY/ffmpeg.log": "",
+      "KEY/index.m3u8": "#EXTM3U\n#EXT-X-PLAYLIST-TYPE:EVENT\n#EXTINF:12.000,\nseg_00000.ts\n#EXT-X-ENDLIST\n",
+      "KEY/seg_00000.ts": "synthetic segment observation",
+      "KEY/status.json": "{\n  \"ok\": true,\n  \"key\": \"KEY\",\n  \"status\": \"running\",\n  \"ready\": false,\n  \"created_at\": \"2026-10-07T00:00:00+00:00\",\n  \"updated_at\": \"2026-10-07T00:00:00+00:00\",\n  \"playlist_url\": \"/api/transcode/hls/KEY/index.m3u8\",\n  \"_hls_generation\": \"$HLS_GENERATION_1\",\n  \"source\": {\n    \"name\": \"Demo.mkv\",\n    \"size\": 21,\n    \"duration\": 1440.0,\n    \"start_time\": 0.0\n  },\n  \"quality\": {\n    \"height\": 360,\n    \"label\": \"360P\",\n    \"source_height\": 1080,\n    \"source_label\": \"1080P\",\n    \"options\": [\n      {\n        \"height\": 1080,\n        \"label\": \"1080P\",\n        \"original\": true\n      },\n      {\n        \"height\": 720,\n        \"label\": \"720P\",\n        \"original\": false\n      },\n      {\n        \"height\": 480,\n        \"label\": \"480P\",\n        \"original\": false\n      }\n    ],\n    \"profile\": {\n      \"id\": \"p360\",\n      \"height\": 360,\n      \"video_kbps\": 450,\n      \"maxrate_kbps\": 600,\n      \"bufsize_kbits\": 1200,\n      \"audio_kbps\": 64,\n      \"encode_policy\": \"v2\"\n    }\n  },\n  \"encoder\": {\n    \"codec\": \"libx264\",\n    \"preset\": \"veryfast\",\n    \"threads\": 2,\n    \"segment_seconds\": 4\n  },\n  \"pid\": 424242,\n  \"pgid\": 424242\n}"
+    },
+    "initial": null,
+    "requested": [
+      [
+        7,
+        1,
+        0
+      ]
+    ],
+    "result": {
+      "active_count": 1,
+      "created_at": "2026-10-07T00:00:00+00:00",
+      "encoder": {
+        "codec": "libx264",
+        "preset": "veryfast",
+        "segment_seconds": 4,
+        "threads": 2
+      },
+      "key": "KEY",
+      "ok": true,
+      "pgid": 424242,
+      "pid": 424242,
+      "playlist_url": "/api/transcode/hls/KEY/index.m3u8?generation=$HLS_GENERATION_1",
+      "quality": {
+        "height": 360,
+        "label": "360P",
+        "options": [
+          {
+            "height": 1080,
+            "label": "1080P",
+            "original": true
+          },
+          {
+            "height": 720,
+            "label": "720P",
+            "original": false
+          },
+          {
+            "height": 480,
+            "label": "480P",
+            "original": false
+          }
+        ],
+        "profile": {
+          "audio_kbps": 64,
+          "bufsize_kbits": 1200,
+          "encode_policy": "v2",
+          "height": 360,
+          "id": "p360",
+          "maxrate_kbps": 600,
+          "video_kbps": 450
+        },
+        "source_height": 1080,
+        "source_label": "1080P"
+      },
+      "ready": true,
+      "source": {
+        "duration": 1440.0,
+        "name": "Demo.mkv",
+        "size": 21,
+        "start_time": 0.0
+      },
+      "status": "ready",
+      "transcoded_seconds": 12.0,
+      "transcoded_until": 12.0,
+      "updated_at": "2026-10-07T00:00:00+00:00"
+    },
+    "source_sha256": "a41d8d3bd01077fcac82ff46e490754c819de7782dd23b4f4d358060063a2a34",
+    "writes": [
+      {
+        "ok": true,
+        "key": "KEY",
+        "status": "running",
+        "ready": false,
+        "created_at": "2026-10-07T00:00:00+00:00",
+        "updated_at": "2026-10-07T00:00:00+00:00",
+        "playlist_url": "/api/transcode/hls/KEY/index.m3u8",
+        "_hls_generation": "$HLS_GENERATION_1",
+        "source": {
+          "duration": 1440.0,
+          "name": "Demo.mkv",
+          "size": 21,
+          "start_time": 0.0
+        },
+        "quality": {
+          "height": 360,
+          "label": "360P",
+          "options": [
+            {
+              "height": 1080,
+              "label": "1080P",
+              "original": true
+            },
+            {
+              "height": 720,
+              "label": "720P",
+              "original": false
+            },
+            {
+              "height": 480,
+              "label": "480P",
+              "original": false
+            }
+          ],
+          "profile": {
+            "audio_kbps": 64,
+            "bufsize_kbits": 1200,
+            "encode_policy": "v2",
+            "height": 360,
+            "id": "p360",
+            "maxrate_kbps": 600,
+            "video_kbps": 450
+          },
+          "source_height": 1080,
+          "source_label": "1080P"
+        },
+        "encoder": {
+          "codec": "libx264",
+          "preset": "veryfast",
+          "segment_seconds": 4,
+          "threads": 2
+        }
+      },
+      {
+        "ok": true,
+        "key": "KEY",
+        "status": "running",
+        "ready": false,
+        "created_at": "2026-10-07T00:00:00+00:00",
+        "updated_at": "2026-10-07T00:00:00+00:00",
+        "playlist_url": "/api/transcode/hls/KEY/index.m3u8",
+        "_hls_generation": "$HLS_GENERATION_1",
+        "source": {
+          "duration": 1440.0,
+          "name": "Demo.mkv",
+          "size": 21,
+          "start_time": 0.0
+        },
+        "quality": {
+          "height": 360,
+          "label": "360P",
+          "options": [
+            {
+              "height": 1080,
+              "label": "1080P",
+              "original": true
+            },
+            {
+              "height": 720,
+              "label": "720P",
+              "original": false
+            },
+            {
+              "height": 480,
+              "label": "480P",
+              "original": false
+            }
+          ],
+          "profile": {
+            "audio_kbps": 64,
+            "bufsize_kbits": 1200,
+            "encode_policy": "v2",
+            "height": 360,
+            "id": "p360",
+            "maxrate_kbps": 600,
+            "video_kbps": 450
+          },
+          "source_height": 1080,
+          "source_label": "1080P"
+        },
+        "encoder": {
+          "codec": "libx264",
+          "preset": "veryfast",
+          "segment_seconds": 4,
+          "threads": 2
+        },
+        "pid": 424242,
+        "pgid": 424242
+      }
+    ]
+  },
+  "profile_480": {
+    "commands": [
+      [
+        "/usr/bin/ffmpeg",
+        "-hide_banner",
+        "-nostdin",
+        "-y",
+        "-fflags",
+        "+genpts+discardcorrupt",
+        "-threads",
+        "1",
+        "-filter_threads",
+        "1",
+        "-filter_complex_threads",
+        "1",
+        "-i",
+        "ROOT/profile_480/Demo.mkv",
+        "-vf",
+        "scale=-2:'min(480,ih)'",
+        "-map",
+        "0:v:0",
+        "-map",
+        "0:a:0?",
+        "-sn",
+        "-dn",
+        "-c:v",
+        "libx264",
+        "-preset",
+        "veryfast",
+        "-tune",
+        "zerolatency",
+        "-b:v",
+        "800k",
+        "-maxrate",
+        "1000k",
+        "-bufsize",
+        "2000k",
+        "-pix_fmt",
+        "yuv420p",
+        "-profile:v",
+        "main",
+        "-level",
+        "4.1",
+        "-threads",
+        "2",
+        "-g",
+        "96",
+        "-keyint_min",
+        "96",
+        "-sc_threshold",
+        "0",
+        "-force_key_frames",
+        "expr:gte(t,n_forced*4)",
+        "-x264-params",
+        "threads=2",
+        "-c:a",
+        "aac",
+        "-b:a",
+        "96k",
+        "-ac",
+        "2",
+        "-ar",
+        "48000",
+        "-af",
+        "aresample=async=1:first_pts=0",
+        "-max_muxing_queue_size",
+        "2048",
+        "-avoid_negative_ts",
+        "make_zero",
+        "-f",
+        "hls",
+        "-hls_time",
+        "4",
+        "-hls_list_size",
+        "0",
+        "-hls_playlist_type",
+        "event",
+        "-hls_flags",
+        "independent_segments+temp_file",
+        "-hls_segment_filename",
+        "ROOT/profile_480/cache/KEY/seg_%05d.ts",
+        "ROOT/profile_480/cache/KEY/index.m3u8"
+      ]
+    ],
+    "error": null,
+    "events": [],
+    "files": {
+      "KEY/ffmpeg.log": "",
+      "KEY/index.m3u8": "#EXTM3U\n#EXT-X-PLAYLIST-TYPE:EVENT\n#EXTINF:12.000,\nseg_00000.ts\n#EXT-X-ENDLIST\n",
+      "KEY/seg_00000.ts": "synthetic segment observation",
+      "KEY/status.json": "{\n  \"ok\": true,\n  \"key\": \"KEY\",\n  \"status\": \"running\",\n  \"ready\": false,\n  \"created_at\": \"2026-10-07T00:00:00+00:00\",\n  \"updated_at\": \"2026-10-07T00:00:00+00:00\",\n  \"playlist_url\": \"/api/transcode/hls/KEY/index.m3u8\",\n  \"_hls_generation\": \"$HLS_GENERATION_1\",\n  \"source\": {\n    \"name\": \"Demo.mkv\",\n    \"size\": 21,\n    \"duration\": 1440.0,\n    \"start_time\": 0.0\n  },\n  \"quality\": {\n    \"height\": 480,\n    \"label\": \"480P\",\n    \"source_height\": 1080,\n    \"source_label\": \"1080P\",\n    \"options\": [\n      {\n        \"height\": 1080,\n        \"label\": \"1080P\",\n        \"original\": true\n      },\n      {\n        \"height\": 720,\n        \"label\": \"720P\",\n        \"original\": false\n      },\n      {\n        \"height\": 480,\n        \"label\": \"480P\",\n        \"original\": false\n      }\n    ],\n    \"profile\": {\n      \"id\": \"p480\",\n      \"height\": 480,\n      \"video_kbps\": 800,\n      \"maxrate_kbps\": 1000,\n      \"bufsize_kbits\": 2000,\n      \"audio_kbps\": 96,\n      \"encode_policy\": \"v2\"\n    }\n  },\n  \"encoder\": {\n    \"codec\": \"libx264\",\n    \"preset\": \"veryfast\",\n    \"threads\": 2,\n    \"segment_seconds\": 4\n  },\n  \"pid\": 424242,\n  \"pgid\": 424242\n}"
+    },
+    "initial": null,
+    "requested": [
+      [
+        7,
+        1,
+        0
+      ]
+    ],
+    "result": {
+      "active_count": 1,
+      "created_at": "2026-10-07T00:00:00+00:00",
+      "encoder": {
+        "codec": "libx264",
+        "preset": "veryfast",
+        "segment_seconds": 4,
+        "threads": 2
+      },
+      "key": "KEY",
+      "ok": true,
+      "pgid": 424242,
+      "pid": 424242,
+      "playlist_url": "/api/transcode/hls/KEY/index.m3u8?generation=$HLS_GENERATION_1",
+      "quality": {
+        "height": 480,
+        "label": "480P",
+        "options": [
+          {
+            "height": 1080,
+            "label": "1080P",
+            "original": true
+          },
+          {
+            "height": 720,
+            "label": "720P",
+            "original": false
+          },
+          {
+            "height": 480,
+            "label": "480P",
+            "original": false
+          }
+        ],
+        "profile": {
+          "audio_kbps": 96,
+          "bufsize_kbits": 2000,
+          "encode_policy": "v2",
+          "height": 480,
+          "id": "p480",
+          "maxrate_kbps": 1000,
+          "video_kbps": 800
+        },
+        "source_height": 1080,
+        "source_label": "1080P"
+      },
+      "ready": true,
+      "source": {
+        "duration": 1440.0,
+        "name": "Demo.mkv",
+        "size": 21,
+        "start_time": 0.0
+      },
+      "status": "ready",
+      "transcoded_seconds": 12.0,
+      "transcoded_until": 12.0,
+      "updated_at": "2026-10-07T00:00:00+00:00"
+    },
+    "source_sha256": "a41d8d3bd01077fcac82ff46e490754c819de7782dd23b4f4d358060063a2a34",
+    "writes": [
+      {
+        "ok": true,
+        "key": "KEY",
+        "status": "running",
+        "ready": false,
+        "created_at": "2026-10-07T00:00:00+00:00",
+        "updated_at": "2026-10-07T00:00:00+00:00",
+        "playlist_url": "/api/transcode/hls/KEY/index.m3u8",
+        "_hls_generation": "$HLS_GENERATION_1",
+        "source": {
+          "duration": 1440.0,
+          "name": "Demo.mkv",
+          "size": 21,
+          "start_time": 0.0
+        },
+        "quality": {
+          "height": 480,
+          "label": "480P",
+          "options": [
+            {
+              "height": 1080,
+              "label": "1080P",
+              "original": true
+            },
+            {
+              "height": 720,
+              "label": "720P",
+              "original": false
+            },
+            {
+              "height": 480,
+              "label": "480P",
+              "original": false
+            }
+          ],
+          "profile": {
+            "audio_kbps": 96,
+            "bufsize_kbits": 2000,
+            "encode_policy": "v2",
+            "height": 480,
+            "id": "p480",
+            "maxrate_kbps": 1000,
+            "video_kbps": 800
+          },
+          "source_height": 1080,
+          "source_label": "1080P"
+        },
+        "encoder": {
+          "codec": "libx264",
+          "preset": "veryfast",
+          "segment_seconds": 4,
+          "threads": 2
+        }
+      },
+      {
+        "ok": true,
+        "key": "KEY",
+        "status": "running",
+        "ready": false,
+        "created_at": "2026-10-07T00:00:00+00:00",
+        "updated_at": "2026-10-07T00:00:00+00:00",
+        "playlist_url": "/api/transcode/hls/KEY/index.m3u8",
+        "_hls_generation": "$HLS_GENERATION_1",
+        "source": {
+          "duration": 1440.0,
+          "name": "Demo.mkv",
+          "size": 21,
+          "start_time": 0.0
+        },
+        "quality": {
+          "height": 480,
+          "label": "480P",
+          "options": [
+            {
+              "height": 1080,
+              "label": "1080P",
+              "original": true
+            },
+            {
+              "height": 720,
+              "label": "720P",
+              "original": false
+            },
+            {
+              "height": 480,
+              "label": "480P",
+              "original": false
+            }
+          ],
+          "profile": {
+            "audio_kbps": 96,
+            "bufsize_kbits": 2000,
+            "encode_policy": "v2",
+            "height": 480,
+            "id": "p480",
+            "maxrate_kbps": 1000,
+            "video_kbps": 800
+          },
+          "source_height": 1080,
+          "source_label": "1080P"
+        },
+        "encoder": {
+          "codec": "libx264",
+          "preset": "veryfast",
+          "segment_seconds": 4,
+          "threads": 2
+        },
+        "pid": 424242,
+        "pgid": 424242
+      }
+    ]
+  },
+  "profile_720": {
+    "commands": [
+      [
+        "/usr/bin/ffmpeg",
+        "-hide_banner",
+        "-nostdin",
+        "-y",
+        "-fflags",
+        "+genpts+discardcorrupt",
+        "-threads",
+        "1",
+        "-filter_threads",
+        "1",
+        "-filter_complex_threads",
+        "1",
+        "-i",
+        "ROOT/profile_720/Demo.mkv",
+        "-vf",
+        "scale=-2:'min(720,ih)'",
+        "-map",
+        "0:v:0",
+        "-map",
+        "0:a:0?",
+        "-sn",
+        "-dn",
+        "-c:v",
+        "libx264",
+        "-preset",
+        "veryfast",
+        "-tune",
+        "zerolatency",
+        "-b:v",
+        "1500k",
+        "-maxrate",
+        "1900k",
+        "-bufsize",
+        "3800k",
+        "-pix_fmt",
+        "yuv420p",
+        "-profile:v",
+        "main",
+        "-level",
+        "4.1",
+        "-threads",
+        "2",
+        "-g",
+        "96",
+        "-keyint_min",
+        "96",
+        "-sc_threshold",
+        "0",
+        "-force_key_frames",
+        "expr:gte(t,n_forced*4)",
+        "-x264-params",
+        "threads=2",
+        "-c:a",
+        "aac",
+        "-b:a",
+        "96k",
+        "-ac",
+        "2",
+        "-ar",
+        "48000",
+        "-af",
+        "aresample=async=1:first_pts=0",
+        "-max_muxing_queue_size",
+        "2048",
+        "-avoid_negative_ts",
+        "make_zero",
+        "-f",
+        "hls",
+        "-hls_time",
+        "4",
+        "-hls_list_size",
+        "0",
+        "-hls_playlist_type",
+        "event",
+        "-hls_flags",
+        "independent_segments+temp_file",
+        "-hls_segment_filename",
+        "ROOT/profile_720/cache/KEY/seg_%05d.ts",
+        "ROOT/profile_720/cache/KEY/index.m3u8"
+      ]
+    ],
+    "error": null,
+    "events": [],
+    "files": {
+      "KEY/ffmpeg.log": "",
+      "KEY/index.m3u8": "#EXTM3U\n#EXT-X-PLAYLIST-TYPE:EVENT\n#EXTINF:12.000,\nseg_00000.ts\n#EXT-X-ENDLIST\n",
+      "KEY/seg_00000.ts": "synthetic segment observation",
+      "KEY/status.json": "{\n  \"ok\": true,\n  \"key\": \"KEY\",\n  \"status\": \"running\",\n  \"ready\": false,\n  \"created_at\": \"2026-10-07T00:00:00+00:00\",\n  \"updated_at\": \"2026-10-07T00:00:00+00:00\",\n  \"playlist_url\": \"/api/transcode/hls/KEY/index.m3u8\",\n  \"_hls_generation\": \"$HLS_GENERATION_1\",\n  \"source\": {\n    \"name\": \"Demo.mkv\",\n    \"size\": 21,\n    \"duration\": 1440.0,\n    \"start_time\": 0.0\n  },\n  \"quality\": {\n    \"height\": 720,\n    \"label\": \"720P\",\n    \"source_height\": 1080,\n    \"source_label\": \"1080P\",\n    \"options\": [\n      {\n        \"height\": 1080,\n        \"label\": \"1080P\",\n        \"original\": true\n      },\n      {\n        \"height\": 720,\n        \"label\": \"720P\",\n        \"original\": false\n      },\n      {\n        \"height\": 480,\n        \"label\": \"480P\",\n        \"original\": false\n      }\n    ],\n    \"profile\": {\n      \"id\": \"p720\",\n      \"height\": 720,\n      \"video_kbps\": 1500,\n      \"maxrate_kbps\": 1900,\n      \"bufsize_kbits\": 3800,\n      \"audio_kbps\": 96,\n      \"encode_policy\": \"v2\"\n    }\n  },\n  \"encoder\": {\n    \"codec\": \"libx264\",\n    \"preset\": \"veryfast\",\n    \"threads\": 2,\n    \"segment_seconds\": 4\n  },\n  \"pid\": 424242,\n  \"pgid\": 424242\n}"
+    },
+    "initial": null,
+    "requested": [
+      [
+        7,
+        1,
+        0
+      ]
+    ],
+    "result": {
+      "active_count": 1,
+      "created_at": "2026-10-07T00:00:00+00:00",
+      "encoder": {
+        "codec": "libx264",
+        "preset": "veryfast",
+        "segment_seconds": 4,
+        "threads": 2
+      },
+      "key": "KEY",
+      "ok": true,
+      "pgid": 424242,
+      "pid": 424242,
+      "playlist_url": "/api/transcode/hls/KEY/index.m3u8?generation=$HLS_GENERATION_1",
+      "quality": {
+        "height": 720,
+        "label": "720P",
+        "options": [
+          {
+            "height": 1080,
+            "label": "1080P",
+            "original": true
+          },
+          {
+            "height": 720,
+            "label": "720P",
+            "original": false
+          },
+          {
+            "height": 480,
+            "label": "480P",
+            "original": false
+          }
+        ],
+        "profile": {
+          "audio_kbps": 96,
+          "bufsize_kbits": 3800,
+          "encode_policy": "v2",
+          "height": 720,
+          "id": "p720",
+          "maxrate_kbps": 1900,
+          "video_kbps": 1500
+        },
+        "source_height": 1080,
+        "source_label": "1080P"
+      },
+      "ready": true,
+      "source": {
+        "duration": 1440.0,
+        "name": "Demo.mkv",
+        "size": 21,
+        "start_time": 0.0
+      },
+      "status": "ready",
+      "transcoded_seconds": 12.0,
+      "transcoded_until": 12.0,
+      "updated_at": "2026-10-07T00:00:00+00:00"
+    },
+    "source_sha256": "a41d8d3bd01077fcac82ff46e490754c819de7782dd23b4f4d358060063a2a34",
+    "writes": [
+      {
+        "ok": true,
+        "key": "KEY",
+        "status": "running",
+        "ready": false,
+        "created_at": "2026-10-07T00:00:00+00:00",
+        "updated_at": "2026-10-07T00:00:00+00:00",
+        "playlist_url": "/api/transcode/hls/KEY/index.m3u8",
+        "_hls_generation": "$HLS_GENERATION_1",
+        "source": {
+          "duration": 1440.0,
+          "name": "Demo.mkv",
+          "size": 21,
+          "start_time": 0.0
+        },
+        "quality": {
+          "height": 720,
+          "label": "720P",
+          "options": [
+            {
+              "height": 1080,
+              "label": "1080P",
+              "original": true
+            },
+            {
+              "height": 720,
+              "label": "720P",
+              "original": false
+            },
+            {
+              "height": 480,
+              "label": "480P",
+              "original": false
+            }
+          ],
+          "profile": {
+            "audio_kbps": 96,
+            "bufsize_kbits": 3800,
+            "encode_policy": "v2",
+            "height": 720,
+            "id": "p720",
+            "maxrate_kbps": 1900,
+            "video_kbps": 1500
+          },
+          "source_height": 1080,
+          "source_label": "1080P"
+        },
+        "encoder": {
+          "codec": "libx264",
+          "preset": "veryfast",
+          "segment_seconds": 4,
+          "threads": 2
+        }
+      },
+      {
+        "ok": true,
+        "key": "KEY",
+        "status": "running",
+        "ready": false,
+        "created_at": "2026-10-07T00:00:00+00:00",
+        "updated_at": "2026-10-07T00:00:00+00:00",
+        "playlist_url": "/api/transcode/hls/KEY/index.m3u8",
+        "_hls_generation": "$HLS_GENERATION_1",
+        "source": {
+          "duration": 1440.0,
+          "name": "Demo.mkv",
+          "size": 21,
+          "start_time": 0.0
+        },
+        "quality": {
+          "height": 720,
+          "label": "720P",
+          "options": [
+            {
+              "height": 1080,
+              "label": "1080P",
+              "original": true
+            },
+            {
+              "height": 720,
+              "label": "720P",
+              "original": false
+            },
+            {
+              "height": 480,
+              "label": "480P",
+              "original": false
+            }
+          ],
+          "profile": {
+            "audio_kbps": 96,
+            "bufsize_kbits": 3800,
+            "encode_policy": "v2",
+            "height": 720,
+            "id": "p720",
+            "maxrate_kbps": 1900,
+            "video_kbps": 1500
+          },
+          "source_height": 1080,
+          "source_label": "1080P"
+        },
+        "encoder": {
+          "codec": "libx264",
+          "preset": "veryfast",
+          "segment_seconds": 4,
+          "threads": 2
+        },
+        "pid": 424242,
+        "pgid": 424242
+      }
+    ]
+  },
+  "readrate": {
+    "commands": [
+      [
+        "/usr/bin/ffmpeg",
+        "-hide_banner",
+        "-nostdin",
+        "-y",
+        "-fflags",
+        "+genpts+discardcorrupt",
+        "-threads",
+        "1",
+        "-filter_threads",
+        "1",
+        "-filter_complex_threads",
+        "1",
+        "-readrate",
+        "1.5",
+        "-ss",
+        "60.000",
+        "-i",
+        "ROOT/readrate/Demo.mkv",
+        "-vf",
+        "scale=-2:'min(720,ih)'",
+        "-map",
+        "0:v:0",
+        "-map",
+        "0:a:0?",
+        "-sn",
+        "-dn",
+        "-c:v",
+        "libx264",
+        "-preset",
+        "veryfast",
+        "-tune",
+        "zerolatency",
+        "-crf",
+        "24",
+        "-pix_fmt",
+        "yuv420p",
+        "-profile:v",
+        "main",
+        "-level",
+        "4.1",
+        "-threads",
+        "2",
+        "-g",
+        "96",
+        "-keyint_min",
+        "96",
+        "-sc_threshold",
+        "0",
+        "-force_key_frames",
+        "expr:gte(t,n_forced*4)",
+        "-x264-params",
+        "threads=2",
+        "-c:a",
+        "aac",
+        "-b:a",
+        "160k",
+        "-ac",
+        "2",
+        "-ar",
+        "48000",
+        "-af",
+        "aresample=async=1:first_pts=0",
+        "-max_muxing_queue_size",
+        "2048",
+        "-avoid_negative_ts",
+        "make_zero",
+        "-f",
+        "hls",
+        "-hls_time",
+        "4",
+        "-hls_list_size",
+        "0",
+        "-hls_playlist_type",
+        "event",
+        "-hls_flags",
+        "independent_segments+temp_file",
+        "-hls_segment_filename",
+        "ROOT/readrate/cache/KEY/seg_%05d.ts",
+        "ROOT/readrate/cache/KEY/index.m3u8"
+      ]
+    ],
+    "error": null,
+    "events": [],
+    "files": {
+      "KEY/ffmpeg.log": "",
+      "KEY/index.m3u8": "#EXTM3U\n#EXT-X-PLAYLIST-TYPE:EVENT\n#EXTINF:12.000,\nseg_00000.ts\n#EXT-X-ENDLIST\n",
+      "KEY/seg_00000.ts": "synthetic segment observation",
+      "KEY/status.json": "{\n  \"ok\": true,\n  \"key\": \"KEY\",\n  \"status\": \"running\",\n  \"ready\": false,\n  \"created_at\": \"2026-10-07T00:00:00+00:00\",\n  \"updated_at\": \"2026-10-07T00:00:00+00:00\",\n  \"playlist_url\": \"/api/transcode/hls/KEY/index.m3u8\",\n  \"_hls_generation\": \"$HLS_GENERATION_1\",\n  \"source\": {\n    \"name\": \"Demo.mkv\",\n    \"size\": 21,\n    \"duration\": 1440.0,\n    \"start_time\": 60\n  },\n  \"quality\": {\n    \"height\": 720,\n    \"label\": \"720P\",\n    \"source_height\": 1080,\n    \"source_label\": \"1080P\",\n    \"options\": [\n      {\n        \"height\": 1080,\n        \"label\": \"1080P\",\n        \"original\": true\n      },\n      {\n        \"height\": 720,\n        \"label\": \"720P\",\n        \"original\": false\n      },\n      {\n        \"height\": 480,\n        \"label\": \"480P\",\n        \"original\": false\n      }\n    ]\n  },\n  \"encoder\": {\n    \"codec\": \"libx264\",\n    \"preset\": \"veryfast\",\n    \"threads\": 2,\n    \"segment_seconds\": 4\n  },\n  \"pid\": 424242,\n  \"pgid\": 424242\n}"
+    },
+    "initial": null,
+    "requested": [
+      [
+        7,
+        1,
+        0
+      ]
+    ],
+    "result": {
+      "active_count": 1,
+      "created_at": "2026-10-07T00:00:00+00:00",
+      "encoder": {
+        "codec": "libx264",
+        "preset": "veryfast",
+        "segment_seconds": 4,
+        "threads": 2
+      },
+      "key": "KEY",
+      "ok": true,
+      "pgid": 424242,
+      "pid": 424242,
+      "playlist_url": "/api/transcode/hls/KEY/index.m3u8?generation=$HLS_GENERATION_1",
+      "quality": {
+        "height": 720,
+        "label": "720P",
+        "options": [
+          {
+            "height": 1080,
+            "label": "1080P",
+            "original": true
+          },
+          {
+            "height": 720,
+            "label": "720P",
+            "original": false
+          },
+          {
+            "height": 480,
+            "label": "480P",
+            "original": false
+          }
+        ],
+        "source_height": 1080,
+        "source_label": "1080P"
+      },
+      "ready": true,
+      "source": {
+        "duration": 1440.0,
+        "name": "Demo.mkv",
+        "size": 21,
+        "start_time": 60
+      },
+      "status": "ready",
+      "transcoded_seconds": 12.0,
+      "transcoded_until": 72.0,
+      "updated_at": "2026-10-07T00:00:00+00:00"
+    },
+    "source_sha256": "a41d8d3bd01077fcac82ff46e490754c819de7782dd23b4f4d358060063a2a34",
+    "writes": [
+      {
+        "ok": true,
+        "key": "KEY",
+        "status": "running",
+        "ready": false,
+        "created_at": "2026-10-07T00:00:00+00:00",
+        "updated_at": "2026-10-07T00:00:00+00:00",
+        "playlist_url": "/api/transcode/hls/KEY/index.m3u8",
+        "_hls_generation": "$HLS_GENERATION_1",
+        "source": {
+          "duration": 1440.0,
+          "name": "Demo.mkv",
+          "size": 21,
+          "start_time": 60
+        },
+        "quality": {
+          "height": 720,
+          "label": "720P",
+          "options": [
+            {
+              "height": 1080,
+              "label": "1080P",
+              "original": true
+            },
+            {
+              "height": 720,
+              "label": "720P",
+              "original": false
+            },
+            {
+              "height": 480,
+              "label": "480P",
+              "original": false
+            }
+          ],
+          "source_height": 1080,
+          "source_label": "1080P"
+        },
+        "encoder": {
+          "codec": "libx264",
+          "preset": "veryfast",
+          "segment_seconds": 4,
+          "threads": 2
+        }
+      },
+      {
+        "ok": true,
+        "key": "KEY",
+        "status": "running",
+        "ready": false,
+        "created_at": "2026-10-07T00:00:00+00:00",
+        "updated_at": "2026-10-07T00:00:00+00:00",
+        "playlist_url": "/api/transcode/hls/KEY/index.m3u8",
+        "_hls_generation": "$HLS_GENERATION_1",
+        "source": {
+          "duration": 1440.0,
+          "name": "Demo.mkv",
+          "size": 21,
+          "start_time": 60
+        },
+        "quality": {
+          "height": 720,
+          "label": "720P",
+          "options": [
+            {
+              "height": 1080,
+              "label": "1080P",
+              "original": true
+            },
+            {
+              "height": 720,
+              "label": "720P",
+              "original": false
+            },
+            {
+              "height": 480,
+              "label": "480P",
+              "original": false
+            }
+          ],
+          "source_height": 1080,
+          "source_label": "1080P"
+        },
+        "encoder": {
+          "codec": "libx264",
+          "preset": "veryfast",
+          "segment_seconds": 4,
+          "threads": 2
+        },
+        "pid": 424242,
+        "pgid": 424242
+      }
+    ]
+  },
+  "ready_cache": {
+    "commands": [
+      [
+        "/usr/bin/ffmpeg",
+        "-hide_banner",
+        "-nostdin",
+        "-y",
+        "-fflags",
+        "+genpts+discardcorrupt",
+        "-threads",
+        "1",
+        "-filter_threads",
+        "1",
+        "-filter_complex_threads",
+        "1",
+        "-i",
+        "ROOT/ready_cache/Demo.mkv",
+        "-vf",
+        "scale=-2:'min(720,ih)'",
+        "-map",
+        "0:v:0",
+        "-map",
+        "0:a:0?",
+        "-sn",
+        "-dn",
+        "-c:v",
+        "libx264",
+        "-preset",
+        "veryfast",
+        "-tune",
+        "zerolatency",
+        "-crf",
+        "24",
+        "-pix_fmt",
+        "yuv420p",
+        "-profile:v",
+        "main",
+        "-level",
+        "4.1",
+        "-threads",
+        "2",
+        "-g",
+        "96",
+        "-keyint_min",
+        "96",
+        "-sc_threshold",
+        "0",
+        "-force_key_frames",
+        "expr:gte(t,n_forced*4)",
+        "-x264-params",
+        "threads=2",
+        "-c:a",
+        "aac",
+        "-b:a",
+        "160k",
+        "-ac",
+        "2",
+        "-ar",
+        "48000",
+        "-af",
+        "aresample=async=1:first_pts=0",
+        "-max_muxing_queue_size",
+        "2048",
+        "-avoid_negative_ts",
+        "make_zero",
+        "-f",
+        "hls",
+        "-hls_time",
+        "4",
+        "-hls_list_size",
+        "0",
+        "-hls_playlist_type",
+        "event",
+        "-hls_flags",
+        "independent_segments+temp_file",
+        "-hls_segment_filename",
+        "ROOT/ready_cache/cache/KEY/seg_%05d.ts",
+        "ROOT/ready_cache/cache/KEY/index.m3u8"
+      ],
+      [
+        "/usr/bin/ffmpeg",
+        "-hide_banner",
+        "-nostdin",
+        "-y",
+        "-fflags",
+        "+genpts+discardcorrupt",
+        "-threads",
+        "1",
+        "-filter_threads",
+        "1",
+        "-filter_complex_threads",
+        "1",
+        "-i",
+        "ROOT/ready_cache/Demo.mkv",
+        "-vf",
+        "scale=-2:'min(720,ih)'",
+        "-map",
+        "0:v:0",
+        "-map",
+        "0:a:0?",
+        "-sn",
+        "-dn",
+        "-c:v",
+        "libx264",
+        "-preset",
+        "veryfast",
+        "-tune",
+        "zerolatency",
+        "-crf",
+        "24",
+        "-pix_fmt",
+        "yuv420p",
+        "-profile:v",
+        "main",
+        "-level",
+        "4.1",
+        "-threads",
+        "2",
+        "-g",
+        "96",
+        "-keyint_min",
+        "96",
+        "-sc_threshold",
+        "0",
+        "-force_key_frames",
+        "expr:gte(t,n_forced*4)",
+        "-x264-params",
+        "threads=2",
+        "-c:a",
+        "aac",
+        "-b:a",
+        "160k",
+        "-ac",
+        "2",
+        "-ar",
+        "48000",
+        "-af",
+        "aresample=async=1:first_pts=0",
+        "-max_muxing_queue_size",
+        "2048",
+        "-avoid_negative_ts",
+        "make_zero",
+        "-f",
+        "hls",
+        "-hls_time",
+        "4",
+        "-hls_list_size",
+        "0",
+        "-hls_playlist_type",
+        "event",
+        "-hls_flags",
+        "independent_segments+temp_file",
+        "-hls_segment_filename",
+        "ROOT/ready_cache/cache/KEY2/seg_%05d.ts",
+        "ROOT/ready_cache/cache/KEY2/index.m3u8"
+      ]
+    ],
+    "error": null,
+    "events": [],
+    "files": {
+      "KEY/ffmpeg.log": "",
+      "KEY/index.m3u8": "#EXTM3U\n#EXT-X-PLAYLIST-TYPE:EVENT\n#EXTINF:12.000,\nseg_00000.ts\n#EXT-X-ENDLIST\n",
+      "KEY/seg_00000.ts": "synthetic segment observation",
+      "KEY/status.json": "{\n  \"ok\": true,\n  \"key\": \"KEY\",\n  \"status\": \"running\",\n  \"ready\": false,\n  \"created_at\": \"2026-10-07T00:00:00+00:00\",\n  \"updated_at\": \"2026-10-07T00:00:00+00:00\",\n  \"playlist_url\": \"/api/transcode/hls/KEY/index.m3u8\",\n  \"_hls_generation\": \"$HLS_GENERATION_1\",\n  \"source\": {\n    \"name\": \"Demo.mkv\",\n    \"size\": 21,\n    \"duration\": 1440.0,\n    \"start_time\": 0.0\n  },\n  \"quality\": {\n    \"height\": 720,\n    \"label\": \"720P\",\n    \"source_height\": 1080,\n    \"source_label\": \"1080P\",\n    \"options\": [\n      {\n        \"height\": 1080,\n        \"label\": \"1080P\",\n        \"original\": true\n      },\n      {\n        \"height\": 720,\n        \"label\": \"720P\",\n        \"original\": false\n      },\n      {\n        \"height\": 480,\n        \"label\": \"480P\",\n        \"original\": false\n      }\n    ]\n  },\n  \"encoder\": {\n    \"codec\": \"libx264\",\n    \"preset\": \"veryfast\",\n    \"threads\": 2,\n    \"segment_seconds\": 4\n  },\n  \"pid\": 424242,\n  \"pgid\": 424242\n}",
+      "KEY2/ffmpeg.log": "",
+      "KEY2/index.m3u8": "#EXTM3U\n#EXT-X-PLAYLIST-TYPE:EVENT\n#EXTINF:12.000,\nseg_00000.ts\n#EXT-X-ENDLIST\n",
+      "KEY2/seg_00000.ts": "synthetic segment observation",
+      "KEY2/status.json": "{\n  \"ok\": true,\n  \"key\": \"KEY2\",\n  \"status\": \"running\",\n  \"ready\": false,\n  \"created_at\": \"2026-10-07T00:00:00+00:00\",\n  \"updated_at\": \"2026-10-07T00:00:00+00:00\",\n  \"playlist_url\": \"/api/transcode/hls/KEY2/index.m3u8\",\n  \"_hls_generation\": \"$HLS_GENERATION_2\",\n  \"source\": {\n    \"name\": \"Demo.mkv\",\n    \"size\": 21,\n    \"duration\": 1440.0,\n    \"start_time\": 0.0\n  },\n  \"quality\": {\n    \"height\": 720,\n    \"label\": \"720P\",\n    \"source_height\": 1080,\n    \"source_label\": \"1080P\",\n    \"options\": [\n      {\n        \"height\": 1080,\n        \"label\": \"1080P\",\n        \"original\": true\n      },\n      {\n        \"height\": 720,\n        \"label\": \"720P\",\n        \"original\": false\n      },\n      {\n        \"height\": 480,\n        \"label\": \"480P\",\n        \"original\": false\n      }\n    ]\n  },\n  \"encoder\": {\n    \"codec\": \"libx264\",\n    \"preset\": \"veryfast\",\n    \"threads\": 2,\n    \"segment_seconds\": 4\n  },\n  \"pid\": 424242,\n  \"pgid\": 424242\n}"
+    },
+    "initial": {
+      "active_count": 1,
+      "created_at": "2026-10-07T00:00:00+00:00",
+      "encoder": {
+        "codec": "libx264",
+        "preset": "veryfast",
+        "segment_seconds": 4,
+        "threads": 2
+      },
+      "key": "KEY",
+      "ok": true,
+      "pgid": 424242,
+      "pid": 424242,
+      "playlist_url": "/api/transcode/hls/KEY/index.m3u8?generation=$HLS_GENERATION_1",
+      "quality": {
+        "height": 720,
+        "label": "720P",
+        "options": [
+          {
+            "height": 1080,
+            "label": "1080P",
+            "original": true
+          },
+          {
+            "height": 720,
+            "label": "720P",
+            "original": false
+          },
+          {
+            "height": 480,
+            "label": "480P",
+            "original": false
+          }
+        ],
+        "source_height": 1080,
+        "source_label": "1080P"
+      },
+      "ready": true,
+      "source": {
+        "duration": 1440.0,
+        "name": "Demo.mkv",
+        "size": 21,
+        "start_time": 0.0
+      },
+      "status": "ready",
+      "transcoded_seconds": 12.0,
+      "transcoded_until": 12.0,
+      "updated_at": "2026-10-07T00:00:00+00:00"
+    },
+    "requested": [
+      [
+        7,
+        1,
+        0
+      ],
+      [
+        7,
+        1,
+        0
+      ]
+    ],
+    "result": {
+      "active_count": 2,
+      "created_at": "2026-10-07T00:00:00+00:00",
+      "encoder": {
+        "codec": "libx264",
+        "preset": "veryfast",
+        "segment_seconds": 4,
+        "threads": 2
+      },
+      "key": "KEY2",
+      "ok": true,
+      "pgid": 424242,
+      "pid": 424242,
+      "playlist_url": "/api/transcode/hls/KEY2/index.m3u8?generation=$HLS_GENERATION_2",
+      "quality": {
+        "height": 720,
+        "label": "720P",
+        "options": [
+          {
+            "height": 1080,
+            "label": "1080P",
+            "original": true
+          },
+          {
+            "height": 720,
+            "label": "720P",
+            "original": false
+          },
+          {
+            "height": 480,
+            "label": "480P",
+            "original": false
+          }
+        ],
+        "source_height": 1080,
+        "source_label": "1080P"
+      },
+      "ready": true,
+      "source": {
+        "duration": 1440.0,
+        "name": "Demo.mkv",
+        "size": 21,
+        "start_time": 0.0
+      },
+      "status": "ready",
+      "transcoded_seconds": 12.0,
+      "transcoded_until": 12.0,
+      "updated_at": "2026-10-07T00:00:00+00:00"
+    },
+    "source_sha256": "a41d8d3bd01077fcac82ff46e490754c819de7782dd23b4f4d358060063a2a34",
+    "writes": [
+      {
+        "ok": true,
+        "key": "KEY",
+        "status": "running",
+        "ready": false,
+        "created_at": "2026-10-07T00:00:00+00:00",
+        "updated_at": "2026-10-07T00:00:00+00:00",
+        "playlist_url": "/api/transcode/hls/KEY/index.m3u8",
+        "_hls_generation": "$HLS_GENERATION_1",
+        "source": {
+          "duration": 1440.0,
+          "name": "Demo.mkv",
+          "size": 21,
+          "start_time": 0.0
+        },
+        "quality": {
+          "height": 720,
+          "label": "720P",
+          "options": [
+            {
+              "height": 1080,
+              "label": "1080P",
+              "original": true
+            },
+            {
+              "height": 720,
+              "label": "720P",
+              "original": false
+            },
+            {
+              "height": 480,
+              "label": "480P",
+              "original": false
+            }
+          ],
+          "source_height": 1080,
+          "source_label": "1080P"
+        },
+        "encoder": {
+          "codec": "libx264",
+          "preset": "veryfast",
+          "segment_seconds": 4,
+          "threads": 2
+        }
+      },
+      {
+        "ok": true,
+        "key": "KEY",
+        "status": "running",
+        "ready": false,
+        "created_at": "2026-10-07T00:00:00+00:00",
+        "updated_at": "2026-10-07T00:00:00+00:00",
+        "playlist_url": "/api/transcode/hls/KEY/index.m3u8",
+        "_hls_generation": "$HLS_GENERATION_1",
+        "source": {
+          "duration": 1440.0,
+          "name": "Demo.mkv",
+          "size": 21,
+          "start_time": 0.0
+        },
+        "quality": {
+          "height": 720,
+          "label": "720P",
+          "options": [
+            {
+              "height": 1080,
+              "label": "1080P",
+              "original": true
+            },
+            {
+              "height": 720,
+              "label": "720P",
+              "original": false
+            },
+            {
+              "height": 480,
+              "label": "480P",
+              "original": false
+            }
+          ],
+          "source_height": 1080,
+          "source_label": "1080P"
+        },
+        "encoder": {
+          "codec": "libx264",
+          "preset": "veryfast",
+          "segment_seconds": 4,
+          "threads": 2
+        },
+        "pid": 424242,
+        "pgid": 424242
+      },
+      {
+        "ok": true,
+        "key": "KEY2",
+        "status": "running",
+        "ready": false,
+        "created_at": "2026-10-07T00:00:00+00:00",
+        "updated_at": "2026-10-07T00:00:00+00:00",
+        "playlist_url": "/api/transcode/hls/KEY2/index.m3u8",
+        "_hls_generation": "$HLS_GENERATION_2",
+        "source": {
+          "duration": 1440.0,
+          "name": "Demo.mkv",
+          "size": 21,
+          "start_time": 0.0
+        },
+        "quality": {
+          "height": 720,
+          "label": "720P",
+          "options": [
+            {
+              "height": 1080,
+              "label": "1080P",
+              "original": true
+            },
+            {
+              "height": 720,
+              "label": "720P",
+              "original": false
+            },
+            {
+              "height": 480,
+              "label": "480P",
+              "original": false
+            }
+          ],
+          "source_height": 1080,
+          "source_label": "1080P"
+        },
+        "encoder": {
+          "codec": "libx264",
+          "preset": "veryfast",
+          "segment_seconds": 4,
+          "threads": 2
+        }
+      },
+      {
+        "ok": true,
+        "key": "KEY2",
+        "status": "running",
+        "ready": false,
+        "created_at": "2026-10-07T00:00:00+00:00",
+        "updated_at": "2026-10-07T00:00:00+00:00",
+        "playlist_url": "/api/transcode/hls/KEY2/index.m3u8",
+        "_hls_generation": "$HLS_GENERATION_2",
+        "source": {
+          "duration": 1440.0,
+          "name": "Demo.mkv",
+          "size": 21,
+          "start_time": 0.0
+        },
+        "quality": {
+          "height": 720,
+          "label": "720P",
+          "options": [
+            {
+              "height": 1080,
+              "label": "1080P",
+              "original": true
+            },
+            {
+              "height": 720,
+              "label": "720P",
+              "original": false
+            },
+            {
+              "height": 480,
+              "label": "480P",
+              "original": false
+            }
+          ],
+          "source_height": 1080,
+          "source_label": "1080P"
+        },
+        "encoder": {
+          "codec": "libx264",
+          "preset": "veryfast",
+          "segment_seconds": 4,
+          "threads": 2
+        },
+        "pid": 424242,
+        "pgid": 424242
+      }
+    ]
+  },
+  "seek_bucket": {
+    "commands": [
+      [
+        "/usr/bin/ffmpeg",
+        "-hide_banner",
+        "-nostdin",
+        "-y",
+        "-fflags",
+        "+genpts+discardcorrupt",
+        "-threads",
+        "1",
+        "-filter_threads",
+        "1",
+        "-filter_complex_threads",
+        "1",
+        "-ss",
+        "20.000",
+        "-i",
+        "ROOT/seek_bucket/Demo.mkv",
+        "-vf",
+        "scale=-2:'min(720,ih)'",
+        "-map",
+        "0:v:0",
+        "-map",
+        "0:a:0?",
+        "-sn",
+        "-dn",
+        "-c:v",
+        "libx264",
+        "-preset",
+        "veryfast",
+        "-tune",
+        "zerolatency",
+        "-crf",
+        "24",
+        "-pix_fmt",
+        "yuv420p",
+        "-profile:v",
+        "main",
+        "-level",
+        "4.1",
+        "-threads",
+        "2",
+        "-g",
+        "96",
+        "-keyint_min",
+        "96",
+        "-sc_threshold",
+        "0",
+        "-force_key_frames",
+        "expr:gte(t,n_forced*4)",
+        "-x264-params",
+        "threads=2",
+        "-c:a",
+        "aac",
+        "-b:a",
+        "160k",
+        "-ac",
+        "2",
+        "-ar",
+        "48000",
+        "-af",
+        "aresample=async=1:first_pts=0",
+        "-max_muxing_queue_size",
+        "2048",
+        "-avoid_negative_ts",
+        "make_zero",
+        "-f",
+        "hls",
+        "-hls_time",
+        "4",
+        "-hls_list_size",
+        "0",
+        "-hls_playlist_type",
+        "event",
+        "-hls_flags",
+        "independent_segments+temp_file",
+        "-hls_segment_filename",
+        "ROOT/seek_bucket/cache/KEY/seg_%05d.ts",
+        "ROOT/seek_bucket/cache/KEY/index.m3u8"
+      ]
+    ],
+    "error": null,
+    "events": [],
+    "files": {
+      "KEY/ffmpeg.log": "",
+      "KEY/index.m3u8": "#EXTM3U\n#EXT-X-PLAYLIST-TYPE:EVENT\n#EXTINF:12.000,\nseg_00000.ts\n#EXT-X-ENDLIST\n",
+      "KEY/seg_00000.ts": "synthetic segment observation",
+      "KEY/status.json": "{\n  \"ok\": true,\n  \"key\": \"KEY\",\n  \"status\": \"running\",\n  \"ready\": false,\n  \"created_at\": \"2026-10-07T00:00:00+00:00\",\n  \"updated_at\": \"2026-10-07T00:00:00+00:00\",\n  \"playlist_url\": \"/api/transcode/hls/KEY/index.m3u8\",\n  \"_hls_generation\": \"$HLS_GENERATION_1\",\n  \"source\": {\n    \"name\": \"Demo.mkv\",\n    \"size\": 21,\n    \"duration\": 1440.0,\n    \"start_time\": 20\n  },\n  \"quality\": {\n    \"height\": 720,\n    \"label\": \"720P\",\n    \"source_height\": 1080,\n    \"source_label\": \"1080P\",\n    \"options\": [\n      {\n        \"height\": 1080,\n        \"label\": \"1080P\",\n        \"original\": true\n      },\n      {\n        \"height\": 720,\n        \"label\": \"720P\",\n        \"original\": false\n      },\n      {\n        \"height\": 480,\n        \"label\": \"480P\",\n        \"original\": false\n      }\n    ]\n  },\n  \"encoder\": {\n    \"codec\": \"libx264\",\n    \"preset\": \"veryfast\",\n    \"threads\": 2,\n    \"segment_seconds\": 4\n  },\n  \"pid\": 424242,\n  \"pgid\": 424242\n}"
+    },
+    "initial": null,
+    "requested": [
+      [
+        7,
+        1,
+        0
+      ]
+    ],
+    "result": {
+      "active_count": 1,
+      "created_at": "2026-10-07T00:00:00+00:00",
+      "encoder": {
+        "codec": "libx264",
+        "preset": "veryfast",
+        "segment_seconds": 4,
+        "threads": 2
+      },
+      "key": "KEY",
+      "ok": true,
+      "pgid": 424242,
+      "pid": 424242,
+      "playlist_url": "/api/transcode/hls/KEY/index.m3u8?generation=$HLS_GENERATION_1",
+      "quality": {
+        "height": 720,
+        "label": "720P",
+        "options": [
+          {
+            "height": 1080,
+            "label": "1080P",
+            "original": true
+          },
+          {
+            "height": 720,
+            "label": "720P",
+            "original": false
+          },
+          {
+            "height": 480,
+            "label": "480P",
+            "original": false
+          }
+        ],
+        "source_height": 1080,
+        "source_label": "1080P"
+      },
+      "ready": true,
+      "source": {
+        "duration": 1440.0,
+        "name": "Demo.mkv",
+        "size": 21,
+        "start_time": 20
+      },
+      "status": "ready",
+      "transcoded_seconds": 12.0,
+      "transcoded_until": 32.0,
+      "updated_at": "2026-10-07T00:00:00+00:00"
+    },
+    "source_sha256": "a41d8d3bd01077fcac82ff46e490754c819de7782dd23b4f4d358060063a2a34",
+    "writes": [
+      {
+        "ok": true,
+        "key": "KEY",
+        "status": "running",
+        "ready": false,
+        "created_at": "2026-10-07T00:00:00+00:00",
+        "updated_at": "2026-10-07T00:00:00+00:00",
+        "playlist_url": "/api/transcode/hls/KEY/index.m3u8",
+        "_hls_generation": "$HLS_GENERATION_1",
+        "source": {
+          "duration": 1440.0,
+          "name": "Demo.mkv",
+          "size": 21,
+          "start_time": 20
+        },
+        "quality": {
+          "height": 720,
+          "label": "720P",
+          "options": [
+            {
+              "height": 1080,
+              "label": "1080P",
+              "original": true
+            },
+            {
+              "height": 720,
+              "label": "720P",
+              "original": false
+            },
+            {
+              "height": 480,
+              "label": "480P",
+              "original": false
+            }
+          ],
+          "source_height": 1080,
+          "source_label": "1080P"
+        },
+        "encoder": {
+          "codec": "libx264",
+          "preset": "veryfast",
+          "segment_seconds": 4,
+          "threads": 2
+        }
+      },
+      {
+        "ok": true,
+        "key": "KEY",
+        "status": "running",
+        "ready": false,
+        "created_at": "2026-10-07T00:00:00+00:00",
+        "updated_at": "2026-10-07T00:00:00+00:00",
+        "playlist_url": "/api/transcode/hls/KEY/index.m3u8",
+        "_hls_generation": "$HLS_GENERATION_1",
+        "source": {
+          "duration": 1440.0,
+          "name": "Demo.mkv",
+          "size": 21,
+          "start_time": 20
+        },
+        "quality": {
+          "height": 720,
+          "label": "720P",
+          "options": [
+            {
+              "height": 1080,
+              "label": "1080P",
+              "original": true
+            },
+            {
+              "height": 720,
+              "label": "720P",
+              "original": false
+            },
+            {
+              "height": 480,
+              "label": "480P",
+              "original": false
+            }
+          ],
+          "source_height": 1080,
+          "source_label": "1080P"
+        },
+        "encoder": {
+          "codec": "libx264",
+          "preset": "veryfast",
+          "segment_seconds": 4,
+          "threads": 2
+        },
+        "pid": 424242,
+        "pgid": 424242
+      }
+    ]
+  },
+  "seek_end": {
+    "commands": [
+      [
+        "/usr/bin/ffmpeg",
+        "-hide_banner",
+        "-nostdin",
+        "-y",
+        "-fflags",
+        "+genpts+discardcorrupt",
+        "-threads",
+        "1",
+        "-filter_threads",
+        "1",
+        "-filter_complex_threads",
+        "1",
+        "-ss",
+        "1436.000",
+        "-i",
+        "ROOT/seek_end/Demo.mkv",
+        "-vf",
+        "scale=-2:'min(720,ih)'",
+        "-map",
+        "0:v:0",
+        "-map",
+        "0:a:0?",
+        "-sn",
+        "-dn",
+        "-c:v",
+        "libx264",
+        "-preset",
+        "veryfast",
+        "-tune",
+        "zerolatency",
+        "-crf",
+        "24",
+        "-pix_fmt",
+        "yuv420p",
+        "-profile:v",
+        "main",
+        "-level",
+        "4.1",
+        "-threads",
+        "2",
+        "-g",
+        "96",
+        "-keyint_min",
+        "96",
+        "-sc_threshold",
+        "0",
+        "-force_key_frames",
+        "expr:gte(t,n_forced*4)",
+        "-x264-params",
+        "threads=2",
+        "-c:a",
+        "aac",
+        "-b:a",
+        "160k",
+        "-ac",
+        "2",
+        "-ar",
+        "48000",
+        "-af",
+        "aresample=async=1:first_pts=0",
+        "-max_muxing_queue_size",
+        "2048",
+        "-avoid_negative_ts",
+        "make_zero",
+        "-f",
+        "hls",
+        "-hls_time",
+        "4",
+        "-hls_list_size",
+        "0",
+        "-hls_playlist_type",
+        "event",
+        "-hls_flags",
+        "independent_segments+temp_file",
+        "-hls_segment_filename",
+        "ROOT/seek_end/cache/KEY/seg_%05d.ts",
+        "ROOT/seek_end/cache/KEY/index.m3u8"
+      ]
+    ],
+    "error": null,
+    "events": [],
+    "files": {
+      "KEY/ffmpeg.log": "",
+      "KEY/index.m3u8": "#EXTM3U\n#EXT-X-PLAYLIST-TYPE:EVENT\n#EXTINF:12.000,\nseg_00000.ts\n#EXT-X-ENDLIST\n",
+      "KEY/seg_00000.ts": "synthetic segment observation",
+      "KEY/status.json": "{\n  \"ok\": true,\n  \"key\": \"KEY\",\n  \"status\": \"running\",\n  \"ready\": false,\n  \"created_at\": \"2026-10-07T00:00:00+00:00\",\n  \"updated_at\": \"2026-10-07T00:00:00+00:00\",\n  \"playlist_url\": \"/api/transcode/hls/KEY/index.m3u8\",\n  \"_hls_generation\": \"$HLS_GENERATION_1\",\n  \"source\": {\n    \"name\": \"Demo.mkv\",\n    \"size\": 21,\n    \"duration\": 1440.0,\n    \"start_time\": 1436\n  },\n  \"quality\": {\n    \"height\": 720,\n    \"label\": \"720P\",\n    \"source_height\": 1080,\n    \"source_label\": \"1080P\",\n    \"options\": [\n      {\n        \"height\": 1080,\n        \"label\": \"1080P\",\n        \"original\": true\n      },\n      {\n        \"height\": 720,\n        \"label\": \"720P\",\n        \"original\": false\n      },\n      {\n        \"height\": 480,\n        \"label\": \"480P\",\n        \"original\": false\n      }\n    ]\n  },\n  \"encoder\": {\n    \"codec\": \"libx264\",\n    \"preset\": \"veryfast\",\n    \"threads\": 2,\n    \"segment_seconds\": 4\n  },\n  \"pid\": 424242,\n  \"pgid\": 424242\n}"
+    },
+    "initial": null,
+    "requested": [
+      [
+        7,
+        1,
+        0
+      ]
+    ],
+    "result": {
+      "active_count": 1,
+      "created_at": "2026-10-07T00:00:00+00:00",
+      "encoder": {
+        "codec": "libx264",
+        "preset": "veryfast",
+        "segment_seconds": 4,
+        "threads": 2
+      },
+      "key": "KEY",
+      "ok": true,
+      "pgid": 424242,
+      "pid": 424242,
+      "playlist_url": "/api/transcode/hls/KEY/index.m3u8?generation=$HLS_GENERATION_1",
+      "quality": {
+        "height": 720,
+        "label": "720P",
+        "options": [
+          {
+            "height": 1080,
+            "label": "1080P",
+            "original": true
+          },
+          {
+            "height": 720,
+            "label": "720P",
+            "original": false
+          },
+          {
+            "height": 480,
+            "label": "480P",
+            "original": false
+          }
+        ],
+        "source_height": 1080,
+        "source_label": "1080P"
+      },
+      "ready": true,
+      "source": {
+        "duration": 1440.0,
+        "name": "Demo.mkv",
+        "size": 21,
+        "start_time": 1436
+      },
+      "status": "ready",
+      "transcoded_seconds": 12.0,
+      "transcoded_until": 1448.0,
+      "updated_at": "2026-10-07T00:00:00+00:00"
+    },
+    "source_sha256": "a41d8d3bd01077fcac82ff46e490754c819de7782dd23b4f4d358060063a2a34",
+    "writes": [
+      {
+        "ok": true,
+        "key": "KEY",
+        "status": "running",
+        "ready": false,
+        "created_at": "2026-10-07T00:00:00+00:00",
+        "updated_at": "2026-10-07T00:00:00+00:00",
+        "playlist_url": "/api/transcode/hls/KEY/index.m3u8",
+        "_hls_generation": "$HLS_GENERATION_1",
+        "source": {
+          "duration": 1440.0,
+          "name": "Demo.mkv",
+          "size": 21,
+          "start_time": 1436
+        },
+        "quality": {
+          "height": 720,
+          "label": "720P",
+          "options": [
+            {
+              "height": 1080,
+              "label": "1080P",
+              "original": true
+            },
+            {
+              "height": 720,
+              "label": "720P",
+              "original": false
+            },
+            {
+              "height": 480,
+              "label": "480P",
+              "original": false
+            }
+          ],
+          "source_height": 1080,
+          "source_label": "1080P"
+        },
+        "encoder": {
+          "codec": "libx264",
+          "preset": "veryfast",
+          "segment_seconds": 4,
+          "threads": 2
+        }
+      },
+      {
+        "ok": true,
+        "key": "KEY",
+        "status": "running",
+        "ready": false,
+        "created_at": "2026-10-07T00:00:00+00:00",
+        "updated_at": "2026-10-07T00:00:00+00:00",
+        "playlist_url": "/api/transcode/hls/KEY/index.m3u8",
+        "_hls_generation": "$HLS_GENERATION_1",
+        "source": {
+          "duration": 1440.0,
+          "name": "Demo.mkv",
+          "size": 21,
+          "start_time": 1436
+        },
+        "quality": {
+          "height": 720,
+          "label": "720P",
+          "options": [
+            {
+              "height": 1080,
+              "label": "1080P",
+              "original": true
+            },
+            {
+              "height": 720,
+              "label": "720P",
+              "original": false
+            },
+            {
+              "height": 480,
+              "label": "480P",
+              "original": false
+            }
+          ],
+          "source_height": 1080,
+          "source_label": "1080P"
+        },
+        "encoder": {
+          "codec": "libx264",
+          "preset": "veryfast",
+          "segment_seconds": 4,
+          "threads": 2
+        },
+        "pid": 424242,
+        "pgid": 424242
+      }
+    ]
+  },
+  "seek_small": {
+    "commands": [
+      [
+        "/usr/bin/ffmpeg",
+        "-hide_banner",
+        "-nostdin",
+        "-y",
+        "-fflags",
+        "+genpts+discardcorrupt",
+        "-threads",
+        "1",
+        "-filter_threads",
+        "1",
+        "-filter_complex_threads",
+        "1",
+        "-i",
+        "ROOT/seek_small/Demo.mkv",
+        "-vf",
+        "scale=-2:'min(720,ih)'",
+        "-map",
+        "0:v:0",
+        "-map",
+        "0:a:0?",
+        "-sn",
+        "-dn",
+        "-c:v",
+        "libx264",
+        "-preset",
+        "veryfast",
+        "-tune",
+        "zerolatency",
+        "-crf",
+        "24",
+        "-pix_fmt",
+        "yuv420p",
+        "-profile:v",
+        "main",
+        "-level",
+        "4.1",
+        "-threads",
+        "2",
+        "-g",
+        "96",
+        "-keyint_min",
+        "96",
+        "-sc_threshold",
+        "0",
+        "-force_key_frames",
+        "expr:gte(t,n_forced*4)",
+        "-x264-params",
+        "threads=2",
+        "-c:a",
+        "aac",
+        "-b:a",
+        "160k",
+        "-ac",
+        "2",
+        "-ar",
+        "48000",
+        "-af",
+        "aresample=async=1:first_pts=0",
+        "-max_muxing_queue_size",
+        "2048",
+        "-avoid_negative_ts",
+        "make_zero",
+        "-f",
+        "hls",
+        "-hls_time",
+        "4",
+        "-hls_list_size",
+        "0",
+        "-hls_playlist_type",
+        "event",
+        "-hls_flags",
+        "independent_segments+temp_file",
+        "-hls_segment_filename",
+        "ROOT/seek_small/cache/KEY/seg_%05d.ts",
+        "ROOT/seek_small/cache/KEY/index.m3u8"
+      ]
+    ],
+    "error": null,
+    "events": [],
+    "files": {
+      "KEY/ffmpeg.log": "",
+      "KEY/index.m3u8": "#EXTM3U\n#EXT-X-PLAYLIST-TYPE:EVENT\n#EXTINF:12.000,\nseg_00000.ts\n#EXT-X-ENDLIST\n",
+      "KEY/seg_00000.ts": "synthetic segment observation",
+      "KEY/status.json": "{\n  \"ok\": true,\n  \"key\": \"KEY\",\n  \"status\": \"running\",\n  \"ready\": false,\n  \"created_at\": \"2026-10-07T00:00:00+00:00\",\n  \"updated_at\": \"2026-10-07T00:00:00+00:00\",\n  \"playlist_url\": \"/api/transcode/hls/KEY/index.m3u8\",\n  \"_hls_generation\": \"$HLS_GENERATION_1\",\n  \"source\": {\n    \"name\": \"Demo.mkv\",\n    \"size\": 21,\n    \"duration\": 1440.0,\n    \"start_time\": 0.0\n  },\n  \"quality\": {\n    \"height\": 720,\n    \"label\": \"720P\",\n    \"source_height\": 1080,\n    \"source_label\": \"1080P\",\n    \"options\": [\n      {\n        \"height\": 1080,\n        \"label\": \"1080P\",\n        \"original\": true\n      },\n      {\n        \"height\": 720,\n        \"label\": \"720P\",\n        \"original\": false\n      },\n      {\n        \"height\": 480,\n        \"label\": \"480P\",\n        \"original\": false\n      }\n    ]\n  },\n  \"encoder\": {\n    \"codec\": \"libx264\",\n    \"preset\": \"veryfast\",\n    \"threads\": 2,\n    \"segment_seconds\": 4\n  },\n  \"pid\": 424242,\n  \"pgid\": 424242\n}"
+    },
+    "initial": null,
+    "requested": [
+      [
+        7,
+        1,
+        0
+      ]
+    ],
+    "result": {
+      "active_count": 1,
+      "created_at": "2026-10-07T00:00:00+00:00",
+      "encoder": {
+        "codec": "libx264",
+        "preset": "veryfast",
+        "segment_seconds": 4,
+        "threads": 2
+      },
+      "key": "KEY",
+      "ok": true,
+      "pgid": 424242,
+      "pid": 424242,
+      "playlist_url": "/api/transcode/hls/KEY/index.m3u8?generation=$HLS_GENERATION_1",
+      "quality": {
+        "height": 720,
+        "label": "720P",
+        "options": [
+          {
+            "height": 1080,
+            "label": "1080P",
+            "original": true
+          },
+          {
+            "height": 720,
+            "label": "720P",
+            "original": false
+          },
+          {
+            "height": 480,
+            "label": "480P",
+            "original": false
+          }
+        ],
+        "source_height": 1080,
+        "source_label": "1080P"
+      },
+      "ready": true,
+      "source": {
+        "duration": 1440.0,
+        "name": "Demo.mkv",
+        "size": 21,
+        "start_time": 0.0
+      },
+      "status": "ready",
+      "transcoded_seconds": 12.0,
+      "transcoded_until": 12.0,
+      "updated_at": "2026-10-07T00:00:00+00:00"
+    },
+    "source_sha256": "a41d8d3bd01077fcac82ff46e490754c819de7782dd23b4f4d358060063a2a34",
+    "writes": [
+      {
+        "ok": true,
+        "key": "KEY",
+        "status": "running",
+        "ready": false,
+        "created_at": "2026-10-07T00:00:00+00:00",
+        "updated_at": "2026-10-07T00:00:00+00:00",
+        "playlist_url": "/api/transcode/hls/KEY/index.m3u8",
+        "_hls_generation": "$HLS_GENERATION_1",
+        "source": {
+          "duration": 1440.0,
+          "name": "Demo.mkv",
+          "size": 21,
+          "start_time": 0.0
+        },
+        "quality": {
+          "height": 720,
+          "label": "720P",
+          "options": [
+            {
+              "height": 1080,
+              "label": "1080P",
+              "original": true
+            },
+            {
+              "height": 720,
+              "label": "720P",
+              "original": false
+            },
+            {
+              "height": 480,
+              "label": "480P",
+              "original": false
+            }
+          ],
+          "source_height": 1080,
+          "source_label": "1080P"
+        },
+        "encoder": {
+          "codec": "libx264",
+          "preset": "veryfast",
+          "segment_seconds": 4,
+          "threads": 2
+        }
+      },
+      {
+        "ok": true,
+        "key": "KEY",
+        "status": "running",
+        "ready": false,
+        "created_at": "2026-10-07T00:00:00+00:00",
+        "updated_at": "2026-10-07T00:00:00+00:00",
+        "playlist_url": "/api/transcode/hls/KEY/index.m3u8",
+        "_hls_generation": "$HLS_GENERATION_1",
+        "source": {
+          "duration": 1440.0,
+          "name": "Demo.mkv",
+          "size": 21,
+          "start_time": 0.0
+        },
+        "quality": {
+          "height": 720,
+          "label": "720P",
+          "options": [
+            {
+              "height": 1080,
+              "label": "1080P",
+              "original": true
+            },
+            {
+              "height": 720,
+              "label": "720P",
+              "original": false
+            },
+            {
+              "height": 480,
+              "label": "480P",
+              "original": false
+            }
+          ],
+          "source_height": 1080,
+          "source_label": "1080P"
+        },
+        "encoder": {
+          "codec": "libx264",
+          "preset": "veryfast",
+          "segment_seconds": 4,
+          "threads": 2
+        },
+        "pid": 424242,
+        "pgid": 424242
+      }
+    ]
+  },
+  "slot_full": {
+    "commands": [],
+    "error": null,
+    "events": [],
+    "files": {
+      "KEY/status.json": "{\n  \"ok\": true,\n  \"key\": \"KEY\",\n  \"status\": \"queued\",\n  \"ready\": false,\n  \"queued_at\": \"2026-10-07T00:00:00+00:00\",\n  \"updated_at\": \"2026-10-07T00:00:00+00:00\",\n  \"playlist_url\": \"/api/transcode/hls/KEY/index.m3u8\",\n  \"active_count\": 1,\n  \"max_active\": 1,\n  \"queue_reason\": \"当前实时转码槽位已满，播放器会自动等待并重试\",\n  \"source\": {\n    \"name\": \"Demo.mkv\",\n    \"size\": 21,\n    \"duration\": 1440.0,\n    \"start_time\": 0.0\n  },\n  \"quality\": {\n    \"height\": 720,\n    \"label\": \"720P\",\n    \"source_height\": 1080,\n    \"source_label\": \"1080P\",\n    \"options\": [\n      {\n        \"height\": 1080,\n        \"label\": \"1080P\",\n        \"original\": true\n      },\n      {\n        \"height\": 720,\n        \"label\": \"720P\",\n        \"original\": false\n      },\n      {\n        \"height\": 480,\n        \"label\": \"480P\",\n        \"original\": false\n      }\n    ]\n  }\n}"
+    },
+    "initial": null,
+    "requested": [
+      [
+        7,
+        1,
+        0
+      ]
+    ],
+    "result": {
+      "active_count": 1,
+      "key": "KEY",
+      "max_active": 1,
+      "ok": true,
+      "playlist_url": "/api/transcode/hls/KEY/index.m3u8",
+      "quality": {
+        "height": 720,
+        "label": "720P",
+        "options": [
+          {
+            "height": 1080,
+            "label": "1080P",
+            "original": true
+          },
+          {
+            "height": 720,
+            "label": "720P",
+            "original": false
+          },
+          {
+            "height": 480,
+            "label": "480P",
+            "original": false
+          }
+        ],
+        "source_height": 1080,
+        "source_label": "1080P"
+      },
+      "queue_reason": "当前实时转码槽位已满，播放器会自动等待并重试",
+      "queued_at": "2026-10-07T00:00:00+00:00",
+      "ready": false,
+      "source": {
+        "duration": 1440.0,
+        "name": "Demo.mkv",
+        "size": 21,
+        "start_time": 0.0
+      },
+      "status": "queued",
+      "updated_at": "2026-10-07T00:00:00+00:00"
+    },
+    "source_sha256": "a41d8d3bd01077fcac82ff46e490754c819de7782dd23b4f4d358060063a2a34",
+    "writes": [
+      {
+        "active_count": 1,
+        "key": "KEY",
+        "max_active": 1,
+        "ok": true,
+        "playlist_url": "/api/transcode/hls/KEY/index.m3u8",
+        "quality": {
+          "height": 720,
+          "label": "720P",
+          "options": [
+            {
+              "height": 1080,
+              "label": "1080P",
+              "original": true
+            },
+            {
+              "height": 720,
+              "label": "720P",
+              "original": false
+            },
+            {
+              "height": 480,
+              "label": "480P",
+              "original": false
+            }
+          ],
+          "source_height": 1080,
+          "source_label": "1080P"
+        },
+        "queue_reason": "当前实时转码槽位已满，播放器会自动等待并重试",
+        "queued_at": "2026-10-07T00:00:00+00:00",
+        "ready": false,
+        "source": {
+          "duration": 1440.0,
+          "name": "Demo.mkv",
+          "size": 21,
+          "start_time": 0.0
+        },
+        "status": "queued",
+        "updated_at": "2026-10-07T00:00:00+00:00"
+      }
+    ]
+  },
+  "stop_owned": {
+    "commands": [
+      [
+        "/usr/bin/ffmpeg",
+        "-hide_banner",
+        "-nostdin",
+        "-y",
+        "-fflags",
+        "+genpts+discardcorrupt",
+        "-threads",
+        "1",
+        "-filter_threads",
+        "1",
+        "-filter_complex_threads",
+        "1",
+        "-i",
+        "ROOT/stop_owned/Demo.mkv",
+        "-vf",
+        "scale=-2:'min(720,ih)'",
+        "-map",
+        "0:v:0",
+        "-map",
+        "0:a:0?",
+        "-sn",
+        "-dn",
+        "-c:v",
+        "libx264",
+        "-preset",
+        "veryfast",
+        "-tune",
+        "zerolatency",
+        "-crf",
+        "24",
+        "-pix_fmt",
+        "yuv420p",
+        "-profile:v",
+        "main",
+        "-level",
+        "4.1",
+        "-threads",
+        "2",
+        "-g",
+        "96",
+        "-keyint_min",
+        "96",
+        "-sc_threshold",
+        "0",
+        "-force_key_frames",
+        "expr:gte(t,n_forced*4)",
+        "-x264-params",
+        "threads=2",
+        "-c:a",
+        "aac",
+        "-b:a",
+        "160k",
+        "-ac",
+        "2",
+        "-ar",
+        "48000",
+        "-af",
+        "aresample=async=1:first_pts=0",
+        "-max_muxing_queue_size",
+        "2048",
+        "-avoid_negative_ts",
+        "make_zero",
+        "-f",
+        "hls",
+        "-hls_time",
+        "4",
+        "-hls_list_size",
+        "0",
+        "-hls_playlist_type",
+        "event",
+        "-hls_flags",
+        "independent_segments+temp_file",
+        "-hls_segment_filename",
+        "ROOT/stop_owned/cache/KEY/seg_%05d.ts",
+        "ROOT/stop_owned/cache/KEY/index.m3u8"
+      ]
+    ],
+    "error": null,
+    "events": [
+      "TERM",
+      [
+        "wait",
+        3
+      ]
+    ],
+    "files": {
+      "KEY/ffmpeg.log": "",
+      "KEY/index.m3u8": "#EXTM3U\n#EXT-X-PLAYLIST-TYPE:EVENT\n#EXTINF:12.000,\nseg_00000.ts\n#EXT-X-ENDLIST\n",
+      "KEY/seg_00000.ts": "synthetic segment observation",
+      "KEY/status.json": "{\n  \"ok\": true,\n  \"key\": \"KEY\",\n  \"status\": \"stopped\",\n  \"ready\": false,\n  \"playlist_url\": \"/api/transcode/hls/KEY/index.m3u8\",\n  \"created_at\": \"2026-10-07T00:00:00+00:00\",\n  \"updated_at\": \"2026-10-07T00:00:00+00:00\",\n  \"_hls_generation\": \"$HLS_GENERATION_1\",\n  \"source\": {\n    \"name\": \"Demo.mkv\",\n    \"size\": 21,\n    \"duration\": 1440.0,\n    \"start_time\": 0.0\n  },\n  \"quality\": {\n    \"height\": 720,\n    \"label\": \"720P\",\n    \"source_height\": 1080,\n    \"source_label\": \"1080P\",\n    \"options\": [\n      {\n        \"height\": 1080,\n        \"label\": \"1080P\",\n        \"original\": true\n      },\n      {\n        \"height\": 720,\n        \"label\": \"720P\",\n        \"original\": false\n      },\n      {\n        \"height\": 480,\n        \"label\": \"480P\",\n        \"original\": false\n      }\n    ]\n  },\n  \"encoder\": {\n    \"codec\": \"libx264\",\n    \"preset\": \"veryfast\",\n    \"threads\": 2,\n    \"segment_seconds\": 4\n  },\n  \"pid\": 424242,\n  \"pgid\": 424242,\n  \"active_count\": 1,\n  \"transcoded_seconds\": 12.0,\n  \"transcoded_until\": 12.0,\n  \"stopped_at\": \"2026-10-07T00:00:00+00:00\",\n  \"stopped\": true,\n  \"stop_reason\": \"controlled close\"\n}"
+    },
+    "initial": {
+      "active_count": 1,
+      "created_at": "2026-10-07T00:00:00+00:00",
+      "encoder": {
+        "codec": "libx264",
+        "preset": "veryfast",
+        "segment_seconds": 4,
+        "threads": 2
+      },
+      "key": "KEY",
+      "ok": true,
+      "pgid": 424242,
+      "pid": 424242,
+      "playlist_url": "/api/transcode/hls/KEY/index.m3u8?generation=$HLS_GENERATION_1",
+      "quality": {
+        "height": 720,
+        "label": "720P",
+        "options": [
+          {
+            "height": 1080,
+            "label": "1080P",
+            "original": true
+          },
+          {
+            "height": 720,
+            "label": "720P",
+            "original": false
+          },
+          {
+            "height": 480,
+            "label": "480P",
+            "original": false
+          }
+        ],
+        "source_height": 1080,
+        "source_label": "1080P"
+      },
+      "ready": true,
+      "source": {
+        "duration": 1440.0,
+        "name": "Demo.mkv",
+        "size": 21,
+        "start_time": 0.0
+      },
+      "status": "ready",
+      "transcoded_seconds": 12.0,
+      "transcoded_until": 12.0,
+      "updated_at": "2026-10-07T00:00:00+00:00"
+    },
+    "requested": [
+      [
+        7,
+        1,
+        0
+      ]
+    ],
+    "result": {
+      "active_count": 1,
+      "created_at": "2026-10-07T00:00:00+00:00",
+      "encoder": {
+        "codec": "libx264",
+        "preset": "veryfast",
+        "segment_seconds": 4,
+        "threads": 2
+      },
+      "key": "KEY",
+      "ok": true,
+      "pgid": 424242,
+      "pid": 424242,
+      "playlist_url": "/api/transcode/hls/KEY/index.m3u8?generation=$HLS_GENERATION_1",
+      "quality": {
+        "height": 720,
+        "label": "720P",
+        "options": [
+          {
+            "height": 1080,
+            "label": "1080P",
+            "original": true
+          },
+          {
+            "height": 720,
+            "label": "720P",
+            "original": false
+          },
+          {
+            "height": 480,
+            "label": "480P",
+            "original": false
+          }
+        ],
+        "source_height": 1080,
+        "source_label": "1080P"
+      },
+      "ready": false,
+      "source": {
+        "duration": 1440.0,
+        "name": "Demo.mkv",
+        "size": 21,
+        "start_time": 0.0
+      },
+      "status": "stopped",
+      "stop_reason": "controlled close",
+      "stopped": true,
+      "stopped_at": "2026-10-07T00:00:00+00:00",
+      "transcoded_seconds": 12.0,
+      "transcoded_until": 12.0,
+      "updated_at": "2026-10-07T00:00:00+00:00"
+    },
+    "source_sha256": "a41d8d3bd01077fcac82ff46e490754c819de7782dd23b4f4d358060063a2a34",
+    "writes": [
+      {
+        "ok": true,
+        "key": "KEY",
+        "status": "running",
+        "ready": false,
+        "created_at": "2026-10-07T00:00:00+00:00",
+        "updated_at": "2026-10-07T00:00:00+00:00",
+        "playlist_url": "/api/transcode/hls/KEY/index.m3u8",
+        "_hls_generation": "$HLS_GENERATION_1",
+        "source": {
+          "duration": 1440.0,
+          "name": "Demo.mkv",
+          "size": 21,
+          "start_time": 0.0
+        },
+        "quality": {
+          "height": 720,
+          "label": "720P",
+          "options": [
+            {
+              "height": 1080,
+              "label": "1080P",
+              "original": true
+            },
+            {
+              "height": 720,
+              "label": "720P",
+              "original": false
+            },
+            {
+              "height": 480,
+              "label": "480P",
+              "original": false
+            }
+          ],
+          "source_height": 1080,
+          "source_label": "1080P"
+        },
+        "encoder": {
+          "codec": "libx264",
+          "preset": "veryfast",
+          "segment_seconds": 4,
+          "threads": 2
+        }
+      },
+      {
+        "ok": true,
+        "key": "KEY",
+        "status": "running",
+        "ready": false,
+        "created_at": "2026-10-07T00:00:00+00:00",
+        "updated_at": "2026-10-07T00:00:00+00:00",
+        "playlist_url": "/api/transcode/hls/KEY/index.m3u8",
+        "_hls_generation": "$HLS_GENERATION_1",
+        "source": {
+          "duration": 1440.0,
+          "name": "Demo.mkv",
+          "size": 21,
+          "start_time": 0.0
+        },
+        "quality": {
+          "height": 720,
+          "label": "720P",
+          "options": [
+            {
+              "height": 1080,
+              "label": "1080P",
+              "original": true
+            },
+            {
+              "height": 720,
+              "label": "720P",
+              "original": false
+            },
+            {
+              "height": 480,
+              "label": "480P",
+              "original": false
+            }
+          ],
+          "source_height": 1080,
+          "source_label": "1080P"
+        },
+        "encoder": {
+          "codec": "libx264",
+          "preset": "veryfast",
+          "segment_seconds": 4,
+          "threads": 2
+        },
+        "pid": 424242,
+        "pgid": 424242
+      },
+      {
+        "ok": true,
+        "key": "KEY",
+        "status": "stopping",
+        "ready": false,
+        "playlist_url": "/api/transcode/hls/KEY/index.m3u8",
+        "created_at": "2026-10-07T00:00:00+00:00",
+        "updated_at": "2026-10-07T00:00:00+00:00",
+        "_hls_generation": "$HLS_GENERATION_1",
+        "source": {
+          "duration": 1440.0,
+          "name": "Demo.mkv",
+          "size": 21,
+          "start_time": 0.0
+        },
+        "quality": {
+          "height": 720,
+          "label": "720P",
+          "options": [
+            {
+              "height": 1080,
+              "label": "1080P",
+              "original": true
+            },
+            {
+              "height": 720,
+              "label": "720P",
+              "original": false
+            },
+            {
+              "height": 480,
+              "label": "480P",
+              "original": false
+            }
+          ],
+          "source_height": 1080,
+          "source_label": "1080P"
+        },
+        "encoder": {
+          "codec": "libx264",
+          "preset": "veryfast",
+          "segment_seconds": 4,
+          "threads": 2
+        },
+        "pid": 424242,
+        "pgid": 424242,
+        "active_count": 1,
+        "transcoded_seconds": 12.0,
+        "transcoded_until": 12.0,
+        "stop_requested_at": "2026-10-07T00:00:00+00:00",
+        "stop_reason": "controlled close"
+      },
+      {
+        "ok": true,
+        "key": "KEY",
+        "status": "stopped",
+        "ready": false,
+        "playlist_url": "/api/transcode/hls/KEY/index.m3u8",
+        "created_at": "2026-10-07T00:00:00+00:00",
+        "updated_at": "2026-10-07T00:00:00+00:00",
+        "_hls_generation": "$HLS_GENERATION_1",
+        "source": {
+          "duration": 1440.0,
+          "name": "Demo.mkv",
+          "size": 21,
+          "start_time": 0.0
+        },
+        "quality": {
+          "height": 720,
+          "label": "720P",
+          "options": [
+            {
+              "height": 1080,
+              "label": "1080P",
+              "original": true
+            },
+            {
+              "height": 720,
+              "label": "720P",
+              "original": false
+            },
+            {
+              "height": 480,
+              "label": "480P",
+              "original": false
+            }
+          ],
+          "source_height": 1080,
+          "source_label": "1080P"
+        },
+        "encoder": {
+          "codec": "libx264",
+          "preset": "veryfast",
+          "segment_seconds": 4,
+          "threads": 2
+        },
+        "pid": 424242,
+        "pgid": 424242,
+        "active_count": 1,
+        "transcoded_seconds": 12.0,
+        "transcoded_until": 12.0,
+        "stopped_at": "2026-10-07T00:00:00+00:00",
+        "stopped": true,
+        "stop_reason": "controlled close"
+      }
+    ]
+  },
+  "stop_ready": {
+    "commands": [
+      [
+        "/usr/bin/ffmpeg",
+        "-hide_banner",
+        "-nostdin",
+        "-y",
+        "-fflags",
+        "+genpts+discardcorrupt",
+        "-threads",
+        "1",
+        "-filter_threads",
+        "1",
+        "-filter_complex_threads",
+        "1",
+        "-i",
+        "ROOT/stop_ready/Demo.mkv",
+        "-vf",
+        "scale=-2:'min(720,ih)'",
+        "-map",
+        "0:v:0",
+        "-map",
+        "0:a:0?",
+        "-sn",
+        "-dn",
+        "-c:v",
+        "libx264",
+        "-preset",
+        "veryfast",
+        "-tune",
+        "zerolatency",
+        "-crf",
+        "24",
+        "-pix_fmt",
+        "yuv420p",
+        "-profile:v",
+        "main",
+        "-level",
+        "4.1",
+        "-threads",
+        "2",
+        "-g",
+        "96",
+        "-keyint_min",
+        "96",
+        "-sc_threshold",
+        "0",
+        "-force_key_frames",
+        "expr:gte(t,n_forced*4)",
+        "-x264-params",
+        "threads=2",
+        "-c:a",
+        "aac",
+        "-b:a",
+        "160k",
+        "-ac",
+        "2",
+        "-ar",
+        "48000",
+        "-af",
+        "aresample=async=1:first_pts=0",
+        "-max_muxing_queue_size",
+        "2048",
+        "-avoid_negative_ts",
+        "make_zero",
+        "-f",
+        "hls",
+        "-hls_time",
+        "4",
+        "-hls_list_size",
+        "0",
+        "-hls_playlist_type",
+        "event",
+        "-hls_flags",
+        "independent_segments+temp_file",
+        "-hls_segment_filename",
+        "ROOT/stop_ready/cache/KEY/seg_%05d.ts",
+        "ROOT/stop_ready/cache/KEY/index.m3u8"
+      ]
+    ],
+    "error": null,
+    "events": [],
+    "files": {
+      "KEY/ffmpeg.log": "",
+      "KEY/index.m3u8": "#EXTM3U\n#EXT-X-PLAYLIST-TYPE:EVENT\n#EXTINF:12.000,\nseg_00000.ts\n#EXT-X-ENDLIST\n",
+      "KEY/seg_00000.ts": "synthetic segment observation",
+      "KEY/status.json": "{\n  \"ok\": true,\n  \"key\": \"KEY\",\n  \"status\": \"ready\",\n  \"ready\": true,\n  \"playlist_url\": \"/api/transcode/hls/KEY/index.m3u8\",\n  \"created_at\": \"2026-10-07T00:00:00+00:00\",\n  \"updated_at\": \"2026-10-07T00:00:00+00:00\",\n  \"_hls_generation\": \"$HLS_GENERATION_1\",\n  \"source\": {\n    \"name\": \"Demo.mkv\",\n    \"size\": 21,\n    \"duration\": 1440.0,\n    \"start_time\": 0.0\n  },\n  \"quality\": {\n    \"height\": 720,\n    \"label\": \"720P\",\n    \"source_height\": 1080,\n    \"source_label\": \"1080P\",\n    \"options\": [\n      {\n        \"height\": 1080,\n        \"label\": \"1080P\",\n        \"original\": true\n      },\n      {\n        \"height\": 720,\n        \"label\": \"720P\",\n        \"original\": false\n      },\n      {\n        \"height\": 480,\n        \"label\": \"480P\",\n        \"original\": false\n      }\n    ]\n  },\n  \"encoder\": {\n    \"codec\": \"libx264\",\n    \"preset\": \"veryfast\",\n    \"threads\": 2,\n    \"segment_seconds\": 4\n  },\n  \"pid\": 424242,\n  \"pgid\": 424242,\n  \"active_count\": 0,\n  \"transcoded_seconds\": 12.0,\n  \"transcoded_until\": 12.0,\n  \"stopped_at\": \"2026-10-07T00:00:00+00:00\",\n  \"stopped\": false,\n  \"stop_reason\": \"controlled close\"\n}"
+    },
+    "initial": {
+      "active_count": 1,
+      "created_at": "2026-10-07T00:00:00+00:00",
+      "encoder": {
+        "codec": "libx264",
+        "preset": "veryfast",
+        "segment_seconds": 4,
+        "threads": 2
+      },
+      "key": "KEY",
+      "ok": true,
+      "pgid": 424242,
+      "pid": 424242,
+      "playlist_url": "/api/transcode/hls/KEY/index.m3u8?generation=$HLS_GENERATION_1",
+      "quality": {
+        "height": 720,
+        "label": "720P",
+        "options": [
+          {
+            "height": 1080,
+            "label": "1080P",
+            "original": true
+          },
+          {
+            "height": 720,
+            "label": "720P",
+            "original": false
+          },
+          {
+            "height": 480,
+            "label": "480P",
+            "original": false
+          }
+        ],
+        "source_height": 1080,
+        "source_label": "1080P"
+      },
+      "ready": true,
+      "source": {
+        "duration": 1440.0,
+        "name": "Demo.mkv",
+        "size": 21,
+        "start_time": 0.0
+      },
+      "status": "ready",
+      "transcoded_seconds": 12.0,
+      "transcoded_until": 12.0,
+      "updated_at": "2026-10-07T00:00:00+00:00"
+    },
+    "requested": [
+      [
+        7,
+        1,
+        0
+      ]
+    ],
+    "result": {
+      "active_count": 0,
+      "created_at": "2026-10-07T00:00:00+00:00",
+      "encoder": {
+        "codec": "libx264",
+        "preset": "veryfast",
+        "segment_seconds": 4,
+        "threads": 2
+      },
+      "key": "KEY",
+      "ok": true,
+      "pgid": 424242,
+      "pid": 424242,
+      "playlist_url": "/api/transcode/hls/KEY/index.m3u8?generation=$HLS_GENERATION_1",
+      "quality": {
+        "height": 720,
+        "label": "720P",
+        "options": [
+          {
+            "height": 1080,
+            "label": "1080P",
+            "original": true
+          },
+          {
+            "height": 720,
+            "label": "720P",
+            "original": false
+          },
+          {
+            "height": 480,
+            "label": "480P",
+            "original": false
+          }
+        ],
+        "source_height": 1080,
+        "source_label": "1080P"
+      },
+      "ready": true,
+      "source": {
+        "duration": 1440.0,
+        "name": "Demo.mkv",
+        "size": 21,
+        "start_time": 0.0
+      },
+      "status": "ready",
+      "stop_reason": "controlled close",
+      "stopped": false,
+      "stopped_at": "2026-10-07T00:00:00+00:00",
+      "transcoded_seconds": 12.0,
+      "transcoded_until": 12.0,
+      "updated_at": "2026-10-07T00:00:00+00:00"
+    },
+    "source_sha256": "a41d8d3bd01077fcac82ff46e490754c819de7782dd23b4f4d358060063a2a34",
+    "writes": [
+      {
+        "ok": true,
+        "key": "KEY",
+        "status": "running",
+        "ready": false,
+        "created_at": "2026-10-07T00:00:00+00:00",
+        "updated_at": "2026-10-07T00:00:00+00:00",
+        "playlist_url": "/api/transcode/hls/KEY/index.m3u8",
+        "_hls_generation": "$HLS_GENERATION_1",
+        "source": {
+          "duration": 1440.0,
+          "name": "Demo.mkv",
+          "size": 21,
+          "start_time": 0.0
+        },
+        "quality": {
+          "height": 720,
+          "label": "720P",
+          "options": [
+            {
+              "height": 1080,
+              "label": "1080P",
+              "original": true
+            },
+            {
+              "height": 720,
+              "label": "720P",
+              "original": false
+            },
+            {
+              "height": 480,
+              "label": "480P",
+              "original": false
+            }
+          ],
+          "source_height": 1080,
+          "source_label": "1080P"
+        },
+        "encoder": {
+          "codec": "libx264",
+          "preset": "veryfast",
+          "segment_seconds": 4,
+          "threads": 2
+        }
+      },
+      {
+        "ok": true,
+        "key": "KEY",
+        "status": "running",
+        "ready": false,
+        "created_at": "2026-10-07T00:00:00+00:00",
+        "updated_at": "2026-10-07T00:00:00+00:00",
+        "playlist_url": "/api/transcode/hls/KEY/index.m3u8",
+        "_hls_generation": "$HLS_GENERATION_1",
+        "source": {
+          "duration": 1440.0,
+          "name": "Demo.mkv",
+          "size": 21,
+          "start_time": 0.0
+        },
+        "quality": {
+          "height": 720,
+          "label": "720P",
+          "options": [
+            {
+              "height": 1080,
+              "label": "1080P",
+              "original": true
+            },
+            {
+              "height": 720,
+              "label": "720P",
+              "original": false
+            },
+            {
+              "height": 480,
+              "label": "480P",
+              "original": false
+            }
+          ],
+          "source_height": 1080,
+          "source_label": "1080P"
+        },
+        "encoder": {
+          "codec": "libx264",
+          "preset": "veryfast",
+          "segment_seconds": 4,
+          "threads": 2
+        },
+        "pid": 424242,
+        "pgid": 424242
+      },
+      {
+        "ok": true,
+        "key": "KEY",
+        "status": "ready",
+        "ready": true,
+        "playlist_url": "/api/transcode/hls/KEY/index.m3u8",
+        "created_at": "2026-10-07T00:00:00+00:00",
+        "updated_at": "2026-10-07T00:00:00+00:00",
+        "_hls_generation": "$HLS_GENERATION_1",
+        "source": {
+          "duration": 1440.0,
+          "name": "Demo.mkv",
+          "size": 21,
+          "start_time": 0.0
+        },
+        "quality": {
+          "height": 720,
+          "label": "720P",
+          "options": [
+            {
+              "height": 1080,
+              "label": "1080P",
+              "original": true
+            },
+            {
+              "height": 720,
+              "label": "720P",
+              "original": false
+            },
+            {
+              "height": 480,
+              "label": "480P",
+              "original": false
+            }
+          ],
+          "source_height": 1080,
+          "source_label": "1080P"
+        },
+        "encoder": {
+          "codec": "libx264",
+          "preset": "veryfast",
+          "segment_seconds": 4,
+          "threads": 2
+        },
+        "pid": 424242,
+        "pgid": 424242,
+        "active_count": 0,
+        "transcoded_seconds": 12.0,
+        "transcoded_until": 12.0,
+        "stopped_at": "2026-10-07T00:00:00+00:00",
+        "stopped": false,
+        "stop_reason": "controlled close"
+      }
+    ]
+  },
+  "text_stream_rejected": {
+    "commands": [],
+    "error": {
+      "message": "subtitle stream does not require burned-in playback",
+      "type": "ValueError"
+    },
+    "events": [],
+    "files": {},
+    "initial": null,
+    "requested": [
+      [
+        7,
+        1,
+        0
+      ]
+    ],
+    "result": null,
+    "source_sha256": "a41d8d3bd01077fcac82ff46e490754c819de7782dd23b4f4d358060063a2a34",
+    "writes": []
+  },
+  "unknown_profile": {
+    "commands": [
+      [
+        "/usr/bin/ffmpeg",
+        "-hide_banner",
+        "-nostdin",
+        "-y",
+        "-fflags",
+        "+genpts+discardcorrupt",
+        "-threads",
+        "1",
+        "-filter_threads",
+        "1",
+        "-filter_complex_threads",
+        "1",
+        "-i",
+        "ROOT/unknown_profile/Demo.mkv",
+        "-vf",
+        "scale=-2:'min(720,ih)'",
+        "-map",
+        "0:v:0",
+        "-map",
+        "0:a:0?",
+        "-sn",
+        "-dn",
+        "-c:v",
+        "libx264",
+        "-preset",
+        "veryfast",
+        "-tune",
+        "zerolatency",
+        "-crf",
+        "24",
+        "-pix_fmt",
+        "yuv420p",
+        "-profile:v",
+        "main",
+        "-level",
+        "4.1",
+        "-threads",
+        "2",
+        "-g",
+        "96",
+        "-keyint_min",
+        "96",
+        "-sc_threshold",
+        "0",
+        "-force_key_frames",
+        "expr:gte(t,n_forced*4)",
+        "-x264-params",
+        "threads=2",
+        "-c:a",
+        "aac",
+        "-b:a",
+        "160k",
+        "-ac",
+        "2",
+        "-ar",
+        "48000",
+        "-af",
+        "aresample=async=1:first_pts=0",
+        "-max_muxing_queue_size",
+        "2048",
+        "-avoid_negative_ts",
+        "make_zero",
+        "-f",
+        "hls",
+        "-hls_time",
+        "4",
+        "-hls_list_size",
+        "0",
+        "-hls_playlist_type",
+        "event",
+        "-hls_flags",
+        "independent_segments+temp_file",
+        "-hls_segment_filename",
+        "ROOT/unknown_profile/cache/KEY/seg_%05d.ts",
+        "ROOT/unknown_profile/cache/KEY/index.m3u8"
+      ]
+    ],
+    "error": null,
+    "events": [],
+    "files": {
+      "KEY/ffmpeg.log": "",
+      "KEY/index.m3u8": "#EXTM3U\n#EXT-X-PLAYLIST-TYPE:EVENT\n#EXTINF:12.000,\nseg_00000.ts\n#EXT-X-ENDLIST\n",
+      "KEY/seg_00000.ts": "synthetic segment observation",
+      "KEY/status.json": "{\n  \"ok\": true,\n  \"key\": \"KEY\",\n  \"status\": \"running\",\n  \"ready\": false,\n  \"created_at\": \"2026-10-07T00:00:00+00:00\",\n  \"updated_at\": \"2026-10-07T00:00:00+00:00\",\n  \"playlist_url\": \"/api/transcode/hls/KEY/index.m3u8\",\n  \"_hls_generation\": \"$HLS_GENERATION_1\",\n  \"source\": {\n    \"name\": \"Demo.mkv\",\n    \"size\": 21,\n    \"duration\": 1440.0,\n    \"start_time\": 0.0\n  },\n  \"quality\": {\n    \"height\": 720,\n    \"label\": \"720P\",\n    \"source_height\": 1080,\n    \"source_label\": \"1080P\",\n    \"options\": [\n      {\n        \"height\": 1080,\n        \"label\": \"1080P\",\n        \"original\": true\n      },\n      {\n        \"height\": 720,\n        \"label\": \"720P\",\n        \"original\": false\n      },\n      {\n        \"height\": 480,\n        \"label\": \"480P\",\n        \"original\": false\n      }\n    ]\n  },\n  \"encoder\": {\n    \"codec\": \"libx264\",\n    \"preset\": \"veryfast\",\n    \"threads\": 2,\n    \"segment_seconds\": 4\n  },\n  \"pid\": 424242,\n  \"pgid\": 424242\n}"
+    },
+    "initial": null,
+    "requested": [
+      [
+        7,
+        1,
+        0
+      ]
+    ],
+    "result": {
+      "active_count": 1,
+      "created_at": "2026-10-07T00:00:00+00:00",
+      "encoder": {
+        "codec": "libx264",
+        "preset": "veryfast",
+        "segment_seconds": 4,
+        "threads": 2
+      },
+      "key": "KEY",
+      "ok": true,
+      "pgid": 424242,
+      "pid": 424242,
+      "playlist_url": "/api/transcode/hls/KEY/index.m3u8?generation=$HLS_GENERATION_1",
+      "quality": {
+        "height": 720,
+        "label": "720P",
+        "options": [
+          {
+            "height": 1080,
+            "label": "1080P",
+            "original": true
+          },
+          {
+            "height": 720,
+            "label": "720P",
+            "original": false
+          },
+          {
+            "height": 480,
+            "label": "480P",
+            "original": false
+          }
+        ],
+        "source_height": 1080,
+        "source_label": "1080P"
+      },
+      "ready": true,
+      "source": {
+        "duration": 1440.0,
+        "name": "Demo.mkv",
+        "size": 21,
+        "start_time": 0.0
+      },
+      "status": "ready",
+      "transcoded_seconds": 12.0,
+      "transcoded_until": 12.0,
+      "updated_at": "2026-10-07T00:00:00+00:00"
+    },
+    "source_sha256": "a41d8d3bd01077fcac82ff46e490754c819de7782dd23b4f4d358060063a2a34",
+    "writes": [
+      {
+        "ok": true,
+        "key": "KEY",
+        "status": "running",
+        "ready": false,
+        "created_at": "2026-10-07T00:00:00+00:00",
+        "updated_at": "2026-10-07T00:00:00+00:00",
+        "playlist_url": "/api/transcode/hls/KEY/index.m3u8",
+        "_hls_generation": "$HLS_GENERATION_1",
+        "source": {
+          "duration": 1440.0,
+          "name": "Demo.mkv",
+          "size": 21,
+          "start_time": 0.0
+        },
+        "quality": {
+          "height": 720,
+          "label": "720P",
+          "options": [
+            {
+              "height": 1080,
+              "label": "1080P",
+              "original": true
+            },
+            {
+              "height": 720,
+              "label": "720P",
+              "original": false
+            },
+            {
+              "height": 480,
+              "label": "480P",
+              "original": false
+            }
+          ],
+          "source_height": 1080,
+          "source_label": "1080P"
+        },
+        "encoder": {
+          "codec": "libx264",
+          "preset": "veryfast",
+          "segment_seconds": 4,
+          "threads": 2
+        }
+      },
+      {
+        "ok": true,
+        "key": "KEY",
+        "status": "running",
+        "ready": false,
+        "created_at": "2026-10-07T00:00:00+00:00",
+        "updated_at": "2026-10-07T00:00:00+00:00",
+        "playlist_url": "/api/transcode/hls/KEY/index.m3u8",
+        "_hls_generation": "$HLS_GENERATION_1",
+        "source": {
+          "duration": 1440.0,
+          "name": "Demo.mkv",
+          "size": 21,
+          "start_time": 0.0
+        },
+        "quality": {
+          "height": 720,
+          "label": "720P",
+          "options": [
+            {
+              "height": 1080,
+              "label": "1080P",
+              "original": true
+            },
+            {
+              "height": 720,
+              "label": "720P",
+              "original": false
+            },
+            {
+              "height": 480,
+              "label": "480P",
+              "original": false
+            }
+          ],
+          "source_height": 1080,
+          "source_label": "1080P"
+        },
+        "encoder": {
+          "codec": "libx264",
+          "preset": "veryfast",
+          "segment_seconds": 4,
+          "threads": 2
+        },
+        "pid": 424242,
+        "pgid": 424242
+      }
+    ]
+  }
+}

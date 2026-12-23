@@ -1,0 +1,226 @@
+/* 液态玻璃（Liquid Glass）曲目识别词条：通透光学折射 + 锐利镜面高光边缘，绝非灰暗毛玻璃 */
+.song-liquid-badge {
+  position: absolute;
+  z-index: 28; /* 严格位于弹幕层 (.danmaku-layer z-index: 12) 之上 */
+  right: 18px;
+  top: 66px;
+  max-width: min(360px, calc(100% - 36px));
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 10px 7px 8px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.44);
+  color: #ffffff;
+  background:
+    linear-gradient(
+      135deg,
+      rgba(255, 255, 255, 0.24) 0%,
+      rgba(255, 255, 255, 0.08) 46%,
+      rgba(154, 214, 255, 0.14) 100%
+    );
+  -webkit-backdrop-filter: blur(10px) saturate(215%) brightness(1.08) contrast(1.04);
+  backdrop-filter: blur(10px) saturate(215%) brightness(1.08) contrast(1.04);
+  box-shadow:
+    inset 0 1.5px 1px rgba(255, 255, 255, 0.68),
+    inset 0 -1px 1px rgba(255, 255, 255, 0.16),
+    inset 1px 0 0.5px rgba(255, 255, 255, 0.28),
+    0 12px 32px rgba(4, 12, 28, 0.28),
+    0 2px 6px rgba(4, 12, 28, 0.16);
+  overflow: hidden;
+  user-select: none;
+  pointer-events: auto;
+  animation: songLiquidEnter 0.42s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.song-liquid-badge.top-compact,
+.watch-theater:fullscreen .song-liquid-badge,
+.watch-theater.soft-fullscreen .song-liquid-badge {
+  top: 18px;
+}
+
+/* 顶部曲面液态折射高光带 */
+.song-liquid-badge::before {
+  content: "";
+  position: absolute;
+  inset: 0 8% auto;
+  height: 46%;
+  border-radius: 999px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.38), rgba(255, 255, 255, 0));
+  pointer-events: none;
+}
+
+@keyframes songLiquidEnter {
+  0% {
+    opacity: 0;
+    transform: translate3d(16px, -6px, 0) scale(0.94);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+.song-liquid-kind {
+  position: relative;
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 8px;
+  border-radius: 999px;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.42);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.55);
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.38);
+}
+
+.song-liquid-kind.op {
+  background: linear-gradient(135deg, rgba(64, 168, 255, 0.52), rgba(32, 114, 214, 0.36));
+}
+
+.song-liquid-kind.ed {
+  background: linear-gradient(135deg, rgba(212, 118, 198, 0.52), rgba(132, 62, 152, 0.36));
+}
+
+.song-liquid-kind.lyric {
+  background: linear-gradient(135deg, rgba(58, 214, 168, 0.52), rgba(28, 138, 118, 0.36));
+}
+
+.song-liquid-meta {
+  position: relative;
+  min-width: 0;
+  max-width: 190px;
+  display: block;
+  overflow: hidden;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.55);
+  -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 8px, #000 calc(100% - 10px), transparent 100%);
+  mask-image: linear-gradient(90deg, transparent 0, #000 8px, #000 calc(100% - 10px), transparent 100%);
+}
+
+.song-liquid-marquee-track {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 5px;
+  white-space: nowrap;
+  padding-inline: 6px;
+  will-change: transform;
+}
+
+.song-liquid-marquee-track.is-overflow {
+  animation: songTitleOverflowScroll var(--song-marquee-duration, 5.5s) ease-in-out infinite;
+}
+
+.song-liquid-marquee-track.is-gentle {
+  animation: songTitleGentleScroll 5.4s linear infinite;
+}
+
+.song-liquid-badge:hover .song-liquid-marquee-track {
+  animation-play-state: paused;
+}
+
+@keyframes songTitleOverflowScroll {
+  0%, 14% {
+    transform: translate3d(0, 0, 0);
+  }
+  72%, 86% {
+    transform: translate3d(var(--song-marquee-shift, -40%), 0, 0);
+  }
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes songTitleGentleScroll {
+  0% {
+    transform: translate3d(8%, 0, 0);
+  }
+  100% {
+    transform: translate3d(-100%, 0, 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .song-liquid-marquee-track.is-overflow,
+  .song-liquid-marquee-track.is-gentle {
+    animation: none;
+  }
+}
+
+.song-liquid-title {
+  flex: 0 0 auto;
+  white-space: nowrap;
+  font-size: 12.5px;
+  font-weight: 800;
+  color: #ffffff;
+}
+
+.song-liquid-artist {
+  flex: 0 0 auto;
+  white-space: nowrap;
+  font-size: 11px;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.84);
+}
+
+.song-liquid-link {
+  position: relative;
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  padding: 4px 9px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.30), rgba(255, 255, 255, 0.12));
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.65);
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 750;
+  text-decoration: none;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.45);
+  transition: transform 0.14s ease, background 0.14s ease;
+}
+
+.song-liquid-link:hover {
+  transform: translateY(-1px);
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.44), rgba(255, 255, 255, 0.2));
+}
+
+.song-liquid-close {
+  position: relative;
+  flex: 0 0 auto;
+  width: 22px;
+  height: 22px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: 0;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.14);
+  color: rgba(255, 255, 255, 0.86);
+  cursor: pointer;
+  transition: background 0.14s ease, color 0.14s ease;
+}
+
+.song-liquid-close:hover {
+  background: rgba(255, 255, 255, 0.28);
+  color: #ffffff;
+}
+
+@media (max-width: 680px) {
+  .song-liquid-badge {
+    right: 10px;
+    top: 56px;
+    max-width: calc(100% - 20px);
+    padding: 5px 8px 5px 6px;
+    gap: 6px;
+  }
+  .song-liquid-artist {
+    display: none;
+  }
+}

@@ -1,0 +1,1741 @@
+[
+  {
+    "args": [
+      null
+    ],
+    "name": "transcode_profile_ladder",
+    "value": [
+      {
+        "audio_kbps": 64,
+        "height": 360,
+        "id": "p360",
+        "label": "360P",
+        "video_kbps": 450
+      },
+      {
+        "audio_kbps": 96,
+        "height": 480,
+        "id": "p480",
+        "label": "480P",
+        "video_kbps": 800
+      },
+      {
+        "audio_kbps": 96,
+        "height": 720,
+        "id": "p720",
+        "label": "720P",
+        "video_kbps": 1500
+      },
+      {
+        "audio_kbps": 128,
+        "height": 1080,
+        "id": "p1080",
+        "label": "1080P",
+        "video_kbps": 3000
+      }
+    ]
+  },
+  {
+    "args": [
+      null
+    ],
+    "name": "profile_for_height",
+    "value": null
+  },
+  {
+    "args": [
+      null
+    ],
+    "name": "transcode_multi_variant_tiers",
+    "value": []
+  },
+  {
+    "args": [
+      0
+    ],
+    "name": "transcode_profile_ladder",
+    "value": [
+      {
+        "audio_kbps": 64,
+        "height": 360,
+        "id": "p360",
+        "label": "360P",
+        "video_kbps": 450
+      },
+      {
+        "audio_kbps": 96,
+        "height": 480,
+        "id": "p480",
+        "label": "480P",
+        "video_kbps": 800
+      },
+      {
+        "audio_kbps": 96,
+        "height": 720,
+        "id": "p720",
+        "label": "720P",
+        "video_kbps": 1500
+      },
+      {
+        "audio_kbps": 128,
+        "height": 1080,
+        "id": "p1080",
+        "label": "1080P",
+        "video_kbps": 3000
+      }
+    ]
+  },
+  {
+    "args": [
+      0
+    ],
+    "name": "profile_for_height",
+    "value": null
+  },
+  {
+    "args": [
+      0
+    ],
+    "name": "transcode_multi_variant_tiers",
+    "value": []
+  },
+  {
+    "args": [
+      -1
+    ],
+    "name": "transcode_profile_ladder",
+    "value": [
+      {
+        "audio_kbps": 64,
+        "height": 360,
+        "id": "p360",
+        "label": "360P",
+        "video_kbps": 450
+      },
+      {
+        "audio_kbps": 96,
+        "height": 480,
+        "id": "p480",
+        "label": "480P",
+        "video_kbps": 800
+      },
+      {
+        "audio_kbps": 96,
+        "height": 720,
+        "id": "p720",
+        "label": "720P",
+        "video_kbps": 1500
+      },
+      {
+        "audio_kbps": 128,
+        "height": 1080,
+        "id": "p1080",
+        "label": "1080P",
+        "video_kbps": 3000
+      }
+    ]
+  },
+  {
+    "args": [
+      -1
+    ],
+    "name": "profile_for_height",
+    "value": null
+  },
+  {
+    "args": [
+      -1
+    ],
+    "name": "transcode_multi_variant_tiers",
+    "value": []
+  },
+  {
+    "args": [
+      240
+    ],
+    "name": "transcode_profile_ladder",
+    "value": []
+  },
+  {
+    "args": [
+      240
+    ],
+    "name": "profile_for_height",
+    "value": {
+      "audio_kbps": 64,
+      "bufsize_kbits": 1200,
+      "height": 360,
+      "id": "p360",
+      "label": "360P",
+      "maxrate_kbps": 600,
+      "video_kbps": 450
+    }
+  },
+  {
+    "args": [
+      240
+    ],
+    "name": "transcode_multi_variant_tiers",
+    "value": []
+  },
+  {
+    "args": [
+      360
+    ],
+    "name": "transcode_profile_ladder",
+    "value": [
+      {
+        "audio_kbps": 64,
+        "height": 360,
+        "id": "p360",
+        "label": "360P",
+        "video_kbps": 450
+      }
+    ]
+  },
+  {
+    "args": [
+      360
+    ],
+    "name": "profile_for_height",
+    "value": {
+      "audio_kbps": 64,
+      "bufsize_kbits": 1200,
+      "height": 360,
+      "id": "p360",
+      "label": "360P",
+      "maxrate_kbps": 600,
+      "video_kbps": 450
+    }
+  },
+  {
+    "args": [
+      360
+    ],
+    "name": "transcode_multi_variant_tiers",
+    "value": []
+  },
+  {
+    "args": [
+      479
+    ],
+    "name": "transcode_profile_ladder",
+    "value": [
+      {
+        "audio_kbps": 64,
+        "height": 360,
+        "id": "p360",
+        "label": "360P",
+        "video_kbps": 450
+      }
+    ]
+  },
+  {
+    "args": [
+      479
+    ],
+    "name": "profile_for_height",
+    "value": {
+      "audio_kbps": 64,
+      "bufsize_kbits": 1200,
+      "height": 360,
+      "id": "p360",
+      "label": "360P",
+      "maxrate_kbps": 600,
+      "video_kbps": 450
+    }
+  },
+  {
+    "args": [
+      479
+    ],
+    "name": "transcode_multi_variant_tiers",
+    "value": []
+  },
+  {
+    "args": [
+      480
+    ],
+    "name": "transcode_profile_ladder",
+    "value": [
+      {
+        "audio_kbps": 64,
+        "height": 360,
+        "id": "p360",
+        "label": "360P",
+        "video_kbps": 450
+      },
+      {
+        "audio_kbps": 96,
+        "height": 480,
+        "id": "p480",
+        "label": "480P",
+        "video_kbps": 800
+      }
+    ]
+  },
+  {
+    "args": [
+      480
+    ],
+    "name": "profile_for_height",
+    "value": {
+      "audio_kbps": 96,
+      "bufsize_kbits": 2000,
+      "height": 480,
+      "id": "p480",
+      "label": "480P",
+      "maxrate_kbps": 1000,
+      "video_kbps": 800
+    }
+  },
+  {
+    "args": [
+      480
+    ],
+    "name": "transcode_multi_variant_tiers",
+    "value": [
+      {
+        "audio_kbps": 96,
+        "bufsize_kbits": 2000,
+        "height": 480,
+        "id": "p480",
+        "label": "480P",
+        "maxrate_kbps": 1000,
+        "video_kbps": 800
+      },
+      {
+        "audio_kbps": 64,
+        "bufsize_kbits": 1200,
+        "height": 360,
+        "id": "p360",
+        "label": "360P",
+        "maxrate_kbps": 600,
+        "video_kbps": 450
+      }
+    ]
+  },
+  {
+    "args": [
+      719
+    ],
+    "name": "transcode_profile_ladder",
+    "value": [
+      {
+        "audio_kbps": 64,
+        "height": 360,
+        "id": "p360",
+        "label": "360P",
+        "video_kbps": 450
+      },
+      {
+        "audio_kbps": 96,
+        "height": 480,
+        "id": "p480",
+        "label": "480P",
+        "video_kbps": 800
+      }
+    ]
+  },
+  {
+    "args": [
+      719
+    ],
+    "name": "profile_for_height",
+    "value": {
+      "audio_kbps": 96,
+      "bufsize_kbits": 2000,
+      "height": 480,
+      "id": "p480",
+      "label": "480P",
+      "maxrate_kbps": 1000,
+      "video_kbps": 800
+    }
+  },
+  {
+    "args": [
+      719
+    ],
+    "name": "transcode_multi_variant_tiers",
+    "value": [
+      {
+        "audio_kbps": 96,
+        "bufsize_kbits": 2000,
+        "height": 480,
+        "id": "p480",
+        "label": "480P",
+        "maxrate_kbps": 1000,
+        "video_kbps": 800
+      },
+      {
+        "audio_kbps": 64,
+        "bufsize_kbits": 1200,
+        "height": 360,
+        "id": "p360",
+        "label": "360P",
+        "maxrate_kbps": 600,
+        "video_kbps": 450
+      }
+    ]
+  },
+  {
+    "args": [
+      720
+    ],
+    "name": "transcode_profile_ladder",
+    "value": [
+      {
+        "audio_kbps": 64,
+        "height": 360,
+        "id": "p360",
+        "label": "360P",
+        "video_kbps": 450
+      },
+      {
+        "audio_kbps": 96,
+        "height": 480,
+        "id": "p480",
+        "label": "480P",
+        "video_kbps": 800
+      },
+      {
+        "audio_kbps": 96,
+        "height": 720,
+        "id": "p720",
+        "label": "720P",
+        "video_kbps": 1500
+      }
+    ]
+  },
+  {
+    "args": [
+      720
+    ],
+    "name": "profile_for_height",
+    "value": {
+      "audio_kbps": 96,
+      "bufsize_kbits": 3800,
+      "height": 720,
+      "id": "p720",
+      "label": "720P",
+      "maxrate_kbps": 1900,
+      "video_kbps": 1500
+    }
+  },
+  {
+    "args": [
+      720
+    ],
+    "name": "transcode_multi_variant_tiers",
+    "value": [
+      {
+        "audio_kbps": 96,
+        "bufsize_kbits": 3800,
+        "height": 720,
+        "id": "p720",
+        "label": "720P",
+        "maxrate_kbps": 1900,
+        "video_kbps": 1500
+      },
+      {
+        "audio_kbps": 64,
+        "bufsize_kbits": 1200,
+        "height": 360,
+        "id": "p360",
+        "label": "360P",
+        "maxrate_kbps": 600,
+        "video_kbps": 450
+      }
+    ]
+  },
+  {
+    "args": [
+      1080
+    ],
+    "name": "transcode_profile_ladder",
+    "value": [
+      {
+        "audio_kbps": 64,
+        "height": 360,
+        "id": "p360",
+        "label": "360P",
+        "video_kbps": 450
+      },
+      {
+        "audio_kbps": 96,
+        "height": 480,
+        "id": "p480",
+        "label": "480P",
+        "video_kbps": 800
+      },
+      {
+        "audio_kbps": 96,
+        "height": 720,
+        "id": "p720",
+        "label": "720P",
+        "video_kbps": 1500
+      },
+      {
+        "audio_kbps": 128,
+        "height": 1080,
+        "id": "p1080",
+        "label": "1080P",
+        "video_kbps": 3000
+      }
+    ]
+  },
+  {
+    "args": [
+      1080
+    ],
+    "name": "profile_for_height",
+    "value": {
+      "audio_kbps": 128,
+      "bufsize_kbits": 7600,
+      "height": 1080,
+      "id": "p1080",
+      "label": "1080P",
+      "maxrate_kbps": 3800,
+      "video_kbps": 3000
+    }
+  },
+  {
+    "args": [
+      1080
+    ],
+    "name": "transcode_multi_variant_tiers",
+    "value": [
+      {
+        "audio_kbps": 96,
+        "bufsize_kbits": 3800,
+        "height": 720,
+        "id": "p720",
+        "label": "720P",
+        "maxrate_kbps": 1900,
+        "video_kbps": 1500
+      },
+      {
+        "audio_kbps": 64,
+        "bufsize_kbits": 1200,
+        "height": 360,
+        "id": "p360",
+        "label": "360P",
+        "maxrate_kbps": 600,
+        "video_kbps": 450
+      }
+    ]
+  },
+  {
+    "args": [
+      2160
+    ],
+    "name": "transcode_profile_ladder",
+    "value": [
+      {
+        "audio_kbps": 64,
+        "height": 360,
+        "id": "p360",
+        "label": "360P",
+        "video_kbps": 450
+      },
+      {
+        "audio_kbps": 96,
+        "height": 480,
+        "id": "p480",
+        "label": "480P",
+        "video_kbps": 800
+      },
+      {
+        "audio_kbps": 96,
+        "height": 720,
+        "id": "p720",
+        "label": "720P",
+        "video_kbps": 1500
+      },
+      {
+        "audio_kbps": 128,
+        "height": 1080,
+        "id": "p1080",
+        "label": "1080P",
+        "video_kbps": 3000
+      }
+    ]
+  },
+  {
+    "args": [
+      2160
+    ],
+    "name": "profile_for_height",
+    "value": {
+      "audio_kbps": 128,
+      "bufsize_kbits": 7600,
+      "height": 1080,
+      "id": "p1080",
+      "label": "1080P",
+      "maxrate_kbps": 3800,
+      "video_kbps": 3000
+    }
+  },
+  {
+    "args": [
+      2160
+    ],
+    "name": "transcode_multi_variant_tiers",
+    "value": [
+      {
+        "audio_kbps": 96,
+        "bufsize_kbits": 3800,
+        "height": 720,
+        "id": "p720",
+        "label": "720P",
+        "maxrate_kbps": 1900,
+        "video_kbps": 1500
+      },
+      {
+        "audio_kbps": 64,
+        "bufsize_kbits": 1200,
+        "height": 360,
+        "id": "p360",
+        "label": "360P",
+        "maxrate_kbps": 600,
+        "video_kbps": 450
+      }
+    ]
+  },
+  {
+    "args": [
+      null,
+      480
+    ],
+    "name": "resolve_transcode_profile",
+    "value": [
+      null,
+      "legacy"
+    ]
+  },
+  {
+    "args": [
+      "auto",
+      480
+    ],
+    "name": "resolve_transcode_profile",
+    "value": [
+      null,
+      "auto"
+    ]
+  },
+  {
+    "args": [
+      "AUTO ",
+      480
+    ],
+    "name": "resolve_transcode_profile",
+    "value": [
+      null,
+      "auto"
+    ]
+  },
+  {
+    "args": [
+      "p360",
+      480
+    ],
+    "name": "resolve_transcode_profile",
+    "value": [
+      {
+        "audio_kbps": 64,
+        "bufsize_kbits": 1200,
+        "height": 360,
+        "id": "p360",
+        "label": "360P",
+        "maxrate_kbps": 600,
+        "video_kbps": 450
+      },
+      "profile"
+    ]
+  },
+  {
+    "args": [
+      "p720",
+      480
+    ],
+    "name": "resolve_transcode_profile",
+    "value": [
+      {
+        "audio_kbps": 96,
+        "bufsize_kbits": 3800,
+        "height": 720,
+        "id": "p720",
+        "label": "720P",
+        "maxrate_kbps": 1900,
+        "video_kbps": 1500
+      },
+      "profile"
+    ]
+  },
+  {
+    "args": [
+      "p1080",
+      480
+    ],
+    "name": "resolve_transcode_profile",
+    "value": [
+      {
+        "audio_kbps": 128,
+        "bufsize_kbits": 7600,
+        "height": 1080,
+        "id": "p1080",
+        "label": "1080P",
+        "maxrate_kbps": 3800,
+        "video_kbps": 3000
+      },
+      "profile"
+    ]
+  },
+  {
+    "args": [
+      "1080p",
+      480
+    ],
+    "name": "resolve_transcode_profile",
+    "value": [
+      null,
+      "legacy"
+    ]
+  },
+  {
+    "args": [
+      "unsafe",
+      480
+    ],
+    "name": "resolve_transcode_profile",
+    "value": [
+      null,
+      "legacy"
+    ]
+  },
+  {
+    "args": [
+      "../../etc/passwd",
+      480
+    ],
+    "name": "resolve_transcode_profile",
+    "value": [
+      null,
+      "legacy"
+    ]
+  },
+  {
+    "args": [
+      null,
+      null
+    ],
+    "name": "normalize_transcode_height",
+    "value": 720
+  },
+  {
+    "args": [
+      null,
+      360
+    ],
+    "name": "normalize_transcode_height",
+    "value": 360
+  },
+  {
+    "args": [
+      null,
+      1080
+    ],
+    "name": "normalize_transcode_height",
+    "value": 720
+  },
+  {
+    "args": [
+      "auto",
+      null
+    ],
+    "name": "normalize_transcode_height",
+    "value": 720
+  },
+  {
+    "args": [
+      "auto",
+      360
+    ],
+    "name": "normalize_transcode_height",
+    "value": 360
+  },
+  {
+    "args": [
+      "auto",
+      1080
+    ],
+    "name": "normalize_transcode_height",
+    "value": 720
+  },
+  {
+    "args": [
+      "default",
+      null
+    ],
+    "name": "normalize_transcode_height",
+    "value": 720
+  },
+  {
+    "args": [
+      "default",
+      360
+    ],
+    "name": "normalize_transcode_height",
+    "value": 360
+  },
+  {
+    "args": [
+      "default",
+      1080
+    ],
+    "name": "normalize_transcode_height",
+    "value": 720
+  },
+  {
+    "args": [
+      "source",
+      null
+    ],
+    "name": "normalize_transcode_height",
+    "value": 720
+  },
+  {
+    "args": [
+      "source",
+      360
+    ],
+    "name": "normalize_transcode_height",
+    "value": 360
+  },
+  {
+    "args": [
+      "source",
+      1080
+    ],
+    "name": "normalize_transcode_height",
+    "value": 1080
+  },
+  {
+    "args": [
+      "origin",
+      null
+    ],
+    "name": "normalize_transcode_height",
+    "value": 720
+  },
+  {
+    "args": [
+      "origin",
+      360
+    ],
+    "name": "normalize_transcode_height",
+    "value": 360
+  },
+  {
+    "args": [
+      "origin",
+      1080
+    ],
+    "name": "normalize_transcode_height",
+    "value": 1080
+  },
+  {
+    "args": [
+      "4k",
+      null
+    ],
+    "name": "normalize_transcode_height",
+    "value": 2160
+  },
+  {
+    "args": [
+      "4k",
+      360
+    ],
+    "name": "normalize_transcode_height",
+    "value": 360
+  },
+  {
+    "args": [
+      "4k",
+      1080
+    ],
+    "name": "normalize_transcode_height",
+    "value": 1080
+  },
+  {
+    "args": [
+      "2k",
+      null
+    ],
+    "name": "normalize_transcode_height",
+    "value": 1440
+  },
+  {
+    "args": [
+      "2k",
+      360
+    ],
+    "name": "normalize_transcode_height",
+    "value": 360
+  },
+  {
+    "args": [
+      "2k",
+      1080
+    ],
+    "name": "normalize_transcode_height",
+    "value": 1080
+  },
+  {
+    "args": [
+      "1080p",
+      null
+    ],
+    "name": "normalize_transcode_height",
+    "value": 1080
+  },
+  {
+    "args": [
+      "1080p",
+      360
+    ],
+    "name": "normalize_transcode_height",
+    "value": 360
+  },
+  {
+    "args": [
+      "1080p",
+      1080
+    ],
+    "name": "normalize_transcode_height",
+    "value": 1080
+  },
+  {
+    "args": [
+      "480p",
+      null
+    ],
+    "name": "normalize_transcode_height",
+    "value": 480
+  },
+  {
+    "args": [
+      "480p",
+      360
+    ],
+    "name": "normalize_transcode_height",
+    "value": 360
+  },
+  {
+    "args": [
+      "480p",
+      1080
+    ],
+    "name": "normalize_transcode_height",
+    "value": 480
+  },
+  {
+    "args": [
+      "unknown",
+      null
+    ],
+    "name": "normalize_transcode_height",
+    "value": 720
+  },
+  {
+    "args": [
+      "unknown",
+      360
+    ],
+    "name": "normalize_transcode_height",
+    "value": 360
+  },
+  {
+    "args": [
+      "unknown",
+      1080
+    ],
+    "name": "normalize_transcode_height",
+    "value": 720
+  },
+  {
+    "args": [
+      "-50",
+      null
+    ],
+    "name": "normalize_transcode_height",
+    "value": 50
+  },
+  {
+    "args": [
+      "-50",
+      360
+    ],
+    "name": "normalize_transcode_height",
+    "value": 50
+  },
+  {
+    "args": [
+      "-50",
+      1080
+    ],
+    "name": "normalize_transcode_height",
+    "value": 50
+  },
+  {
+    "args": [
+      99999,
+      null
+    ],
+    "name": "normalize_transcode_height",
+    "value": 2160
+  },
+  {
+    "args": [
+      99999,
+      360
+    ],
+    "name": "normalize_transcode_height",
+    "value": 360
+  },
+  {
+    "args": [
+      99999,
+      1080
+    ],
+    "name": "normalize_transcode_height",
+    "value": 1080
+  },
+  {
+    "args": [
+      null,
+      null
+    ],
+    "name": "normalize_transcode_start",
+    "value": 0.0
+  },
+  {
+    "args": [
+      null,
+      1
+    ],
+    "name": "normalize_transcode_start",
+    "value": 0.0
+  },
+  {
+    "args": [
+      null,
+      40
+    ],
+    "name": "normalize_transcode_start",
+    "value": 0.0
+  },
+  {
+    "args": [
+      "bad",
+      null
+    ],
+    "name": "normalize_transcode_start",
+    "value": 0.0
+  },
+  {
+    "args": [
+      "bad",
+      1
+    ],
+    "name": "normalize_transcode_start",
+    "value": 0.0
+  },
+  {
+    "args": [
+      "bad",
+      40
+    ],
+    "name": "normalize_transcode_start",
+    "value": 0.0
+  },
+  {
+    "args": [
+      -1,
+      null
+    ],
+    "name": "normalize_transcode_start",
+    "value": 0.0
+  },
+  {
+    "args": [
+      -1,
+      1
+    ],
+    "name": "normalize_transcode_start",
+    "value": 0.0
+  },
+  {
+    "args": [
+      -1,
+      40
+    ],
+    "name": "normalize_transcode_start",
+    "value": 0.0
+  },
+  {
+    "args": [
+      0,
+      null
+    ],
+    "name": "normalize_transcode_start",
+    "value": 0.0
+  },
+  {
+    "args": [
+      0,
+      1
+    ],
+    "name": "normalize_transcode_start",
+    "value": 0.0
+  },
+  {
+    "args": [
+      0,
+      40
+    ],
+    "name": "normalize_transcode_start",
+    "value": 0.0
+  },
+  {
+    "args": [
+      0.499,
+      null
+    ],
+    "name": "normalize_transcode_start",
+    "value": 0.499
+  },
+  {
+    "args": [
+      0.499,
+      1
+    ],
+    "name": "normalize_transcode_start",
+    "value": 0.0
+  },
+  {
+    "args": [
+      0.499,
+      40
+    ],
+    "name": "normalize_transcode_start",
+    "value": 0.499
+  },
+  {
+    "args": [
+      0.5,
+      null
+    ],
+    "name": "normalize_transcode_start",
+    "value": 0.5
+  },
+  {
+    "args": [
+      0.5,
+      1
+    ],
+    "name": "normalize_transcode_start",
+    "value": 0.0
+  },
+  {
+    "args": [
+      0.5,
+      40
+    ],
+    "name": "normalize_transcode_start",
+    "value": 0.5
+  },
+  {
+    "args": [
+      0.501,
+      null
+    ],
+    "name": "normalize_transcode_start",
+    "value": 0.501
+  },
+  {
+    "args": [
+      0.501,
+      1
+    ],
+    "name": "normalize_transcode_start",
+    "value": 0.0
+  },
+  {
+    "args": [
+      0.501,
+      40
+    ],
+    "name": "normalize_transcode_start",
+    "value": 0.501
+  },
+  {
+    "args": [
+      17.9876,
+      null
+    ],
+    "name": "normalize_transcode_start",
+    "value": 17.988
+  },
+  {
+    "args": [
+      17.9876,
+      1
+    ],
+    "name": "normalize_transcode_start",
+    "value": 0.0
+  },
+  {
+    "args": [
+      17.9876,
+      40
+    ],
+    "name": "normalize_transcode_start",
+    "value": 17.988
+  },
+  {
+    "args": [
+      500,
+      null
+    ],
+    "name": "normalize_transcode_start",
+    "value": 500.0
+  },
+  {
+    "args": [
+      500,
+      1
+    ],
+    "name": "normalize_transcode_start",
+    "value": 0.0
+  },
+  {
+    "args": [
+      500,
+      40
+    ],
+    "name": "normalize_transcode_start",
+    "value": 36.0
+  },
+  {
+    "args": [
+      "nan",
+      null
+    ],
+    "name": "normalize_transcode_start",
+    "value": 0.0
+  },
+  {
+    "args": [
+      "nan",
+      1
+    ],
+    "name": "normalize_transcode_start",
+    "value": 0.0
+  },
+  {
+    "args": [
+      "nan",
+      40
+    ],
+    "name": "normalize_transcode_start",
+    "value": 0.0
+  },
+  {
+    "args": [
+      "inf",
+      null
+    ],
+    "name": "normalize_transcode_start",
+    "value": 0.0
+  },
+  {
+    "args": [
+      "inf",
+      1
+    ],
+    "name": "normalize_transcode_start",
+    "value": 0.0
+  },
+  {
+    "args": [
+      "inf",
+      40
+    ],
+    "name": "normalize_transcode_start",
+    "value": 0.0
+  },
+  {
+    "args": [
+      0,
+      0
+    ],
+    "name": "quantize_transcode_start",
+    "value": 0.0
+  },
+  {
+    "args": [
+      0,
+      2
+    ],
+    "name": "quantize_transcode_start",
+    "value": 0.0
+  },
+  {
+    "args": [
+      0,
+      4
+    ],
+    "name": "quantize_transcode_start",
+    "value": 0.0
+  },
+  {
+    "args": [
+      0,
+      6
+    ],
+    "name": "quantize_transcode_start",
+    "value": 0.0
+  },
+  {
+    "args": [
+      0.5,
+      0
+    ],
+    "name": "quantize_transcode_start",
+    "value": 0.0
+  },
+  {
+    "args": [
+      0.5,
+      2
+    ],
+    "name": "quantize_transcode_start",
+    "value": 0.0
+  },
+  {
+    "args": [
+      0.5,
+      4
+    ],
+    "name": "quantize_transcode_start",
+    "value": 0.0
+  },
+  {
+    "args": [
+      0.5,
+      6
+    ],
+    "name": "quantize_transcode_start",
+    "value": 0.0
+  },
+  {
+    "args": [
+      0.501,
+      0
+    ],
+    "name": "quantize_transcode_start",
+    "value": 0
+  },
+  {
+    "args": [
+      0.501,
+      2
+    ],
+    "name": "quantize_transcode_start",
+    "value": 0
+  },
+  {
+    "args": [
+      0.501,
+      4
+    ],
+    "name": "quantize_transcode_start",
+    "value": 0
+  },
+  {
+    "args": [
+      0.501,
+      6
+    ],
+    "name": "quantize_transcode_start",
+    "value": 0
+  },
+  {
+    "args": [
+      17.9876,
+      0
+    ],
+    "name": "quantize_transcode_start",
+    "value": 17
+  },
+  {
+    "args": [
+      17.9876,
+      2
+    ],
+    "name": "quantize_transcode_start",
+    "value": 16
+  },
+  {
+    "args": [
+      17.9876,
+      4
+    ],
+    "name": "quantize_transcode_start",
+    "value": 16
+  },
+  {
+    "args": [
+      17.9876,
+      6
+    ],
+    "name": "quantize_transcode_start",
+    "value": 12
+  },
+  {
+    "args": [
+      120,
+      0
+    ],
+    "name": "quantize_transcode_start",
+    "value": 120
+  },
+  {
+    "args": [
+      120,
+      2
+    ],
+    "name": "quantize_transcode_start",
+    "value": 120
+  },
+  {
+    "args": [
+      120,
+      4
+    ],
+    "name": "quantize_transcode_start",
+    "value": 120
+  },
+  {
+    "args": [
+      120,
+      6
+    ],
+    "name": "quantize_transcode_start",
+    "value": 120
+  },
+  {
+    "args": [
+      "hevc",
+      "yuv420p",
+      "aac"
+    ],
+    "name": "video_requires_compat_transcode",
+    "value": true
+  },
+  {
+    "args": [
+      "h265",
+      null,
+      null
+    ],
+    "name": "video_requires_compat_transcode",
+    "value": true
+  },
+  {
+    "args": [
+      "h264",
+      "yuv420p10le",
+      "aac"
+    ],
+    "name": "video_requires_compat_transcode",
+    "value": true
+  },
+  {
+    "args": [
+      "avc1",
+      "yuv420p12le",
+      null
+    ],
+    "name": "video_requires_compat_transcode",
+    "value": true
+  },
+  {
+    "args": [
+      "h264",
+      "yuv420p",
+      "aac"
+    ],
+    "name": "video_requires_compat_transcode",
+    "value": false
+  },
+  {
+    "args": [
+      "vp9",
+      "yuv420p",
+      "dts"
+    ],
+    "name": "video_requires_compat_transcode",
+    "value": true
+  },
+  {
+    "args": [
+      null,
+      null,
+      "AC-3"
+    ],
+    "name": "video_requires_compat_transcode",
+    "value": true
+  },
+  {
+    "args": [
+      "H264",
+      "YUV420P",
+      "EAC3"
+    ],
+    "name": "video_requires_compat_transcode",
+    "value": true
+  },
+  {
+    "args": [
+      "av1",
+      "yuv420p",
+      "opus"
+    ],
+    "name": "video_requires_compat_transcode",
+    "value": false
+  },
+  {
+    "args": [
+      "master.m3u8"
+    ],
+    "name": "safe_hls_name",
+    "value": "master.m3u8"
+  },
+  {
+    "args": [
+      "v720.m3u8"
+    ],
+    "name": "safe_hls_name",
+    "value": "v720.m3u8"
+  },
+  {
+    "args": [
+      "seg-00001.ts"
+    ],
+    "name": "safe_hls_name",
+    "value": "seg-00001.ts"
+  },
+  {
+    "args": [
+      "init.mp4"
+    ],
+    "name": "safe_hls_name",
+    "value": "init.mp4"
+  },
+  {
+    "args": [
+      "seg-01.m4s"
+    ],
+    "name": "safe_hls_name",
+    "value": "seg-01.m4s"
+  },
+  {
+    "args": [
+      "status.json"
+    ],
+    "error": {
+      "message": "HLS 文件类型无效",
+      "type": "ValueError"
+    },
+    "name": "safe_hls_name"
+  },
+  {
+    "args": [
+      "ffmpeg.log"
+    ],
+    "error": {
+      "message": "HLS 文件类型无效",
+      "type": "ValueError"
+    },
+    "name": "safe_hls_name"
+  },
+  {
+    "args": [
+      "../master.m3u8"
+    ],
+    "error": {
+      "message": "HLS 文件名无效",
+      "type": "ValueError"
+    },
+    "name": "safe_hls_name"
+  },
+  {
+    "args": [
+      "%2e%2e%2fmaster.m3u8"
+    ],
+    "error": {
+      "message": "HLS 文件名无效",
+      "type": "ValueError"
+    },
+    "name": "safe_hls_name"
+  },
+  {
+    "args": [
+      "folder\\file.ts"
+    ],
+    "error": {
+      "message": "HLS 文件名无效",
+      "type": "ValueError"
+    },
+    "name": "safe_hls_name"
+  },
+  {
+    "args": [
+      "seg%00.ts"
+    ],
+    "error": {
+      "message": "HLS 文件名无效",
+      "type": "ValueError"
+    },
+    "name": "safe_hls_name"
+  },
+  {
+    "args": [
+      "中文.ts"
+    ],
+    "error": {
+      "message": "HLS 文件名无效",
+      "type": "ValueError"
+    },
+    "name": "safe_hls_name"
+  },
+  {
+    "args": [
+      ""
+    ],
+    "error": {
+      "message": "HLS 文件名无效",
+      "type": "ValueError"
+    },
+    "name": "safe_hls_name"
+  },
+  {
+    "args": [
+      null
+    ],
+    "error": {
+      "message": "HLS 文件名无效",
+      "type": "ValueError"
+    },
+    "name": "safe_hls_name"
+  },
+  {
+    "args": [
+      ".m3u8"
+    ],
+    "name": "safe_hls_name",
+    "value": ".m3u8"
+  },
+  {
+    "args": [
+      720,
+      null,
+      "legacy",
+      []
+    ],
+    "name": "transcode_variant_prefix",
+    "value": [
+      "h720"
+    ]
+  },
+  {
+    "args": [
+      480,
+      {
+        "audio_kbps": 96,
+        "bufsize_kbits": 2000,
+        "height": 480,
+        "id": "p480",
+        "label": "480P",
+        "maxrate_kbps": 1000,
+        "video_kbps": 800
+      },
+      "profile",
+      []
+    ],
+    "name": "transcode_variant_prefix",
+    "value": [
+      "h480",
+      "profp480",
+      "encv2"
+    ]
+  },
+  {
+    "args": [
+      720,
+      null,
+      "auto",
+      [
+        {
+          "audio_kbps": 96,
+          "bufsize_kbits": 3800,
+          "height": 720,
+          "id": "p720",
+          "label": "720P",
+          "maxrate_kbps": 1900,
+          "video_kbps": 1500
+        },
+        {
+          "audio_kbps": 64,
+          "bufsize_kbits": 1200,
+          "height": 360,
+          "id": "p360",
+          "label": "360P",
+          "maxrate_kbps": 600,
+          "video_kbps": 450
+        }
+      ]
+    ],
+    "name": "transcode_variant_prefix",
+    "value": [
+      "auto",
+      "t720",
+      "t360",
+      "encv2"
+    ]
+  },
+  {
+    "args": [
+      720,
+      {
+        "audio_kbps": 96,
+        "bufsize_kbits": 3800,
+        "height": 720,
+        "id": "p720",
+        "label": "720P",
+        "maxrate_kbps": 1900,
+        "video_kbps": 1500
+      },
+      "legacy",
+      []
+    ],
+    "name": "transcode_variant_prefix",
+    "value": [
+      "h720"
+    ]
+  }
+]

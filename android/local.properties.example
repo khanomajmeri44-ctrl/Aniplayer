@@ -1,0 +1,8 @@
+# Copy this file to local.properties; the real file is ignored by Git.
+# Android Studio normally writes sdk.dir itself. On macOS it is commonly:
+# sdk.dir=/path/to/Android/sdk
+
+# The Android emulator reaches a server running on this Mac via 10.0.2.2.
+# Keep HTTP limited to that debug-only emulator endpoint. Use HTTPS for a LAN
+# device or any remote server.
+aniplayer.debugApiBaseUrl=http://10.0.2.2:7894/

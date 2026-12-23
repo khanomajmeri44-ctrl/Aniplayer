@@ -1,0 +1,402 @@
+{
+  "bad-backup": {
+    "error": "ValueError: media upload recovery journal has an invalid backup name",
+    "files": {
+      ".ab-upload-journals/case.json": {
+        "backup": "<root>/unrelated.mkv",
+        "had_target": true,
+        "original_identity": "<identity>",
+        "phase": "prepared",
+        "record": {
+          "filename": "Show.mkv",
+          "size": 14,
+          "torrent_hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "target": "<root>/Show.mkv",
+        "temporary": "<root>/.upload.part",
+        "temporary_identity": "<identity>",
+        "version": 1
+      },
+      ".upload.part": "75706c6f616465642d766964656f",
+      "Show.mkv": "6f726967696e616c2d766964656f"
+    },
+    "return": null,
+    "stored": {
+      "extension": {
+        "keep": true
+      }
+    }
+  },
+  "changed-original": {
+    "error": "RuntimeError: media target changed while an interrupted upload was pending",
+    "files": {
+      ".ab-upload-journals/case.json": {
+        "backup": "<root>/.Show.mkv.abupl-backup-<token>",
+        "had_target": true,
+        "original_identity": "<identity>",
+        "phase": "prepared",
+        "record": {
+          "filename": "Show.mkv",
+          "size": 14,
+          "torrent_hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "target": "<root>/Show.mkv",
+        "temporary": "<root>/.upload.part",
+        "temporary_identity": "<identity>",
+        "version": 1
+      },
+      ".upload.part": "75706c6f616465642d766964656f",
+      "Show.mkv": "6d616e75616c6c792d6368616e676564"
+    },
+    "return": null,
+    "stored": {
+      "extension": {
+        "keep": true
+      }
+    }
+  },
+  "changed-temporary": {
+    "error": null,
+    "files": {
+      "Show.mkv": "666f726569676e2d74656d706f72617279"
+    },
+    "return": true,
+    "stored": {
+      "<root>/Show.mkv": {
+        "filename": "Show.mkv",
+        "path": "<root>/Show.mkv",
+        "size": 14,
+        "torrent_hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "updated_at": "<timestamp>",
+        "validation": {}
+      },
+      "extension": {
+        "keep": true
+      }
+    }
+  },
+  "complete-stream": {
+    "error": null,
+    "files": {
+      ".upload.part": "616263"
+    },
+    "return": 3,
+    "stored": {
+      "extension": {
+        "keep": true
+      }
+    }
+  },
+  "hardlink": {
+    "error": "ValueError: hard-linked media cannot be replaced safely",
+    "files": {
+      ".upload.part": "75706c6f616465642d766964656f",
+      "Show.mkv": "6f726967696e616c2d766964656f",
+      "same.mkv": "6f726967696e616c2d766964656f"
+    },
+    "return": null,
+    "stored": {
+      "extension": {
+        "keep": true
+      }
+    }
+  },
+  "install-after-backup": {
+    "error": "ValueError: 旧上传恢复记录缺少 qB 任务身份，已保留文件",
+    "files": {
+      ".Show.mkv.abupl-backup-<token>": "6f726967696e616c2d766964656f",
+      ".ab-upload-journals/case.json": {
+        "backup": "<root>/.Show.mkv.abupl-backup-<token>",
+        "had_target": true,
+        "original_identity": "<identity>",
+        "phase": "prepared",
+        "record": {
+          "filename": "Show.mkv",
+          "size": 14,
+          "torrent_hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "target": "<root>/Show.mkv",
+        "temporary": "<root>/.upload.part",
+        "temporary_identity": "<identity>",
+        "version": 1
+      },
+      ".upload.part": "75706c6f616465642d766964656f"
+    },
+    "return": null,
+    "stored": {
+      "extension": {
+        "keep": true
+      }
+    }
+  },
+  "missing-temp": {
+    "error": "FileNotFoundError: uploaded temporary file disappeared before installation",
+    "files": {},
+    "return": null,
+    "stored": {
+      "extension": {
+        "keep": true
+      }
+    }
+  },
+  "new": {
+    "error": null,
+    "files": {
+      "Show.mkv": "75706c6f616465642d766964656f"
+    },
+    "return": null,
+    "stored": {
+      "<root>/Show.mkv": {
+        "filename": "Show.mkv",
+        "path": "<root>/Show.mkv",
+        "size": 14,
+        "torrent_hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "updated_at": "<timestamp>",
+        "validation": {
+          "keep": true
+        }
+      },
+      "extension": {
+        "keep": true
+      }
+    }
+  },
+  "other-directory": {
+    "error": "ValueError: uploaded temporary file must be beside its target",
+    "files": {
+      ".upload.part": "75706c6f616465642d766964656f",
+      "Show.mkv": "6f726967696e616c2d766964656f"
+    },
+    "return": null,
+    "stored": {
+      "extension": {
+        "keep": true
+      }
+    }
+  },
+  "outside": {
+    "error": "ValueError: 目标路径不在下载目录内",
+    "files": {
+      ".upload.part": "75706c6f616465642d766964656f",
+      "Show.mkv": "6f726967696e616c2d766964656f"
+    },
+    "return": null,
+    "stored": {
+      "extension": {
+        "keep": true
+      }
+    }
+  },
+  "prepared-recovery": {
+    "error": "ValueError: 旧上传恢复记录缺少 qB 任务身份，已保留文件",
+    "files": {
+      ".ab-upload-journals/case.json": {
+        "backup": "<root>/.Show.mkv.abupl-backup-<token>",
+        "had_target": true,
+        "original_identity": "<identity>",
+        "phase": "prepared",
+        "record": {
+          "filename": "Show.mkv",
+          "size": 14,
+          "torrent_hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "target": "<root>/Show.mkv",
+        "temporary": "<root>/.upload.part",
+        "temporary_identity": "<identity>",
+        "version": 1
+      },
+      ".upload.part": "75706c6f616465642d766964656f",
+      "Show.mkv": "6f726967696e616c2d766964656f"
+    },
+    "return": null,
+    "stored": {
+      "extension": {
+        "keep": true
+      }
+    }
+  },
+  "record-failure-manual-change": {
+    "error": null,
+    "files": {
+      ".Show.mkv.abupl-backup-<token>": "6f726967696e616c2d766964656f",
+      ".ab-upload-journals/case.json": {
+        "backup": "<root>/.Show.mkv.abupl-backup-<token>",
+        "had_target": true,
+        "original_identity": "<identity>",
+        "phase": "installed",
+        "publication_tasks": {},
+        "record": {
+          "filename": "Show.mkv",
+          "size": 14,
+          "torrent_hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "validation": {
+            "keep": true
+          }
+        },
+        "target": "<root>/Show.mkv",
+        "temporary": "<root>/.upload.part",
+        "temporary_identity": "<identity>",
+        "uploaded_identity": "<identity>",
+        "version": 1
+      },
+      "Show.mkv": "6d616e75616c6c792d6368616e676564"
+    },
+    "return": 0,
+    "stored": {
+      "extension": {
+        "keep": true
+      }
+    }
+  },
+  "record-failure-recovery": {
+    "error": null,
+    "files": {
+      "Show.mkv": "75706c6f616465642d766964656f"
+    },
+    "return": 1,
+    "stored": {
+      "<root>/Show.mkv": {
+        "filename": "Show.mkv",
+        "path": "<root>/Show.mkv",
+        "size": 14,
+        "torrent_hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "updated_at": "<timestamp>",
+        "validation": {
+          "keep": true
+        }
+      },
+      "extension": {
+        "keep": true
+      }
+    }
+  },
+  "replace": {
+    "error": null,
+    "files": {
+      "Show.mkv": "75706c6f616465642d766964656f"
+    },
+    "return": null,
+    "stored": {
+      "<root>/Show.mkv": {
+        "filename": "Show.mkv",
+        "path": "<root>/Show.mkv",
+        "size": 14,
+        "torrent_hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "updated_at": "<timestamp>",
+        "validation": {
+          "keep": true
+        }
+      },
+      "extension": {
+        "keep": true
+      }
+    }
+  },
+  "restore-backup": {
+    "error": "ValueError: 旧上传恢复记录缺少 qB 任务身份，已保留文件",
+    "files": {
+      ".Show.mkv.abupl-backup-<token>": "6f726967696e616c2d766964656f",
+      ".ab-upload-journals/case.json": {
+        "backup": "<root>/.Show.mkv.abupl-backup-<token>",
+        "had_target": true,
+        "original_identity": "<identity>",
+        "phase": "prepared",
+        "record": {
+          "filename": "Show.mkv",
+          "size": 14,
+          "torrent_hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "target": "<root>/Show.mkv",
+        "temporary": "<root>/.upload.part",
+        "temporary_identity": "<identity>",
+        "version": 1
+      }
+    },
+    "return": null,
+    "stored": {
+      "extension": {
+        "keep": true
+      }
+    }
+  },
+  "short-stream": {
+    "error": "OSError: upload interrupted: 3/8",
+    "files": {
+      ".upload.part": "616263"
+    },
+    "return": null,
+    "stored": {
+      "extension": {
+        "keep": true
+      }
+    }
+  },
+  "symlink": {
+    "error": "ValueError: 目标文件是符号链接，拒绝写入",
+    "files": {
+      ".upload.part": "75706c6f616465642d766964656f"
+    },
+    "return": null,
+    "stored": {
+      "extension": {
+        "keep": true
+      }
+    }
+  },
+  "unsafe-journal": {
+    "error": "ValueError: media upload recovery journal contains an unsafe path",
+    "files": {
+      ".ab-upload-journals/case.json": {
+        "backup": "<root>/.Show.mkv.abupl-backup-<token>",
+        "had_target": true,
+        "original_identity": "<identity>",
+        "phase": "prepared",
+        "record": {
+          "filename": "Show.mkv",
+          "size": 14,
+          "torrent_hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "target": "<root>/Show.mkv",
+        "temporary": "<sandbox>/outside.part",
+        "temporary_identity": "<identity>",
+        "version": 1
+      },
+      ".upload.part": "75706c6f616465642d766964656f",
+      "Show.mkv": "6f726967696e616c2d766964656f"
+    },
+    "return": null,
+    "stored": {
+      "extension": {
+        "keep": true
+      }
+    }
+  },
+  "unsupported-version": {
+    "error": "ValueError: unsupported media upload recovery journal",
+    "files": {
+      ".ab-upload-journals/case.json": {
+        "backup": "<root>/.Show.mkv.abupl-backup-<token>",
+        "had_target": true,
+        "original_identity": "<identity>",
+        "phase": "prepared",
+        "record": {
+          "filename": "Show.mkv",
+          "size": 14,
+          "torrent_hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "target": "<root>/Show.mkv",
+        "temporary": "<root>/.upload.part",
+        "temporary_identity": "<identity>",
+        "version": 2
+      },
+      ".upload.part": "75706c6f616465642d766964656f",
+      "Show.mkv": "6f726967696e616c2d766964656f"
+    },
+    "return": null,
+    "stored": {
+      "extension": {
+        "keep": true
+      }
+    }
+  }
+}

@@ -1,0 +1,80 @@
+name: aniplayer
+x-runtime: &runtime
+  image: ${ANIPLAYER_IMAGE:-aniplayer-selfhost:local}
+  pull_policy: never
+  labels:
+    io.aniplayer.distribution: selfhost-v1
+  init: true
+  restart: unless-stopped
+  stop_grace_period: 40s
+  security_opt:
+    - no-new-privileges:true
+  env_file:
+    - path: ./integrations.env
+      required: false
+  environment:
+    AB_MONITOR_DOWNLOADS_HOST: /media
+    AB_MONITOR_PUBLIC_HTTPS: "${ANIPLAYER_HTTPS:-0}"
+    AB_MONITOR_REQUIRE_WORKER: "1"
+    TZ: "${ANIPLAYER_TZ:-Asia/Shanghai}"
+  volumes:
+    - app-data:/app/data
+    - type: bind
+      source: ${ANIPLAYER_MEDIA:-./media}
+      target: /media
+      read_only: ${ANIPLAYER_MEDIA_READ_ONLY:-true}
+      bind:
+        create_host_path: false
+    # The thumbnail producer uses the data root, the HTTP server uses the static root.
+    - thumbnails:/app/data/static/episode-thumbnails
+    - thumbnails:/app/static/episode-thumbnails
+    - covers:/app/static/mikan-cover
+    - user-covers:/app/static/media-covers
+    - image-cache:/app/static/image-cache
+    - ui-fonts:/app/static/fonts/ui
+  logging:
+    driver: json-file
+    options:
+      max-size: 10m
+      max-file: "3"
+
+services:
+  web:
+    <<: *runtime
+    build:
+      context: ../..
+      dockerfile: deploy/docker/Dockerfile
+      args:
+        EXTRAS: "${ANIPLAYER_EXTRAS:-proxy}"
+    command: ["python", "-m", "uvicorn", "ab_monitor.main:app", "--host", "0.0.0.0", "--port", "7894", "--no-access-log"]
+    ports:
+      - "${ANIPLAYER_BIND:-127.0.0.1}:${ANIPLAYER_PORT:-7894}:7894"
+    healthcheck:
+      test: ["CMD", "python", "/app/container_health.py", "web"]
+      interval: 10s
+      timeout: 6s
+      retries: 6
+      start_period: 20s
+  worker:
+    <<: *runtime
+    # Keep the local proxy and the web service on the same loopback.
+    network_mode: service:web
+    command: ["python", "-m", "ab_monitor.worker"]
+    depends_on:
+      web:
+        condition: service_started
+        restart: true
+    healthcheck:
+      test: ["CMD", "python", "/app/container_health.py", "worker"]
+      interval: 10s
+      timeout: 6s
+      retries: 6
+      start_period: 20s
+
+volumes:
+  app-data:
+  thumbnails:
+  covers:
+  user-covers:
+  image-cache:
+  ui-fonts:

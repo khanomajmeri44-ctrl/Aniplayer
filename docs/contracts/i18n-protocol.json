@@ -1,0 +1,42 @@
+{
+  "$comment": "全栈四语 i18n 共享协议契约（B1）。前后端各自目录必须包含此处声明的全部键；后端 tests/test_i18n_catalog.py 与前端 src/i18n/protocol.test.ts 双侧校验。新增协议键须同批更新本文件与两侧目录。",
+  "locales": ["zh-Hans", "zh-Hant", "ja", "en"],
+  "transport": {
+    "header": "X-UI-Locale",
+    "query_param": "ui_locale",
+    "websocket_query_param": "ui_locale"
+  },
+  "error_codes": [
+    "preferences.account_mismatch",
+    "identity.user_not_found",
+    "identity.cannot_delete_self",
+    "identity.cannot_delete_last_admin"
+  ],
+  "job_message_keys": [
+    "jobs.subscribe.title",
+    "jobs.subscribe.queued",
+    "jobs.subscribe.claim",
+    "jobs.subscribe.fail",
+    "jobs.canceled",
+    "jobs.cancel_requested",
+    "jobs.deferred",
+    "jobs.recovery.canceled_safe",
+    "jobs.recovery.stopped_retry",
+    "jobs.recovery.auto",
+    "jobs.recovery.restart_canceled",
+    "jobs.recovery.requeued",
+    "jobs.recovery.thread_lost",
+    "jobs.zombie.error",
+    "jobs.zombie.message"
+  ],
+  "job_projection_fields": {
+    "title": ["title_key", "title_params"],
+    "message": ["message_key", "message_params"],
+    "error": ["error_key", "error_params"]
+  },
+  "param_whitelist": {
+    "jobs.subscribe.title": ["title"],
+    "jobs.subscribe.fail": ["summary"],
+    "jobs.recovery.auto": ["count", "max"]
+  }
+}
