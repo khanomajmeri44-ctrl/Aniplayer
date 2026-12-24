@@ -12,6 +12,7 @@
 [![Release](https://img.shields.io/github/v/release/khanomajmeri44-ctrl/Aniplayer?label=Release&color=367fb9)](https://github.com/khanomajmeri44-ctrl/Aniplayer/releases/latest)
 [![Docker](https://img.shields.io/badge/Docker-amd64%20%C2%B7%20arm64-287faa?logo=docker&logoColor=white)](docs/guide/install.md)
 [![Android](https://img.shields.io/badge/Android-15%2B-30795c?logo=android&logoColor=white)](android/README.md)
+[![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial%201.0.0-367fb9)](LICENSE)
 
 [**下载服务端安装器**](https://github.com/khanomajmeri44-ctrl/Aniplayer/releases/latest/download/AniPlayer-Installer.zip)　·　[**下载 Android APK**](https://github.com/khanomajmeri44-ctrl/Aniplayer/releases/download/v1.30.0/AniPlayer-1.30.0.apk)　·　[**安装指南**](docs/guide/install.md)　·　[**Ubuntu 24.04 教程**](https://github.com/khanomajmeri44-ctrl/Aniplayer/releases/latest)　·　[**更新记录**](CHANGELOG.md)
 
@@ -112,4 +113,8 @@ sh install.sh
 
 `backend/ab_monitor` 提供 FastAPI 服务和常驻 Worker，使用 SQLite 保存状态。`frontend` 是 React 和 TypeScript 网页，`android` 是 Kotlin 客户端。安装和打包脚本位于 `deploy/docker`。
 
-请只使用你有权访问和分享的媒体。项目源码公开可读，暂未授予统一的开源许可证。第三方组件各自的许可说明见 [NOTICE.md](NOTICE.md)。
+## 许可证
+
+AniPlayer 自有软件代码采用 [PolyForm Noncommercial 1.0.0](LICENSE) 许可证：允许非商业目的的使用、修改及分发，须遵守许可原文并保留相关声明；商业使用需另行取得授权。该许可证限制商业用途，因此属于源码公开（source-available）许可，而非 OSI 定义的开源许可证。第三方组件继续适用各自的许可，项目标识和美术资源不在软件许可授权范围内，详见 [NOTICE.md](NOTICE.md)。
+
+请只使用你有权访问和分享的媒体。
