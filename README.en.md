@@ -59,3 +59,7 @@ Run these from the installation root. Follow the [upgrade guide](docs/guide/main
 Back up media, external configuration and download tasks separately. Keep backups private. Use a trusted [HTTPS reverse proxy](docs/guide/network.md) with WebSocket support for remote access and watch rooms. Optional integrations may need your own provider credentials. Only use content you are authorized to access.
 
 [Android](android/README.md) · [Security](SECURITY.md) · [Contributing](CONTRIBUTING.md) · [Third-party notices](NOTICE.md)
+
+## License
+
+AniPlayer's own software code is available under the [PolyForm Noncommercial License 1.0.0](LICENSE). Noncommercial use, modification and redistribution are permitted subject to the license and required notices; commercial use requires separate permission. This is a source-available license, not an OSI-approved open-source license. Third-party components retain their respective licenses; project branding and artwork are outside the software license. See [NOTICE.md](NOTICE.md).
