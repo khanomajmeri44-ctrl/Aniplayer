@@ -60,3 +60,7 @@
 ## 常用链接
 
 [手机接入](android/README.md) · [配置 HTTPS](docs/guide/network.md) · [备份与恢复](docs/guide/maintenance.md) · [故障排查](docs/guide/maintenance.md#faq) · [隐私与安全](SECURITY.md)
+
+## 许可证
+
+AniPlayer 自有软件代码采用 [PolyForm Noncommercial 1.0.0](LICENSE) 许可证：允许非商业目的的使用、修改及分发，须遵守许可原文并保留相关声明；商业使用需另行取得授权。该许可证限制商业用途，因此属于源码公开（source-available）许可，而非 OSI 定义的开源许可证。第三方组件继续适用各自的许可，项目标识和美术资源不在软件许可授权范围内，详见 [NOTICE.md](NOTICE.md)。
